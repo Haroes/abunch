@@ -1,0 +1,227 @@
+1 track456 0 0 0 () sym 0 0 1-plfry1 /home/hans/Music/tunes/los-tunes/Zoka-4/Zoka-4-P1P2tempmix.wav
+() sym 0 0 1-plfry2 kxpqwmk () sym 0 0 1-plfry3 kxpqwmk () norm 0 0
+1-plfrx1 0 () norm 0 0 1-plfrx2 1 () norm 0 0 1-plfrx3 65 () sym 0
+0 2-fakry1 kxpqwmk () sym 0 0 2-fakry2 kxpqwmk () sym 0 0 2-fakry3
+kxpqwmk () sym 0 0 2-fakry4 kxpqwmk () sym 0 0 2-fakry5 kxpqwmk ()
+sym 0 0 2-fakry6 kxpqwmk () sym 0 0 2-fakry7 kxpqwmk () sym 0 0 2-fakry8
+kxpqwmk () sym 0 0 2-fakry9 kxpqwmk () sym 0 0 2-fakry10 kxpqwmk ()
+sym 0 0 2-fakry11 kxpqwmk () sym 0 0 2-fakry12 kxpqwmk () norm 0 0
+2-fakrx1 0 () norm 0 0 2-fakrx2 127 () norm 0 0 2-fakrx3 0 () norm
+0 0 2-fakrx4 0 () norm 0 0 2-fakrx5 0 () norm 0 0 2-fakrx6 0 () norm
+0 0 2-fakrx7 0 () norm 0 0 2-fakrx8 0 () norm 0 0 2-fakrx9 0 () norm
+0 0 2-fakrx10 0 () norm 0 0 2-fakrx11 0 () norm 0 0 2-fakrx12 0 ()
+norm 0 0 2-fakrx13 0 () norm 0 0 2-fakrx14 0 () norm 0 0 2-fakrx15
+0 () norm 0 0 2-fakrx16 0 () norm 0 0 2-fakrx17 103 () norm 0 0 2-fakrx18
+50 () norm 0 0 2-fakrx19 0.5 () norm 0 0 2-fakrx20 0 () norm 0 0 2-fakrx21
+0 () norm 0 0 2-fakrx22 0 () norm 0 0 2-fakrx23 0 () norm 0 0 2-fakrx24
+0 () norm 0 0 2-fakrx25 0 () norm 0 0 2-fakrx26 0 () norm 0 0 2-fakrx27
+0 () norm 0 0 2-fakrx28 0 () norm 0 0 2-fakrx29 1 () norm 0 0 2-fakrx30
+0 () norm 0 0 2-fakrx31 2 () norm 0 0 2-fakrx32 0 () sym 0 0 1-fakry1
+kxpqwmk () sym 0 0 1-fakry2 kxpqwmk () sym 0 0 1-fakry3 kxpqwmk ()
+sym 0 0 1-fakry4 kxpqwmk () sym 0 0 1-fakry5 kxpqwmk () sym 0 0 1-fakry6
+kxpqwmk () sym 0 0 1-fakry7 kxpqwmk () sym 0 0 1-fakry8 kxpqwmk ()
+sym 0 0 1-fakry9 kxpqwmk () sym 0 0 1-fakry10 kxpqwmk () sym 0 0 1-fakry11
+kxpqwmk () sym 0 0 1-fakry12 kxpqwmk () norm 0 0 1-fakrx1 0 () norm
+0 0 1-fakrx2 127 () norm 0 0 1-fakrx3 0 () norm 0 0 1-fakrx4 0 () norm
+0 0 1-fakrx5 0 () norm 0 0 1-fakrx6 0 () norm 0 0 1-fakrx7 0 () norm
+0 0 1-fakrx8 0 () norm 0 0 1-fakrx9 0 () norm 0 0 1-fakrx10 0 () norm
+0 0 1-fakrx11 0 () norm 0 0 1-fakrx12 0 () norm 0 0 1-fakrx13 0 ()
+norm 0 0 1-fakrx14 0 () norm 0 0 1-fakrx15 0 () norm 0 0 1-fakrx16
+0 () norm 0 0 1-fakrx17 61 () norm 0 0 1-fakrx18 50 () norm 0 0 1-fakrx19
+0.5 () norm 0 0 1-fakrx20 0 () norm 0 0 1-fakrx21 0 () norm 0 0 1-fakrx22
+0 () norm 0 0 1-fakrx23 0 () norm 0 0 1-fakrx24 0 () norm 0 0 1-fakrx25
+0 () norm 0 0 1-fakrx26 0 () norm 0 0 1-fakrx27 0 () norm 0 0 1-fakrx28
+0 () norm 0 0 1-fakrx29 46 () norm 0 0 1-fakrx30 1 () norm 0 0 1-fakrx31
+1 () norm 0 0 1-fakrx32 0 () norm 0 0 1-soutrx1 100 () norm 0 0 1-soutrx2
+1 () norm 0 0 1-soutrx3 100 () norm 0 0 1-soutrx4 1 () norm 0 0 1-soutrx5
+0;
+2 track451 0 0 0 () sym 0 0 3-fakry1 kxpqwmk () sym 0 0 3-fakry2 kxpqwmk
+() sym 0 0 3-fakry3 kxpqwmk () sym 0 0 3-fakry4 kxpqwmk () sym 0 0
+3-fakry5 kxpqwmk () sym 0 0 3-fakry6 kxpqwmk () sym 0 0 3-fakry7 kxpqwmk
+() sym 0 0 3-fakry8 kxpqwmk () sym 0 0 3-fakry9 kxpqwmk () sym 0 0
+3-fakry10 kxpqwmk () sym 0 0 3-fakry11 kxpqwmk () sym 0 0 3-fakry12
+kxpqwmk () norm 0 0 3-fakrx1 0 () norm 0 0 3-fakrx2 128 () norm 0 0
+3-fakrx3 0 () norm 0 0 3-fakrx4 0 () norm 0 0 3-fakrx5 0 () norm 0
+0 3-fakrx6 0 () norm 0 0 3-fakrx7 0 () norm 0 0 3-fakrx8 0 () norm
+0 0 3-fakrx9 0 () norm 0 0 3-fakrx10 0 () norm 0 0 3-fakrx11 0 () norm
+0 0 3-fakrx12 0 () norm 0 0 3-fakrx13 0 () norm 0 0 3-fakrx14 0 ()
+norm 0 0 3-fakrx15 0 () norm 0 0 3-fakrx16 0 () norm 0 0 3-fakrx17
+49.3858 () norm 0 0 3-fakrx18 50 () norm 0 0 3-fakrx19 0.5 () norm
+0 0 3-fakrx20 0 () norm 0 0 3-fakrx21 0 () norm 0 0 3-fakrx22 0 ()
+norm 0 0 3-fakrx23 0 () norm 0 0 3-fakrx24 0 () norm 0 0 3-fakrx25
+0 () norm 0 0 3-fakrx26 0 () norm 0 0 3-fakrx27 0 () norm 0 0 3-fakrx28
+0 () norm 0 0 3-fakrx29 34 () norm 0 0 3-fakrx30 8 () norm 0 0 3-fakrx31
+1 () norm 0 0 3-fakrx32 0 () sym 0 0 1-plfry1 /home/hans/Music/tunes/los-tunes/Zoka-4/Zoka-4-P1P2tempmix.wav
+() sym 0 0 1-plfry2 kxpqwmk () sym 0 0 1-plfry3 kxpqwmk () norm 0 0
+1-plfrx1 0 () norm 0 0 1-plfrx2 1 () norm 0 0 1-plfrx3 65 () sym 0
+0 2-fakry1 kxpqwmk () sym 0 0 2-fakry2 kxpqwmk () sym 0 0 2-fakry3
+kxpqwmk () sym 0 0 2-fakry4 kxpqwmk () sym 0 0 2-fakry5 kxpqwmk ()
+sym 0 0 2-fakry6 kxpqwmk () sym 0 0 2-fakry7 kxpqwmk () sym 0 0 2-fakry8
+kxpqwmk () sym 0 0 2-fakry9 kxpqwmk () sym 0 0 2-fakry10 kxpqwmk ()
+sym 0 0 2-fakry11 kxpqwmk () sym 0 0 2-fakry12 kxpqwmk () norm 0 0
+2-fakrx1 0 () norm 0 0 2-fakrx2 127 () norm 0 0 2-fakrx3 0 () norm
+0 0 2-fakrx4 0 () norm 0 0 2-fakrx5 0 () norm 0 0 2-fakrx6 0 () norm
+0 0 2-fakrx7 0 () norm 0 0 2-fakrx8 0 () norm 0 0 2-fakrx9 0 () norm
+0 0 2-fakrx10 0 () norm 0 0 2-fakrx11 0 () norm 0 0 2-fakrx12 0 ()
+norm 0 0 2-fakrx13 0 () norm 0 0 2-fakrx14 0 () norm 0 0 2-fakrx15
+0 () norm 0 0 2-fakrx16 0 () norm 0 0 2-fakrx17 50 () norm 0 0 2-fakrx18
+50 () norm 0 0 2-fakrx19 0.5 () norm 0 0 2-fakrx20 0 () norm 0 0 2-fakrx21
+0 () norm 0 0 2-fakrx22 0 () norm 0 0 2-fakrx23 0 () norm 0 0 2-fakrx24
+0 () norm 0 0 2-fakrx25 0 () norm 0 0 2-fakrx26 0 () norm 0 0 2-fakrx27
+0 () norm 0 0 2-fakrx28 0 () norm 0 0 2-fakrx29 1 () norm 0 0 2-fakrx30
+0 () norm 0 0 2-fakrx31 2 () norm 0 0 2-fakrx32 0 () sym 0 0 1-fakry1
+kxpqwmk () sym 0 0 1-fakry2 kxpqwmk () sym 0 0 1-fakry3 kxpqwmk ()
+sym 0 0 1-fakry4 kxpqwmk () sym 0 0 1-fakry5 kxpqwmk () sym 0 0 1-fakry6
+kxpqwmk () sym 0 0 1-fakry7 kxpqwmk () sym 0 0 1-fakry8 kxpqwmk ()
+sym 0 0 1-fakry9 kxpqwmk () sym 0 0 1-fakry10 kxpqwmk () sym 0 0 1-fakry11
+kxpqwmk () sym 0 0 1-fakry12 kxpqwmk () norm 0 0 1-fakrx1 0 () norm
+0 0 1-fakrx2 127 () norm 0 0 1-fakrx3 0 () norm 0 0 1-fakrx4 0 () norm
+0 0 1-fakrx5 0 () norm 0 0 1-fakrx6 0 () norm 0 0 1-fakrx7 0 () norm
+0 0 1-fakrx8 0 () norm 0 0 1-fakrx9 0 () norm 0 0 1-fakrx10 0 () norm
+0 0 1-fakrx11 0 () norm 0 0 1-fakrx12 0 () norm 0 0 1-fakrx13 0 ()
+norm 0 0 1-fakrx14 0 () norm 0 0 1-fakrx15 0 () norm 0 0 1-fakrx16
+0 () norm 0 0 1-fakrx17 55 () norm 0 0 1-fakrx18 50 () norm 0 0 1-fakrx19
+0.5 () norm 0 0 1-fakrx20 0 () norm 0 0 1-fakrx21 0 () norm 0 0 1-fakrx22
+0 () norm 0 0 1-fakrx23 0 () norm 0 0 1-fakrx24 0 () norm 0 0 1-fakrx25
+0 () norm 0 0 1-fakrx26 0 () norm 0 0 1-fakrx27 0 () norm 0 0 1-fakrx28
+0 () norm 0 0 1-fakrx29 46 () norm 0 0 1-fakrx30 1 () norm 0 0 1-fakrx31
+1 () norm 0 0 1-fakrx32 0 () norm 0 0 1-soutrx1 100 () norm 0 0 1-soutrx2
+1 () norm 0 0 1-soutrx3 100 () norm 0 0 1-soutrx4 1 () norm 0 0 1-soutrx5
+0;
+3 track6 0 0 0 () sym 0 0 4-fakry1 kxpqwmk () sym 0 0 4-fakry2 kxpqwmk
+() sym 0 0 4-fakry3 kxpqwmk () sym 0 0 4-fakry4 kxpqwmk () sym 0 0
+4-fakry5 kxpqwmk () sym 0 0 4-fakry6 kxpqwmk () sym 0 0 4-fakry7 kxpqwmk
+() sym 0 0 4-fakry8 kxpqwmk () sym 0 0 4-fakry9 kxpqwmk () sym 0 0
+4-fakry10 kxpqwmk () sym 0 0 4-fakry11 kxpqwmk () sym 0 0 4-fakry12
+kxpqwmk () norm 0 0 4-fakrx1 0 () norm 0 0 4-fakrx2 0 () norm 0 0 4-fakrx3
+0 () norm 0 0 4-fakrx4 0 () norm 0 0 4-fakrx5 0 () norm 0 0 4-fakrx6
+0 () norm 0 0 4-fakrx7 0 () norm 0 0 4-fakrx8 0 () norm 0 0 4-fakrx9
+0 () norm 0 0 4-fakrx10 0 () norm 0 0 4-fakrx11 0 () norm 0 0 4-fakrx12
+0 () norm 0 0 4-fakrx13 0 () norm 0 0 4-fakrx14 0 () norm 0 0 4-fakrx15
+0 () norm 0 0 4-fakrx16 0 () norm 0 0 4-fakrx17 50 () norm 0 0 4-fakrx18
+50 () norm 0 0 4-fakrx19 0.5 () norm 0 0 4-fakrx20 0 () norm 0 0 4-fakrx21
+0 () norm 0 0 4-fakrx22 0 () norm 0 0 4-fakrx23 0 () norm 0 0 4-fakrx24
+0 () norm 0 0 4-fakrx25 0 () norm 0 0 4-fakrx26 0 () norm 0 0 4-fakrx27
+0 () norm 0 0 4-fakrx28 0 () norm 0 0 4-fakrx29 0 () norm 0 0 4-fakrx30
+0 () norm 0 0 4-fakrx31 0 () norm 0 0 4-fakrx32 0 () sym 0 0 3-fakry1
+kxpqwmk () sym 0 0 3-fakry2 kxpqwmk () sym 0 0 3-fakry3 kxpqwmk ()
+sym 0 0 3-fakry4 kxpqwmk () sym 0 0 3-fakry5 kxpqwmk () sym 0 0 3-fakry6
+kxpqwmk () sym 0 0 3-fakry7 kxpqwmk () sym 0 0 3-fakry8 kxpqwmk ()
+sym 0 0 3-fakry9 kxpqwmk () sym 0 0 3-fakry10 kxpqwmk () sym 0 0 3-fakry11
+kxpqwmk () sym 0 0 3-fakry12 kxpqwmk () norm 0 0 3-fakrx1 0 () norm
+0 0 3-fakrx2 128 () norm 0 0 3-fakrx3 0 () norm 0 0 3-fakrx4 0 () norm
+0 0 3-fakrx5 0 () norm 0 0 3-fakrx6 0 () norm 0 0 3-fakrx7 0 () norm
+0 0 3-fakrx8 0 () norm 0 0 3-fakrx9 0 () norm 0 0 3-fakrx10 0 () norm
+0 0 3-fakrx11 0 () norm 0 0 3-fakrx12 0 () norm 0 0 3-fakrx13 0 ()
+norm 0 0 3-fakrx14 0 () norm 0 0 3-fakrx15 0 () norm 0 0 3-fakrx16
+0 () norm 0 0 3-fakrx17 49.3858 () norm 0 0 3-fakrx18 50 () norm 0
+0 3-fakrx19 0.5 () norm 0 0 3-fakrx20 0 () norm 0 0 3-fakrx21 0 ()
+norm 0 0 3-fakrx22 0 () norm 0 0 3-fakrx23 0 () norm 0 0 3-fakrx24
+0 () norm 0 0 3-fakrx25 0 () norm 0 0 3-fakrx26 0 () norm 0 0 3-fakrx27
+0 () norm 0 0 3-fakrx28 0 () norm 0 0 3-fakrx29 26 () norm 0 0 3-fakrx30
+0 () norm 0 0 3-fakrx31 1 () norm 0 0 3-fakrx32 0 () sym 0 0 1-plfry1
+/home/hans/Music/tunes/los-tunes/Zoka-4/Zoka-4-P1P2tempmix.wav () sym
+0 0 1-plfry2 kxpqwmk () sym 0 0 1-plfry3 kxpqwmk () norm 0 0 1-plfrx1
+0 () norm 0 0 1-plfrx2 1 () norm 0 0 1-plfrx3 65 () sym 0 0 2-fakry1
+kxpqwmk () sym 0 0 2-fakry2 kxpqwmk () sym 0 0 2-fakry3 kxpqwmk ()
+sym 0 0 2-fakry4 kxpqwmk () sym 0 0 2-fakry5 kxpqwmk () sym 0 0 2-fakry6
+kxpqwmk () sym 0 0 2-fakry7 kxpqwmk () sym 0 0 2-fakry8 kxpqwmk ()
+sym 0 0 2-fakry9 kxpqwmk () sym 0 0 2-fakry10 kxpqwmk () sym 0 0 2-fakry11
+kxpqwmk () sym 0 0 2-fakry12 kxpqwmk () norm 0 0 2-fakrx1 0 () norm
+0 0 2-fakrx2 127 () norm 0 0 2-fakrx3 0 () norm 0 0 2-fakrx4 0 () norm
+0 0 2-fakrx5 0 () norm 0 0 2-fakrx6 0 () norm 0 0 2-fakrx7 0 () norm
+0 0 2-fakrx8 0 () norm 0 0 2-fakrx9 0 () norm 0 0 2-fakrx10 0 () norm
+0 0 2-fakrx11 0 () norm 0 0 2-fakrx12 0 () norm 0 0 2-fakrx13 0 ()
+norm 0 0 2-fakrx14 0 () norm 0 0 2-fakrx15 0 () norm 0 0 2-fakrx16
+0 () norm 0 0 2-fakrx17 50 () norm 0 0 2-fakrx18 50 () norm 0 0 2-fakrx19
+0.5 () norm 0 0 2-fakrx20 0 () norm 0 0 2-fakrx21 0 () norm 0 0 2-fakrx22
+0 () norm 0 0 2-fakrx23 0 () norm 0 0 2-fakrx24 0 () norm 0 0 2-fakrx25
+0 () norm 0 0 2-fakrx26 0 () norm 0 0 2-fakrx27 0 () norm 0 0 2-fakrx28
+0 () norm 0 0 2-fakrx29 1 () norm 0 0 2-fakrx30 0 () norm 0 0 2-fakrx31
+2 () norm 0 0 2-fakrx32 0 () sym 0 0 1-fakry1 kxpqwmk () sym 0 0 1-fakry2
+kxpqwmk () sym 0 0 1-fakry3 kxpqwmk () sym 0 0 1-fakry4 kxpqwmk ()
+sym 0 0 1-fakry5 kxpqwmk () sym 0 0 1-fakry6 kxpqwmk () sym 0 0 1-fakry7
+kxpqwmk () sym 0 0 1-fakry8 kxpqwmk () sym 0 0 1-fakry9 kxpqwmk ()
+sym 0 0 1-fakry10 kxpqwmk () sym 0 0 1-fakry11 kxpqwmk () sym 0 0 1-fakry12
+kxpqwmk () norm 0 0 1-fakrx1 0 () norm 0 0 1-fakrx2 127 () norm 0 0
+1-fakrx3 0 () norm 0 0 1-fakrx4 0 () norm 0 0 1-fakrx5 0 () norm 0
+0 1-fakrx6 0 () norm 0 0 1-fakrx7 0 () norm 0 0 1-fakrx8 0 () norm
+0 0 1-fakrx9 0 () norm 0 0 1-fakrx10 0 () norm 0 0 1-fakrx11 0 () norm
+0 0 1-fakrx12 0 () norm 0 0 1-fakrx13 0 () norm 0 0 1-fakrx14 0 ()
+norm 0 0 1-fakrx15 0 () norm 0 0 1-fakrx16 0 () norm 0 0 1-fakrx17
+55 () norm 0 0 1-fakrx18 50 () norm 0 0 1-fakrx19 0.5 () norm 0 0 1-fakrx20
+0 () norm 0 0 1-fakrx21 0 () norm 0 0 1-fakrx22 0 () norm 0 0 1-fakrx23
+0 () norm 0 0 1-fakrx24 0 () norm 0 0 1-fakrx25 0 () norm 0 0 1-fakrx26
+0 () norm 0 0 1-fakrx27 0 () norm 0 0 1-fakrx28 0 () norm 0 0 1-fakrx29
+46 () norm 0 0 1-fakrx30 1 () norm 0 0 1-fakrx31 1 () norm 0 0 1-fakrx32
+0 () norm 0 0 1-soutrx1 100 () norm 0 0 1-soutrx2 1 () norm 0 0 1-soutrx3
+100 () norm 0 0 1-soutrx4 1 () norm 0 0 1-soutrx5 0;
+4 drums 0 0 0 () sym 0 0 4-fakry1 kxpqwmk () sym 0 0 4-fakry2 kxpqwmk
+() sym 0 0 4-fakry3 kxpqwmk () sym 0 0 4-fakry4 kxpqwmk () sym 0 0
+4-fakry5 kxpqwmk () sym 0 0 4-fakry6 kxpqwmk () sym 0 0 4-fakry7 kxpqwmk
+() sym 0 0 4-fakry8 kxpqwmk () sym 0 0 4-fakry9 kxpqwmk () sym 0 0
+4-fakry10 kxpqwmk () sym 0 0 4-fakry11 kxpqwmk () sym 0 0 4-fakry12
+kxpqwmk () norm 0 0 4-fakrx1 0 () norm 0 0 4-fakrx2 128 () norm 0 0
+4-fakrx3 0 () norm 0 0 4-fakrx4 0 () norm 0 0 4-fakrx5 0 () norm 0
+0 4-fakrx6 0 () norm 0 0 4-fakrx7 0 () norm 0 0 4-fakrx8 0 () norm
+0 0 4-fakrx9 0 () norm 0 0 4-fakrx10 0 () norm 0 0 4-fakrx11 0 () norm
+0 0 4-fakrx12 0 () norm 0 0 4-fakrx13 0 () norm 0 0 4-fakrx14 0 ()
+norm 0 0 4-fakrx15 0 () norm 0 0 4-fakrx16 0 () norm 0 0 4-fakrx17
+128 () norm 0 0 4-fakrx18 50 () norm 0 0 4-fakrx19 0.5 () norm 0 0
+4-fakrx20 0 () norm 0 0 4-fakrx21 0 () norm 0 0 4-fakrx22 0 () norm
+0 0 4-fakrx23 0 () norm 0 0 4-fakrx24 0 () norm 0 0 4-fakrx25 0 ()
+norm 0 0 4-fakrx26 0 () norm 0 0 4-fakrx27 0 () norm 0 0 4-fakrx28
+0 () norm 0 0 4-fakrx29 0 () norm 0 0 4-fakrx30 0 () norm 0 0 4-fakrx31
+0 () norm 0 0 4-fakrx32 0 () sym 0 0 3-fakry1 kxpqwmk () sym 0 0 3-fakry2
+kxpqwmk () sym 0 0 3-fakry3 kxpqwmk () sym 0 0 3-fakry4 kxpqwmk ()
+sym 0 0 3-fakry5 kxpqwmk () sym 0 0 3-fakry6 kxpqwmk () sym 0 0 3-fakry7
+kxpqwmk () sym 0 0 3-fakry8 kxpqwmk () sym 0 0 3-fakry9 kxpqwmk ()
+sym 0 0 3-fakry10 kxpqwmk () sym 0 0 3-fakry11 kxpqwmk () sym 0 0 3-fakry12
+kxpqwmk () norm 0 0 3-fakrx1 0 () norm 0 0 3-fakrx2 128 () norm 0 0
+3-fakrx3 0 () norm 0 0 3-fakrx4 0 () norm 0 0 3-fakrx5 0 () norm 0
+0 3-fakrx6 0 () norm 0 0 3-fakrx7 0 () norm 0 0 3-fakrx8 0 () norm
+0 0 3-fakrx9 0 () norm 0 0 3-fakrx10 0 () norm 0 0 3-fakrx11 0 () norm
+0 0 3-fakrx12 0 () norm 0 0 3-fakrx13 0 () norm 0 0 3-fakrx14 0 ()
+norm 0 0 3-fakrx15 0 () norm 0 0 3-fakrx16 0 () norm 0 0 3-fakrx17
+84.6614 () norm 0 0 3-fakrx18 50 () norm 0 0 3-fakrx19 0.5 () norm
+0 0 3-fakrx20 0 () norm 0 0 3-fakrx21 0 () norm 0 0 3-fakrx22 0 ()
+norm 0 0 3-fakrx23 0 () norm 0 0 3-fakrx24 0 () norm 0 0 3-fakrx25
+0 () norm 0 0 3-fakrx26 0 () norm 0 0 3-fakrx27 0 () norm 0 0 3-fakrx28
+0 () norm 0 0 3-fakrx29 0 () norm 0 0 3-fakrx30 0 () norm 0 0 3-fakrx31
+1 () norm 0 0 3-fakrx32 0 () sym 0 0 1-plfry1 /home/hans/Music/tunes/los-tunes/Zoka-4/Zoka-4-P1P2tempmix.wav
+() sym 0 0 1-plfry2 kxpqwmk () sym 0 0 1-plfry3 kxpqwmk () norm 0 0
+1-plfrx1 0 () norm 0 0 1-plfrx2 1 () norm 0 0 1-plfrx3 65 () sym 0
+0 2-fakry1 kxpqwmk () sym 0 0 2-fakry2 kxpqwmk () sym 0 0 2-fakry3
+kxpqwmk () sym 0 0 2-fakry4 kxpqwmk () sym 0 0 2-fakry5 kxpqwmk ()
+sym 0 0 2-fakry6 kxpqwmk () sym 0 0 2-fakry7 kxpqwmk () sym 0 0 2-fakry8
+kxpqwmk () sym 0 0 2-fakry9 kxpqwmk () sym 0 0 2-fakry10 kxpqwmk ()
+sym 0 0 2-fakry11 kxpqwmk () sym 0 0 2-fakry12 kxpqwmk () norm 0 0
+2-fakrx1 0 () norm 0 0 2-fakrx2 127 () norm 0 0 2-fakrx3 0 () norm
+0 0 2-fakrx4 0 () norm 0 0 2-fakrx5 0 () norm 0 0 2-fakrx6 0 () norm
+0 0 2-fakrx7 0 () norm 0 0 2-fakrx8 0 () norm 0 0 2-fakrx9 0 () norm
+0 0 2-fakrx10 0 () norm 0 0 2-fakrx11 0 () norm 0 0 2-fakrx12 0 ()
+norm 0 0 2-fakrx13 0 () norm 0 0 2-fakrx14 0 () norm 0 0 2-fakrx15
+0 () norm 0 0 2-fakrx16 0 () norm 0 0 2-fakrx17 102 () norm 0 0 2-fakrx18
+50 () norm 0 0 2-fakrx19 0.5 () norm 0 0 2-fakrx20 0 () norm 0 0 2-fakrx21
+0 () norm 0 0 2-fakrx22 0 () norm 0 0 2-fakrx23 0 () norm 0 0 2-fakrx24
+0 () norm 0 0 2-fakrx25 0 () norm 0 0 2-fakrx26 0 () norm 0 0 2-fakrx27
+0 () norm 0 0 2-fakrx28 0 () norm 0 0 2-fakrx29 1 () norm 0 0 2-fakrx30
+0 () norm 0 0 2-fakrx31 2 () norm 0 0 2-fakrx32 0 () sym 0 0 1-fakry1
+kxpqwmk () sym 0 0 1-fakry2 kxpqwmk () sym 0 0 1-fakry3 kxpqwmk ()
+sym 0 0 1-fakry4 kxpqwmk () sym 0 0 1-fakry5 kxpqwmk () sym 0 0 1-fakry6
+kxpqwmk () sym 0 0 1-fakry7 kxpqwmk () sym 0 0 1-fakry8 kxpqwmk ()
+sym 0 0 1-fakry9 kxpqwmk () sym 0 0 1-fakry10 kxpqwmk () sym 0 0 1-fakry11
+kxpqwmk () sym 0 0 1-fakry12 kxpqwmk () norm 0 0 1-fakrx1 0 () norm
+0 0 1-fakrx2 127 () norm 0 0 1-fakrx3 0 () norm 0 0 1-fakrx4 0 () norm
+0 0 1-fakrx5 0 () norm 0 0 1-fakrx6 0 () norm 0 0 1-fakrx7 0 () norm
+0 0 1-fakrx8 0 () norm 0 0 1-fakrx9 0 () norm 0 0 1-fakrx10 0 () norm
+0 0 1-fakrx11 0 () norm 0 0 1-fakrx12 0 () norm 0 0 1-fakrx13 0 ()
+norm 0 0 1-fakrx14 0 () norm 0 0 1-fakrx15 0 () norm 0 0 1-fakrx16
+0 () norm 0 0 1-fakrx17 55 () norm 0 0 1-fakrx18 50 () norm 0 0 1-fakrx19
+0.5 () norm 0 0 1-fakrx20 0 () norm 0 0 1-fakrx21 0 () norm 0 0 1-fakrx22
+0 () norm 0 0 1-fakrx23 0 () norm 0 0 1-fakrx24 0 () norm 0 0 1-fakrx25
+0 () norm 0 0 1-fakrx26 0 () norm 0 0 1-fakrx27 0 () norm 0 0 1-fakrx28
+0 () norm 0 0 1-fakrx29 46 () norm 0 0 1-fakrx30 1 () norm 0 0 1-fakrx31
+1 () norm 0 0 1-fakrx32 0 () norm 0 0 1-soutrx1 100 () norm 0 0 1-soutrx2
+1 () norm 0 0 1-soutrx3 100 () norm 0 0 1-soutrx4 1 () norm 0 0 1-soutrx5
+0;

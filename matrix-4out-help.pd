@@ -1,0 +1,36 @@
+#N canvas 572 126 620 617 12;
+#X obj 54 380 cnv 15 400 30 empty empty inlet 160 14 0 14 -233017 -66577
+0;
+#X obj 48 114 cnv 15 400 30 empty empty panel 160 14 0 14 -233017 -66577
+0;
+#X obj 58 169 tgl 30 0 \$1-ma4st1 \$1-ma4rt1 empty 17 7 0 10 -262144
+-1 -1 0 1;
+#X obj 56 218 tgl 30 0 \$1-ma4st2 \$1-ma4rt2 empty 17 7 0 10 -262144
+-1 -1 0 1;
+#X obj 53 267 tgl 30 0 \$1-ma4st3 \$1-ma4rt3 empty 17 7 0 10 -262144
+-1 -1 0 1;
+#X obj 53 318 tgl 30 0 \$1-ma4st4 \$1-ma4rt4 empty 17 7 0 10 -262144
+-1 -1 0 1;
+#X text 62 295 3;
+#X text 62 347 4;
+#X text 66 247 2;
+#X text 65 198 1;
+#X text 100 175 = Als je dit aankruist wordt het binnenkomende geluid
+naar uitgang 1 verstuurd;
+#X text 100 218 = Als je dit aankruist wordt het binnenkomende geluid
+naar uitgang 2 verstuurd;
+#X text 104 268 = Als je dit aankruist wordt het binnenkomende geluid
+naar uitgang 3 verstuurd;
+#X text 99 319 = Als je dit aankruist wordt het binnenkomende geluid
+naar uitgang 4 verstuurd;
+#X text 50 418 (in- en uitgangen \, genummerd van links naar rechts)
+;
+#X text 51 457 Inlet 1 =;
+#X text 135 459 (audio) de binnenkomende geluidsstroom die naar 1 van
+de uitgangen verstuurd zal worden;
+#X text 213 507 (audio) uitgang waar het binnenkomende geluid op ingang
+1 naar toe gestuurd wordt;
+#X text 50 505 Outlet 1 \, 2 \, 3 \, 4 =;
+#X text 63 36 Met matrix4out kan je de binnenkomende audio naar maximum
+4 audio-uitgangen tegelijkertijd uitsturen. Je kan kiezen naar welke
+uitgangen je het geluid precies wil sturen.;

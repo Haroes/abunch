@@ -1,0 +1,30 @@
+1 symbol 0 0 0 () norm 0 0 1-addrx1 1 () norm 0 0 1-addrx2 0 () norm
+0 0 1-addrx3 0 () norm 0 0 1-addrx4 0 () norm 0 0 1-addrx5 1 () norm
+0 0 1-addrx6 0 () norm 0 0 1-addrx7 0 () norm 0 0 1-addrx8 0.410554
+() norm 0 0 1-addrx9 0 () norm 0 0 1-addrx10 0 () norm 0 0 1-addrx11
+0 () norm 0 0 1-addrx12 0.808868 () norm 0 0 1-addrx13 0 () norm 0
+0 1-addrx14 0 () norm 0 0 1-addrx15 0.837509 () norm 0 0 1-addrx16
+0 () norm 0 0 1-addrx17 0 () norm 0 0 1-addrx18 0 () norm 0 0 1-addrx19
+0.508113 () norm 0 0 1-addrx20 0 () norm 0 0 1-addrx21 0 () norm 0
+0 1-addrx22 0.288538 () norm 0 0 1-addrx23 0 () norm 0 0 1-addrx24
+0 () norm 0 0 1-addrx25 0 () norm 0 0 1-addrx26 0.148679 () norm 0
+0 1-addrx27 0 () norm 0 0 1-addrx28 0 () norm 0 0 1-addrx29 0.580231
+() norm 0 0 1-addrx30 0 () norm 0 0 1-addrx31 0 () norm 0 0 1-addrx32
+0 () norm 0 0 1-addrx33 0.100943 () norm 0 0 1-addrx34 0 () norm 0
+0 1-addrx35 0 () norm 0 0 1-addrx36 1.38146 () norm 0 0 1-addrx37 0
+() norm 0 0 1-addrx38 0 () norm 0 0 1-addrx39 0 () norm 0 0 1-addrx40
+0.0213208 () norm 0 0 1-addrx41 0 () norm 0 0 1-addrx42 0 () norm 0
+0 1-addrx43 2.08871 () norm 0 0 1-addrx44 0 () norm 0 0 1-addrx45 0
+() norm 0 0 1-addrx46 0 () norm 0 0 1-addrx47 0.00358491 () norm 0
+0 1-addrx48 0 () norm 0 0 1-addrx49 0 () norm 0 0 1-addrx50 2.33508
+() norm 0 0 1-addrx51 0 () norm 0 0 1-addrx52 0 () norm 0 0 1-addrx53
+0 () norm 0 0 1-addrx54 0.00320755 () norm 0 0 1-addrx55 0 () norm
+0 0 1-addrx56 0 () norm 0 0 1-addrx57 1.38146 () norm 0 0 1-addrx58
+0 () norm 0 0 1-addrx59 4 () norm 0 0 1-addrx60 0.9 () norm 0 0 1-addrx61
+0 () norm 0 0 1-addrx62 0 () norm 0 0 1-addrx63 0 () norm 0 0 1-addrx64
+0 () norm 0 0 1-addrx65 0 () norm 0 0 2-pshrx1 0 () norm 0 0 2-pshrx2
+0 () sym 0 0 1-plfry1 kxpqwmk () sym 0 0 1-plfry2 kxpqwmk () sym 0
+0 1-plfry3 kxpqwmk () norm 0 0 1-plfrx1 0 () norm 0 0 1-plfrx2 0.6
+() norm 0 0 1-plfrx3 0 () norm 0 0 1-soutrx1 100 () norm 0 0 1-soutrx2
+1 () norm 0 0 1-soutrx3 100 () norm 0 0 1-soutrx4 1 () norm 0 0 1-pshrx1
+0 () norm 0 0 1-pshrx2 0;

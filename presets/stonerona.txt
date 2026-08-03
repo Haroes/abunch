@@ -1,0 +1,76 @@
+1 een 0 0 0 () norm 0 0 22-adxrx1 0.23622 () norm 0 0 21-adxrx1 0.23622
+() norm 0 0 26-panrx1 0.519685 () sym 0 0 26-samry1 /home/hans/Music/tunes/rona-archives/hans-archives/stones/stone-rona-sD1.wav
+() sym 0 0 26-samry2 kxpqwmk () sym 0 0 26-samry3 kxpqwmk () norm 0
+0 26-samrx1 -0.0672441 () norm 0 0 26-samrx2 0 () norm 0 0 26-samrx3
+0.357407 () norm 0 0 26-samrx4 0 () norm 0 0 26-samrx5 0 () norm 0
+0 26-samrx6 0 () norm 0 0 26-samrx7 0 () norm 0 0 26-samrx8 0 () sym
+0 0 29-plfry1 /home/hans/Music/tunes/rona-archives/hans-archives/stones/stones-prst3.wav
+() sym 0 0 29-plfry2 kxpqwmk () sym 0 0 29-plfry3 kxpqwmk () norm 0
+0 29-plfrx1 1 () norm 0 0 29-plfrx2 0.909091 () norm 0 0 29-plfrx3
+65 () sym 0 0 21-samry1 /home/hans/Music/tunes/rona-archives/hans-archives/stones/stone-rona-sA1.wav
+() sym 0 0 21-samry2 kxpqwmk () sym 0 0 21-samry3 kxpqwmk () norm 0
+0 21-samrx1 -0.0472441 () norm 0 0 21-samrx2 0 () norm 0 0 21-samrx3
+0.357407 () norm 0 0 21-samrx4 0 () norm 0 0 21-samrx5 0 () norm 0
+0 21-samrx6 0 () norm 0 0 21-samrx7 0 () norm 0 0 21-samrx8 0 () sym
+0 0 22-samry1 /home/hans/Music/tunes/rona-archives/hans-archives/stones/stone-rona-sB2.wav
+() sym 0 0 22-samry2 kxpqwmk () sym 0 0 22-samry3 kxpqwmk () norm 0
+0 22-samrx1 -0.117244 () norm 0 0 22-samrx2 0 () norm 0 0 22-samrx3
+0.357407 () norm 0 0 22-samrx4 0 () norm 0 0 22-samrx5 0 () norm 0
+0 22-samrx6 0 () norm 0 0 22-samrx7 0 () norm 0 0 22-samrx8 0 () sym
+0 0 23-samry1 /home/hans/Music/tunes/rona-archives/hans-archives/stones/stone-rona-sE2.wav
+() sym 0 0 23-samry2 kxpqwmk () sym 0 0 23-samry3 kxpqwmk () norm 0
+0 23-samrx1 -0.0172441 () norm 0 0 23-samrx2 0 () norm 0 0 23-samrx3
+0.357407 () norm 0 0 23-samrx4 0 () norm 0 0 23-samrx5 0 () norm 0
+0 23-samrx6 0 () norm 0 0 23-samrx7 0 () norm 0 0 23-samrx8 0 () sym
+0 0 24-samry1 /home/hans/Music/tunes/rona-archives/hans-archives/stones/stone-rona-sC3.wav
+() sym 0 0 24-samry2 kxpqwmk () sym 0 0 24-samry3 kxpqwmk () norm 0
+0 24-samrx1 -0.00724407 () norm 0 0 24-samrx2 0 () norm 0 0 24-samrx3
+0.357407 () norm 0 0 24-samrx4 0 () norm 0 0 24-samrx5 0 () norm 0
+0 24-samrx6 0 () norm 0 0 24-samrx7 0 () norm 0 0 24-samrx8 0 () sym
+0 0 25-samry1 /home/hans/Music/tunes/rona-archives/hans-archives/stones/stone-rona-sF3.wav
+() sym 0 0 25-samry2 kxpqwmk () sym 0 0 25-samry3 kxpqwmk () norm 0
+0 25-samrx1 -0.127244 () norm 0 0 25-samrx2 0 () norm 0 0 25-samrx3
+0.357407 () norm 0 0 25-samrx4 0 () norm 0 0 25-samrx5 0 () norm 0
+0 25-samrx6 0 () norm 0 0 25-samrx7 0 () norm 0 0 25-samrx8 0 () norm
+0 0 25-panrx1 0.448819 () norm 0 0 24-panrx1 0.574803 () norm 0 0 23-panrx1
+0.425197 () norm 0 0 22-panrx1 0.527559 () norm 0 0 21-panrx1 0.488189
+() norm 0 0 21-soutrx1 100 () norm 0 0 21-soutrx2 1 () norm 0 0 21-soutrx3
+100 () norm 0 0 21-soutrx4 1 () norm 0 0 21-soutrx5 0;
+2 een-pan-var 0 0 0 () norm 0 0 22-adxrx1 0.23622 () norm 0 0 21-adxrx1
+0.23622 () norm 0 0 26-panrx1 0.488189 () sym 0 0 26-samry1 /home/hans/Music/tunes/rona-archives/hans-archives/stones/stone-rona-sD1.wav
+() sym 0 0 26-samry2 kxpqwmk () sym 0 0 26-samry3 kxpqwmk () norm 0
+0 26-samrx1 -0.0672441 () norm 0 0 26-samrx2 0 () norm 0 0 26-samrx3
+0.37963 () norm 0 0 26-samrx4 0 () norm 0 0 26-samrx5 0 () norm 0 0
+26-samrx6 0 () norm 0 0 26-samrx7 0 () norm 0 0 26-samrx8 0 () sym
+0 0 29-plfry1 /home/hans/Music/tunes/rona-archives/hans-archives/stones/stones-prst3.wav
+() sym 0 0 29-plfry2 kxpqwmk () sym 0 0 29-plfry3 kxpqwmk () norm 0
+0 29-plfrx1 1 () norm 0 0 29-plfrx2 0.909091 () norm 0 0 29-plfrx3
+65 () sym 0 0 21-samry1 /home/hans/Music/tunes/rona-archives/hans-archives/stones/stone-rona-sA1.wav
+() sym 0 0 21-samry2 kxpqwmk () sym 0 0 21-samry3 kxpqwmk () norm 0
+0 21-samrx1 -0.0472441 () norm 0 0 21-samrx2 0 () norm 0 0 21-samrx3
+0.37963 () norm 0 0 21-samrx4 0 () norm 0 0 21-samrx5 0 () norm 0 0
+21-samrx6 0 () norm 0 0 21-samrx7 0 () norm 0 0 21-samrx8 0 () sym
+0 0 22-samry1 /home/hans/Music/tunes/rona-archives/hans-archives/stones/stone-rona-sB2.wav
+() sym 0 0 22-samry2 kxpqwmk () sym 0 0 22-samry3 kxpqwmk () norm 0
+0 22-samrx1 -0.117244 () norm 0 0 22-samrx2 0 () norm 0 0 22-samrx3
+0.37963 () norm 0 0 22-samrx4 0 () norm 0 0 22-samrx5 0 () norm 0 0
+22-samrx6 0 () norm 0 0 22-samrx7 0 () norm 0 0 22-samrx8 0 () sym
+0 0 23-samry1 /home/hans/Music/tunes/rona-archives/hans-archives/stones/stone-rona-sE2.wav
+() sym 0 0 23-samry2 kxpqwmk () sym 0 0 23-samry3 kxpqwmk () norm 0
+0 23-samrx1 -0.0172441 () norm 0 0 23-samrx2 0 () norm 0 0 23-samrx3
+0.37963 () norm 0 0 23-samrx4 0 () norm 0 0 23-samrx5 0 () norm 0 0
+23-samrx6 0 () norm 0 0 23-samrx7 0 () norm 0 0 23-samrx8 0 () sym
+0 0 24-samry1 /home/hans/Music/tunes/rona-archives/hans-archives/stones/stone-rona-sC3.wav
+() sym 0 0 24-samry2 kxpqwmk () sym 0 0 24-samry3 kxpqwmk () norm 0
+0 24-samrx1 -0.00724407 () norm 0 0 24-samrx2 0 () norm 0 0 24-samrx3
+0.37963 () norm 0 0 24-samrx4 0 () norm 0 0 24-samrx5 0 () norm 0 0
+24-samrx6 0 () norm 0 0 24-samrx7 0 () norm 0 0 24-samrx8 0 () sym
+0 0 25-samry1 /home/hans/Music/tunes/rona-archives/hans-archives/stones/stone-rona-sF3.wav
+() sym 0 0 25-samry2 kxpqwmk () sym 0 0 25-samry3 kxpqwmk () norm 0
+0 25-samrx1 -0.127244 () norm 0 0 25-samrx2 0 () norm 0 0 25-samrx3
+0.37963 () norm 0 0 25-samrx4 0 () norm 0 0 25-samrx5 0 () norm 0 0
+25-samrx6 0 () norm 0 0 25-samrx7 0 () norm 0 0 25-samrx8 0 () norm
+0 0 25-panrx1 0.559055 () norm 0 0 24-panrx1 0.503937 () norm 0 0 23-panrx1
+0.527559 () norm 0 0 22-panrx1 0.496063 () norm 0 0 21-panrx1 0.433071
+() norm 0 0 21-soutrx1 100 () norm 0 0 21-soutrx2 1 () norm 0 0 21-soutrx3
+100 () norm 0 0 21-soutrx4 1 () norm 0 0 21-soutrx5 0;

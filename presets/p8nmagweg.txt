@@ -1,0 +1,61 @@
+1 stijgendmid 0 0 0 () norm 0 0 99-soutrx1 100 () norm 0 0 99-soutrx2
+1 () norm 0 0 99-soutrx3 100 () norm 0 0 99-soutrx4 1 () norm 0 0 99-soutrx5
+0 () sym 0 0 3-p8nry1 kxpqwmk () sym 0 0 3-p8nry2 kxpqwmk () sym 0
+0 3-p8nry3 kxpqwmk () sym 0 0 3-p8nry4 kxpqwmk () sym 0 0 3-p8nry5
+kxpqwmk () sym 0 0 3-p8nry6 kxpqwmk () sym 0 0 3-p8nry7 kxpqwmk ()
+sym 0 0 3-p8nry8 kxpqwmk () sym 0 0 3-p8nry9 kxpqwmk () sym 0 0 3-p8nry10
+kxpqwmk () sym 0 0 3-p8nry11 kxpqwmk () sym 0 0 3-p8nry12 kxpqwmk ()
+norm 0 0 3-p8nrx1 0 () norm 0 0 3-p8nrx2 0 () norm 0 0 3-p8nrx3 0 ()
+norm 0 0 3-p8nrx4 0 () norm 0 0 3-p8nrx5 0.0629921 () norm 0 0 3-p8nrx6
+0.251969 () norm 0 0 3-p8nrx7 0.385827 () norm 0 0 3-p8nrx8 0.574803
+() norm 0 0 3-p8nrx9 0.653543 () norm 0 0 3-p8nrx10 0.740157 () norm
+0 0 3-p8nrx11 0.818898 () norm 0 0 3-p8nrx12 0.913386 () norm 0 0 3-p8nrx13
+0.5 () norm 0 0 3-p8nrx14 0.5 () norm 0 0 3-p8nrx15 0.5 () norm 0 0
+3-p8nrx16 0.5 () norm 0 0 3-p8nrx17 0.5 () norm 0 0 3-p8nrx18 0.5 ()
+norm 0 0 3-p8nrx19 0.5 () norm 0 0 3-p8nrx20 0.5;
+2 stijgendlink 0 0 0 () norm 0 0 99-soutrx1 100 () norm 0 0 99-soutrx2
+1 () norm 0 0 99-soutrx3 100 () norm 0 0 99-soutrx4 1 () norm 0 0 99-soutrx5
+0 () sym 0 0 3-p8nry1 kxpqwmk () sym 0 0 3-p8nry2 kxpqwmk () sym 0
+0 3-p8nry3 kxpqwmk () sym 0 0 3-p8nry4 kxpqwmk () sym 0 0 3-p8nry5
+kxpqwmk () sym 0 0 3-p8nry6 kxpqwmk () sym 0 0 3-p8nry7 kxpqwmk ()
+sym 0 0 3-p8nry8 kxpqwmk () sym 0 0 3-p8nry9 kxpqwmk () sym 0 0 3-p8nry10
+kxpqwmk () sym 0 0 3-p8nry11 kxpqwmk () sym 0 0 3-p8nry12 kxpqwmk ()
+norm 0 0 3-p8nrx1 1 () norm 0 0 3-p8nrx2 1 () norm 0 0 3-p8nrx3 1 ()
+norm 0 0 3-p8nrx4 1 () norm 0 0 3-p8nrx5 0.338583 () norm 0 0 3-p8nrx6
+0.188976 () norm 0 0 3-p8nrx7 0.527559 () norm 0 0 3-p8nrx8 0.338583
+() norm 0 0 3-p8nrx9 0.559055 () norm 0 0 3-p8nrx10 0.740157 () norm
+0 0 3-p8nrx11 0.850394 () norm 0 0 3-p8nrx12 1 () norm 0 0 3-p8nrx13
+0.5 () norm 0 0 3-p8nrx14 0.5 () norm 0 0 3-p8nrx15 0.5 () norm 0 0
+3-p8nrx16 0.5 () norm 0 0 3-p8nrx17 0.5 () norm 0 0 3-p8nrx18 0.5 ()
+norm 0 0 3-p8nrx19 0.5 () norm 0 0 3-p8nrx20 0.5;
+3 alstijgend 0 0 0 () norm 0 0 99-soutrx1 100 () norm 0 0 99-soutrx2
+1 () norm 0 0 99-soutrx3 100 () norm 0 0 99-soutrx4 1 () norm 0 0 99-soutrx5
+0 () sym 0 0 3-p8nry1 kxpqwmk () sym 0 0 3-p8nry2 kxpqwmk () sym 0
+0 3-p8nry3 kxpqwmk () sym 0 0 3-p8nry4 kxpqwmk () sym 0 0 3-p8nry5
+kxpqwmk () sym 0 0 3-p8nry6 kxpqwmk () sym 0 0 3-p8nry7 kxpqwmk ()
+sym 0 0 3-p8nry8 kxpqwmk () sym 0 0 3-p8nry9 kxpqwmk () sym 0 0 3-p8nry10
+kxpqwmk () sym 0 0 3-p8nry11 kxpqwmk () sym 0 0 3-p8nry12 kxpqwmk ()
+norm 0 0 3-p8nrx1 0 () norm 0 0 3-p8nrx2 0 () norm 0 0 3-p8nrx3 0 ()
+norm 0 0 3-p8nrx4 0 () norm 0 0 3-p8nrx5 0.141732 () norm 0 0 3-p8nrx6
+0.291339 () norm 0 0 3-p8nrx7 0.409449 () norm 0 0 3-p8nrx8 0.543307
+() norm 0 0 3-p8nrx9 0.629921 () norm 0 0 3-p8nrx10 0.748031 () norm
+0 0 3-p8nrx11 0.88189 () norm 0 0 3-p8nrx12 1 () norm 0 0 3-p8nrx13
+0 () norm 0 0 3-p8nrx14 0.0793651 () norm 0 0 3-p8nrx15 0.206349 ()
+norm 0 0 3-p8nrx16 0.253968 () norm 0 0 3-p8nrx17 0.5 () norm 0 0 3-p8nrx18
+0.698413 () norm 0 0 3-p8nrx19 0.84127 () norm 0 0 3-p8nrx20 0.968254
+;
+4 dqlendlink 0 0 0 () norm 0 0 99-soutrx1 100 () norm 0 0 99-soutrx2
+1 () norm 0 0 99-soutrx3 100 () norm 0 0 99-soutrx4 1 () norm 0 0 99-soutrx5
+0 () sym 0 0 3-p8nry1 kxpqwmk () sym 0 0 3-p8nry2 kxpqwmk () sym 0
+0 3-p8nry3 kxpqwmk () sym 0 0 3-p8nry4 kxpqwmk () sym 0 0 3-p8nry5
+kxpqwmk () sym 0 0 3-p8nry6 kxpqwmk () sym 0 0 3-p8nry7 kxpqwmk ()
+sym 0 0 3-p8nry8 kxpqwmk () sym 0 0 3-p8nry9 kxpqwmk () sym 0 0 3-p8nry10
+kxpqwmk () sym 0 0 3-p8nry11 kxpqwmk () sym 0 0 3-p8nry12 kxpqwmk ()
+norm 0 0 3-p8nrx1 1 () norm 0 0 3-p8nrx2 1 () norm 0 0 3-p8nrx3 1 ()
+norm 0 0 3-p8nrx4 1 () norm 0 0 3-p8nrx5 0.968504 () norm 0 0 3-p8nrx6
+0.905512 () norm 0 0 3-p8nrx7 0.409449 () norm 0 0 3-p8nrx8 0.716535
+() norm 0 0 3-p8nrx9 0.629921 () norm 0 0 3-p8nrx10 0.645669 () norm
+0 0 3-p8nrx11 0.88189 () norm 0 0 3-p8nrx12 0.543307 () norm 0 0 3-p8nrx13
+1 () norm 0 0 3-p8nrx14 0.920635 () norm 0 0 3-p8nrx15 0.730159 ()
+norm 0 0 3-p8nrx16 0.5 () norm 0 0 3-p8nrx17 0.5 () norm 0 0 3-p8nrx18
+0.285714 () norm 0 0 3-p8nrx19 0.111111 () norm 0 0 3-p8nrx20 0;

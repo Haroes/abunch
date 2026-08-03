@@ -1,0 +1,85 @@
+1 flow 0 0 0 () norm 0 0 90-revrx1 100 () norm 0 0 90-revrx2 84.8425
+() norm 0 0 90-revrx3 5000 () norm 0 0 90-revrx4 0 () norm 0 0 90-revrx5
+1 () norm 0 0 90-soutrx1 100 () norm 0 0 90-soutrx2 1 () norm 0 0 90-soutrx3
+100 () norm 0 0 90-soutrx4 1 () norm 0 0 90-soutrx5 0 () sym 0 0 90-grary1
+/home/hans/Music/tunes/rona-archives/hans-archives/main-soundtrack/melo.wav
+() sym 0 0 90-grary2 kxpqwmk () norm 0 0 90-grarx1 1 () norm 0 0 90-grarx2
+90 () norm 0 0 90-grarx3 170.323 () norm 0 0 90-grarx4 8 () norm 0
+0 90-grarx5 182.378 () norm 0 0 90-grarx6 0.0069697 () norm 0 0 90-grarx7
+41.1 () norm 0 0 90-grarx8 0.0252525 () norm 0 0 90-grarx9 84 () norm
+0 0 90-grarx10 0.0454545 () norm 0 0 90-grarx11 0.40101 () norm 0 0
+90-grarx12 0.357244 () norm 0 0 90-grarx13 0 () norm 0 0 90-grarx14
+0 () norm 0 0 90-grarx15 1.99213 () norm 0 0 90-grarx16 48 () norm
+0 0 90-grarx17 0 () norm 0 0 90-grarx18 0;
+2 flow2 0 0 0 () sym 0 0 91-plfry1 /home/hans/Music/tunes/rona-archives/hans-archives/main-soundtrack/druppels-1.wav
+() sym 0 0 91-plfry2 kxpqwmk () sym 0 0 91-plfry3 kxpqwmk () norm 0
+0 91-plfrx1 0 () norm 0 0 91-plfrx2 0.656566 () norm 0 0 91-plfrx3
+65 () sym 0 0 90-plfry1 kxpqwmk () sym 0 0 90-plfry2 kxpqwmk () sym
+0 0 90-plfry3 kxpqwmk () norm 0 0 90-plfrx1 0 () norm 0 0 90-plfrx2
+0.6 () norm 0 0 90-plfrx3 0 () norm 0 0 90-revrx1 100 () norm 0 0 90-revrx2
+86.2205 () norm 0 0 90-revrx3 5000 () norm 0 0 90-revrx4 0 () norm
+0 0 90-revrx5 1 () norm 0 0 90-soutrx1 100 () norm 0 0 90-soutrx2 1
+() norm 0 0 90-soutrx3 100 () norm 0 0 90-soutrx4 1 () norm 0 0 90-soutrx5
+0 () sym 0 0 90-grary1 /home/hans/Music/tunes/rona-archives/hans-archives/main-soundtrack/melo.wav
+() sym 0 0 90-grary2 kxpqwmk () norm 0 0 90-grarx1 1 () norm 0 0 90-grarx2
+80.9524 () norm 0 0 90-grarx3 130.008 () norm 0 0 90-grarx4 8 () norm
+0 0 90-grarx5 182.378 () norm 0 0 90-grarx6 0.0069697 () norm 0 0 90-grarx7
+67.0827 () norm 0 0 90-grarx8 0.0454545 () norm 0 0 90-grarx9 84 ()
+norm 0 0 90-grarx10 0.0727273 () norm 0 0 90-grarx11 0.40101 () norm
+0 0 90-grarx12 0.357244 () norm 0 0 90-grarx13 0 () norm 0 0 90-grarx14
+0 () norm 0 0 90-grarx15 1.99213 () norm 0 0 90-grarx16 48 () norm
+0 0 90-grarx17 0 () norm 0 0 90-grarx18 0;
+3 flow-12lager 0 0 0 () sym 0 0 91-plfry1 /home/hans/Music/tunes/rona-archives/hans-archives/main-soundtrack/druppels-1.wav
+() sym 0 0 91-plfry2 kxpqwmk () sym 0 0 91-plfry3 kxpqwmk () norm 0
+0 91-plfrx1 0 () norm 0 0 91-plfrx2 0.656566 () norm 0 0 91-plfrx3
+65 () sym 0 0 90-plfry1 kxpqwmk () sym 0 0 90-plfry2 kxpqwmk () sym
+0 0 90-plfry3 kxpqwmk () norm 0 0 90-plfrx1 0 () norm 0 0 90-plfrx2
+0.6 () norm 0 0 90-plfrx3 0 () norm 0 0 90-revrx1 100 () norm 0 0 90-revrx2
+86.2205 () norm 0 0 90-revrx3 5000 () norm 0 0 90-revrx4 0 () norm
+0 0 90-revrx5 1 () norm 0 0 90-soutrx1 100 () norm 0 0 90-soutrx2 1
+() norm 0 0 90-soutrx3 100 () norm 0 0 90-soutrx4 1 () norm 0 0 90-soutrx5
+0 () sym 0 0 90-grary1 /home/hans/Music/tunes/rona-archives/hans-archives/main-soundtrack/melo.wav
+() sym 0 0 90-grary2 kxpqwmk () norm 0 0 90-grarx1 1 () norm 0 0 90-grarx2
+80.9524 () norm 0 0 90-grarx3 130.008 () norm 0 0 90-grarx4 8 () norm
+0 0 90-grarx5 182.378 () norm 0 0 90-grarx6 0.0069697 () norm 0 0 90-grarx7
+41.1 () norm 0 0 90-grarx8 0.0454545 () norm 0 0 90-grarx9 72 () norm
+0 0 90-grarx10 0.0727273 () norm 0 0 90-grarx11 0.40101 () norm 0 0
+90-grarx12 0.357244 () norm 0 0 90-grarx13 0 () norm 0 0 90-grarx14
+0 () norm 0 0 90-grarx15 1.99213 () norm 0 0 90-grarx16 48 () norm
+0 0 90-grarx17 0 () norm 0 0 90-grarx18 0;
+4 voor-intro 0 0 0 () sym 0 0 91-plfry1 /home/hans/Music/tunes/rona-archives/hans-archives/main-soundtrack/druppels-1.wav
+() sym 0 0 91-plfry2 kxpqwmk () sym 0 0 91-plfry3 kxpqwmk () norm 0
+0 91-plfrx1 0 () norm 0 0 91-plfrx2 0.656566 () norm 0 0 91-plfrx3
+65 () sym 0 0 90-plfry1 () sym 0 0 90-plfry2 kxpqwmk () sym 0 0 90-plfry3
+kxpqwmk () norm 0 0 90-plfrx1 0 () norm 0 0 90-plfrx2 0.6 () norm 0
+0 90-plfrx3 0 () norm 0 0 90-revrx1 100 () norm 0 0 90-revrx2 86.2205
+() norm 0 0 90-revrx3 5000 () norm 0 0 90-revrx4 0 () norm 0 0 90-revrx5
+1 () norm 0 0 90-soutrx1 100 () norm 0 0 90-soutrx2 1 () norm 0 0 90-soutrx3
+100 () norm 0 0 90-soutrx4 1 () norm 0 0 90-soutrx5 0 () sym 0 0 90-grary1
+/home/hans/Music/tunes/rona-archives/hans-archives/main-soundtrack/melo.wav
+() sym 0 0 90-grary2 kxpqwmk () norm 0 0 90-grarx1 1 () norm 0 0 90-grarx2
+100 () norm 0 0 90-grarx3 130.008 () norm 0 0 90-grarx4 8 () norm 0
+0 90-grarx5 182.378 () norm 0 0 90-grarx6 0.0069697 () norm 0 0 90-grarx7
+41.1 () norm 0 0 90-grarx8 0.0454545 () norm 0 0 90-grarx9 36 () norm
+0 0 90-grarx10 0.0727273 () norm 0 0 90-grarx11 0.40101 () norm 0 0
+90-grarx12 0.357244 () norm 0 0 90-grarx13 0 () norm 0 0 90-grarx14
+0 () norm 0 0 90-grarx15 1.99213 () norm 0 0 90-grarx16 48 () norm
+0 0 90-grarx17 0 () norm 0 0 90-grarx18 0;
+5 voor-Settling 0 0 0 () sym 0 0 91-plfry1 /home/hans/Music/tunes/rona-archives/hans-archives/main-soundtrack/druppels-1.wav
+() sym 0 0 91-plfry2 kxpqwmk () sym 0 0 91-plfry3 kxpqwmk () norm 0
+0 91-plfrx1 0 () norm 0 0 91-plfrx2 0.656566 () norm 0 0 91-plfrx3
+65 () sym 0 0 90-plfry1 set symbol () sym 0 0 90-plfry2 kxpqwmk ()
+sym 0 0 90-plfry3 kxpqwmk () norm 0 0 90-plfrx1 0 () norm 0 0 90-plfrx2
+0.6 () norm 0 0 90-plfrx3 0 () norm 0 0 90-revrx1 100 () norm 0 0 90-revrx2
+89.9606 () norm 0 0 90-revrx3 5000 () norm 0 0 90-revrx4 62 () norm
+0 0 90-revrx5 1 () norm 0 0 90-soutrx1 100 () norm 0 0 90-soutrx2 1
+() norm 0 0 90-soutrx3 100 () norm 0 0 90-soutrx4 1 () norm 0 0 90-soutrx5
+0 () sym 0 0 90-grary1 /home/hans/Music/tunes/rona-archives/hans-archives/main-soundtrack/melo.wav
+() sym 0 0 90-grary2 kxpqwmk () norm 0 0 90-grarx1 1 () norm 0 0 90-grarx2
+100 () norm 0 0 90-grarx3 166.291 () norm 0 0 90-grarx4 2 () norm 0
+0 90-grarx5 182.378 () norm 0 0 90-grarx6 0.0069697 () norm 0 0 90-grarx7
+0.52 () norm 0 0 90-grarx8 0.010101 () norm 0 0 90-grarx9 48 () norm
+0 0 90-grarx10 0 () norm 0 0 90-grarx11 0.01 () norm 0 0 90-grarx12
+0.175906 () norm 0 0 90-grarx13 0 () norm 0 0 90-grarx14 0 () norm
+0 0 90-grarx15 1 () norm 0 0 90-grarx16 48 () norm 0 0 90-grarx17 0
+() norm 0 0 90-grarx18 0;

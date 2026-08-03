@@ -1,0 +1,58 @@
+1 symbol 0 0 0 () sym 0 0 1-fakry1 een () sym 0 0 1-fakry2 twee ()
+sym 0 0 1-fakry3 drie () sym 0 0 1-fakry4 vier () sym 0 0 1-fakry5
+vijf () sym 0 0 1-fakry6 zes () sym 0 0 1-fakry7 zeven () sym 0 0 1-fakry8
+acht () sym 0 0 1-fakry9 kxpqwmk () sym 0 0 1-fakry10 kxpqwmk () sym
+0 0 1-fakry11 kxpqwmk () sym 0 0 1-fakry12 kxpqwmk () sym 0 0 1-fakry13
+kxpqwmk () sym 0 0 1-fakry14 kxpqwmk () sym 0 0 1-fakry15 kxpqwmk ()
+sym 0 0 1-fakry16 kxpqwmk () sym 0 0 1-fakry17 kxpqwmk () sym 0 0 1-fakry18
+kxpqwmk () sym 0 0 1-fakry19 kxpqwmk () sym 0 0 1-fakry20 kxpqwmk ()
+sym 0 0 1-fakry21 kxpqwmk () sym 0 0 1-fakry22 kxpqwmk () sym 0 0 1-fakry23
+kxpqwmk () sym 0 0 1-fakry24 kxpqwmk () sym 0 0 1-fakry25 kxpqwmk ()
+sym 0 0 1-fakry26 kxpqwmk () sym 0 0 1-fakry27 kxpqwmk () sym 0 0 1-fakry28
+kxpqwmk () sym 0 0 1-fakry29 kxpqwmk () sym 0 0 1-fakry30 kxpqwmk ()
+sym 0 0 1-fakry31 kxpqwmk () sym 0 0 1-fakry32 kxpqwmk () norm 0 0
+1-fakrx1 0 () norm 0 0 1-fakrx2 1 () norm 0 0 1-fakrx3 2 () norm 0
+0 1-fakrx4 3 () norm 0 0 1-fakrx5 4 () norm 0 0 1-fakrx6 5 () norm
+0 0 1-fakrx7 -100 () norm 0 0 1-fakrx8 100 () norm 0 0 1-fakrx9 0.897638
+() norm 0 0 1-fakrx10 2.89764 () norm 0 0 1-fakrx11 4.92913 () norm
+0 0 1-fakrx12 79.5276 () norm 0 0 1-fakrx13 0 () norm 0 0 1-fakrx14
+0 () norm 0 0 1-fakrx15 0 () norm 0 0 1-fakrx16 0 () norm 0 0 1-fakrx17
+0 () norm 0 0 1-fakrx18 0 () norm 0 0 1-fakrx19 0 () norm 0 0 1-fakrx20
+0 () norm 0 0 1-fakrx21 0 () norm 0 0 1-fakrx22 0 () norm 0 0 1-fakrx23
+0 () norm 0 0 1-fakrx24 0 () norm 0 0 1-fakrx25 1 () norm 0 0 1-fakrx26
+1 () norm 0 0 1-fakrx27 1 () norm 0 0 1-fakrx28 1 () norm 0 0 1-fakrx29
+12 () norm 0 0 1-fakrx30 13 () norm 0 0 1-fakrx31 14 () norm 0 0 1-fakrx32
+15;
+2 djflanger 0 0 0 () sym 0 0 1-fakry1 sync () sym 0 0 1-fakry2 period
+() sym 0 0 1-fakry3 depth () sym 0 0 1-fakry4 feedback () sym 0 0 1-fakry5
+xx () sym 0 0 1-fakry6 xx () sym 0 0 1-fakry7 xx () sym 0 0 1-fakry8
+xx () sym 0 0 1-fakry9 xx () sym 0 0 1-fakry10 xx () sym 0 0 1-fakry11
+xx () sym 0 0 1-fakry12 xx () norm 0 0 1-fakrx1 0 () norm 0 0 1-fakrx2
+1 () norm 0 0 1-fakrx3 0.1 () norm 0 0 1-fakrx4 32 () norm 0 0 1-fakrx5
+1 () norm 0 0 1-fakrx6 5 () norm 0 0 1-fakrx7 -100 () norm 0 0 1-fakrx8
+100 () norm 0 0 1-fakrx9 2 () norm 0 0 1-fakrx10 3 () norm 0 0 1-fakrx11
+4 () norm 0 0 1-fakrx12 5 () norm 0 0 1-fakrx13 6 () norm 0 0 1-fakrx14
+7 () norm 0 0 1-fakrx15 8 () norm 0 0 1-fakrx16 10 () norm 0 0 1-fakrx17
+0.393701 () norm 0 0 1-fakrx18 13.1614 () norm 0 0 1-fakrx19 2.48031
+() norm 0 0 1-fakrx20 -14.9606 () norm 0 0 1-fakrx21 2 () norm 0 0
+1-fakrx22 4 () norm 0 0 1-fakrx23 6 () norm 0 0 1-fakrx24 8 () norm
+0 0 1-fakrx25 0 () norm 0 0 1-fakrx26 0 () norm 0 0 1-fakrx27 0 ()
+norm 0 0 1-fakrx28 0 () norm 0 0 1-fakrx29 37 () norm 0 0 1-fakrx30
+36 () norm 0 0 1-fakrx31 35 () norm 0 0 1-fakrx32 34;
+3 freeverb1 0 0 0 () sym 0 0 1-fakry1 roomsize () sym 0 0 1-fakry2
+damping () sym 0 0 1-fakry3 width () sym 0 0 1-fakry4 wet () sym 0
+0 1-fakry5 dry () sym 0 0 1-fakry6 xx () sym 0 0 1-fakry7 xx () sym
+0 0 1-fakry8 xx () sym 0 0 1-fakry9 freeze () sym 0 0 1-fakry10 bypass
+() sym 0 0 1-fakry11 xx () sym 0 0 1-fakry12 xx () norm 0 0 1-fakrx1
+0.1 () norm 0 0 1-fakrx2 1.1 () norm 0 0 1-fakrx3 0 () norm 0 0 1-fakrx4
+2 () norm 0 0 1-fakrx5 0 () norm 0 0 1-fakrx6 1 () norm 0 0 1-fakrx7
+0 () norm 0 0 1-fakrx8 1 () norm 0 0 1-fakrx9 0 () norm 0 0 1-fakrx10
+1 () norm 0 0 1-fakrx11 0.472441 () norm 0 0 1-fakrx12 0.433071 ()
+norm 0 0 1-fakrx13 0 () norm 0 0 1-fakrx14 1 () norm 0 0 1-fakrx15
+0.425197 () norm 0 0 1-fakrx16 0 () norm 0 0 1-fakrx17 0.375591 ()
+norm 0 0 1-fakrx18 0.551181 () norm 0 0 1-fakrx19 0.299213 () norm
+0 0 1-fakrx20 0.291339 () norm 0 0 1-fakrx21 0.291339 () norm 0 0 1-fakrx22
+0.462831 () norm 0 0 1-fakrx23 0.275591 () norm 0 0 1-fakrx24 0.291277
+() norm 0 0 1-fakrx25 0 () norm 0 0 1-fakrx26 0 () norm 0 0 1-fakrx27
+0 () norm 0 0 1-fakrx28 0 () norm 0 0 1-fakrx29 0 () norm 0 0 1-fakrx30
+0 () norm 0 0 1-fakrx31 0 () norm 0 0 1-fakrx32 0;

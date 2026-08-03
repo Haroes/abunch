@@ -1,0 +1,53 @@
+1 allzero 0 0 0 () sym 0 0 5-p4ory1 kxpqwmk () sym 0 0 5-p4ory2 kxpqwmk
+() sym 0 0 5-p4ory3 kxpqwmk () sym 0 0 5-p4ory4 kxpqwmk () sym 0 0
+5-p4ory5 kxpqwmk () sym 0 0 5-p4ory6 kxpqwmk () sym 0 0 5-p4ory7 kxpqwmk
+() sym 0 0 5-p4ory8 kxpqwmk () sym 0 0 5-p4ory9 kxpqwmk () sym 0 0
+5-p4ory10 kxpqwmk () sym 0 0 5-p4ory11 kxpqwmk () sym 0 0 5-p4ory12
+kxpqwmk () norm 0 0 5-p4orx1 0 () norm 0 0 5-p4orx2 0 () norm 0 0 5-p4orx3
+0 () norm 0 0 5-p4orx4 0 () norm 0 0 5-p4orx5 0 () norm 0 0 5-p4orx6
+0 () norm 0 0 5-p4orx7 0 () norm 0 0 5-p4orx8 0 () norm 0 0 5-p4orx9
+0 () norm 0 0 5-p4orx10 0 () norm 0 0 5-p4orx11 0 () norm 0 0 5-p4orx12
+0 () norm 0 0 5-p4orx13 0 () norm 0 0 5-p4orx14 0 () norm 0 0 5-p4orx15
+0 () norm 0 0 5-p4orx16 0 () norm 0 0 5-p4orx17 0 () norm 0 0 5-p4orx18
+0 () norm 0 0 5-p4orx19 0 () norm 0 0 5-p4orx20 0 () norm 0 0 5-p4orx21
+0 () norm 0 0 5-p4orx22 0 () norm 0 0 5-p4orx23 0 () norm 0 0 5-p4orx24
+0 () norm 0 0 5-p4orx25 0 () norm 0 0 5-p4orx26 0 () norm 0 0 5-p4orx27
+0 () norm 0 0 5-p4orx28 0 () norm 0 0 5-p4orx29 0 () norm 0 0 5-p4orx30
+0 () norm 0 0 5-p4orx31 0 () norm 0 0 5-p4orx32 0 () norm 0 0 5-p4orx33
+0 () norm 0 0 5-p4orx34 0 () norm 0 0 5-p4orx35 0;
+2 allmax 0 0 0 () sym 0 0 5-p4ory1 kxpqwmk () sym 0 0 5-p4ory2 kxpqwmk
+() sym 0 0 5-p4ory3 kxpqwmk () sym 0 0 5-p4ory4 kxpqwmk () sym 0 0
+5-p4ory5 kxpqwmk () sym 0 0 5-p4ory6 kxpqwmk () sym 0 0 5-p4ory7 kxpqwmk
+() sym 0 0 5-p4ory8 kxpqwmk () sym 0 0 5-p4ory9 kxpqwmk () sym 0 0
+5-p4ory10 kxpqwmk () sym 0 0 5-p4ory11 kxpqwmk () sym 0 0 5-p4ory12
+kxpqwmk () norm 0 0 5-p4orx1 3 () norm 0 0 5-p4orx2 5 () norm 0 0 5-p4orx3
+1000 () norm 0 0 5-p4orx4 0 () norm 0 0 5-p4orx5 0 () norm 0 0 5-p4orx6
+0 () norm 0 0 5-p4orx7 0 () norm 0 0 5-p4orx8 1 () norm 0 0 5-p4orx9
+1 () norm 0 0 5-p4orx10 1 () norm 0 0 5-p4orx11 1 () norm 0 0 5-p4orx12
+1 () norm 0 0 5-p4orx13 1 () norm 0 0 5-p4orx14 1 () norm 0 0 5-p4orx15
+1 () norm 0 0 5-p4orx16 1 () norm 0 0 5-p4orx17 1 () norm 0 0 5-p4orx18
+1 () norm 0 0 5-p4orx19 1 () norm 0 0 5-p4orx20 1 () norm 0 0 5-p4orx21
+1 () norm 0 0 5-p4orx22 1 () norm 0 0 5-p4orx23 1 () norm 0 0 5-p4orx24
+1 () norm 0 0 5-p4orx25 1 () norm 0 0 5-p4orx26 1 () norm 0 0 5-p4orx27
+1 () norm 0 0 5-p4orx28 1 () norm 0 0 5-p4orx29 1 () norm 0 0 5-p4orx30
+1 () norm 0 0 5-p4orx31 1 () norm 0 0 5-p4orx32 1 () norm 0 0 5-p4orx33
+1 () norm 0 0 5-p4orx34 1 () norm 0 0 5-p4orx35 1;
+3 dalend 0 0 0 () sym 0 0 5-p4ory1 kxpqwmk () sym 0 0 5-p4ory2 kxpqwmk
+() sym 0 0 5-p4ory3 kxpqwmk () sym 0 0 5-p4ory4 kxpqwmk () sym 0 0
+5-p4ory5 kxpqwmk () sym 0 0 5-p4ory6 kxpqwmk () sym 0 0 5-p4ory7 kxpqwmk
+() sym 0 0 5-p4ory8 kxpqwmk () sym 0 0 5-p4ory9 kxpqwmk () sym 0 0
+5-p4ory10 kxpqwmk () sym 0 0 5-p4ory11 kxpqwmk () sym 0 0 5-p4ory12
+kxpqwmk () norm 0 0 5-p4orx1 1 () norm 0 0 5-p4orx2 1 () norm 0 0 5-p4orx3
+1000 () norm 0 0 5-p4orx4 0 () norm 0 0 5-p4orx5 0 () norm 0 0 5-p4orx6
+0 () norm 0 0 5-p4orx7 0 () norm 0 0 5-p4orx8 0.937008 () norm 0 0
+5-p4orx9 0.834646 () norm 0 0 5-p4orx10 0.779528 () norm 0 0 5-p4orx11
+0.748031 () norm 0 0 5-p4orx12 0.692913 () norm 0 0 5-p4orx13 0.543307
+() norm 0 0 5-p4orx14 0.440945 () norm 0 0 5-p4orx15 0.370079 () norm
+0 0 5-p4orx16 0.98 () norm 0 0 5-p4orx17 0.87 () norm 0 0 5-p4orx18
+0.8 () norm 0 0 5-p4orx19 0.65 () norm 0 0 5-p4orx20 0.5 () norm 0
+0 5-p4orx21 0.44 () norm 0 0 5-p4orx22 0.27 () norm 0 0 5-p4orx23 0
+() norm 0 0 5-p4orx24 1 () norm 0 0 5-p4orx25 0.9 () norm 0 0 5-p4orx26
+0.8 () norm 0 0 5-p4orx27 0.7 () norm 0 0 5-p4orx28 0.6 () norm 0 0
+5-p4orx29 0.5 () norm 0 0 5-p4orx30 0.4 () norm 0 0 5-p4orx31 0.3 ()
+norm 0 0 5-p4orx32 1 () norm 0 0 5-p4orx33 1 () norm 0 0 5-p4orx34
+1 () norm 0 0 5-p4orx35 1;

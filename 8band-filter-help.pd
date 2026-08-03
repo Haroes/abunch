@@ -1,0 +1,61 @@
+#N canvas 428 -9 735 723 12;
+#X obj 47 720 cnv 15 400 30 empty empty inlet 160 14 0 14 -233017 -66577
+0;
+#X obj 52 102 cnv 15 400 30 empty empty panel 160 14 0 14 -233017 -66577
+0;
+#X text 30 451 'Q' schuiver:;
+#X text 212 330 hiermee verander je de luidsterkte van de output;
+#X text 45 759 (in- en uitgangen \, genummerd van links naar rechts)
+;
+#X text 19 182 'f1' \, 'f2' \, ... schuivers:;
+#X text 145 792 (audio) geluidsstroom die gefilterd moet worden;
+#X text 44 792 Inlet 1 =;
+#X text 42 980 Outlet 1 =;
+#X text 20 149 'a1' \, 'a2' \, ... schuivers:;
+#X text 240 149 de luidsterkte van elke band van de filter;
+#X text 18 213 'q1' \, 'q2' \, ... schuivers:;
+#X text 239 214 de resonantie van elke band van de filter;
+#X text 238 183 de cut-off frequentie van elke band van de filter;
+#X text 18 245 'o1' \, 'o2' \, ... schuivers:;
+#X text 239 245 de mate waarin het geluid gedempt wordt. Als deze schuiver
+bovenaan staat \, passeert het geluid door 5 identieke filters \; staat
+hij helemaal onderaan \, dan is er maar 1 filter per band actief.;
+#X text 22 329 'level' schuiver:;
+#X text 22 355 'time' schuiver:;
+#X text 213 452 verandert alle waarden van de 'q1' \, 'q2' \, ... schuivers
+;
+#X text 30 478 '0' schuiver:;
+#X text 216 477 verandert alle waarden van de 'o1' \, 'o2' \, ... schuivers
+;
+#X text 45 822 Inlet 2 =;
+#X text 45 860 Inlet 3 =;
+#X text 50 902 Inlet 4 =;
+#X text 146 820 (event) ingang om de luidsterkte (schuiver 'level')
+te controleren;
+#X text 145 859 (event) ingang om de waarde van de schuiver 'time'
+te controleren;
+#X text 146 903 (event) ingang om de schuiver 'Q' (resonantie) te controleren
+;
+#X text 146 947 (event) ingang om de schuiver '0' te controleren;
+#X text 146 980 (audio) uitgang voor het geluid dat gefilterd werd
+;
+#X text 60 26 Een bandpass filter met 8 banden. Voor elke band kan
+je de cut-off frequentie (f) \, de amplitude (a) en de resonantie (q)
+vastleggen.;
+#X text 213 353 hiermee verander je de overgangstijd van alle andere
+schuivers \; als deze hoog staat \, gebeuren de veranderingen in een
+andere schuiver heel geleidelijk \; deze schuiver heeft pas effect
+als nadien een andere schuiver veranderd wordt.;
+#X text 50 946 Inlet 5 =;
+#X obj 21 589 tgl 15 0 yyton wkoon open_time_fader_in_presets 17 7
+0 10 -262144 -1 -1 0 1;
+#X obj 24 539 bng 10 250 50 0 zzextraoptions empty extra_options 17
+7 0 8 -262144 -1 -1;
+#X text 204 533 = als je op deze knop klikt \, opent een venster met
+extra mogelijkheden:;
+#X text 210 585 = als deze schakelaar aan(gekruist) staat en je opent
+een preset (met het abunch object 'presets') \, dan worden de waarden
+van de schuiver 'time' -zoals verwacht- ook geopend. Door deze schakelaar
+uit te zetten kan je voorkomen dat de waarden voor de schuiver 'time'
+vanuit een preset gelezen worden. Zo kan je vb de schuiver 'time' live
+veranderen terwijl je verschillende presets opent.;

@@ -1,0 +1,42 @@
+#N canvas 281 127 762 880 16;
+#X obj 40 891 cnv 15 400 30 empty empty !!!!! 160 14 0 14 -233017 -66577
+0;
+#X obj 37 682 cnv 15 400 30 empty empty inlet 160 14 0 14 -233017 -66577
+0;
+#X obj 22 414 cnv 15 400 30 empty empty panel 160 14 0 14 -233017 -66577
+0;
+#X text 32 729 inlet 1 =;
+#X text 29 783 inlet 2 =;
+#X text 19 19 Deze abstraction zit binnen een andere abunch abstraction
+en kan presets openen (ook als het 1ste argument van de parent abstraction
+verschillend is van het argument in de preset .txt file). Dit object
+OPENT enkel presets \, en kunnen daarna weer opgeslagen worden met
+het gewone abunch presets systeem., f 69;
+#X text 19 134 De eerste twee argumenten van [ownpresets] zijn overgenomen
+van parent abstraction \, dus \$1 \$2. Als derde argument geef je de
+3 letters weer die in de preset txt file voorkomen en typisch zijn
+voor het parent (abunch) abstraction \, bv. mmb (voor [mimba]) of rnd
+(voor [random-out]) \, dus zo zit dit object binnen bv. mimba straction:
+[ownpresets \$1 \$2 mmb], f 69;
+#X text 127 779 a message like '40 home/Music/presets/mimbacat.txt'
+opens preset 40 in the file at the specified location.;
+#X symbolatom 23 455 12 0 0 1 name_of_txt-preset-file - -;
+#X text 21 479 this symbol (name) prepares a file to load \, in the
+same directory as [ownpresets] under the directory /presets (dit is
+\$1 in het gewone abunch [presets] object)., f 68;
+#X text 19 543 number_preset zet de nummer van preset klaar en bang
+'open' opent (triggert) die preset file, f 69;
+#X text 126 730 a message like '54 mimbacat' opens preset 54 in de
+preset file ./presets/mimbacat.txt \;;
+#X text 15 263 To send messages to inlet 1 (left) [s \$1-\$2-\$3-owoin1]
+and inlet 2 \$1-\$2-\$3-owoin2 . See explanation down below in inlet
+section., f 70;
+#X text 19 312 Example at startup: loadbang -> [19 mimbacat( -> [s
+\$1-\$2-\$3-owoin1] Or connect a numberbox to open specific presets
+before this: nbx to [\$1 home/Music/presets/mimbacat.txt ( -> [s 1-2-mmb-owoin2]
+, f 70;
+#X text 19 598 nr_of_characters in preset .txt files: bv. in mimbacat
+preset txt files is mimba opgeslagen met als eerste argument 1 \, bv.
+() norm 0 0 1-mmbrx16 -5 Dus in dit vb is het aantal characters 1 \,
+stel dat 15-mmbrx16 in de preset file zit \, dan is dat aantal karakters
+2, f 69;

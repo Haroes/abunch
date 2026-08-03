@@ -1,0 +1,617 @@
+#N canvas 323 77 555 309 12;
+#X declare -path ../../abunch048;
+#N canvas 274 0 841 680 map1 0;
+#X obj 14 122 cnv 15 140 100 empty empty user-interface 7 12 0 14 -4032
+-66577 0;
+#X obj 14 243 cnv 15 140 200 empty empty mapping 7 12 0 14 -257985
+-66577 0;
+#X obj 15 451 cnv 15 140 100 empty empty sound-production 7 12 0 14
+-4032 -66577 0;
+#X floatatom 189 176 5 0 0 0 - - -;
+#X obj 16 7 cnv 15 500 100 empty empty voorbeeld_1 170 12 0 18 -128992
+-262144 0;
+#X obj 174 525 dac~;
+#X obj 177 130 ctlin;
+#X obj 177 251 / 127;
+#X obj 177 316 * 12;
+#X obj 177 385 + 60;
+#X obj 16 564 cnv 15 500 25 empty empty EXTRA 170 12 0 18 -128992 -262144
+0;
+#N canvas 164 59 339 300 sine 0;
+#X obj 67 24 inlet pitch;
+#X obj 67 101 t f b b b;
+#X obj 67 126 mtof;
+#X obj 67 151 osc~;
+#X obj 67 176 *~;
+#X obj 161 150 vline~;
+#X obj 67 201 outlet~;
+#X msg 161 125 0.2 10 \, 0 400 20;
+#X obj 67 64 spigot;
+#X obj 164 25 inlet;
+#X connect 0 0 8 0;
+#X connect 1 0 2 0;
+#X connect 1 3 7 0;
+#X connect 2 0 3 0;
+#X connect 3 0 4 0;
+#X connect 4 0 6 0;
+#X connect 5 0 4 1;
+#X connect 7 0 5 0;
+#X connect 8 0 1 0;
+#X connect 9 0 8 1;
+#X restore 177 494 pd sine;
+#X obj 230 456 tgl 30 0 ex1 exr1 empty 3 15 0 20 -258113 -99865 -1
+0 1;
+#X obj 263 458 cnv 15 500 24 empty empty empty 20 12 0 14 -258828 -66577
+0;
+#X text 250 246 De waarden van een midi-controller liggen tussen 0
+en 127 Als we dus delen door 127 ligt het bereik tussen 0 en 1;
+#X text 241 316 We willen een glissando van 1 octaaf \, dus een bereik
+van 12 halve tonen \, daarom vermenigvuldigen we met 12;
+#X text 241 386 Vervolgens tellen we bij dit bereik van 0 tot 12 60
+op zodat het bereik nu tussen 60 en 72 ligt.;
+#X text 244 129 Hiermee kan je de waarden van midi controllers ontvangen
+\, in dit geval van om het even welke controller. De linker uitgang
+verstuurt de waarden als je aan een knop draait of schuift. (De tweede
+uitgang verstuurt de nummer (of identiteit) van deze controller \,
+de derde het MIDI-kanaal waarover waarden verstuurd worden.);
+#X text 25 39 Produceer met een midi controller (schuiver) een glissando
+tussen toonhoogte 60 (MIDI) en 72;
+#X text 269 459 Zet het geluid in dit voorbeeld aan met deze schakelaar.
+;
+#X text 242 494 Dit produceert een sinustoon met een duur van 400 milliseconden.
+;
+#X obj 179 668 * 10;
+#X obj 121 794 == 10;
+#X obj 182 796 * 10;
+#X obj 30 793 select 10;
+#X obj 211 754 nbx 5 14 -1e+037 1e+037 0 0 empty empty empty 0 -8 0
+10 -4034 -1 -1 0 256;
+#X obj 30 739 nbx 5 14 -1e+037 1e+037 0 0 empty empty empty 0 -8 0
+10 -257985 -1 -1 0 256;
+#X obj 30 828 bng 15 250 50 0 empty empty empty 17 7 0 10 -262144 -1
+-1;
+#X floatatom 121 819 5 0 0 0 - - -;
+#X floatatom 182 821 5 0 0 0 - - -;
+#X text 276 746 Als je dus eerst de waarde van de gele number box verandert
+\, wordt de bewerking met de startwaarde 10 uitgevoerd. Vanaf het moment
+dat je de waarde van de groene number box verandert \, verdwijnt die
+startwaarde en geldt de nieuwe waarde van de rechteringang. Als je
+daarna opnieuw de gele number box verandert krijg je dus een ander
+resultaat (ook al blijf die oude startwaarde zichtbaar!!).;
+#X text 165 600 STARTWAARDE:;
+#X obj 113 667 == 10;
+#X text 272 649 10 is in deze drie objecten enkel de startwaarde (net
+zoals de 127 in het [/ 127] object hierboven). Van zodra er een getal
+binnenkomt in de rechteringang verandert deze startwaarde in het nieuwe
+getal dat arriveert.;
+#X obj 22 667 / 10;
+#X connect 6 0 3 0;
+#X connect 6 0 7 0;
+#X connect 7 0 8 0;
+#X connect 8 0 9 0;
+#X connect 9 0 11 0;
+#X connect 11 0 5 0;
+#X connect 11 0 5 1;
+#X connect 12 0 11 1;
+#X connect 22 0 28 0;
+#X connect 23 0 29 0;
+#X connect 24 0 27 0;
+#X connect 25 0 23 1;
+#X connect 25 0 22 1;
+#X connect 25 0 24 1;
+#X connect 26 0 24 0;
+#X connect 26 0 22 0;
+#X connect 26 0 23 0;
+#X restore 24 77 pd map1;
+#N canvas 360 27 743 613 map2 0;
+#X obj 14 122 cnv 15 140 60 empty empty user-interface 7 12 0 14 -4032
+-66577 0;
+#X obj 13 192 cnv 15 140 114 empty empty mapping 7 12 0 14 -257985
+-66577 0;
+#X obj 14 315 cnv 15 140 110 empty empty sound-production 7 12 0 14
+-4032 -66577 0;
+#X floatatom 159 180 5 0 0 0 - - -;
+#X obj 16 7 cnv 15 500 100 empty empty voorbeeld_2 170 12 0 18 -128992
+-262144 0;
+#X obj 199 396 dac~;
+#X obj 17 457 cnv 15 500 25 empty empty EXTRA 170 12 0 18 -128992 -262144
+0;
+#X obj 177 130 notein;
+#X obj 199 243 > 0;
+#X obj 199 371 play-file 1;
+#X obj 244 311 tgl 30 0 ex1 exr1 empty 3 15 0 20 -258113 -99865 -1
+0 1;
+#X obj 199 346 spigot;
+#X obj 277 314 cnv 15 460 24 empty empty empty 20 12 0 14 -258828 -66577
+0;
+#X text 242 127 Hiermee ontvang je de toonhoogte en luidsterkte waarden
+van het MIDI toetsenbord. De linkeruitgang verstuurt de toonhoogtes
+(pitch) \, de tweede uitgang de luidsterkte. Deze laatste is positief
+als de toets is ingedrukt en 0 als de toets losgelaten wordt.;
+#X text 249 237 Vergelijk de luidsterkte waarde met 0 Resultaat: is
+die groter dan 0 \, dan wordt 1 verstuurd. Is die gelijk of kleiner
+dan 0 \, dan wordt 0 verstuurd.;
+#X text 25 47 Als een toets op een MIDI toetsenbord wordt ingedrukt
+\, begint een opname af te spelen. Als je de toets loslaat \, stopt
+het afspelen.;
+#X text 280 314 Zet het geluid in dit voorbeeld aan met deze schakelaar.
+;
+#X obj 36 538 trigger bang float;
+#X obj 257 540 t b f;
+#X text 215 538 =;
+#X obj 40 581 float 60;
+#X obj 258 576 f 60;
+#X obj 372 576 60;
+#X text 215 573 =;
+#X text 325 576 =;
+#X text 165 497 AFKORTINGEN:;
+#X connect 7 1 8 0;
+#X connect 7 1 3 0;
+#X connect 8 0 11 0;
+#X connect 9 0 5 0;
+#X connect 9 0 5 1;
+#X connect 10 0 11 1;
+#X connect 11 0 9 0;
+#X restore 25 109 pd map2;
+#N canvas 131 0 845 687 map3 0;
+#X obj 14 212 cnv 15 140 60 empty empty user-interface 7 12 0 14 -4032
+-66577 0;
+#X obj 13 279 cnv 15 140 350 empty empty mapping 7 12 0 14 -257985
+-66577 0;
+#X obj 14 640 cnv 15 140 110 empty empty sound-production 7 12 0 14
+-4032 -66577 0;
+#X floatatom 186 248 5 0 0 0 - - -;
+#X obj 16 7 cnv 15 500 100 empty empty voorbeeld_3 170 12 0 18 -128992
+-262144 0;
+#X obj 177 723 dac~;
+#X obj 13 809 cnv 15 500 25 empty empty EXTRA 170 12 0 18 -128992 -262144
+0;
+#X obj 177 698 play-file 2;
+#X obj 81 150 bng 15 250 50 0 empty empty empty 17 7 0 10 -262144 -1
+-1;
+#X obj 81 179 tgl 15 0 empty empty empty 17 7 0 10 -262144 -1 -1 0
+1;
+#X text 148 124 ! TIP :;
+#X obj 177 220 key;
+#X obj 177 563 tgl 15 0 empty empty empty 17 7 0 10 -262144 -1 -1 0
+1;
+#X msg 223 529 0;
+#X msg 33 1362 set 0;
+#X obj 94 1412 tgl 15 0 empty empty empty 17 7 0 10 -262144 -1 -1 0
+1;
+#X obj 94 1356 bng 15 250 50 0 empty empty empty 17 7 0 10 -262144
+-1 -1;
+#X obj 94 1447 tgl 15 0 empty empty empty 17 7 0 10 -262144 -1 -1 0
+1;
+#X obj 178 976 notein;
+#X obj 178 1051 stripnote;
+#X obj 14 966 cnv 15 140 60 empty empty user-interface 7 12 0 14 -4032
+-66577 0;
+#X obj 13 1041 cnv 15 140 220 empty empty mapping 7 12 0 14 -257985
+-66577 0;
+#X floatatom 195 1022 5 0 0 0 - - -;
+#X obj 177 1186 tgl 15 0 empty empty empty 17 7 0 10 -262144 -1 -1
+0 1;
+#X floatatom 242 1021 5 0 0 0 - - -;
+#X msg 129 1363 0;
+#X obj 222 639 tgl 30 0 ex1 exr1 empty 3 15 0 20 -258113 -99865 -1
+1 1;
+#X obj 177 674 spigot;
+#X obj 258 644 cnv 15 460 24 empty empty empty 20 12 0 14 -258828 -66577
+0;
+#X text 25 47 Als de toets 'd' op het computer toetsenbord wordt ingedrukt
+\, begint een geluidsfragment af te spelen. Als we daarna opnieuw op
+die zelfde toets duwen stopt het spelen.;
+#X text 126 152 Een bang naar een toggle sturen (schakelaar) \, doet
+die toggle afwisselend aan en uit gaan.;
+#X text 250 561 Een bang naar een toggle geeft afwisselend een 1 en
+een 0 Om zeker te zijn \, dat je bij de eerste keer dat je indrukt
+een 1 verstuurt \, moet je vooraf een 0 naar toggle sturen.;
+#X text 238 215 Voor elke toets op het computertoetsenbord wordt een
+verschillende nummer verstuurd door key. De letter 'd' is nummer 100
+;
+#X text 271 1049 De waarden bij het loslaten van de toetsen (note-off)
+worden weggelaten;
+#X text 253 970 Hiermee ontvang je de toonhoogte en luidsterkte van
+het midi toetsenbord.;
+#X text 46 855 Je kunt in het bovenstaande voorbeeld 'key' vervangen
+door 'notein' en er zo voor zorgen dat het bijvoorbeeld enkel de toets
+do (midi 60) is die het afspelen aan- en uitzet. Let op: zowel bij
+het indrukken als het loslaten worden de toonhoogtes en luidsterktes
+verstuurd! Dus er is toch een klein verschil \, we moeten 'stripnote'
+toevoegen:;
+#X text 110 1287 Nog een kleine -minder belangrijke- opmerking:;
+#X text 206 1320 Er is een verschil tussen '0' en 'set 0' als boodschap
+versturen naar een toggle. Dit kan van belang zijn als je vooraf de
+toggle wil klaarzetten (op 0 zetten) zodat je bij de eerste maal indrukken
+het afspelen aanzet (en niet uitzet). '0' maakt dat de toggle op 0
+gaat staan en doet ook een 0 aan de uitgang van toggle versturen. '0'
+triggert dus een 0 in toggle. 'set 0' zet de toggle op 0 maar triggert
+niets aan de uitgang. In het uitzicht van toggle en in het interne
+geheugen van toggle verandert er dus iets maar er wordt niets verstuurd.
+Zoals gezegd \, dit kan handig zijn om iets vooraf klaar te zetten.
+Je kan deze 'set' boodschap trouwens op dezelfde manier gebruiken met
+een schuiver.;
+#X text 265 646 Zet het geluid in dit voorbeeld aan met deze schakelaar.
+;
+#X obj 177 285 trigger bang float;
+#X obj 177 426 spigot;
+#X text 342 284 'trigger' forceert een volgorde \, eerst wordt alles
+wat aan de ingang binnenkomt als getal ('float') naar de rechteruitgang
+verstuurd en daarna wordt dat getal veranderd in een 'bang' ('doe iets'
+boodschap).;
+#X obj 256 361 == 100;
+#X obj 177 1111 trigger bang float;
+#X text 343 1105 ... en dan zoals hierboven;
+#X text 346 360 getal vergelijken met 100 (de waarde van de toets 'd')
+\, uitslag (de waarden aan de uitgang) zijn 0 (niet waar) of 1 (waar)
+;
+#X text 346 421 Spigot is een schakelaar \, als de rechteringang een
+1 binnenkrijgt worden de waarden van de linkeringang doorgelaten (dus
+naar de uitgang verstuurd). Als die waarde aan de rechteringang 0 is
+\, wordt de waarde van de linkeringang niet doorgelaten). Resultaat
+in dit geval: als het getal afkomstig van 'key' gelijk is aan 100 \,
+laat 'spigot' een bang door.;
+#X connect 7 0 5 0;
+#X connect 7 0 5 1;
+#X connect 8 0 9 0;
+#X connect 11 0 3 0;
+#X connect 11 0 39 0;
+#X connect 12 0 27 0;
+#X connect 13 0 12 0;
+#X connect 14 0 15 0;
+#X connect 15 0 17 0;
+#X connect 16 0 15 0;
+#X connect 18 0 19 0;
+#X connect 18 0 22 0;
+#X connect 18 1 19 1;
+#X connect 18 1 24 0;
+#X connect 19 0 43 0;
+#X connect 25 0 15 0;
+#X connect 26 0 27 1;
+#X connect 27 0 7 0;
+#X connect 39 0 40 0;
+#X connect 39 1 42 0;
+#X connect 40 0 12 0;
+#X connect 42 0 40 1;
+#X connect 43 0 23 0;
+#X restore 25 141 pd map3;
+#N canvas 78 9 861 668 map4 0;
+#X obj 14 122 cnv 15 140 60 empty empty user-interface 7 12 0 14 -4032
+-66577 0;
+#X obj 13 197 cnv 15 140 250 empty empty mapping 7 12 0 14 -257985
+-66577 0;
+#X obj 16 474 cnv 15 140 110 empty empty sound-production 7 12 0 14
+-4032 -66577 0;
+#X obj 16 7 cnv 15 500 100 empty empty voorbeeld_4 170 12 0 18 -128992
+-262144 0;
+#X obj 172 564 dac~;
+#X obj 16 607 cnv 15 500 25 empty empty EXTRA 170 12 0 18 -128992 -262144
+0;
+#X obj 182 666 == 0;
+#X obj 182 642 tgl 15 0 empty empty empty 17 7 0 10 -262144 -1 -1 0
+1;
+#X obj 182 692 tgl 15 0 empty empty empty 17 7 0 10 -262144 -1 -1 0
+1;
+#X obj 174 138 keyboard-azerty 1;
+#X floatatom 209 175 5 0 0 0 - - -;
+#X obj 280 219 tgl 15 1 empty empty empty 17 7 0 10 -262144 -1 -1 0
+1;
+#X obj 174 323 spigot;
+#X obj 261 323 spigot;
+#X obj 261 388 - 12;
+#X obj 306 267 == 0;
+#X obj 174 388 + 12;
+#X floatatom 290 436 5 0 0 0 - - -;
+#N canvas 164 59 450 300 sine 0;
+#X obj 67 24 inlet pitch;
+#X obj 67 49 t f b b b;
+#X obj 67 74 mtof;
+#X obj 67 99 osc~;
+#X obj 67 124 *~;
+#X obj 161 98 vline~;
+#X obj 67 149 outlet~;
+#X msg 161 73 0.2 10 \, 0 400 20;
+#X connect 0 0 1 0;
+#X connect 1 0 2 0;
+#X connect 1 3 7 0;
+#X connect 2 0 3 0;
+#X connect 3 0 4 0;
+#X connect 4 0 6 0;
+#X connect 5 0 4 1;
+#X connect 7 0 5 0;
+#X restore 173 535 pd sine;
+#X obj 218 473 tgl 30 0 ex1 exr1 empty 3 15 0 20 -258113 -99865 -1
+0 1;
+#X obj 173 508 spigot;
+#X obj 252 476 cnv 15 460 24 empty empty empty 20 12 0 14 -258828 -66577
+0;
+#X text 44 39 Als een schakelaar aan staat \, wordt de binnenkomende
+toonhoogte een octaaf verhoogd. Staat hij uit \, dan wordt alles een
+octaaf verlaagd.;
+#X text 370 129 Een abunch object dat je keyboard als een heel eenvoudig
+piano toetsenbord beschouwt. De linkeruitgang geeft ons toonhoogte
+waarden;
+#X text 370 319 Als de rechteringang niet gelijk is aan 0 \, wordt
+alles dat in de linkeringang binnenkomt doorgestuurd naar de uitgang.
+Als de rechteringang 0 is \, wordt er niets doorgelaten.;
+#X text 367 213 Schakelaar die een 1 verstuurt als hij aan is (aangekruist)
+en een 0 als hij uit is.;
+#X text 367 386 + of - 12 halve tonen om een octaaf te verhogen of
+verlagen;
+#X text 363 435 Hierin zie je het resultaat (de toonhoogte die veranderd
+is).;
+#X text 372 261 Als de linkeringang gelijk is aan 0 \, wordt een 1
+naar de uitgang verstuurd \; indien niet \, een 0 (zie hieronder 'Extra').
+;
+#X text 66 717 Dit is de methode om een 'omgekeerde' schakelaar te
+bekomen (0 wordt 1 en 1 wordt 0). Dit is een methode die vaak gebruikt
+kan worden....;
+#X text 233 685 omgekeerd;
+#X text 242 636 aan (1) of uit (0) zetten;
+#X text 260 479 Zet het geluid in dit voorbeeld aan met deze schakelaar.
+;
+#X text 249 533 Dit produceert een sinustoon met een duur van 400 milliseconden.
+;
+#X connect 6 0 8 0;
+#X connect 7 0 6 0;
+#X connect 9 0 10 0;
+#X connect 9 0 12 0;
+#X connect 9 0 13 0;
+#X connect 11 0 15 0;
+#X connect 11 0 12 1;
+#X connect 12 0 16 0;
+#X connect 13 0 14 0;
+#X connect 14 0 17 0;
+#X connect 14 0 20 0;
+#X connect 15 0 13 1;
+#X connect 16 0 17 0;
+#X connect 16 0 20 0;
+#X connect 18 0 4 0;
+#X connect 18 0 4 1;
+#X connect 19 0 20 1;
+#X connect 20 0 18 0;
+#X restore 27 172 pd map4;
+#N canvas 231 0 845 688 map5 0;
+#X obj 177 130 key;
+#X obj 14 122 cnv 15 140 60 empty empty user-interface 7 12 0 14 -4032
+-66577 0;
+#X obj 13 197 cnv 15 140 370 empty empty mapping 7 12 0 14 -257985
+-66577 0;
+#X obj 14 578 cnv 15 140 110 empty empty sound-production 7 12 0 14
+-4032 -66577 0;
+#X floatatom 244 168 5 0 0 0 - - -;
+#X obj 16 7 cnv 15 500 100 empty empty voorbeeld_5 170 12 0 18 -128992
+-262144 0;
+#X obj 177 251 trigger bang float;
+#X obj 177 402 spigot;
+#X obj 177 534 float 60;
+#X obj 172 669 dac~;
+#X obj 256 327 == 102;
+#N canvas 164 59 450 300 sine 0;
+#X obj 67 24 inlet pitch;
+#X obj 67 49 t f b b b;
+#X obj 67 74 mtof;
+#X obj 67 99 osc~;
+#X obj 67 124 *~;
+#X obj 161 98 vline~;
+#X obj 67 149 outlet~;
+#X msg 161 73 0.2 10 \, 0 400 20;
+#X connect 0 0 1 0;
+#X connect 1 0 2 0;
+#X connect 1 3 7 0;
+#X connect 2 0 3 0;
+#X connect 3 0 4 0;
+#X connect 4 0 6 0;
+#X connect 5 0 4 1;
+#X connect 7 0 5 0;
+#X restore 177 644 pd sine;
+#X obj 222 583 tgl 30 0 ex1 exr1 empty 3 15 0 20 -258113 -99865 -1
+0 1;
+#X obj 177 618 spigot;
+#X obj 254 585 cnv 15 460 24 empty empty empty 20 12 0 14 -258828 -66577
+0;
+#X text 244 134 Voor elke toets op het computertoetsenbord wordt een
+verschillende nummer verstuurt.;
+#X text 348 528 'bang' ('doe iets') naar een nummer sturen doet bang
+in die nummer veranderen.;
+#X text 347 250 'trigger' forceert een volgorde \, eerst wordt het
+getal ('float') naar de rechteruitgang verstuurd en daarna wordt dat
+getal veranderd in een 'bang' ('doe iets' boodschap).;
+#X text 25 39 Als de toets 'f' wordt ingedrukt \, wordt een sinustoon
+met toonhoogte 60 (MIDI) afgespeeld.;
+#X text 351 326 getal vergelijken met 102 (de waarde van de toets 'f')
+\, uitslag (de waarden aan de uitgang) zijn 0 (niet waar) of 1 (waar)
+;
+#X text 351 397 Spigot is een schakelaar \, als de rechteringang een
+1 binnenkrijgt worden de waarden van de linkeringang doorgelaten (dus
+naar de uitgang verstuurd). Als die waarde aan de rechteringang 0 is
+\, wordt de waarde van de linkeringang niet doorgelaten). Resultaat
+in dit geval: als het getal afkomstig van 'key' gelijk is aan 102 \,
+laat 'spigot' een bang door.;
+#X text 258 586 Zet het geluid in dit voorbeeld aan met deze schakelaar.
+;
+#X text 253 640 Dit produceert een sinustoon met een duur van 400 milliseconden.
+;
+#X text 233 190 Volgorde: eerst checken of de toets van het toetsenbord
+de 'f' is (waarde '102') en daarna die waarde 102 veranderen in 60
+;
+#X obj 16 724 cnv 15 500 25 empty empty EXTRA 170 12 0 18 -128992 -262144
+0;
+#X obj 53 840 cnv 15 240 130 empty empty empty 20 12 0 14 -4032 -66577
+0;
+#X obj 464 859 cnv 15 100 60 empty empty empty 20 12 0 14 -4032 -66577
+0;
+#X obj 67 848 trigger bang float;
+#X obj 163 938 spigot;
+#X floatatom 64 813 5 0 0 0 - - -;
+#X text 383 877 =;
+#X floatatom 469 816 5 0 0 0 - - -;
+#X obj 469 976 bng 15 250 50 0 empty empty empty 17 7 0 10 -262144
+-1 -1;
+#X obj 163 977 bng 15 250 50 0 empty empty empty 17 7 0 10 -262144
+-1 -1;
+#X text 33 771 Deze combinatie van objecten is exact hetzelfde als
+het 'select' object in Pd;
+#X obj 208 885 == 102;
+#X obj 469 878 select 102;
+#X connect 0 0 4 0;
+#X connect 0 0 6 0;
+#X connect 6 0 7 0;
+#X connect 6 1 10 0;
+#X connect 7 0 8 0;
+#X connect 8 0 13 0;
+#X connect 10 0 7 1;
+#X connect 11 0 9 0;
+#X connect 11 0 9 1;
+#X connect 12 0 13 1;
+#X connect 13 0 11 0;
+#X connect 27 0 28 0;
+#X connect 27 1 35 0;
+#X connect 28 0 33 0;
+#X connect 29 0 27 0;
+#X connect 31 0 36 0;
+#X connect 35 0 28 1;
+#X connect 36 0 32 0;
+#X restore 28 201 pd map5;
+#N canvas 480 39 723 592 map6 0;
+#X obj 14 122 cnv 15 140 60 empty empty user-interface 7 12 0 14 -4032
+-66577 0;
+#X obj 13 197 cnv 15 140 260 empty empty mapping 7 12 0 14 -257985
+-66577 0;
+#X obj 14 475 cnv 15 140 100 empty empty sound-production 7 12 0 14
+-4032 -66577 0;
+#X floatatom 189 166 5 0 0 0 - - -;
+#X obj 16 7 cnv 15 500 100 empty empty voorbeeld_6 170 12 0 18 -128992
+-262144 0;
+#X obj 177 555 dac~;
+#X obj 177 241 > 0;
+#X obj 177 130 ctlin;
+#X obj 177 390 change;
+#X obj 177 530 play-file 5;
+#X obj 222 473 tgl 30 0 ex1 exr1 empty 3 15 0 20 -258113 -99865 -1
+0 1;
+#X obj 177 508 spigot;
+#X obj 254 475 cnv 15 460 24 empty empty empty 20 12 0 14 -258828 -66577
+0;
+#X text 25 34 We veranderen een schuiver op een MIDI toetsenbord in
+een aan/uit schakelaar (om vb een file te doen afspelen). Als de schuiver
+op 0 staat wordt 0 verstuurd \, als hij opengeschoven wordt \, wordt
+een 1 verstuurd.;
+#X text 241 370 Oplossing: 'change' laat een getal aan de ingang enkel
+door als het verschilt van het vorige getal dat het ontvangen heeft.
+Resultaat: die 10 keer een 1 wordt nu netjes 1 keer een 1 aan de uitgang.
+;
+#X text 226 237 Vergelijk de controller waarde met 0 Resultaat: is
+die groter dan 0 \, dan wordt 1 verstuurd. Is die gelijk of kleiner
+dan 0 \, dan wordt 0 verstuurd.;
+#X text 219 290 Probleem: als je de schuiver hoger/open draait \, worden
+een hele reeks waarden geactiveerd (vb 1 3 5 6 7 9 12 15 20 15). We
+willen echter niet tien maal 1 (aan) versturen.;
+#X text 231 118 Hiermee kan je de waarden van midi controllers ontvangen
+\, in dit geval van om het even welke controller. De linker uitgang
+verstuurt de waarden als je aan een knop draait of schuift. (De tweede
+uitgang verstuurt de nummer (of identiteit) van deze controller \,
+de derde het MIDI-kanaal waarover waarden verstuurd worden.);
+#X text 257 477 Zet het geluid in dit voorbeeld aan met deze schakelaar.
+;
+#X connect 6 0 8 0;
+#X connect 7 0 6 0;
+#X connect 7 1 3 0;
+#X connect 8 0 11 0;
+#X connect 9 0 5 0;
+#X connect 9 0 5 1;
+#X connect 10 0 11 1;
+#X connect 11 0 9 0;
+#X restore 26 232 pd map6;
+#N canvas 241 41 861 594 map7 0;
+#X obj 14 122 cnv 15 140 60 empty empty user-interface 7 12 0 14 -4032
+-66577 0;
+#X obj 13 197 cnv 15 140 250 empty empty mapping 7 12 0 14 -257985
+-66577 0;
+#X obj 16 466 cnv 15 140 110 empty empty sound-production 7 12 0 14
+-4032 -66577 0;
+#X obj 16 7 cnv 15 500 100 empty empty voorbeeld_7 170 12 0 18 -128992
+-262144 0;
+#X obj 176 544 dac~;
+#X obj 177 251 / 127;
+#X floatatom 595 94 5 0 0 0 - - -;
+#X obj 577 60 ctlin;
+#X obj 284 251 / 127;
+#X obj 284 304 * 48;
+#N canvas 164 59 339 300 sine 0;
+#X obj 67 24 inlet pitch;
+#X obj 67 101 t f b b b;
+#X obj 67 126 mtof;
+#X obj 67 151 osc~;
+#X obj 67 176 *~;
+#X obj 161 150 vline~;
+#X obj 67 201 outlet~;
+#X msg 161 125 0.2 10 \, 0 400 20;
+#X obj 67 64 spigot;
+#X obj 164 25 inlet;
+#X connect 0 0 8 0;
+#X connect 1 0 2 0;
+#X connect 1 3 7 0;
+#X connect 2 0 3 0;
+#X connect 3 0 4 0;
+#X connect 4 0 6 0;
+#X connect 5 0 4 1;
+#X connect 7 0 5 0;
+#X connect 8 0 1 0;
+#X connect 9 0 8 1;
+#X restore 177 513 pd sine;
+#X obj 230 475 tgl 30 0 ex1 exr1 empty 3 15 0 20 -258113 -99865 -1
+0 1;
+#X obj 262 476 cnv 15 500 24 empty empty empty 20 12 0 14 -258828 -66577
+0;
+#X obj 177 143 midi-ctlin 1;
+#X obj 177 361 * 0;
+#X obj 177 421 + 60;
+#X text 377 243 De waarden van een midi-controller liggen tussen 0
+en 127 Als we dus delen door 127 ligt het bereik tussen 0 en 1;
+#X text 370 129 Met deze objecten kan je de waarden van 2 verschillende
+midi controllers ontvangen \, nml. controller nummer 8 en 9 Hier bovenaan
+kun je de identiteit/nummer van elke controller zien en kun je die
+8 en 9 ev. aanpassen.;
+#X text 369 408 Vervolgens tellen we bij het vorige bereik (van 0 tot
+48) 60 op zodat het bereik nu tussen 60 en 108 ligt.;
+#X text 372 317 Het bereik van de glissando is maximaal 48 halve tonen
+\, daarom vermenigvuldigen we het vorige bereik van de tweede controller
+tussen 0 en 1 met 48 en daarna vermenigvuldigen we dit met de waarde
+van de eerste controller.;
+#X text 25 39 Produceer met een MIDI controller (schuiver) een glissando
+vanaf de toonhoogte 60 (MIDI) terwijl een tweede MIDI schuiver het
+bereik tot maximaal 48 halve tonen boven die toonhoogte 60 kan veranderen.
+;
+#X text 269 479 Zet het geluid in dit voorbeeld aan met deze schakelaar.
+;
+#X text 242 514 Dit produceert een sinustoon met een duur van 400 milliseconden.
+;
+#X connect 5 0 14 0;
+#X connect 7 1 6 0;
+#X connect 8 0 9 0;
+#X connect 9 0 14 1;
+#X connect 10 0 4 0;
+#X connect 10 0 4 1;
+#X connect 11 0 10 1;
+#X connect 13 0 5 0;
+#X connect 13 1 8 0;
+#X connect 14 0 15 0;
+#X connect 15 0 10 0;
+#X restore 26 262 pd map7;
+#X obj 90 422 declare -path ../../abunch048;
+#X obj 357 384 presets tut-map1;
+#X obj 359 337 loadbang;
+#X obj 359 362 1;
+#X text 100 202 Als... dan...;
+#X text 96 138 Een toets doet een file afwisselend spelen en stoppen.
+;
+#X text 97 110 Een ingedrukte toets doet een file afspelen.;
+#X text 95 78 Het bereik (minimum en maximum) van de input veranderen.
+;
+#X text 97 234 Een schuiver als schakelaar gebruiken.;
+#X text 97 265 Een schuiver verandert het bereik van een andere.;
+#X text 103 171 1 wordt 0 en 0 wordt 1;
+#X connect 9 0 10 0;
+#X connect 10 0 8 0;

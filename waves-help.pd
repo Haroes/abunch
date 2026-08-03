@@ -1,0 +1,52 @@
+#N canvas 422 5 666 681 12;
+#X obj 41 805 cnv 15 400 30 empty empty !!!!! 160 14 0 14 -233017 -66577
+0;
+#X obj 40 476 cnv 15 400 30 empty empty inlet 160 14 0 14 -233017 -66577
+0;
+#X obj 51 94 cnv 15 400 30 empty empty panel 160 14 0 14 -233017 -66577
+0;
+#X text 41 558 Inlet 1 =;
+#X text 41 616 Inlet 2 =;
+#X obj 45 155 vradio 17 1 0 6 empty empty empty 0 -8 0 10 -262144 -1
+-1 0;
+#X text 67 152 sine;
+#X text 66 169 saw;
+#X text 67 188 tri;
+#X text 65 206 square;
+#X obj 45 275 tgl 15 0 empty empty glide 17 7 0 10 -262144 -1 -1 0
+1;
+#X text 67 223 noise;
+#X text 39 434 schuiver 'level':;
+#X text 184 433 luidsterkte voor de toon;
+#X text 179 383 toonhoogte voor de golf in midi-waarden (60 = middelste
+do). Bij ruis heeft deze schuiver logischerwijs geen gevolg.;
+#X text 41 667 Inlet 3 =;
+#X text 42 712 Inlet 4 =;
+#X obj 40 327 nbx 5 14 -1e+037 1e+037 0 0 qrtopaz kklkmlk gl_time 58
+7 0 10 -262144 -1 -1 0 256;
+#X text 178 324 = hiermee kun je de tijd (in milliseconden) instellen
+die nodig is om van de ene naar de andere toonhoogte te glijden (werkt
+alleen als 'glide' aan staat).;
+#X text 136 272 = het glijden (glissando) tussen de verschillende toonhoogtes
+van de 'freq'-schuiver hier aan- of uitzetten.;
+#X text 123 613 (event) ingang om de schakelaar 'glide' in het panel
+te controleren( een positief getal = aan \, 0 = uit);
+#X text 131 711 (event) ingang om de schuiver 'level' te controleren
+;
+#X text 44 510 (in- en uitgangen \, genummerd van links naar rechts)
+;
+#X text 51 30 'Waves' maakt een synthetische toon waarbij je kunt kiezen
+uit een aantal golfvormen.;
+#X text 41 755 Outlet 1 =;
+#X text 135 752 (audio) uitgang voor het geproduceerde geluid;
+#X text 67 239 pulse;
+#X text 143 173 Met deze schakelaar kun je de golfvorm kiezen: sine
+= sinusgolf \, saw (zaag) = zaagtandgolf \, tri (triangle) = driehoeksgolf
+\, square = rechthoekige golf \, 'pulse' = puls en noise = ruis. (Bij
+ruis heeft de 'freq'-schuiver logischerwijs geen invloed.);
+#X text 40 382 schuiver 'pitch':;
+#X text 131 664 (event) ingang om de schuiver 'pitch' (toonhoogte)
+te controleren;
+#X text 121 558 (event) ingang om de golfvorm te kiezen (0 = sinus
+\, 1 = zaagtand \, 2 = driehoek \, 3 = rechthoek \, 4 = ruis \, 5 =
+puls);

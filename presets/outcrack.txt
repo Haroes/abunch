@@ -1,0 +1,25 @@
+1 symbol 0 0 0 () norm 0 0 2-soutrx1 99.9528 () norm 0 0 2-soutrx2
+1 () norm 0 0 2-soutrx3 100 () norm 0 0 2-soutrx4 0 () norm 0 0 1-delrx1
+102.362 () norm 0 0 1-delrx2 0.0866142 () norm 0 0 1-delrx3 0 () norm
+0 0 1-delrx4 0 () norm 0 0 1-delrx5 0 () norm 0 0 1-delrx6 1 () norm
+0 0 1-pshrx1 47 () norm 0 0 1-pshrx2 44.9606 () norm 0 0 1-revrx1 0
+() norm 0 0 1-revrx2 93.2283 () norm 0 0 1-revrx3 10650.4 () norm 0
+0 1-revrx4 123 () norm 0 0 1-revrx5 1 () norm 0 0 1-ctirx1 8 () norm
+0 0 1-ctirx2 5 () norm 0 0 1-ctirx3 1 () norm 0 0 1-ctirx4 2 () norm
+0 0 1-ctirx5 3 () norm 0 0 1-ctirx6 4 () norm 0 0 1-ctirx7 7 () norm
+0 0 1-ctirx8 0 () norm 0 0 1-ctirx9 1 () norm 0 0 1-ctirx10 4 () norm
+0 0 1-crarx1 5.1 () norm 0 0 1-crarx2 1 () norm 0 0 1-crarx3 99.9528
+() norm 0 0 1-soutrx1 99.9528 () norm 0 0 1-soutrx2 1 () norm 0 0 1-soutrx3
+99.9528 () norm 0 0 1-soutrx4 1;
+2 symbol 0 0 0 () norm 0 0 1-delrx1 238.031 () norm 0 0 1-delrx2 0.0393701
+() norm 0 0 1-delrx3 0 () norm 0 0 1-delrx4 1 () norm 0 0 1-delrx5
+0 () norm 0 0 1-delrx6 1 () norm 0 0 1-pshrx1 6 () norm 0 0 1-pshrx2
+44.9606 () norm 0 0 1-revrx1 84.252 () norm 0 0 1-revrx2 96.9291 ()
+norm 0 0 1-revrx3 10650.4 () norm 0 0 1-revrx4 123 () norm 0 0 1-revrx5
+1 () norm 0 0 1-ctirx1 8 () norm 0 0 1-ctirx2 5 () norm 0 0 1-ctirx3
+0 () norm 0 0 1-ctirx4 0 () norm 0 0 1-ctirx5 0 () norm 0 0 1-ctirx6
+0 () norm 0 0 1-ctirx7 0 () norm 0 0 1-ctirx8 0 () norm 0 0 1-ctirx9
+1 () norm 0 0 1-ctirx10 4 () norm 0 0 1-crarx1 18 () norm 0 0 1-crarx2
+1 () norm 0 0 1-crarx3 99.9528 () norm 0 0 1-soutrx1 99.9528 () norm
+0 0 1-soutrx2 1 () norm 0 0 1-soutrx3 99.9528 () norm 0 0 1-soutrx4
+1;

@@ -1,0 +1,40 @@
+#N canvas 652 232 729 562 16;
+#X obj 62 203 grain-sample 1;
+#X obj 62 260 sound-out 1;
+#X msg 365 768 2000;
+#X obj 365 800 s 1-grarlen;
+#X msg 490 771 600;
+#X obj 490 802 s 1-grartempo;
+#X obj 76 691 bng 15 250 50 0 empty empty empty 17 7 0 10 -262144 -1
+-1;
+#X msg 76 717 20 \, 3 20000;
+#X obj 79 769 line;
+#X obj 79 800 s 1-grarpos;
+#X obj 395 348 loadbang;
+#X obj 365 729 delay 200;
+#X obj 200 690 bng 15 250 50 0 empty empty empty 17 7 0 10 -262144
+-1 -1;
+#X msg 199 718 40 \, 95 60000;
+#X obj 395 412 presets ex5p;
+#X obj 395 381 1;
+#X text 27 668 click this...;
+#X text 189 667 or this...;
+#X obj 111 144 timeline 1;
+#X text 36 295 Start by switching on the on_off toggle in grain-sample.
+You can also automate the position fader by switching on 'start/reset'
+in timeline 1;
+#X text 45 44 Granular synthesis with large grains (see extra_options
+in grain-sample: tempo_and_length_X10 ).;
+#X connect 0 0 1 0;
+#X connect 0 0 1 1;
+#X connect 2 0 3 0;
+#X connect 4 0 5 0;
+#X connect 6 0 7 0;
+#X connect 7 0 8 0;
+#X connect 8 0 9 0;
+#X connect 10 0 15 0;
+#X connect 11 0 2 0;
+#X connect 12 0 13 0;
+#X connect 13 0 8 0;
+#X connect 15 0 14 0;
+#X connect 18 0 0 4;

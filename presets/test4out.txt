@@ -1,0 +1,12 @@
+1 4files 0 0 0 () sym 0 0 4-plfry1 /home/hans/Music/patch/own/les/1-opname-samplegame.wav
+() sym 0 0 4-plfry2 kxpqwmk () sym 0 0 4-plfry3 kxpqwmk () norm 0 0
+4-plfrx1 0 () norm 0 0 4-plfrx2 0.933333 () norm 0 0 4-plfrx3 0 ()
+sym 0 0 3-plfry1 /home/hans/Music/patch/own/les/abunch049/rhapso.wav
+() sym 0 0 3-plfry2 kxpqwmk () sym 0 0 3-plfry3 kxpqwmk () norm 0 0
+3-plfrx1 0 () norm 0 0 3-plfrx2 0.842424 () norm 0 0 3-plfrx3 0 ()
+sym 0 0 2-plfry1 /home/hans/Music/kompositie/kids/pianosphere1/pianosphere1-rep-13nov-2.wav
+() sym 0 0 2-plfry2 kxpqwmk () sym 0 0 2-plfry3 kxpqwmk () norm 0 0
+2-plfrx1 0 () norm 0 0 2-plfrx2 0.913131 () norm 0 0 2-plfrx3 0 ()
+sym 0 0 1-plfry1 /home/hans/Music/kompositie/drieweg2/opnames/bijlokestudio-22sept14/stereomix_04.wav
+() sym 0 0 1-plfry2 kxpqwmk () sym 0 0 1-plfry3 kxpqwmk () norm 0 0
+1-plfrx1 0 () norm 0 0 1-plfrx2 0.848485 () norm 0 0 1-plfrx3 0;

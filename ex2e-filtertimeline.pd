@@ -1,0 +1,50 @@
+#N canvas 312 80 682 558 12;
+#X obj 20 190 waves 1;
+#X obj 24 232 simple-filter 1;
+#X obj 182 231 lowhigh-filter 1;
+#X obj 515 17 presets ex2e;
+#X obj 275 108 tgl 15 0 empty empty empty 17 7 0 10 -262144 -1 -1 0
+1;
+#X obj 93 282 panning 1;
+#X obj 219 282 panning 2;
+#X text 300 108 <- start;
+#X obj 443 155 timeline 3;
+#X obj 165 322 sound-out 1;
+#X text 23 16 Ruis naar 2 verschillende filters die gecontroleerd worden
+door enkele timeline objecten. De gefilterde ruis wordt daarna door
+de panning objecten verdeeld over de twee speakers.;
+#X text 23 366 <1> preset 1 openen (er is maar 1 preset);
+#X text 25 391 <2> op start-toggle bovenaan klikken (dit is een schakelaar)
+;
+#X text 26 412 <3> Als je volgt naar welk object een bepaald 'timeline'
+object loopt \, kun je door dat 'timeline' object te openen en andere
+waarden in de tabel te tekenen de waarden in dat tweede object controleren.
+'Timeline 4' bepaalt vb de luidsterkte van de 7de geluidsband van de
+filter (simple-filter 1). Door 'timeline 3' te veranderen \, wijzig
+je dan weer de panning \, enz...;
+#X obj 258 153 timeline 2;
+#X obj 349 154 timeline 1;
+#X obj 78 150 timeline 4;
+#X obj 168 149 timeline 5;
+#X text 91 189 -> ruis;
+#X text 329 229 -> 2 verschillende filters;
+#X text 303 282 -> panning van de gefilterde ruis;
+#X connect 0 0 1 0;
+#X connect 0 0 2 0;
+#X connect 1 0 5 0;
+#X connect 2 0 6 0;
+#X connect 4 0 8 3;
+#X connect 4 0 14 3;
+#X connect 4 0 15 3;
+#X connect 4 0 16 3;
+#X connect 4 0 17 3;
+#X connect 5 0 9 0;
+#X connect 5 1 9 1;
+#X connect 6 0 9 0;
+#X connect 6 1 9 1;
+#X connect 8 0 5 1;
+#X connect 8 1 6 1;
+#X connect 14 0 2 1;
+#X connect 15 0 2 3;
+#X connect 16 0 1 7;
+#X connect 17 0 1 9;

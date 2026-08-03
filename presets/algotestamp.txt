@@ -1,0 +1,21 @@
+1 symbol 0 0 0 () norm 0 0 2-soutrx1 85.7153 () norm 0 0 2-soutrx2
+1 () norm 0 0 2-soutrx3 100 () norm 0 0 2-soutrx4 0 () norm 0 0 3-soutrx1
+47.8577 () norm 0 0 3-soutrx2 1 () norm 0 0 3-soutrx3 100 () norm 0
+0 3-soutrx4 0 () norm 0 0 4-soutrx1 22.8565 () norm 0 0 4-soutrx2 1
+() norm 0 0 4-soutrx3 100 () norm 0 0 4-soutrx4 0 () norm 0 0 1-soutrx1
+100 () norm 0 0 1-soutrx2 1 () norm 0 0 1-soutrx3 100 () norm 0 0 1-soutrx4
+0 () norm 0 0 4-pshrx1 0 () norm 0 0 4-pshrx2 0 () norm 0 0 3-pshrx1
+-36 () norm 0 0 3-pshrx2 0 () sym 0 0 1-plfry1  () sym 0 0 1-plfry2
+kxpqwmk () sym 0 0 1-plfry3 kxpqwmk () norm 0 0 1-plfrx1 0 () norm
+0 0 1-plfrx2 0.6 () norm 0 0 1-plfrx3 0 () norm 0 0 2-pshrx1 14 ()
+norm 0 0 2-pshrx2 0 () norm 0 0 1-revrx1 98.4252 () norm 0 0 1-revrx2
+83.7402 () norm 0 0 1-revrx3 3581.5 () norm 0 0 1-revrx4 112 () norm
+0 0 1-revrx5 1 () norm 0 0 1-abcrx1 0 () norm 0 0 1-abcrx2 23 () norm
+0 0 1-abcrx3 9.6378 () norm 0 0 1-abcrx4 0 () norm 0 0 1-abcrx5 1 ()
+norm 0 0 1-abcrx6 60.008 () norm 0 0 1-abcrx7 0 () norm 0 0 1-abcrx8
+0 () norm 0 0 1-abcrx9 0.6 () norm 0 0 1-abcrx10 0 () norm 0 0 1-abcrx11
+0 () norm 0 0 1-abcrx12 127 () norm 0 0 1-pshrx1 -10 () norm 0 0 1-pshrx2
+0 () norm 0 0 1-delrx1 6.45669 () norm 0 0 1-delrx2 0 () norm 0 0 1-delrx3
+0 () norm 0 0 1-delrx4 1 () norm 0 0 1-delrx5 0 () norm 0 0 1-delrx6
+1 () norm 0 0 5-soutrx1 100 () norm 0 0 5-soutrx2 1 () norm 0 0 5-soutrx3
+100 () norm 0 0 5-soutrx4 1;

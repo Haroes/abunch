@@ -1,0 +1,68 @@
+1 first-part 0 0 0 () norm 0 0 4-soutrx1 100 () norm 0 0 4-soutrx2
+1 () norm 0 0 4-soutrx3 0 () norm 0 0 4-soutrx4 0 () norm 0 0 4-panrx1
+0.732283 () norm 0 0 3-panrx1 0.291339 () norm 0 0 3-soutrx1 100 ()
+norm 0 0 3-soutrx2 1 () norm 0 0 3-soutrx3 0 () norm 0 0 3-soutrx4
+0 () sym 0 0 4-samry1  () sym 0 0 4-samry2 kxpqwmk () sym 0 0 4-samry3
+kxpqwmk () norm 0 0 4-samrx1 0 () norm 0 0 4-samrx2 0 () norm 0 0 4-samrx3
+0.95 () norm 0 0 4-samrx4 0 () norm 0 0 4-samrx5 0 () norm 0 0 4-samrx6
+0 () norm 0 0 4-samrx7 0 () norm 0 0 4-samrx8 0 () norm 0 0 2-panrx1
+0.685039 () norm 0 0 1-panrx1 0.291339 () norm 0 0 2-soutrx1 100 ()
+norm 0 0 2-soutrx2 1 () norm 0 0 2-soutrx3 100 () norm 0 0 2-soutrx4
+0 () norm 0 0 4-ldlrx1 3000 () norm 0 0 4-ldlrx2 0 () norm 0 0 4-ldlrx3
+0 () norm 0 0 4-ldlrx4 1 () norm 0 0 4-ldlrx5 0 () norm 0 0 4-ldlrx6
+1 () norm 0 0 1-revrx1 86.6142 () norm 0 0 1-revrx2 85.5118 () norm
+0 0 1-revrx3 4999.98 () norm 0 0 1-revrx4 80 () norm 0 0 3-ldlrx1 3000.79
+() norm 0 0 3-ldlrx2 0 () norm 0 0 3-ldlrx3 0 () norm 0 0 3-ldlrx4
+1 () norm 0 0 3-ldlrx5 0 () norm 0 0 3-ldlrx6 1 () norm 0 0 2-ldlrx1
+3000 () norm 0 0 2-ldlrx2 0 () norm 0 0 2-ldlrx3 0 () norm 0 0 2-ldlrx4
+1 () norm 0 0 2-ldlrx5 0 () norm 0 0 2-ldlrx6 1 () norm 0 0 1-ldlrx1
+3000.79 () norm 0 0 1-ldlrx2 0 () norm 0 0 1-ldlrx3 0 () norm 0 0 1-ldlrx4
+1 () norm 0 0 1-ldlrx5 0 () norm 0 0 1-ldlrx6 1 () sym 0 0 3-samry1
+ () sym 0 0 3-samry2 kxpqwmk () sym 0 0 3-samry3 kxpqwmk () norm 0
+0 3-samrx1 0 () norm 0 0 3-samrx2 0 () norm 0 0 3-samrx3 0.95 () norm
+0 0 3-samrx4 0 () norm 0 0 3-samrx5 0 () norm 0 0 3-samrx6 0 () norm
+0 0 3-samrx7 0 () norm 0 0 3-samrx8 0 () sym 0 0 2-samry1  () sym 0
+0 2-samry2 kxpqwmk () sym 0 0 2-samry3 kxpqwmk () norm 0 0 2-samrx1
+0 () norm 0 0 2-samrx2 0 () norm 0 0 2-samrx3 0.95 () norm 0 0 2-samrx4
+0 () norm 0 0 2-samrx5 0 () norm 0 0 2-samrx6 0 () norm 0 0 2-samrx7
+0 () norm 0 0 2-samrx8 0 () norm 0 0 1-soutrx1 100 () norm 0 0 1-soutrx2
+1 () norm 0 0 1-soutrx3 85.0394 () norm 0 0 1-soutrx4 1 () norm 0 0
+1-resrx1 10 () norm 0 0 1-resrx2 0 () sym 0 0 1-samry1  () sym 0 0
+1-samry2 kxpqwmk () sym 0 0 1-samry3 kxpqwmk () norm 0 0 1-samrx1 0
+() norm 0 0 1-samrx2 0 () norm 0 0 1-samrx3 0.95 () norm 0 0 1-samrx4
+0 () norm 0 0 1-samrx5 0 () norm 0 0 1-samrx6 0 () norm 0 0 1-samrx7
+0 () norm 0 0 1-samrx8 0;
+2 2dedeel 0 0 0 () norm 0 0 4-soutrx1 100 () norm 0 0 4-soutrx2 1 ()
+norm 0 0 4-soutrx3 0 () norm 0 0 4-soutrx4 0 () norm 0 0 4-panrx1 0.732283
+() norm 0 0 3-panrx1 0.291339 () norm 0 0 3-soutrx1 100 () norm 0 0
+3-soutrx2 1 () norm 0 0 3-soutrx3 100 () norm 0 0 3-soutrx4 0 () sym
+0 0 4-samry1 1-researray () sym 0 0 4-samry2 kxpqwmk () sym 0 0 4-samry3
+kxpqwmk () norm 0 0 4-samrx1 -48 () norm 0 0 4-samrx2 0 () norm 0 0
+4-samrx3 1 () norm 0 0 4-samrx4 0 () norm 0 0 4-samrx5 1 () norm 0
+0 4-samrx6 0 () norm 0 0 4-samrx7 0 () norm 0 0 4-samrx8 0 () norm
+0 0 2-panrx1 0.685039 () norm 0 0 1-panrx1 0.291339 () norm 0 0 2-soutrx1
+100 () norm 0 0 2-soutrx2 1 () norm 0 0 2-soutrx3 0 () norm 0 0 2-soutrx4
+0 () norm 0 0 4-ldlrx1 0 () norm 0 0 4-ldlrx2 0 () norm 0 0 4-ldlrx3
+0 () norm 0 0 4-ldlrx4 0 () norm 0 0 4-ldlrx5 0 () norm 0 0 4-ldlrx6
+1 () norm 0 0 1-revrx1 86.6142 () norm 0 0 1-revrx2 85.5118 () norm
+0 0 1-revrx3 4999.98 () norm 0 0 1-revrx4 80 () norm 0 0 3-ldlrx1 3000.79
+() norm 0 0 3-ldlrx2 0 () norm 0 0 3-ldlrx3 0 () norm 0 0 3-ldlrx4
+0 () norm 0 0 3-ldlrx5 0 () norm 0 0 3-ldlrx6 1 () norm 0 0 2-ldlrx1
+3000 () norm 0 0 2-ldlrx2 0 () norm 0 0 2-ldlrx3 0 () norm 0 0 2-ldlrx4
+0 () norm 0 0 2-ldlrx5 0 () norm 0 0 2-ldlrx6 1 () norm 0 0 1-ldlrx1
+3000.79 () norm 0 0 1-ldlrx2 0 () norm 0 0 1-ldlrx3 0 () norm 0 0 1-ldlrx4
+0 () norm 0 0 1-ldlrx5 0 () norm 0 0 1-ldlrx6 1 () sym 0 0 3-samry1
+1-researray () sym 0 0 3-samry2 kxpqwmk () sym 0 0 3-samry3 kxpqwmk
+() norm 0 0 3-samrx1 -36 () norm 0 0 3-samrx2 0 () norm 0 0 3-samrx3
+1 () norm 0 0 3-samrx4 0 () norm 0 0 3-samrx5 1 () norm 0 0 3-samrx6
+0 () norm 0 0 3-samrx7 0 () norm 0 0 3-samrx8 0 () sym 0 0 2-samry1
+1-researray () sym 0 0 2-samry2 kxpqwmk () sym 0 0 2-samry3 kxpqwmk
+() norm 0 0 2-samrx1 -24 () norm 0 0 2-samrx2 0 () norm 0 0 2-samrx3
+1 () norm 0 0 2-samrx4 0 () norm 0 0 2-samrx5 1 () norm 0 0 2-samrx6
+0 () norm 0 0 2-samrx7 0 () norm 0 0 2-samrx8 0 () norm 0 0 1-soutrx1
+100 () norm 0 0 1-soutrx2 1 () norm 0 0 1-soutrx3 100 () norm 0 0 1-soutrx4
+1 () norm 0 0 1-resrx1 45 () norm 0 0 1-resrx2 0 () sym 0 0 1-samry1
+1-researray () sym 0 0 1-samry2 kxpqwmk () sym 0 0 1-samry3 kxpqwmk
+() norm 0 0 1-samrx1 -12 () norm 0 0 1-samrx2 0 () norm 0 0 1-samrx3
+1 () norm 0 0 1-samrx4 0 () norm 0 0 1-samrx5 1 () norm 0 0 1-samrx6
+0 () norm 0 0 1-samrx7 0 () norm 0 0 1-samrx8 0;

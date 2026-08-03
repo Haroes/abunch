@@ -1,0 +1,47 @@
+1 all-zero 0 0 0 () sym 0 0 3-ruvory1 kxpqwmk () sym 0 0 3-ruvory2
+kxpqwmk () sym 0 0 3-ruvory3 kxpqwmk () sym 0 0 3-ruvory4 kxpqwmk ()
+sym 0 0 3-ruvory5 kxpqwmk () sym 0 0 3-ruvory6 kxpqwmk () sym 0 0 3-ruvory7
+kxpqwmk () sym 0 0 3-ruvory8 kxpqwmk () sym 0 0 3-ruvory9 kxpqwmk ()
+sym 0 0 3-ruvory10 kxpqwmk () sym 0 0 3-ruvory11 kxpqwmk () sym 0 0
+3-ruvory12 kxpqwmk () sym 0 0 3-ruvory13 kxpqwmk () sym 0 0 3-ruvory14
+kxpqwmk () sym 0 0 3-ruvory15 kxpqwmk () sym 0 0 3-ruvory16 kxpqwmk
+() sym 0 0 3-ruvory17 kxpqwmk () sym 0 0 3-ruvory18 kxpqwmk () sym
+0 0 3-ruvory19 kxpqwmk () sym 0 0 3-ruvory20 kxpqwmk () sym 0 0 3-ruvory21
+kxpqwmk () sym 0 0 3-ruvory22 kxpqwmk () sym 0 0 3-ruvory23 kxpqwmk
+() sym 0 0 3-ruvory24 kxpqwmk () sym 0 0 3-ruvory25 kxpqwmk () sym
+0 0 3-ruvory26 kxpqwmk () sym 0 0 3-ruvory27 kxpqwmk () sym 0 0 3-ruvory28
+kxpqwmk () sym 0 0 3-ruvory29 kxpqwmk () sym 0 0 3-ruvory30 kxpqwmk
+() sym 0 0 3-ruvory31 kxpqwmk () sym 0 0 3-ruvory32 kxpqwmk () norm
+0 0 3-ruvorx1 0 () norm 0 0 3-ruvorx2 0 () norm 0 0 3-ruvorx3 0 ()
+norm 0 0 3-ruvorx4 1 () norm 0 0 3-ruvorx5 0 () norm 0 0 3-ruvorx6
+0 () norm 0 0 3-ruvorx7 0 () norm 0 0 3-ruvorx8 0 () norm 0 0 3-ruvorx9
+0 () norm 0 0 3-ruvorx10 0 () norm 0 0 3-ruvorx11 0 () norm 0 0 3-ruvorx12
+0 () norm 0 0 3-ruvorx13 0 () norm 0 0 3-ruvorx14 0 () norm 0 0 3-ruvorx15
+0 () norm 0 0 3-ruvorx16 0 () norm 0 0 3-ruvorx17 0 () norm 0 0 3-ruvorx18
+0 () norm 0 0 3-ruvorx19 0 () norm 0 0 3-ruvorx20 0 () norm 0 0 3-ruvorx21
+0 () norm 0 0 3-ruvorx22 0 () norm 0 0 3-ruvorx23 0 () norm 0 0 3-ruvorx24
+0 () norm 0 0 3-ruvorx25 0;
+2 all-max 0 0 0 () sym 0 0 3-ruvory1 kxpqwmk () sym 0 0 3-ruvory2 kxpqwmk
+() sym 0 0 3-ruvory3 kxpqwmk () sym 0 0 3-ruvory4 kxpqwmk () sym 0
+0 3-ruvory5 kxpqwmk () sym 0 0 3-ruvory6 kxpqwmk () sym 0 0 3-ruvory7
+kxpqwmk () sym 0 0 3-ruvory8 kxpqwmk () sym 0 0 3-ruvory9 kxpqwmk ()
+sym 0 0 3-ruvory10 kxpqwmk () sym 0 0 3-ruvory11 kxpqwmk () sym 0 0
+3-ruvory12 kxpqwmk () sym 0 0 3-ruvory13 kxpqwmk () sym 0 0 3-ruvory14
+kxpqwmk () sym 0 0 3-ruvory15 kxpqwmk () sym 0 0 3-ruvory16 kxpqwmk
+() sym 0 0 3-ruvory17 kxpqwmk () sym 0 0 3-ruvory18 kxpqwmk () sym
+0 0 3-ruvory19 kxpqwmk () sym 0 0 3-ruvory20 kxpqwmk () sym 0 0 3-ruvory21
+kxpqwmk () sym 0 0 3-ruvory22 kxpqwmk () sym 0 0 3-ruvory23 kxpqwmk
+() sym 0 0 3-ruvory24 kxpqwmk () sym 0 0 3-ruvory25 kxpqwmk () sym
+0 0 3-ruvory26 kxpqwmk () sym 0 0 3-ruvory27 kxpqwmk () sym 0 0 3-ruvory28
+kxpqwmk () sym 0 0 3-ruvory29 kxpqwmk () sym 0 0 3-ruvory30 kxpqwmk
+() sym 0 0 3-ruvory31 kxpqwmk () sym 0 0 3-ruvory32 kxpqwmk () norm
+0 0 3-ruvorx1 200 () norm 0 0 3-ruvorx2 343 () norm 0 0 3-ruvorx3 268
+() norm 0 0 3-ruvorx4 312 () norm 0 0 3-ruvorx5 100 () norm 0 0 3-ruvorx6
+100 () norm 0 0 3-ruvorx7 0.95 () norm 0 0 3-ruvorx8 79 () norm 0 0
+3-ruvorx9 96 () norm 0 0 3-ruvorx10 100 () norm 0 0 3-ruvorx11 4 ()
+norm 0 0 3-ruvorx12 9 () norm 0 0 3-ruvorx13 1 () norm 0 0 3-ruvorx14
+1 () norm 0 0 3-ruvorx15 49 () norm 0 0 3-ruvorx16 49 () norm 0 0 3-ruvorx17
+100 () norm 0 0 3-ruvorx18 100 () norm 0 0 3-ruvorx19 1 () norm 0 0
+3-ruvorx20 4 () norm 0 0 3-ruvorx21 1 () norm 0 0 3-ruvorx22 100 ()
+norm 0 0 3-ruvorx23 127 () norm 0 0 3-ruvorx24 300 () norm 0 0 3-ruvorx25
+20;

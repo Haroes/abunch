@@ -1,0 +1,14 @@
+1 symbol 0 0 0 () norm 0 0 1-rndrx1 0 () norm 0 0 1-rndrx2 0 () norm
+0 0 1-rndrx3 0.0944882 () norm 0 0 1-rndrx4 119.97 () norm 0 0 1-rndrx5
+0 () norm 0 0 1-rndrx6 0.1 () norm 0 0 1-rndrx7 0 () norm 0 0 1-rndrx8
+0.8 () norm 0 0 1-rndrx9 0.8 () norm 0 0 1-rndrx10 1 () norm 0 0 1-resrx1
+10 () norm 0 0 1-resrx2 0 () norm 0 0 1-ctirx1 1 () norm 0 0 1-ctirx2
+2 () norm 0 0 1-ctirx3 0 () norm 0 0 1-ctirx4 4 () norm 0 0 1-ctirx5
+5 () norm 0 0 1-ctirx6 6 () norm 0 0 1-ctirx7 0 () norm 0 0 1-ctirx8
+8 () norm 0 0 1-ctirx9 1 () norm 0 0 1-ctirx10 4 () sym 0 0 1-scrry1
+1-researray () sym 0 0 1-scrry2 kxpqwmk () sym 0 0 1-scrry3 kxpqwmk
+() norm 0 0 1-scrrx1 19.3441 () norm 0 0 1-scrrx2 1 () norm 0 0 1-scrrx3
+0 () norm 0 0 1-scrrx4 0.220476 () norm 0 0 1-scrrx5 1 () norm 0 0
+1-scrrx6 1 () norm 0 0 1-scrrx7 1 () norm 0 0 1-scrrx8 428.976 () norm
+0 0 1-scrrx9 0.5 () norm 0 0 1-soutrx1 100 () norm 0 0 1-soutrx2 1
+() norm 0 0 1-soutrx3 100 () norm 0 0 1-soutrx4 1;

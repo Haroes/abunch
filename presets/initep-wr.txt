@@ -1,0 +1,20 @@
+1 init-namen 0 0 0 () sym 0 0 1-wrwy1 MASTER () sym 0 0 1-wrwy2 ON/OFF
+() sym 0 0 1-wrwy3 DECAY () sym 0 0 1-wrwy4 SUS () sym 0 0 1-wrwy5
+GAIN () sym 0 0 1-wrwy6 ATTACK () sym 0 0 1-wrwy7 RATIO1 () sym 0 0
+1-wrwy8 RATIO2 () sym 0 0 1-wrwy9 RELEASE () sym 0 0 1-wrwy10 NOTEOFFlvl
+() sym 0 0 1-wrwy11 LOWPASS () sym 0 0 1-wrwy12 SHAPE () sym 0 0 1-wrwy13
+HIPASS () sym 0 0 1-wrwy14 DECAY () sym 0 0 1-wrwy15 LEVEL () sym 0
+0 1-wrwy16 HAMMER-lvl () sym 0 0 1-wrwy17 SYMMETRY () sym 0 0 1-wrwy18
+BUZZ () sym 0 0 1-wrwy19 LEVEL () sym 0 0 1-wrwy20 PICK send () sym
+0 0 1-wrwy21 RATE () sym 0 0 1-wrwy22 DEPTH () sym 0 0 1-wrwy23 LEVEL
+() sym 0 0 1-wrwy24 BUZZ-lvl () norm 0 0 1-wrwx1 -13 () norm 0 0 1-wrwx2
+0 () norm 0 0 1-wrwx3 1 () norm 0 0 1-wrwx4 -7 () norm 0 0 1-wrwx5
+17 () norm 0 0 1-wrwx6 -81 () norm 0 0 1-wrwx7 7 () norm 0 0 1-wrwx8
+4 () norm 0 0 1-wrwx9 1 () norm 0 0 1-wrwx10 -19 () norm 0 0 1-wrwx11
+0 () norm 0 0 1-wrwx12 1 () norm 0 0 1-wrwx13 31 () norm 0 0 1-wrwx14
+6 () norm 0 0 1-wrwx15 -16 () norm 0 0 1-wrwx16 0 () norm 0 0 1-wrwx17
+8 () norm 0 0 1-wrwx18 0 () norm 0 0 1-wrwx19 -7 () norm 0 0 1-wrwx20
+3 () norm 0 0 1-wrwx21 1 () norm 0 0 1-wrwx22 -14 () norm 0 0 1-wrwx23
+-1 () norm 0 0 1-wrwx24 -10 () norm 0 0 1-wrwx25 0 () norm 0 0 1-wrwx26
+0 () norm 0 0 1-wrwx27 0 () norm 0 0 1-wrwx28 0 () norm 0 0 1-wrwx29
+0 () norm 0 0 1-wrwx30 0 () norm 0 0 1-wrwx31 0;

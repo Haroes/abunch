@@ -1,0 +1,48 @@
+#N canvas 525 0 666 646 12;
+#X obj 35 727 cnv 15 400 30 empty empty !!!!! 160 14 0 14 -233017 -66577
+0;
+#X obj 30 525 cnv 15 400 30 empty empty inlet 160 14 0 14 -233017 -66577
+0;
+#X obj 35 76 cnv 15 400 30 empty empty panel 160 14 0 14 -233017 -66577
+0;
+#X text 35 557 (in- en uitgangen \, genummerd van links naar rechts)
+;
+#X text 29 597 inlet 1 =;
+#X text 27 617 inlet 2 =;
+#X text 40 18 Eenvoudige metronoom die je ook met een externe klok
+kan verbinden.;
+#X obj 30 200 nbx 6 20 1 5 0 0 thththth agfdfgdf time_signature 0 -8
+0 10 -262144 -1 -1 1 256;
+#X obj 29 127 tgl 30 0 orsvvgfj hgdftrd START 33 15 0 10 -262144 -1
+-1 0 1;
+#X obj 31 380 hsl 256 15 20 275 0 1 ejhgdympo qnbkgosffsmpo tempo 260
+8 0 10 -262144 -1 -1 6700 1;
+#X obj 28 397 nbx 5 14 -1e+037 1e+037 0 0 empty empty empty 0 -8 0
+10 -262144 -1 -1 87 256;
+#X obj 27 436 tgl 15 0 ohjhjh pjlyuty external_clock 17 7 0 8 -262144
+-1 -1 0 1;
+#X text 131 202 = hiermee kan je het aantal tellen dat weergegeven
+wordt invoeren;
+#X text 174 435 = als je dit aankruist en er komt een kloksignaal binnen
+op ingang 1 \, dan geeft de metronoom het tempo van die externe klok
+weer (in dit geval werkt ook de tempo-schuiver natuurlijk niet meer)
+;
+#X text 117 597 (event) ingang voor de externe klok;
+#X text 19 331 Met deze schuiver stel je het tempo (in beats per minute)
+in van de metronoom:;
+#X obj 32 260 tgl 15 0 poun moun sound 17 7 0 10 -262144 -1 -1 0 1
+;
+#X text 127 254 = hiermee zet je het geluid van de metronoom (dat naar
+uitgang 1 verstuurd wordt) aan of uit;
+#X text 32 657 inlet 3 =;
+#X text 31 698 outlet 1 =;
+#X text 118 698 (audio) uitgang voor het geluid van de metronoom;
+#X text 115 619 (event) ingang om de start knop te controleren (elke
+waarde groter dan 0 zet de start knop aan \, 0 zet die uit);
+#X text 116 657 (event) ingang om de sound knop te controleren (elke
+waarde groter dan 0 zet de sound knop aan \, 0 zet die uit);
+#X text 137 121 = hiermee start of stop je de metronoom (tenzij de
+schakelaar 'external_clock' aanstaat). Deze schakelaar reset ook de
+metronoom (=doet de metronoom opnieuw vanaf de eerste tel beginnen).
+;
+#X connect 9 0 10 0;

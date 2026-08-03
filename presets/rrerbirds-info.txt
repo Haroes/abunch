@@ -1,0 +1,7 @@
+1 origineel prst 611 (gebruikt voor eerste opname 5dec23;
+2 idem als 1 maar iets meer random: rndomize 'depth-to-pitch' ingeschakeld
+en 'velo-to-bend-time' ook (en daarom beetje hogere 'ramp-time' van
+pitch-mod);
+3 enige verschil met1: att_time van LFO-pitch is iets minder (zodat
+bij hogere (dus kortere) noten de LFO pitch variatie sneller hoorbaar
+is;

@@ -1,0 +1,26 @@
+#N canvas 628 110 511 497 12;
+#X obj 45 160 envelopes 1;
+#X obj 126 198 o-scope 1;
+#X obj 36 121 waves 1;
+#X obj 36 239 sound-out 1;
+#X obj 86 97 random-out 1;
+#X obj 258 74 presets ex2h;
+#X text 20 342 Er zijn 2 presets.;
+#X text 19 11 In dit voorbeeld wordt het abunch object 'o-scope' gebruikt
+om de amplitude envelope (van 'envelopes' te visualiseren).;
+#X text 23 365 Je kan met 'o-scope' ook de golfvorm die geproduceerd
+wordt door 'waves' zien. Verbindt in dit geval een tweede 'o-scope'
+object met de uitgang van 'waves'. Je maakt een nieuw object door in
+het Pd hoofdmenu eerst 'Put' en daarna 'object' te kiezen. Daarna in
+deze lege doos de naam van het object dat je wil aanmaken (hier 'o-scope
+2') typen.;
+#X text 21 272 Preset 1 aanzetten \, in 'random-out' de ON/OFF schakelaar
+aanzetten \, 'o-scope' en 'envelopes' openen en in 'envelopes' verschillende
+envelopes kiezen. Zie hoe de envelope verandert in 'o-scope'.;
+#X connect 0 0 3 0;
+#X connect 0 0 3 1;
+#X connect 0 1 1 0;
+#X connect 2 0 0 0;
+#X connect 4 0 2 2;
+#X connect 4 1 0 1;
+#X connect 4 1 1 1;

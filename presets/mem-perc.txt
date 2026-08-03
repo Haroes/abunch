@@ -1,0 +1,606 @@
+1 noizy1 0 0 0 () norm 0 0 333-soutrx1 100 () norm 0 0 333-soutrx2
+1 () norm 0 0 333-soutrx3 100 () norm 0 0 333-soutrx4 1 () norm 0 0
+333-soutrx5 0 () norm 0 0 333-mmbrx1 109.6 () norm 0 0 333-mmbrx2 1
+() norm 0 0 333-mmbrx3 0.078 () norm 0 0 333-mmbrx4 1 () norm 0 0 333-mmbrx5
+500 () norm 0 0 333-mmbrx6 0.017 () norm 0 0 333-mmbrx7 1 () norm 0
+0 333-mmbrx8 3.69291 () norm 0 0 333-mmbrx9 3 () norm 0 0 333-mmbrx10
+4 () norm 0 0 333-mmbrx11 0 () norm 0 0 333-mmbrx12 44.3465 () norm
+0 0 333-mmbrx13 1 () norm 0 0 333-mmbrx14 -3 () norm 0 0 333-mmbrx15
+1 () norm 0 0 333-mmbrx16 12 () norm 0 0 333-mmbrx17 0.25 () norm 0
+0 333-mmbrx18 0.25 () norm 0 0 333-mmbrx19 4.54 () norm 0 0 333-mmbrx20
+0 () norm 0 0 333-mmbrx21 0 () norm 0 0 333-mmbrx22 0 () norm 0 0 333-mmbrx23
+0 () norm 0 0 333-mmbrx24 2 () norm 0 0 333-mmbrx25 1 () norm 0 0 333-mmbrx26
+11 () norm 0 0 333-mmbrx27 1 () norm 0 0 333-mmbrx28 1 () norm 0 0
+333-mmbrx29 16 () norm 0 0 333-mmbrx30 3 () norm 0 0 333-mmbrx31 0
+() norm 0 0 333-mmbrx32 1 () norm 0 0 333-mmbrx33 0 () norm 0 0 333-mmbrx34
+0 () norm 0 0 333-mmbrx35 150 () norm 0 0 333-mmbrx36 0.666667 () norm
+0 0 333-mmbrx37 0 () norm 0 0 333-mmbrx38 0 () norm 0 0 333-mmbrx39
+0 () norm 0 0 333-mmbrx40 0 () norm 0 0 333-mmbrx41 150 () norm 0 0
+333-mmbrx42 0 () norm 0 0 333-mmbrx43 0 () norm 0 0 333-mmbrx44 0.183333
+() norm 0 0 333-mmbrx45 0 () norm 0 0 333-mmbrx46 1 () norm 0 0 333-mmbrx47
+0.475 () norm 0 0 333-mmbrx48 0 () norm 0 0 333-mmbrx49 1 () norm 0
+0 333-mmbrx50 16 () norm 0 0 333-mmbrx51 121 () norm 0 0 333-mmbrx52
+4 () norm 0 0 333-mmbrx53 1 () norm 0 0 333-mmbrx54 0.3 () norm 0 0
+333-mmbrx55 0.1 () norm 0 0 333-mmbrx56 2 () norm 0 0 333-mmbrx57 20
+() norm 0 0 333-mmbrx58 0 () norm 0 0 333-mmbrx59 0.5 () norm 0 0 333-mmbrx60
+4000 () norm 0 0 333-mmbrx61 0 () norm 0 0 333-mmbrx62 0 () norm 0
+0 333-mmbrx63 0 () norm 0 0 333-mmbrx64 2 () norm 0 0 333-mmbrx65 0
+() norm 0 0 333-mmbrx66 1 () norm 0 0 333-mmbrx67 0 () norm 0 0 333-mmbrx68
+0 () norm 0 0 333-mmbrx69 120 () norm 0 0 333-mmbrx70 0.3 () norm 0
+0 333-mmbrx71 0 () norm 0 0 333-mmbrx72 0 () norm 0 0 333-mmbrx73 0
+() norm 0 0 333-mmbrx74 0 () norm 0 0 333-mmbrx75 1 () norm 0 0 333-mmbrx76
+120 () norm 0 0 333-mmbrx77 1 () norm 0 0 333-mmbrx78 120 () norm 0
+0 333-mmbrx79 1 () norm 0 0 333-mmbrx80 0 () norm 0 0 333-mmbrx81 0
+() norm 0 0 333-mmbrx82 0 () norm 0 0 333-mmbrx83 0.333333 () norm
+0 0 333-mmbrx84 0 () norm 0 0 333-mmbrx85 1 () norm 0 0 333-mmbrx86
+0.825 () norm 0 0 333-mmbrx87 0.2 () norm 0 0 333-mmbrx88 0.5 () norm
+0 0 333-mmbrx89 0 () norm 0 0 333-mmbrx90 0 () norm 0 0 333-mmbrx91
+1 () norm 0 0 333-mmbrx92 0 () norm 0 0 333-mmbrx93 0.999 () norm 0
+0 333-mmbrx94 0.614173 () norm 0 0 333-mmbrx95 1 () norm 0 0 333-mmbrx96
+60 () norm 0 0 333-mmbrx97 0 () norm 0 0 333-mmbrx98 0 () norm 0 0
+333-mmbrx99 0 () arr 0 0 333-mmbray1 () norm 0 0 333-revrx1 93.7008
+() norm 0 0 333-revrx2 84.6457 () norm 0 0 333-revrx3 5000 () norm
+0 0 333-revrx4 0 () norm 0 0 333-revrx5 1;
+2 pick-noiz 0 0 0 () norm 0 0 333-soutrx1 100 () norm 0 0 333-soutrx2
+1 () norm 0 0 333-soutrx3 100 () norm 0 0 333-soutrx4 1 () norm 0 0
+333-soutrx5 0 () norm 0 0 333-mmbrx1 109.6 () norm 0 0 333-mmbrx2 1
+() norm 0 0 333-mmbrx3 0.92126 () norm 0 0 333-mmbrx4 1 () norm 0 0
+333-mmbrx5 500 () norm 0 0 333-mmbrx6 0.000314961 () norm 0 0 333-mmbrx7
+1 () norm 0 0 333-mmbrx8 3.69291 () norm 0 0 333-mmbrx9 3 () norm 0
+0 333-mmbrx10 4 () norm 0 0 333-mmbrx11 0 () norm 0 0 333-mmbrx12 44.3465
+() norm 0 0 333-mmbrx13 1 () norm 0 0 333-mmbrx14 -3 () norm 0 0 333-mmbrx15
+1 () norm 0 0 333-mmbrx16 12 () norm 0 0 333-mmbrx17 0.25 () norm 0
+0 333-mmbrx18 0.25 () norm 0 0 333-mmbrx19 4.54 () norm 0 0 333-mmbrx20
+0 () norm 0 0 333-mmbrx21 0 () norm 0 0 333-mmbrx22 0 () norm 0 0 333-mmbrx23
+0 () norm 0 0 333-mmbrx24 1 () norm 0 0 333-mmbrx25 1 () norm 0 0 333-mmbrx26
+11 () norm 0 0 333-mmbrx27 1 () norm 0 0 333-mmbrx28 1 () norm 0 0
+333-mmbrx29 16 () norm 0 0 333-mmbrx30 3 () norm 0 0 333-mmbrx31 0
+() norm 0 0 333-mmbrx32 1 () norm 0 0 333-mmbrx33 0 () norm 0 0 333-mmbrx34
+1 () norm 0 0 333-mmbrx35 600 () norm 0 0 333-mmbrx36 0.666667 () norm
+0 0 333-mmbrx37 0 () norm 0 0 333-mmbrx38 1 () norm 0 0 333-mmbrx39
+2 () norm 0 0 333-mmbrx40 0.2 () norm 0 0 333-mmbrx41 20 () norm 0
+0 333-mmbrx42 0 () norm 0 0 333-mmbrx43 0 () norm 0 0 333-mmbrx44 0.183333
+() norm 0 0 333-mmbrx45 0 () norm 0 0 333-mmbrx46 1 () norm 0 0 333-mmbrx47
+0.475 () norm 0 0 333-mmbrx48 0 () norm 0 0 333-mmbrx49 1 () norm 0
+0 333-mmbrx50 16 () norm 0 0 333-mmbrx51 113 () norm 0 0 333-mmbrx52
+0 () norm 0 0 333-mmbrx53 1 () norm 0 0 333-mmbrx54 0.7 () norm 0 0
+333-mmbrx55 0.1 () norm 0 0 333-mmbrx56 2 () norm 0 0 333-mmbrx57 20
+() norm 0 0 333-mmbrx58 0 () norm 0 0 333-mmbrx59 0.5 () norm 0 0 333-mmbrx60
+4000 () norm 0 0 333-mmbrx61 0 () norm 0 0 333-mmbrx62 0 () norm 0
+0 333-mmbrx63 0 () norm 0 0 333-mmbrx64 2 () norm 0 0 333-mmbrx65 0
+() norm 0 0 333-mmbrx66 1 () norm 0 0 333-mmbrx67 0 () norm 0 0 333-mmbrx68
+0 () norm 0 0 333-mmbrx69 120 () norm 0 0 333-mmbrx70 0.3 () norm 0
+0 333-mmbrx71 0 () norm 0 0 333-mmbrx72 0 () norm 0 0 333-mmbrx73 0
+() norm 0 0 333-mmbrx74 0 () norm 0 0 333-mmbrx75 1 () norm 0 0 333-mmbrx76
+120 () norm 0 0 333-mmbrx77 1 () norm 0 0 333-mmbrx78 120 () norm 0
+0 333-mmbrx79 1 () norm 0 0 333-mmbrx80 0 () norm 0 0 333-mmbrx81 0
+() norm 0 0 333-mmbrx82 0 () norm 0 0 333-mmbrx83 0.333333 () norm
+0 0 333-mmbrx84 0 () norm 0 0 333-mmbrx85 1 () norm 0 0 333-mmbrx86
+0.116667 () norm 0 0 333-mmbrx87 0.2 () norm 0 0 333-mmbrx88 0.8 ()
+norm 0 0 333-mmbrx89 0 () norm 0 0 333-mmbrx90 0 () norm 0 0 333-mmbrx91
+0.999291 () norm 0 0 333-mmbrx92 0 () norm 0 0 333-mmbrx93 0.999 ()
+norm 0 0 333-mmbrx94 1.1811 () norm 0 0 333-mmbrx95 1 () norm 0 0 333-mmbrx96
+60 () norm 0 0 333-mmbrx97 0 () norm 0 0 333-mmbrx98 0 () norm 0 0
+333-mmbrx99 0 () arr 0 0 333-mmbray1 () norm 0 0 333-revrx1 93.7008
+() norm 0 0 333-revrx2 81.6929 () norm 0 0 333-revrx3 5000 () norm
+0 0 333-revrx4 0 () norm 0 0 333-revrx5 1;
+3 stranger-z 0 0 0 () norm 0 0 333-soutrx1 100 () norm 0 0 333-soutrx2
+1 () norm 0 0 333-soutrx3 100 () norm 0 0 333-soutrx4 1 () norm 0 0
+333-soutrx5 0 () norm 0 0 333-mmbrx1 109.6 () norm 0 0 333-mmbrx2 1
+() norm 0 0 333-mmbrx3 0.92126 () norm 0 0 333-mmbrx4 0.716535 () norm
+0 0 333-mmbrx5 500 () norm 0 0 333-mmbrx6 0.377953 () norm 0 0 333-mmbrx7
+1 () norm 0 0 333-mmbrx8 1.59843 () norm 0 0 333-mmbrx9 6.08661 ()
+norm 0 0 333-mmbrx10 4 () norm 0 0 333-mmbrx11 0 () norm 0 0 333-mmbrx12
+44.3465 () norm 0 0 333-mmbrx13 1 () norm 0 0 333-mmbrx14 -18 () norm
+0 0 333-mmbrx15 1 () norm 0 0 333-mmbrx16 24 () norm 0 0 333-mmbrx17
+189.73 () norm 0 0 333-mmbrx18 371.148 () norm 0 0 333-mmbrx19 4.54
+() norm 0 0 333-mmbrx20 0 () norm 0 0 333-mmbrx21 0 () norm 0 0 333-mmbrx22
+0 () norm 0 0 333-mmbrx23 0 () norm 0 0 333-mmbrx24 1 () norm 0 0 333-mmbrx25
+1 () norm 0 0 333-mmbrx26 11 () norm 0 0 333-mmbrx27 1 () norm 0 0
+333-mmbrx28 1 () norm 0 0 333-mmbrx29 16 () norm 0 0 333-mmbrx30 0
+() norm 0 0 333-mmbrx31 0 () norm 0 0 333-mmbrx32 1 () norm 0 0 333-mmbrx33
+0 () norm 0 0 333-mmbrx34 1 () norm 0 0 333-mmbrx35 600 () norm 0 0
+333-mmbrx36 0.666667 () norm 0 0 333-mmbrx37 0 () norm 0 0 333-mmbrx38
+1 () norm 0 0 333-mmbrx39 3 () norm 0 0 333-mmbrx40 0.0456693 () norm
+0 0 333-mmbrx41 300 () norm 0 0 333-mmbrx42 0 () norm 0 0 333-mmbrx43
+0 () norm 0 0 333-mmbrx44 0.183333 () norm 0 0 333-mmbrx45 0 () norm
+0 0 333-mmbrx46 1 () norm 0 0 333-mmbrx47 0.0333333 () norm 0 0 333-mmbrx48
+0.00666667 () norm 0 0 333-mmbrx49 1 () norm 0 0 333-mmbrx50 1000 ()
+norm 0 0 333-mmbrx51 78 () norm 0 0 333-mmbrx52 2 () norm 0 0 333-mmbrx53
+1 () norm 0 0 333-mmbrx54 0.7 () norm 0 0 333-mmbrx55 0.1 () norm 0
+0 333-mmbrx56 2 () norm 0 0 333-mmbrx57 20 () norm 0 0 333-mmbrx58
+0 () norm 0 0 333-mmbrx59 1 () norm 0 0 333-mmbrx60 4000 () norm 0
+0 333-mmbrx61 0 () norm 0 0 333-mmbrx62 0 () norm 0 0 333-mmbrx63 1
+() norm 0 0 333-mmbrx64 2 () norm 0 0 333-mmbrx65 0 () norm 0 0 333-mmbrx66
+1 () norm 0 0 333-mmbrx67 2.67717 () norm 0 0 333-mmbrx68 0 () norm
+0 0 333-mmbrx69 185 () norm 0 0 333-mmbrx70 0.1 () norm 0 0 333-mmbrx71
+0 () norm 0 0 333-mmbrx72 0 () norm 0 0 333-mmbrx73 0 () norm 0 0 333-mmbrx74
+0 () norm 0 0 333-mmbrx75 1 () norm 0 0 333-mmbrx76 120 () norm 0 0
+333-mmbrx77 1 () norm 0 0 333-mmbrx78 120 () norm 0 0 333-mmbrx79 1
+() norm 0 0 333-mmbrx80 0 () norm 0 0 333-mmbrx81 1 () norm 0 0 333-mmbrx82
+0 () norm 0 0 333-mmbrx83 0.333333 () norm 0 0 333-mmbrx84 0 () norm
+0 0 333-mmbrx85 0 () norm 0 0 333-mmbrx86 1 () norm 0 0 333-mmbrx87
+0.2 () norm 0 0 333-mmbrx88 0.8 () norm 0 0 333-mmbrx89 0 () norm 0
+0 333-mmbrx90 0 () norm 0 0 333-mmbrx91 0.999291 () norm 0 0 333-mmbrx92
+32 () norm 0 0 333-mmbrx93 0.999 () norm 0 0 333-mmbrx94 2 () norm
+0 0 333-mmbrx95 1 () norm 0 0 333-mmbrx96 60 () norm 0 0 333-mmbrx97
+0 () norm 0 0 333-mmbrx98 0 () norm 0 0 333-mmbrx99 0 () arr 0 0 333-mmbray1
+() norm 0 0 333-revrx1 93.7008 () norm 0 0 333-revrx2 81.6929 () norm
+0 0 333-revrx3 5000 () norm 0 0 333-revrx4 0 () norm 0 0 333-revrx5
+1;
+4 cimble 0 0 0 () norm 0 0 333-soutrx1 100 () norm 0 0 333-soutrx2
+1 () norm 0 0 333-soutrx3 100 () norm 0 0 333-soutrx4 1 () norm 0 0
+333-soutrx5 0 () norm 0 0 333-mmbrx1 109.6 () norm 0 0 333-mmbrx2 0.901496
+() norm 0 0 333-mmbrx3 1 () norm 0 0 333-mmbrx4 -0.102362 () norm 0
+0 333-mmbrx5 500 () norm 0 0 333-mmbrx6 0.017 () norm 0 0 333-mmbrx7
+1 () norm 0 0 333-mmbrx8 2.94488 () norm 0 0 333-mmbrx9 3.69291 ()
+norm 0 0 333-mmbrx10 4 () norm 0 0 333-mmbrx11 0 () norm 0 0 333-mmbrx12
+12.0945 () norm 0 0 333-mmbrx13 1 () norm 0 0 333-mmbrx14 -3 () norm
+0 0 333-mmbrx15 1 () norm 0 0 333-mmbrx16 12 () norm 0 0 333-mmbrx17
+60.7224 () norm 0 0 333-mmbrx18 0.25 () norm 0 0 333-mmbrx19 2 () norm
+0 0 333-mmbrx20 0 () norm 0 0 333-mmbrx21 0.283333 () norm 0 0 333-mmbrx22
+0 () norm 0 0 333-mmbrx23 0 () norm 0 0 333-mmbrx24 2 () norm 0 0 333-mmbrx25
+1 () norm 0 0 333-mmbrx26 16 () norm 0 0 333-mmbrx27 1 () norm 0 0
+333-mmbrx28 1 () norm 0 0 333-mmbrx29 16 () norm 0 0 333-mmbrx30 0
+() norm 0 0 333-mmbrx31 0 () norm 0 0 333-mmbrx32 1 () norm 0 0 333-mmbrx33
+0 () norm 0 0 333-mmbrx34 0 () norm 0 0 333-mmbrx35 150 () norm 0 0
+333-mmbrx36 0.266667 () norm 0 0 333-mmbrx37 0 () norm 0 0 333-mmbrx38
+1 () norm 0 0 333-mmbrx39 1 () norm 0 0 333-mmbrx40 0.0440945 () norm
+0 0 333-mmbrx41 250 () norm 0 0 333-mmbrx42 0 () norm 0 0 333-mmbrx43
+0 () norm 0 0 333-mmbrx44 0.183333 () norm 0 0 333-mmbrx45 0 () norm
+0 0 333-mmbrx46 1 () norm 0 0 333-mmbrx47 0.275 () norm 0 0 333-mmbrx48
+0 () norm 0 0 333-mmbrx49 1 () norm 0 0 333-mmbrx50 50 () norm 0 0
+333-mmbrx51 99 () norm 0 0 333-mmbrx52 0 () norm 0 0 333-mmbrx53 1
+() norm 0 0 333-mmbrx54 1 () norm 0 0 333-mmbrx55 0.1 () norm 0 0 333-mmbrx56
+2 () norm 0 0 333-mmbrx57 20 () norm 0 0 333-mmbrx58 0 () norm 0 0
+333-mmbrx59 4 () norm 0 0 333-mmbrx60 4000 () norm 0 0 333-mmbrx61
+0 () norm 0 0 333-mmbrx62 0 () norm 0 0 333-mmbrx63 0 () norm 0 0 333-mmbrx64
+4 () norm 0 0 333-mmbrx65 0 () norm 0 0 333-mmbrx66 1 () norm 0 0 333-mmbrx67
+0 () norm 0 0 333-mmbrx68 0 () norm 0 0 333-mmbrx69 15 () norm 0 0
+333-mmbrx70 0.3 () norm 0 0 333-mmbrx71 0 () norm 0 0 333-mmbrx72 0
+() norm 0 0 333-mmbrx73 0 () norm 0 0 333-mmbrx74 0 () norm 0 0 333-mmbrx75
+1 () norm 0 0 333-mmbrx76 120 () norm 0 0 333-mmbrx77 1 () norm 0 0
+333-mmbrx78 120 () norm 0 0 333-mmbrx79 1 () norm 0 0 333-mmbrx80 0
+() norm 0 0 333-mmbrx81 0 () norm 0 0 333-mmbrx82 0 () norm 0 0 333-mmbrx83
+0.333333 () norm 0 0 333-mmbrx84 0 () norm 0 0 333-mmbrx85 0.566667
+() norm 0 0 333-mmbrx86 1 () norm 0 0 333-mmbrx87 1 () norm 0 0 333-mmbrx88
+0.5 () norm 0 0 333-mmbrx89 0 () norm 0 0 333-mmbrx90 0 () norm 0 0
+333-mmbrx91 0.952756 () norm 0 0 333-mmbrx92 0 () norm 0 0 333-mmbrx93
+0.999 () norm 0 0 333-mmbrx94 0.944882 () norm 0 0 333-mmbrx95 1 ()
+norm 0 0 333-mmbrx96 60 () norm 0 0 333-mmbrx97 0 () norm 0 0 333-mmbrx98
+0 () norm 0 0 333-mmbrx99 0 () arr 0 0 333-mmbray1 () norm 0 0 333-revrx1
+93.7008 () norm 0 0 333-revrx2 83.0709 () norm 0 0 333-revrx3 5000
+() norm 0 0 333-revrx4 0 () norm 0 0 333-revrx5 1;
+5 stranger-T 0 0 0 () norm 0 0 333-soutrx1 100 () norm 0 0 333-soutrx2
+1 () norm 0 0 333-soutrx3 100 () norm 0 0 333-soutrx4 1 () norm 0 0
+333-soutrx5 0 () norm 0 0 333-mmbrx1 109.6 () norm 0 0 333-mmbrx2 1
+() norm 0 0 333-mmbrx3 0.92126 () norm 0 0 333-mmbrx4 0.716535 () norm
+0 0 333-mmbrx5 500 () norm 0 0 333-mmbrx6 0.377953 () norm 0 0 333-mmbrx7
+1 () norm 0 0 333-mmbrx8 1.59843 () norm 0 0 333-mmbrx9 6.08661 ()
+norm 0 0 333-mmbrx10 4 () norm 0 0 333-mmbrx11 0 () norm 0 0 333-mmbrx12
+44.3465 () norm 0 0 333-mmbrx13 1 () norm 0 0 333-mmbrx14 -18 () norm
+0 0 333-mmbrx15 1 () norm 0 0 333-mmbrx16 24 () norm 0 0 333-mmbrx17
+189.73 () norm 0 0 333-mmbrx18 371.148 () norm 0 0 333-mmbrx19 4.54
+() norm 0 0 333-mmbrx20 0 () norm 0 0 333-mmbrx21 0 () norm 0 0 333-mmbrx22
+0 () norm 0 0 333-mmbrx23 0 () norm 0 0 333-mmbrx24 1 () norm 0 0 333-mmbrx25
+1 () norm 0 0 333-mmbrx26 11 () norm 0 0 333-mmbrx27 1 () norm 0 0
+333-mmbrx28 1 () norm 0 0 333-mmbrx29 16 () norm 0 0 333-mmbrx30 0
+() norm 0 0 333-mmbrx31 0 () norm 0 0 333-mmbrx32 1 () norm 0 0 333-mmbrx33
+0 () norm 0 0 333-mmbrx34 1 () norm 0 0 333-mmbrx35 600 () norm 0 0
+333-mmbrx36 0.666667 () norm 0 0 333-mmbrx37 0 () norm 0 0 333-mmbrx38
+1 () norm 0 0 333-mmbrx39 3 () norm 0 0 333-mmbrx40 0.0456693 () norm
+0 0 333-mmbrx41 300 () norm 0 0 333-mmbrx42 12 () norm 0 0 333-mmbrx43
+0 () norm 0 0 333-mmbrx44 0.183333 () norm 0 0 333-mmbrx45 0 () norm
+0 0 333-mmbrx46 1 () norm 0 0 333-mmbrx47 0.0333333 () norm 0 0 333-mmbrx48
+0.00168333 () norm 0 0 333-mmbrx49 1 () norm 0 0 333-mmbrx50 705 ()
+norm 0 0 333-mmbrx51 78 () norm 0 0 333-mmbrx52 2 () norm 0 0 333-mmbrx53
+1 () norm 0 0 333-mmbrx54 0.7 () norm 0 0 333-mmbrx55 0.3 () norm 0
+0 333-mmbrx56 2 () norm 0 0 333-mmbrx57 20 () norm 0 0 333-mmbrx58
+0 () norm 0 0 333-mmbrx59 1 () norm 0 0 333-mmbrx60 4000 () norm 0
+0 333-mmbrx61 0 () norm 0 0 333-mmbrx62 0 () norm 0 0 333-mmbrx63 1
+() norm 0 0 333-mmbrx64 8 () norm 0 0 333-mmbrx65 0 () norm 0 0 333-mmbrx66
+2 () norm 0 0 333-mmbrx67 1.65354 () norm 0 0 333-mmbrx68 0 () norm
+0 0 333-mmbrx69 185 () norm 0 0 333-mmbrx70 0.1 () norm 0 0 333-mmbrx71
+450 () norm 0 0 333-mmbrx72 0.04 () norm 0 0 333-mmbrx73 0 () norm
+0 0 333-mmbrx74 0 () norm 0 0 333-mmbrx75 1 () norm 0 0 333-mmbrx76
+120 () norm 0 0 333-mmbrx77 1 () norm 0 0 333-mmbrx78 600 () norm 0
+0 333-mmbrx79 0.5 () norm 0 0 333-mmbrx80 0 () norm 0 0 333-mmbrx81
+1 () norm 0 0 333-mmbrx82 0 () norm 0 0 333-mmbrx83 0.333333 () norm
+0 0 333-mmbrx84 0 () norm 0 0 333-mmbrx85 0 () norm 0 0 333-mmbrx86
+0.991667 () norm 0 0 333-mmbrx87 0.2 () norm 0 0 333-mmbrx88 0.8 ()
+norm 0 0 333-mmbrx89 0 () norm 0 0 333-mmbrx90 0 () norm 0 0 333-mmbrx91
+0.96063 () norm 0 0 333-mmbrx92 8 () norm 0 0 333-mmbrx93 0.999 ()
+norm 0 0 333-mmbrx94 2 () norm 0 0 333-mmbrx95 1 () norm 0 0 333-mmbrx96
+60 () norm 0 0 333-mmbrx97 0 () norm 0 0 333-mmbrx98 0 () norm 0 0
+333-mmbrx99 0 () arr 0 0 333-mmbray1 () norm 0 0 333-revrx1 93.7008
+() norm 0 0 333-revrx2 81.6929 () norm 0 0 333-revrx3 5000 () norm
+0 0 333-revrx4 0 () norm 0 0 333-revrx5 1;
+6 that-door 0 0 0 () norm 0 0 333-soutrx1 100 () norm 0 0 333-soutrx2
+1 () norm 0 0 333-soutrx3 100 () norm 0 0 333-soutrx4 1 () norm 0 0
+333-soutrx5 0 () norm 0 0 333-mmbrx1 109.6 () norm 0 0 333-mmbrx2 1
+() norm 0 0 333-mmbrx3 0.92126 () norm 0 0 333-mmbrx4 0.338583 () norm
+0 0 333-mmbrx5 500 () norm 0 0 333-mmbrx6 0.149606 () norm 0 0 333-mmbrx7
+1 () norm 0 0 333-mmbrx8 1.59843 () norm 0 0 333-mmbrx9 6.08661 ()
+norm 0 0 333-mmbrx10 4 () norm 0 0 333-mmbrx11 0 () norm 0 0 333-mmbrx12
+0 () norm 0 0 333-mmbrx13 1 () norm 0 0 333-mmbrx14 -4 () norm 0 0
+333-mmbrx15 1 () norm 0 0 333-mmbrx16 31 () norm 0 0 333-mmbrx17 0.25
+() norm 0 0 333-mmbrx18 0.25 () norm 0 0 333-mmbrx19 3 () norm 0 0
+333-mmbrx20 0 () norm 0 0 333-mmbrx21 0 () norm 0 0 333-mmbrx22 0 ()
+norm 0 0 333-mmbrx23 0 () norm 0 0 333-mmbrx24 1 () norm 0 0 333-mmbrx25
+1 () norm 0 0 333-mmbrx26 11 () norm 0 0 333-mmbrx27 1 () norm 0 0
+333-mmbrx28 1 () norm 0 0 333-mmbrx29 16 () norm 0 0 333-mmbrx30 0
+() norm 0 0 333-mmbrx31 0 () norm 0 0 333-mmbrx32 1 () norm 0 0 333-mmbrx33
+0 () norm 0 0 333-mmbrx34 1 () norm 0 0 333-mmbrx35 600 () norm 0 0
+333-mmbrx36 0.916667 () norm 0 0 333-mmbrx37 0 () norm 0 0 333-mmbrx38
+1 () norm 0 0 333-mmbrx39 3 () norm 0 0 333-mmbrx40 0.0456693 () norm
+0 0 333-mmbrx41 300 () norm 0 0 333-mmbrx42 12 () norm 0 0 333-mmbrx43
+0 () norm 0 0 333-mmbrx44 0.183333 () norm 0 0 333-mmbrx45 0 () norm
+0 0 333-mmbrx46 1 () norm 0 0 333-mmbrx47 0.0333333 () norm 0 0 333-mmbrx48
+0.00168333 () norm 0 0 333-mmbrx49 1 () norm 0 0 333-mmbrx50 705 ()
+norm 0 0 333-mmbrx51 78 () norm 0 0 333-mmbrx52 2 () norm 0 0 333-mmbrx53
+1 () norm 0 0 333-mmbrx54 0.7 () norm 0 0 333-mmbrx55 0.3 () norm 0
+0 333-mmbrx56 2 () norm 0 0 333-mmbrx57 20 () norm 0 0 333-mmbrx58
+0 () norm 0 0 333-mmbrx59 1 () norm 0 0 333-mmbrx60 4000 () norm 0
+0 333-mmbrx61 0 () norm 0 0 333-mmbrx62 0 () norm 0 0 333-mmbrx63 1
+() norm 0 0 333-mmbrx64 8 () norm 0 0 333-mmbrx65 0 () norm 0 0 333-mmbrx66
+2 () norm 0 0 333-mmbrx67 1.65354 () norm 0 0 333-mmbrx68 0 () norm
+0 0 333-mmbrx69 185 () norm 0 0 333-mmbrx70 0.1 () norm 0 0 333-mmbrx71
+450 () norm 0 0 333-mmbrx72 0.04 () norm 0 0 333-mmbrx73 0 () norm
+0 0 333-mmbrx74 0 () norm 0 0 333-mmbrx75 1 () norm 0 0 333-mmbrx76
+120 () norm 0 0 333-mmbrx77 1 () norm 0 0 333-mmbrx78 600 () norm 0
+0 333-mmbrx79 0.5 () norm 0 0 333-mmbrx80 0 () norm 0 0 333-mmbrx81
+1 () norm 0 0 333-mmbrx82 0 () norm 0 0 333-mmbrx83 0.333333 () norm
+0 0 333-mmbrx84 0 () norm 0 0 333-mmbrx85 0 () norm 0 0 333-mmbrx86
+0.533333 () norm 0 0 333-mmbrx87 0.2 () norm 0 0 333-mmbrx88 0.8 ()
+norm 0 0 333-mmbrx89 0 () norm 0 0 333-mmbrx90 0 () norm 0 0 333-mmbrx91
+0.96063 () norm 0 0 333-mmbrx92 8 () norm 0 0 333-mmbrx93 0.999 ()
+norm 0 0 333-mmbrx94 2 () norm 0 0 333-mmbrx95 1 () norm 0 0 333-mmbrx96
+60 () norm 0 0 333-mmbrx97 0 () norm 0 0 333-mmbrx98 0 () norm 0 0
+333-mmbrx99 0 () arr 0 0 333-mmbray1 () norm 0 0 333-revrx1 93.7008
+() norm 0 0 333-revrx2 81.6929 () norm 0 0 333-revrx3 5000 () norm
+0 0 333-revrx4 0 () norm 0 0 333-revrx5 1;
+7 whistle-hi 0 0 0 () norm 0 0 333-soutrx1 100 () norm 0 0 333-soutrx2
+1 () norm 0 0 333-soutrx3 100 () norm 0 0 333-soutrx4 1 () norm 0 0
+333-soutrx5 0 () norm 0 0 333-mmbrx1 109.6 () norm 0 0 333-mmbrx2 1
+() norm 0 0 333-mmbrx3 0.858268 () norm 0 0 333-mmbrx4 -0.023622 ()
+norm 0 0 333-mmbrx5 500 () norm 0 0 333-mmbrx6 0.00787402 () norm 0
+0 333-mmbrx7 1 () norm 0 0 333-mmbrx8 1.59843 () norm 0 0 333-mmbrx9
+3.69291 () norm 0 0 333-mmbrx10 4 () norm 0 0 333-mmbrx11 0 () norm
+0 0 333-mmbrx12 0 () norm 0 0 333-mmbrx13 1 () norm 0 0 333-mmbrx14
+-4 () norm 0 0 333-mmbrx15 1 () norm 0 0 333-mmbrx16 31 () norm 0 0
+333-mmbrx17 375.179 () norm 0 0 333-mmbrx18 512.25 () norm 0 0 333-mmbrx19
+3 () norm 0 0 333-mmbrx20 0 () norm 0 0 333-mmbrx21 0 () norm 0 0 333-mmbrx22
+0 () norm 0 0 333-mmbrx23 0 () norm 0 0 333-mmbrx24 1 () norm 0 0 333-mmbrx25
+1 () norm 0 0 333-mmbrx26 11 () norm 0 0 333-mmbrx27 1 () norm 0 0
+333-mmbrx28 2 () norm 0 0 333-mmbrx29 -10 () norm 0 0 333-mmbrx30 0
+() norm 0 0 333-mmbrx31 0 () norm 0 0 333-mmbrx32 1 () norm 0 0 333-mmbrx33
+0 () norm 0 0 333-mmbrx34 1 () norm 0 0 333-mmbrx35 600 () norm 0 0
+333-mmbrx36 0.916667 () norm 0 0 333-mmbrx37 0 () norm 0 0 333-mmbrx38
+1 () norm 0 0 333-mmbrx39 3 () norm 0 0 333-mmbrx40 0.103937 () norm
+0 0 333-mmbrx41 10 () norm 0 0 333-mmbrx42 0 () norm 0 0 333-mmbrx43
+0 () norm 0 0 333-mmbrx44 0.183333 () norm 0 0 333-mmbrx45 0 () norm
+0 0 333-mmbrx46 0.8 () norm 0 0 333-mmbrx47 0.0333333 () norm 0 0 333-mmbrx48
+0.00168333 () norm 0 0 333-mmbrx49 1 () norm 0 0 333-mmbrx50 705 ()
+norm 0 0 333-mmbrx51 73 () norm 0 0 333-mmbrx52 2 () norm 0 0 333-mmbrx53
+1 () norm 0 0 333-mmbrx54 0.7 () norm 0 0 333-mmbrx55 0.3 () norm 0
+0 333-mmbrx56 2 () norm 0 0 333-mmbrx57 20 () norm 0 0 333-mmbrx58
+0 () norm 0 0 333-mmbrx59 1 () norm 0 0 333-mmbrx60 4000 () norm 0
+0 333-mmbrx61 0 () norm 0 0 333-mmbrx62 0 () norm 0 0 333-mmbrx63 1
+() norm 0 0 333-mmbrx64 8 () norm 0 0 333-mmbrx65 0 () norm 0 0 333-mmbrx66
+2 () norm 0 0 333-mmbrx67 1.65354 () norm 0 0 333-mmbrx68 0 () norm
+0 0 333-mmbrx69 185 () norm 0 0 333-mmbrx70 0.1 () norm 0 0 333-mmbrx71
+450 () norm 0 0 333-mmbrx72 0.04 () norm 0 0 333-mmbrx73 0 () norm
+0 0 333-mmbrx74 0 () norm 0 0 333-mmbrx75 1 () norm 0 0 333-mmbrx76
+120 () norm 0 0 333-mmbrx77 1 () norm 0 0 333-mmbrx78 600 () norm 0
+0 333-mmbrx79 0.5 () norm 0 0 333-mmbrx80 0 () norm 0 0 333-mmbrx81
+0 () norm 0 0 333-mmbrx82 0 () norm 0 0 333-mmbrx83 0.333333 () norm
+0 0 333-mmbrx84 0 () norm 0 0 333-mmbrx85 0 () norm 0 0 333-mmbrx86
+0.533333 () norm 0 0 333-mmbrx87 0.2 () norm 0 0 333-mmbrx88 0.8 ()
+norm 0 0 333-mmbrx89 0 () norm 0 0 333-mmbrx90 0 () norm 0 0 333-mmbrx91
+1 () norm 0 0 333-mmbrx92 12 () norm 0 0 333-mmbrx93 0.999 () norm
+0 0 333-mmbrx94 2 () norm 0 0 333-mmbrx95 1 () norm 0 0 333-mmbrx96
+60 () norm 0 0 333-mmbrx97 0 () norm 0 0 333-mmbrx98 0 () norm 0 0
+333-mmbrx99 0 () arr 0 0 333-mmbray1 () norm 0 0 333-revrx1 93.7008
+() norm 0 0 333-revrx2 81.6929 () norm 0 0 333-revrx3 5000 () norm
+0 0 333-revrx4 0 () norm 0 0 333-revrx5 1;
+8 eerie-gtr 0 0 0 () norm 0 0 333-soutrx1 100 () norm 0 0 333-soutrx2
+1 () norm 0 0 333-soutrx3 100 () norm 0 0 333-soutrx4 1 () norm 0 0
+333-soutrx5 0 () norm 0 0 333-mmbrx1 109.6 () norm 0 0 333-mmbrx2 0.999454
+() norm 0 0 333-mmbrx3 0.858268 () norm 0 0 333-mmbrx4 -0.023622 ()
+norm 0 0 333-mmbrx5 500 () norm 0 0 333-mmbrx6 0 () norm 0 0 333-mmbrx7
+1 () norm 0 0 333-mmbrx8 1.59843 () norm 0 0 333-mmbrx9 3.69291 ()
+norm 0 0 333-mmbrx10 4 () norm 0 0 333-mmbrx11 0 () norm 0 0 333-mmbrx12
+0 () norm 0 0 333-mmbrx13 1 () norm 0 0 333-mmbrx14 -4 () norm 0 0
+333-mmbrx15 1 () norm 0 0 333-mmbrx16 31 () norm 0 0 333-mmbrx17 375.179
+() norm 0 0 333-mmbrx18 512.25 () norm 0 0 333-mmbrx19 3 () norm 0
+0 333-mmbrx20 0 () norm 0 0 333-mmbrx21 -0.0333333 () norm 0 0 333-mmbrx22
+0 () norm 0 0 333-mmbrx23 0 () norm 0 0 333-mmbrx24 1 () norm 0 0 333-mmbrx25
+1 () norm 0 0 333-mmbrx26 11 () norm 0 0 333-mmbrx27 1 () norm 0 0
+333-mmbrx28 2 () norm 0 0 333-mmbrx29 -4 () norm 0 0 333-mmbrx30 3
+() norm 0 0 333-mmbrx31 0 () norm 0 0 333-mmbrx32 0.5 () norm 0 0 333-mmbrx33
+0 () norm 0 0 333-mmbrx34 1 () norm 0 0 333-mmbrx35 600 () norm 0 0
+333-mmbrx36 0.916667 () norm 0 0 333-mmbrx37 0 () norm 0 0 333-mmbrx38
+1 () norm 0 0 333-mmbrx39 3 () norm 0 0 333-mmbrx40 0.182677 () norm
+0 0 333-mmbrx41 14 () norm 0 0 333-mmbrx42 0 () norm 0 0 333-mmbrx43
+0 () norm 0 0 333-mmbrx44 0.183333 () norm 0 0 333-mmbrx45 0 () norm
+0 0 333-mmbrx46 0.8 () norm 0 0 333-mmbrx47 0.0333333 () norm 0 0 333-mmbrx48
+0 () norm 0 0 333-mmbrx49 1 () norm 0 0 333-mmbrx50 50 () norm 0 0
+333-mmbrx51 73 () norm 0 0 333-mmbrx52 2 () norm 0 0 333-mmbrx53 1
+() norm 0 0 333-mmbrx54 0.7 () norm 0 0 333-mmbrx55 0.5 () norm 0 0
+333-mmbrx56 2 () norm 0 0 333-mmbrx57 80 () norm 0 0 333-mmbrx58 0
+() norm 0 0 333-mmbrx59 0.5 () norm 0 0 333-mmbrx60 4000 () norm 0
+0 333-mmbrx61 0 () norm 0 0 333-mmbrx62 0 () norm 0 0 333-mmbrx63 1
+() norm 0 0 333-mmbrx64 5.54 () norm 0 0 333-mmbrx65 0 () norm 0 0
+333-mmbrx66 2 () norm 0 0 333-mmbrx67 1.65354 () norm 0 0 333-mmbrx68
+0 () norm 0 0 333-mmbrx69 185 () norm 0 0 333-mmbrx70 0.1 () norm 0
+0 333-mmbrx71 450 () norm 0 0 333-mmbrx72 0.04 () norm 0 0 333-mmbrx73
+0 () norm 0 0 333-mmbrx74 0 () norm 0 0 333-mmbrx75 1 () norm 0 0 333-mmbrx76
+120 () norm 0 0 333-mmbrx77 0.01 () norm 0 0 333-mmbrx78 600 () norm
+0 0 333-mmbrx79 0.5 () norm 0 0 333-mmbrx80 1 () norm 0 0 333-mmbrx81
+0 () norm 0 0 333-mmbrx82 0 () norm 0 0 333-mmbrx83 0.333333 () norm
+0 0 333-mmbrx84 0 () norm 0 0 333-mmbrx85 0 () norm 0 0 333-mmbrx86
+0.533333 () norm 0 0 333-mmbrx87 0.2 () norm 0 0 333-mmbrx88 1 () norm
+0 0 333-mmbrx89 0 () norm 0 0 333-mmbrx90 0 () norm 0 0 333-mmbrx91
+1 () norm 0 0 333-mmbrx92 272 () norm 0 0 333-mmbrx93 1 () norm 0 0
+333-mmbrx94 2 () norm 0 0 333-mmbrx95 1 () norm 0 0 333-mmbrx96 60
+() norm 0 0 333-mmbrx97 0 () norm 0 0 333-mmbrx98 0 () norm 0 0 333-mmbrx99
+0 () arr 0 0 333-mmbray1 () norm 0 0 333-revrx1 93.7008 () norm 0 0
+333-revrx2 81.6929 () norm 0 0 333-revrx3 5000 () norm 0 0 333-revrx4
+0 () norm 0 0 333-revrx5 1;
+9 perc-fuzz 0 0 0 () norm 0 0 333-soutrx1 100 () norm 0 0 333-soutrx2
+1 () norm 0 0 333-soutrx3 100 () norm 0 0 333-soutrx4 1 () norm 0 0
+333-soutrx5 0 () norm 0 0 333-mmbrx1 109.6 () norm 0 0 333-mmbrx2 0.957277
+() norm 0 0 333-mmbrx3 0.078 () norm 0 0 333-mmbrx4 -0.779528 () norm
+0 0 333-mmbrx5 500 () norm 0 0 333-mmbrx6 0.017 () norm 0 0 333-mmbrx7
+1 () norm 0 0 333-mmbrx8 4.88976 () norm 0 0 333-mmbrx9 5.18898 ()
+norm 0 0 333-mmbrx10 4 () norm 0 0 333-mmbrx11 0 () norm 0 0 333-mmbrx12
+44.3465 () norm 0 0 333-mmbrx13 1 () norm 0 0 333-mmbrx14 -3 () norm
+0 0 333-mmbrx15 1 () norm 0 0 333-mmbrx16 12 () norm 0 0 333-mmbrx17
+0.25 () norm 0 0 333-mmbrx18 0.25 () norm 0 0 333-mmbrx19 4.54 () norm
+0 0 333-mmbrx20 0 () norm 0 0 333-mmbrx21 0 () norm 0 0 333-mmbrx22
+0 () norm 0 0 333-mmbrx23 0 () norm 0 0 333-mmbrx24 2 () norm 0 0 333-mmbrx25
+1 () norm 0 0 333-mmbrx26 11 () norm 0 0 333-mmbrx27 1 () norm 0 0
+333-mmbrx28 1 () norm 0 0 333-mmbrx29 16 () norm 0 0 333-mmbrx30 3
+() norm 0 0 333-mmbrx31 0 () norm 0 0 333-mmbrx32 1 () norm 0 0 333-mmbrx33
+0 () norm 0 0 333-mmbrx34 0 () norm 0 0 333-mmbrx35 150 () norm 0 0
+333-mmbrx36 -0.116667 () norm 0 0 333-mmbrx37 0 () norm 0 0 333-mmbrx38
+1 () norm 0 0 333-mmbrx39 3 () norm 0 0 333-mmbrx40 0.0440945 () norm
+0 0 333-mmbrx41 150 () norm 0 0 333-mmbrx42 0 () norm 0 0 333-mmbrx43
+0 () norm 0 0 333-mmbrx44 0.183333 () norm 0 0 333-mmbrx45 0 () norm
+0 0 333-mmbrx46 1 () norm 0 0 333-mmbrx47 0.475 () norm 0 0 333-mmbrx48
+0 () norm 0 0 333-mmbrx49 1 () norm 0 0 333-mmbrx50 16 () norm 0 0
+333-mmbrx51 121 () norm 0 0 333-mmbrx52 4 () norm 0 0 333-mmbrx53 1
+() norm 0 0 333-mmbrx54 0.3 () norm 0 0 333-mmbrx55 0.1 () norm 0 0
+333-mmbrx56 2 () norm 0 0 333-mmbrx57 20 () norm 0 0 333-mmbrx58 0
+() norm 0 0 333-mmbrx59 0.5 () norm 0 0 333-mmbrx60 4000 () norm 0
+0 333-mmbrx61 0 () norm 0 0 333-mmbrx62 0 () norm 0 0 333-mmbrx63 0
+() norm 0 0 333-mmbrx64 2 () norm 0 0 333-mmbrx65 0 () norm 0 0 333-mmbrx66
+1 () norm 0 0 333-mmbrx67 0 () norm 0 0 333-mmbrx68 0 () norm 0 0 333-mmbrx69
+120 () norm 0 0 333-mmbrx70 0.3 () norm 0 0 333-mmbrx71 0 () norm 0
+0 333-mmbrx72 0 () norm 0 0 333-mmbrx73 0 () norm 0 0 333-mmbrx74 0
+() norm 0 0 333-mmbrx75 1 () norm 0 0 333-mmbrx76 120 () norm 0 0 333-mmbrx77
+1 () norm 0 0 333-mmbrx78 120 () norm 0 0 333-mmbrx79 1 () norm 0 0
+333-mmbrx80 0 () norm 0 0 333-mmbrx81 0 () norm 0 0 333-mmbrx82 0 ()
+norm 0 0 333-mmbrx83 0.333333 () norm 0 0 333-mmbrx84 0 () norm 0 0
+333-mmbrx85 0.566667 () norm 0 0 333-mmbrx86 0.833333 () norm 0 0 333-mmbrx87
+0.2 () norm 0 0 333-mmbrx88 0.5 () norm 0 0 333-mmbrx89 0 () norm 0
+0 333-mmbrx90 0 () norm 0 0 333-mmbrx91 1 () norm 0 0 333-mmbrx92 0
+() norm 0 0 333-mmbrx93 0.999 () norm 0 0 333-mmbrx94 1.25984 () norm
+0 0 333-mmbrx95 1 () norm 0 0 333-mmbrx96 60 () norm 0 0 333-mmbrx97
+0 () norm 0 0 333-mmbrx98 0 () norm 0 0 333-mmbrx99 0 () arr 0 0 333-mmbray1
+() norm 0 0 333-revrx1 93.7008 () norm 0 0 333-revrx2 84.6457 () norm
+0 0 333-revrx3 5000 () norm 0 0 333-revrx4 0 () norm 0 0 333-revrx5
+1;
+10 funky-bazz 0 0 0 () norm 0 0 333-soutrx1 100 () norm 0 0 333-soutrx2
+1 () norm 0 0 333-soutrx3 100 () norm 0 0 333-soutrx4 1 () norm 0 0
+333-soutrx5 0 () norm 0 0 333-mmbrx1 109.667 () norm 0 0 333-mmbrx2
+1 () norm 0 0 333-mmbrx3 1 () norm 0 0 333-mmbrx4 0.795276 () norm
+0 0 333-mmbrx5 0 () norm 0 0 333-mmbrx6 0 () norm 0 0 333-mmbrx7 1
+() norm 0 0 333-mmbrx8 2 () norm 0 0 333-mmbrx9 3 () norm 0 0 333-mmbrx10
+3 () norm 0 0 333-mmbrx11 0 () norm 0 0 333-mmbrx12 18.1417 () norm
+0 0 333-mmbrx13 0 () norm 0 0 333-mmbrx14 0 () norm 0 0 333-mmbrx15
+0 () norm 0 0 333-mmbrx16 0 () norm 0 0 333-mmbrx17 165.541 () norm
+0 0 333-mmbrx18 185.699 () norm 0 0 333-mmbrx19 0.9 () norm 0 0 333-mmbrx20
+0 () norm 0 0 333-mmbrx21 0 () norm 0 0 333-mmbrx22 0 () norm 0 0 333-mmbrx23
+0 () norm 0 0 333-mmbrx24 2 () norm 0 0 333-mmbrx25 1 () norm 0 0 333-mmbrx26
+5 () norm 0 0 333-mmbrx27 1 () norm 0 0 333-mmbrx28 1 () norm 0 0 333-mmbrx29
+21 () norm 0 0 333-mmbrx30 1 () norm 0 0 333-mmbrx31 0 () norm 0 0
+333-mmbrx32 1.1 () norm 0 0 333-mmbrx33 0 () norm 0 0 333-mmbrx34 1
+() norm 0 0 333-mmbrx35 250 () norm 0 0 333-mmbrx36 1 () norm 0 0 333-mmbrx37
+0 () norm 0 0 333-mmbrx38 0 () norm 0 0 333-mmbrx39 0 () norm 0 0 333-mmbrx40
+0 () norm 0 0 333-mmbrx41 150 () norm 0 0 333-mmbrx42 0 () norm 0 0
+333-mmbrx43 0 () norm 0 0 333-mmbrx44 0 () norm 0 0 333-mmbrx45 0 ()
+norm 0 0 333-mmbrx46 1 () norm 0 0 333-mmbrx47 0 () norm 0 0 333-mmbrx48
+0 () norm 0 0 333-mmbrx49 0 () norm 0 0 333-mmbrx50 1 () norm 0 0 333-mmbrx51
+127 () norm 0 0 333-mmbrx52 4 () norm 0 0 333-mmbrx53 1 () norm 0 0
+333-mmbrx54 0.8 () norm 0 0 333-mmbrx55 0.1 () norm 0 0 333-mmbrx56
+0.5 () norm 0 0 333-mmbrx57 50 () norm 0 0 333-mmbrx58 0 () norm 0
+0 333-mmbrx59 6 () norm 0 0 333-mmbrx60 8000 () norm 0 0 333-mmbrx61
+0 () norm 0 0 333-mmbrx62 0 () norm 0 0 333-mmbrx63 0 () norm 0 0 333-mmbrx64
+2 () norm 0 0 333-mmbrx65 0 () norm 0 0 333-mmbrx66 1 () norm 0 0 333-mmbrx67
+0 () norm 0 0 333-mmbrx68 0 () norm 0 0 333-mmbrx69 120 () norm 0 0
+333-mmbrx70 0.3 () norm 0 0 333-mmbrx71 0 () norm 0 0 333-mmbrx72 0
+() norm 0 0 333-mmbrx73 0 () norm 0 0 333-mmbrx74 0 () norm 0 0 333-mmbrx75
+1 () norm 0 0 333-mmbrx76 120 () norm 0 0 333-mmbrx77 1 () norm 0 0
+333-mmbrx78 120 () norm 0 0 333-mmbrx79 1 () norm 0 0 333-mmbrx80 0
+() norm 0 0 333-mmbrx81 0 () norm 0 0 333-mmbrx82 0 () norm 0 0 333-mmbrx83
+0 () norm 0 0 333-mmbrx84 0 () norm 0 0 333-mmbrx85 0.175 () norm 0
+0 333-mmbrx86 0.516667 () norm 0 0 333-mmbrx87 0 () norm 0 0 333-mmbrx88
+0.7 () norm 0 0 333-mmbrx89 0 () norm 0 0 333-mmbrx90 0 () norm 0 0
+333-mmbrx91 0.984252 () norm 0 0 333-mmbrx92 100 () norm 0 0 333-mmbrx93
+1 () norm 0 0 333-mmbrx94 1.65354 () norm 0 0 333-mmbrx95 1 () norm
+0 0 333-mmbrx96 127 () norm 0 0 333-mmbrx97 0 () norm 0 0 333-mmbrx98
+0 () norm 0 0 333-mmbrx99 0 () arr 0 0 333-mmbray1 () norm 0 0 333-revrx1
+0 () norm 0 0 333-revrx2 80 () norm 0 0 333-revrx3 5000 () norm 0 0
+333-revrx4 0 () norm 0 0 333-revrx5 1;
+11 bass-mu 0 0 0 () norm 0 0 333-soutrx1 100 () norm 0 0 333-soutrx2
+1 () norm 0 0 333-soutrx3 100 () norm 0 0 333-soutrx4 1 () norm 0 0
+333-soutrx5 0 () norm 0 0 333-mmbrx1 109.667 () norm 0 0 333-mmbrx2
+1 () norm 0 0 333-mmbrx3 0.992126 () norm 0 0 333-mmbrx4 0.590551 ()
+norm 0 0 333-mmbrx5 0 () norm 0 0 333-mmbrx6 0 () norm 0 0 333-mmbrx7
+1 () norm 0 0 333-mmbrx8 2 () norm 0 0 333-mmbrx9 3 () norm 0 0 333-mmbrx10
+4 () norm 0 0 333-mmbrx11 0 () norm 0 0 333-mmbrx12 0 () norm 0 0 333-mmbrx13
+0 () norm 0 0 333-mmbrx14 0 () norm 0 0 333-mmbrx15 0 () norm 0 0 333-mmbrx16
+0 () norm 0 0 333-mmbrx17 32.502 () norm 0 0 333-mmbrx18 16.376 ()
+norm 0 0 333-mmbrx19 0 () norm 0 0 333-mmbrx20 0 () norm 0 0 333-mmbrx21
+0 () norm 0 0 333-mmbrx22 0 () norm 0 0 333-mmbrx23 0 () norm 0 0 333-mmbrx24
+2 () norm 0 0 333-mmbrx25 1 () norm 0 0 333-mmbrx26 1 () norm 0 0 333-mmbrx27
+1 () norm 0 0 333-mmbrx28 2 () norm 0 0 333-mmbrx29 -5 () norm 0 0
+333-mmbrx30 0 () norm 0 0 333-mmbrx31 0 () norm 0 0 333-mmbrx32 1 ()
+norm 0 0 333-mmbrx33 0 () norm 0 0 333-mmbrx34 1 () norm 0 0 333-mmbrx35
+700 () norm 0 0 333-mmbrx36 1 () norm 0 0 333-mmbrx37 0 () norm 0 0
+333-mmbrx38 1 () norm 0 0 333-mmbrx39 2 () norm 0 0 333-mmbrx40 0.0787402
+() norm 0 0 333-mmbrx41 150 () norm 0 0 333-mmbrx42 12 () norm 0 0
+333-mmbrx43 0 () norm 0 0 333-mmbrx44 0 () norm 0 0 333-mmbrx45 0 ()
+norm 0 0 333-mmbrx46 0.9 () norm 0 0 333-mmbrx47 0.00858333 () norm
+0 0 333-mmbrx48 5e-05 () norm 0 0 333-mmbrx49 1 () norm 0 0 333-mmbrx50
+300 () norm 0 0 333-mmbrx51 127 () norm 0 0 333-mmbrx52 0 () norm 0
+0 333-mmbrx53 0 () norm 0 0 333-mmbrx54 0.3 () norm 0 0 333-mmbrx55
+0.1 () norm 0 0 333-mmbrx56 2 () norm 0 0 333-mmbrx57 120 () norm 0
+0 333-mmbrx58 0 () norm 0 0 333-mmbrx59 2 () norm 0 0 333-mmbrx60 4000
+() norm 0 0 333-mmbrx61 0 () norm 0 0 333-mmbrx62 0 () norm 0 0 333-mmbrx63
+0 () norm 0 0 333-mmbrx64 2 () norm 0 0 333-mmbrx65 0 () norm 0 0 333-mmbrx66
+1 () norm 0 0 333-mmbrx67 0 () norm 0 0 333-mmbrx68 0 () norm 0 0 333-mmbrx69
+120 () norm 0 0 333-mmbrx70 0.3 () norm 0 0 333-mmbrx71 0 () norm 0
+0 333-mmbrx72 0 () norm 0 0 333-mmbrx73 0 () norm 0 0 333-mmbrx74 0
+() norm 0 0 333-mmbrx75 1 () norm 0 0 333-mmbrx76 120 () norm 0 0 333-mmbrx77
+1 () norm 0 0 333-mmbrx78 120 () norm 0 0 333-mmbrx79 1 () norm 0 0
+333-mmbrx80 0 () norm 0 0 333-mmbrx81 0 () norm 0 0 333-mmbrx82 0 ()
+norm 0 0 333-mmbrx83 0 () norm 0 0 333-mmbrx84 0 () norm 0 0 333-mmbrx85
+0.55 () norm 0 0 333-mmbrx86 0.608333 () norm 0 0 333-mmbrx87 0 ()
+norm 0 0 333-mmbrx88 0.5 () norm 0 0 333-mmbrx89 0 () norm 0 0 333-mmbrx90
+0 () norm 0 0 333-mmbrx91 0.995984 () norm 0 0 333-mmbrx92 0 () norm
+0 0 333-mmbrx93 1 () norm 0 0 333-mmbrx94 0.724409 () norm 0 0 333-mmbrx95
+1 () norm 0 0 333-mmbrx96 127 () norm 0 0 333-mmbrx97 0 () norm 0 0
+333-mmbrx98 0 () norm 0 0 333-mmbrx99 0 () arr 0 0 333-mmbray1 () norm
+0 0 333-revrx1 0 () norm 0 0 333-revrx2 80 () norm 0 0 333-revrx3 5000
+() norm 0 0 333-revrx4 0 () norm 0 0 333-revrx5 1;
+12 elgtr-like 0 0 0 () norm 0 0 333-soutrx1 100 () norm 0 0 333-soutrx2
+1 () norm 0 0 333-soutrx3 100 () norm 0 0 333-soutrx4 1 () norm 0 0
+333-soutrx5 0 () norm 0 0 333-mmbrx1 109.667 () norm 0 0 333-mmbrx2
+1 () norm 0 0 333-mmbrx3 0.976378 () norm 0 0 333-mmbrx4 0.0866142
+() norm 0 0 333-mmbrx5 0 () norm 0 0 333-mmbrx6 0 () norm 0 0 333-mmbrx7
+1 () norm 0 0 333-mmbrx8 7.73228 () norm 0 0 333-mmbrx9 9.22835 ()
+norm 0 0 333-mmbrx10 2 () norm 0 0 333-mmbrx11 0 () norm 0 0 333-mmbrx12
+16.126 () norm 0 0 333-mmbrx13 0 () norm 0 0 333-mmbrx14 0 () norm
+0 0 333-mmbrx15 0 () norm 0 0 333-mmbrx16 0 () norm 0 0 333-mmbrx17
+0.25 () norm 0 0 333-mmbrx18 185.699 () norm 0 0 333-mmbrx19 0 () norm
+0 0 333-mmbrx20 0 () norm 0 0 333-mmbrx21 0 () norm 0 0 333-mmbrx22
+0 () norm 0 0 333-mmbrx23 0 () norm 0 0 333-mmbrx24 0 () norm 0 0 333-mmbrx25
+0.73 () norm 0 0 333-mmbrx26 27 () norm 0 0 333-mmbrx27 1 () norm 0
+0 333-mmbrx28 2 () norm 0 0 333-mmbrx29 -15 () norm 0 0 333-mmbrx30
+0 () norm 0 0 333-mmbrx31 0.233333 () norm 0 0 333-mmbrx32 1 () norm
+0 0 333-mmbrx33 -0.416667 () norm 0 0 333-mmbrx34 1 () norm 0 0 333-mmbrx35
+700 () norm 0 0 333-mmbrx36 1 () norm 0 0 333-mmbrx37 0 () norm 0 0
+333-mmbrx38 1 () norm 0 0 333-mmbrx39 2 () norm 0 0 333-mmbrx40 0.0677165
+() norm 0 0 333-mmbrx41 150 () norm 0 0 333-mmbrx42 0 () norm 0 0 333-mmbrx43
+0 () norm 0 0 333-mmbrx44 0 () norm 0 0 333-mmbrx45 -0.15 () norm 0
+0 333-mmbrx46 0.05 () norm 0 0 333-mmbrx47 0.295833 () norm 0 0 333-mmbrx48
+0.0078 () norm 0 0 333-mmbrx49 1 () norm 0 0 333-mmbrx50 1800 () norm
+0 0 333-mmbrx51 105 () norm 0 0 333-mmbrx52 0 () norm 0 0 333-mmbrx53
+0 () norm 0 0 333-mmbrx54 0.3 () norm 0 0 333-mmbrx55 0.1 () norm 0
+0 333-mmbrx56 2 () norm 0 0 333-mmbrx57 120 () norm 0 0 333-mmbrx58
+0 () norm 0 0 333-mmbrx59 2 () norm 0 0 333-mmbrx60 4000 () norm 0
+0 333-mmbrx61 0 () norm 0 0 333-mmbrx62 1 () norm 0 0 333-mmbrx63 0
+() norm 0 0 333-mmbrx64 2 () norm 0 0 333-mmbrx65 0 () norm 0 0 333-mmbrx66
+1 () norm 0 0 333-mmbrx67 0 () norm 0 0 333-mmbrx68 0 () norm 0 0 333-mmbrx69
+120 () norm 0 0 333-mmbrx70 0.3 () norm 0 0 333-mmbrx71 0 () norm 0
+0 333-mmbrx72 0 () norm 0 0 333-mmbrx73 0 () norm 0 0 333-mmbrx74 0
+() norm 0 0 333-mmbrx75 1 () norm 0 0 333-mmbrx76 120 () norm 0 0 333-mmbrx77
+1 () norm 0 0 333-mmbrx78 120 () norm 0 0 333-mmbrx79 1 () norm 0 0
+333-mmbrx80 0 () norm 0 0 333-mmbrx81 0 () norm 0 0 333-mmbrx82 0 ()
+norm 0 0 333-mmbrx83 0 () norm 0 0 333-mmbrx84 0 () norm 0 0 333-mmbrx85
+0.55 () norm 0 0 333-mmbrx86 0.966667 () norm 0 0 333-mmbrx87 0 ()
+norm 0 0 333-mmbrx88 0.5 () norm 0 0 333-mmbrx89 0 () norm 0 0 333-mmbrx90
+0 () norm 0 0 333-mmbrx91 1 () norm 0 0 333-mmbrx92 0 () norm 0 0 333-mmbrx93
+1 () norm 0 0 333-mmbrx94 1.40157 () norm 0 0 333-mmbrx95 1 () norm
+0 0 333-mmbrx96 65 () norm 0 0 333-mmbrx97 0 () norm 0 0 333-mmbrx98
+0 () norm 0 0 333-mmbrx99 0 () arr 0 0 333-mmbray1 () norm 0 0 333-revrx1
+0 () norm 0 0 333-revrx2 80 () norm 0 0 333-revrx3 5000 () norm 0 0
+333-revrx4 0 () norm 0 0 333-revrx5 1;
+13 trimili 0 0 0 () norm 0 0 333-soutrx1 100 () norm 0 0 333-soutrx2
+1 () norm 0 0 333-soutrx3 100 () norm 0 0 333-soutrx4 1 () norm 0 0
+333-soutrx5 0 () norm 0 0 333-mmbrx1 109.667 () norm 0 0 333-mmbrx2
+0.89659 () norm 0 0 333-mmbrx3 0.220472 () norm 0 0 333-mmbrx4 0.653543
+() norm 0 0 333-mmbrx5 0 () norm 0 0 333-mmbrx6 0 () norm 0 0 333-mmbrx7
+1 () norm 0 0 333-mmbrx8 7.73228 () norm 0 0 333-mmbrx9 9.22835 ()
+norm 0 0 333-mmbrx10 4 () norm 0 0 333-mmbrx11 0 () norm 0 0 333-mmbrx12
+16.126 () norm 0 0 333-mmbrx13 0 () norm 0 0 333-mmbrx14 0 () norm
+0 0 333-mmbrx15 0 () norm 0 0 333-mmbrx16 0 () norm 0 0 333-mmbrx17
+0.25 () norm 0 0 333-mmbrx18 185.699 () norm 0 0 333-mmbrx19 1 () norm
+0 0 333-mmbrx20 0 () norm 0 0 333-mmbrx21 0 () norm 0 0 333-mmbrx22
+0 () norm 0 0 333-mmbrx23 0 () norm 0 0 333-mmbrx24 0.3 () norm 0 0
+333-mmbrx25 1 () norm 0 0 333-mmbrx26 21 () norm 0 0 333-mmbrx27 1
+() norm 0 0 333-mmbrx28 2 () norm 0 0 333-mmbrx29 5 () norm 0 0 333-mmbrx30
+0 () norm 0 0 333-mmbrx31 0.233333 () norm 0 0 333-mmbrx32 1 () norm
+0 0 333-mmbrx33 -0.416667 () norm 0 0 333-mmbrx34 1 () norm 0 0 333-mmbrx35
+700 () norm 0 0 333-mmbrx36 1 () norm 0 0 333-mmbrx37 0 () norm 0 0
+333-mmbrx38 1 () norm 0 0 333-mmbrx39 2 () norm 0 0 333-mmbrx40 0.0677165
+() norm 0 0 333-mmbrx41 150 () norm 0 0 333-mmbrx42 0 () norm 0 0 333-mmbrx43
+0 () norm 0 0 333-mmbrx44 0 () norm 0 0 333-mmbrx45 -0.15 () norm 0
+0 333-mmbrx46 1 () norm 0 0 333-mmbrx47 0.0916667 () norm 0 0 333-mmbrx48
+0.0078 () norm 0 0 333-mmbrx49 1 () norm 0 0 333-mmbrx50 1800 () norm
+0 0 333-mmbrx51 32 () norm 0 0 333-mmbrx52 1 () norm 0 0 333-mmbrx53
+0 () norm 0 0 333-mmbrx54 0.3 () norm 0 0 333-mmbrx55 0.6 () norm 0
+0 333-mmbrx56 1 () norm 0 0 333-mmbrx57 20 () norm 0 0 333-mmbrx58
+0 () norm 0 0 333-mmbrx59 2 () norm 0 0 333-mmbrx60 4000 () norm 0
+0 333-mmbrx61 0 () norm 0 0 333-mmbrx62 0 () norm 0 0 333-mmbrx63 0
+() norm 0 0 333-mmbrx64 10 () norm 0 0 333-mmbrx65 5 () norm 0 0 333-mmbrx66
+1 () norm 0 0 333-mmbrx67 0.629921 () norm 0 0 333-mmbrx68 0 () norm
+0 0 333-mmbrx69 120 () norm 0 0 333-mmbrx70 0.3 () norm 0 0 333-mmbrx71
+0 () norm 0 0 333-mmbrx72 0 () norm 0 0 333-mmbrx73 0 () norm 0 0 333-mmbrx74
+0 () norm 0 0 333-mmbrx75 1 () norm 0 0 333-mmbrx76 1200 () norm 0
+0 333-mmbrx77 1 () norm 0 0 333-mmbrx78 120 () norm 0 0 333-mmbrx79
+1 () norm 0 0 333-mmbrx80 0 () norm 0 0 333-mmbrx81 1 () norm 0 0 333-mmbrx82
+0 () norm 0 0 333-mmbrx83 0 () norm 0 0 333-mmbrx84 0 () norm 0 0 333-mmbrx85
+0.55 () norm 0 0 333-mmbrx86 0.15 () norm 0 0 333-mmbrx87 0 () norm
+0 0 333-mmbrx88 0.5 () norm 0 0 333-mmbrx89 0 () norm 0 0 333-mmbrx90
+0 () norm 0 0 333-mmbrx91 1 () norm 0 0 333-mmbrx92 0 () norm 0 0 333-mmbrx93
+1 () norm 0 0 333-mmbrx94 2 () norm 0 0 333-mmbrx95 1 () norm 0 0 333-mmbrx96
+65 () norm 0 0 333-mmbrx97 0 () norm 0 0 333-mmbrx98 0 () norm 0 0
+333-mmbrx99 0 () arr 0 0 333-mmbray1 () norm 0 0 333-revrx1 0 () norm
+0 0 333-revrx2 80 () norm 0 0 333-revrx3 5000 () norm 0 0 333-revrx4
+0 () norm 0 0 333-revrx5 1;
+14 hi-melo 0 0 0 () norm 0 0 333-soutrx1 100 () norm 0 0 333-soutrx2
+1 () norm 0 0 333-soutrx3 100 () norm 0 0 333-soutrx4 1 () norm 0 0
+333-soutrx5 0 () norm 0 0 333-mmbrx1 109.667 () norm 0 0 333-mmbrx2
+0.994557 () norm 0 0 333-mmbrx3 0.275591 () norm 0 0 333-mmbrx4 0.984252
+() norm 0 0 333-mmbrx5 0 () norm 0 0 333-mmbrx6 0 () norm 0 0 333-mmbrx7
+1 () norm 0 0 333-mmbrx8 15.3622 () norm 0 0 333-mmbrx9 17.3071 ()
+norm 0 0 333-mmbrx10 3 () norm 0 0 333-mmbrx11 0 () norm 0 0 333-mmbrx12
+0 () norm 0 0 333-mmbrx13 0 () norm 0 0 333-mmbrx14 0 () norm 0 0 333-mmbrx15
+0 () norm 0 0 333-mmbrx16 0 () norm 0 0 333-mmbrx17 0.25 () norm 0
+0 333-mmbrx18 129.258 () norm 0 0 333-mmbrx19 -19 () norm 0 0 333-mmbrx20
+0 () norm 0 0 333-mmbrx21 0 () norm 0 0 333-mmbrx22 0 () norm 0 0 333-mmbrx23
+0 () norm 0 0 333-mmbrx24 3 () norm 0 0 333-mmbrx25 2 () norm 0 0 333-mmbrx26
+21 () norm 0 0 333-mmbrx27 1 () norm 0 0 333-mmbrx28 2 () norm 0 0
+333-mmbrx29 -3 () norm 0 0 333-mmbrx30 4 () norm 0 0 333-mmbrx31 0.233333
+() norm 0 0 333-mmbrx32 4 () norm 0 0 333-mmbrx33 -0.05 () norm 0 0
+333-mmbrx34 1 () norm 0 0 333-mmbrx35 700 () norm 0 0 333-mmbrx36 1
+() norm 0 0 333-mmbrx37 0 () norm 0 0 333-mmbrx38 1 () norm 0 0 333-mmbrx39
+2 () norm 0 0 333-mmbrx40 0.0661417 () norm 0 0 333-mmbrx41 150 ()
+norm 0 0 333-mmbrx42 0 () norm 0 0 333-mmbrx43 0 () norm 0 0 333-mmbrx44
+0 () norm 0 0 333-mmbrx45 -0.633333 () norm 0 0 333-mmbrx46 1.5 ()
+norm 0 0 333-mmbrx47 0.191667 () norm 0 0 333-mmbrx48 0.0078 () norm
+0 0 333-mmbrx49 1 () norm 0 0 333-mmbrx50 1800 () norm 0 0 333-mmbrx51
+106 () norm 0 0 333-mmbrx52 3 () norm 0 0 333-mmbrx53 1 () norm 0 0
+333-mmbrx54 0.39 () norm 0 0 333-mmbrx55 0.22 () norm 0 0 333-mmbrx56
+2 () norm 0 0 333-mmbrx57 20 () norm 0 0 333-mmbrx58 0 () norm 0 0
+333-mmbrx59 2 () norm 0 0 333-mmbrx60 4000 () norm 0 0 333-mmbrx61
+0 () norm 0 0 333-mmbrx62 0 () norm 0 0 333-mmbrx63 1 () norm 0 0 333-mmbrx64
+10 () norm 0 0 333-mmbrx65 5 () norm 0 0 333-mmbrx66 1 () norm 0 0
+333-mmbrx67 0.629921 () norm 0 0 333-mmbrx68 0 () norm 0 0 333-mmbrx69
+120 () norm 0 0 333-mmbrx70 0.12 () norm 0 0 333-mmbrx71 0 () norm
+0 0 333-mmbrx72 0 () norm 0 0 333-mmbrx73 0 () norm 0 0 333-mmbrx74
+0 () norm 0 0 333-mmbrx75 1 () norm 0 0 333-mmbrx76 1200 () norm 0
+0 333-mmbrx77 1 () norm 0 0 333-mmbrx78 120 () norm 0 0 333-mmbrx79
+1 () norm 0 0 333-mmbrx80 0 () norm 0 0 333-mmbrx81 1 () norm 0 0 333-mmbrx82
+0 () norm 0 0 333-mmbrx83 0 () norm 0 0 333-mmbrx84 0 () norm 0 0 333-mmbrx85
+0 () norm 0 0 333-mmbrx86 0.45 () norm 0 0 333-mmbrx87 0 () norm 0
+0 333-mmbrx88 0.5 () norm 0 0 333-mmbrx89 0 () norm 0 0 333-mmbrx90
+0 () norm 0 0 333-mmbrx91 1 () norm 0 0 333-mmbrx92 0 () norm 0 0 333-mmbrx93
+1 () norm 0 0 333-mmbrx94 2 () norm 0 0 333-mmbrx95 1 () norm 0 0 333-mmbrx96
+65 () norm 0 0 333-mmbrx97 0 () norm 0 0 333-mmbrx98 0 () norm 0 0
+333-mmbrx99 0 () arr 0 0 333-mmbray1 () norm 0 0 333-revrx1 0 () norm
+0 0 333-revrx2 80 () norm 0 0 333-revrx3 5000 () norm 0 0 333-revrx4
+0 () norm 0 0 333-revrx5 1;

@@ -1,0 +1,37 @@
+#N canvas 121 22 718 601 12;
+#X obj 197 234 adc~;
+#X obj 285 199 clock 1;
+#X obj 198 267 record-sample 1;
+#X obj 420 242 metronome 1;
+#X obj 24 188 presets ex3i;
+#X text 23 408 preset 1 : loopstation in sync with clock;
+#X text 19 514 preset 2 : loopstation without clock;
+#X obj 289 362 sound-out 1;
+#X obj 66 303 play-sample 1;
+#X text 50 6 Een fragment opnemen en onmiddelijk afspelen. Preset 1
+is een 'loopstation': je neemt een fragment in het tempo van de klok
+en metronoom op. Preset 2 is een voorbeeld zonder synchronisatie. (zie
+ook voorbeeld ex3j-moreloops.pd om meerdere loops samen op te nemen
+en af te spelen).;
+#X text 182 301 -> het fragment afspelen;
+#X text 348 198 -> klok om de opname in tempo te doen starten;
+#X text 516 240 -> toont het tempo;
+#X text 328 266 -> het fragment opnemen;
+#X text 44 94 Let op: als je 'play-sample' wil gebruiken samen met
+'record-sample' om live een fragment op te nemen en weer te geven moet
+je in de 'extra_options' van 'play-sample' 'use_live_recorded_file'
+aankruisen (zie ook help file van 'play-sample').;
+#X text 89 426 <1> 'clock 1' openen en op 'start' klikken;
+#X text 87 443 <2> op 'rec' in 'record-sample' klikken om opname te
+starten of stoppen;
+#X text 85 484 <3> meevolgen met de 'metronome' om in tempo te blijven
+;
+#X text 84 537 <1> enkel op 'rec' in 'record-sample' klikken om opname
+te starten of stoppen;
+#X connect 0 0 2 0;
+#X connect 1 0 2 1;
+#X connect 1 0 3 0;
+#X connect 2 0 8 2;
+#X connect 3 0 7 1;
+#X connect 8 0 7 0;
+#X connect 8 0 7 1;

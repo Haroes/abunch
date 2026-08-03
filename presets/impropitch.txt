@@ -1,0 +1,32 @@
+1 symbol 0 0 0 () norm 0 0 8-pshrx1 0 () norm 0 0 8-pshrx2 0 () norm
+0 0 7-pshrx1 0 () norm 0 0 7-pshrx2 0 () norm 0 0 6-pshrx1 0 () norm
+0 0 6-pshrx2 0 () norm 0 0 5-pshrx1 0 () norm 0 0 5-pshrx2 0 () norm
+0 0 1-soutrx1 100 () norm 0 0 1-soutrx2 1 () norm 0 0 1-soutrx3 100
+() norm 0 0 1-soutrx4 1 () norm 0 0 4-pshrx1 -24 () norm 0 0 4-pshrx2
+0 () norm 0 0 3-pshrx1 -4 () norm 0 0 3-pshrx2 0 () norm 0 0 2-pshrx1
+0 () norm 0 0 2-pshrx2 0 () norm 0 0 1-pshrx1 3 () norm 0 0 1-pshrx2
+0;
+2 symbol 0 0 0 () norm 0 0 2-parrrx1 826.651 () norm 0 0 2-parrrx2
+0 () norm 0 0 2-parrrx3 0 () norm 0 0 2-parrrx4 76 () norm 0 0 2-parrrx5
+1 () norm 0 0 2-parrrx6 0 () norm 0 0 2-parrrx7 127 () arr 0 0 2-parrray1
+35.5597 41.1476 47.2436 48.2596 55.3715 56.8955 58.9275 63.4995 69.0874
+72.6434 66.0394 60.4515 55.8795 53.8475 53.8475 63.4995 68.0714 80.2633
+77.2153 80.2633 82.8033 76.1993 74.1674 75.9453 78.7393 81.2793 80.2633
+78.2313 74.1674 71.6274 73.6594 77.7233 81.7873 86.3593 85.8513 84.3273
+76.7073 72.6434 68.0714 68.0714 69.5954 70.7807 71.966 74.6754 75.4373
+76.1993 73.1514 68.0714 65.0234 62.4835 59.9435 55.3715 57.4035 55.3715
+48.7676 45.2116 45.2116 48.2596 52.3235 54.8635 54.8635 52.8315 51.3076
+44.7036 42.4176 38.6077 34.5437 37.0837 39.1157 37.0837 32.0037 30.4797
+29.4637 36.5757 38.6077 38.6077 () norm 0 0 1-parrrx1 504.446 () norm
+0 0 1-parrrx2 1 () norm 0 0 1-parrrx3 0 () norm 0 0 1-parrrx4 24 ()
+norm 0 0 1-parrrx5 1 () norm 0 0 1-parrrx6 0 () norm 0 0 1-parrrx7
+127 () arr 0 0 1-parrray1 58.9275 62.9915 67.5634 68.5794 61.9755 56.3875
+50.7996 47.7516 49.7836 54.8635 63.4995 72.1354 78.7393 83.3113 78.7393
+75.1833 73.1514 78.2313 83.8193 84.8353 71.1194 66.5474 64.5154 42.1636
+() norm 0 0 8-pshrx1 5.84 () norm 0 0 8-pshrx2 0 () norm 0 0 7-pshrx1
+4.54 () norm 0 0 7-pshrx2 0 () norm 0 0 6-pshrx1 3.66 () norm 0 0 6-pshrx2
+0 () norm 0 0 5-pshrx1 -5.85 () norm 0 0 5-pshrx2 0 () norm 0 0 1-soutrx1
+100 () norm 0 0 1-soutrx2 1 () norm 0 0 1-soutrx3 100 () norm 0 0 1-soutrx4
+1 () norm 0 0 4-pshrx1 -2 () norm 0 0 4-pshrx2 0 () norm 0 0 3-pshrx1
+-11.17 () norm 0 0 3-pshrx2 0 () norm 0 0 2-pshrx1 0 () norm 0 0 2-pshrx2
+0 () norm 0 0 1-pshrx1 1 () norm 0 0 1-pshrx2 0;

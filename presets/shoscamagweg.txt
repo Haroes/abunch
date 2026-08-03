@@ -1,0 +1,15 @@
+1 allmin 0 0 0 () norm 0 0 1-shcrx1 0 () norm 0 0 1-shcrx2 -1 () norm
+0 0 1-shcrx3 0 () norm 0 0 1-shcrx4 0 () norm 0 0 1-shcrx5 0 () norm
+0 0 1-shcrx6 0 () norm 0 0 1-shcrx7 0 () norm 0 0 1-shcrx8 0 () norm
+0 0 1-shcrx9 0 () norm 0 0 1-shcrx10 0 () norm 0 0 1-shcrx11 0 () norm
+0 0 1-shcrx12 0 () norm 0 0 1-shcrx13 0;
+2 allmax 0 0 0 () norm 0 0 1-shcrx1 1 () norm 0 0 1-shcrx2 5 () norm
+0 0 1-shcrx3 300 () norm 0 0 1-shcrx4 100 () norm 0 0 1-shcrx5 1 ()
+norm 0 0 1-shcrx6 235 () norm 0 0 1-shcrx7 73 () norm 0 0 1-shcrx8
+4 () norm 0 0 1-shcrx9 11 () norm 0 0 1-shcrx10 171 () norm 0 0 1-shcrx11
+11 () norm 0 0 1-shcrx12 346 () norm 0 0 1-shcrx13 208;
+3 mid 0 0 0 () norm 0 0 1-shcrx1 1 () norm 0 0 1-shcrx2 0 () norm 0
+0 1-shcrx3 123.81 () norm 0 0 1-shcrx4 50 () norm 0 0 1-shcrx5 0.5
+() norm 0 0 1-shcrx6 10 () norm 0 0 1-shcrx7 10 () norm 0 0 1-shcrx8
+2 () norm 0 0 1-shcrx9 1 () norm 0 0 1-shcrx10 10 () norm 0 0 1-shcrx11
+2 () norm 0 0 1-shcrx12 19 () norm 0 0 1-shcrx13 13;

@@ -1,0 +1,53 @@
+#N canvas 449 17 678 669 12;
+#X obj 27 772 cnv 15 400 30 empty empty !!!!! 160 14 0 14 -233017 -66577
+0;
+#X obj 29 488 cnv 15 400 30 empty empty inlet 160 14 0 14 -233017 -66577
+0;
+#X obj 49 141 cnv 15 400 30 empty empty panel 160 14 0 14 -233017 -66577
+0;
+#X text 34 527 (in- en uitgangen \, genummerd van links naar rechts)
+;
+#X text 24 695 outlet 1 =;
+#X text 27 580 inlet 1 =;
+#X text 28 628 inlet 2 =;
+#X text 33 196 schuiver 'freq' =;
+#X text 42 244 schuiver 'mod' =;
+#X obj 38 313 vradio 15 1 0 3 bizswav wsrwav LFO_wave 0 -8 0 12 -22433
+-1 -1 0;
+#X text 56 309 sine;
+#X text 58 324 tri;
+#X text 57 341 log;
+#X obj 33 398 vradio 15 1 0 4 osgsrel gtworrel relation 0 -8 0 12 -22367
+-1 -1 0;
+#X text 54 411 1;
+#X text 53 426 1.5;
+#X text 52 442 2;
+#X text 54 396 0.5;
+#X text 189 196 met deze schuiver verander je de snelheid (frequentie)
+van de modulator in het chorus effect.;
+#X text 166 297 = met deze knoppen kun je kiezen welke curve de modulator
+gebruikt (sinusgolf \, driehoeksgolf (triangel) of een logaritmische
+curve).;
+#X text 115 580 (audio) ingang voor de klank die door het chorus effect
+bewerkt zal worden;
+#X text 113 629 (event) ingang om de schuiver 'freq' te controleren
+;
+#X text 28 658 inlet 3 =;
+#X text 113 659 (event) ingang om de schuiver 'mod' te controleren
+;
+#X text 47 88 (dit object is een gewijzigde een aangepaste versie van
+de chorus in Rjlib van Frank Barknecht);
+#X text 188 245 met deze schuiver verander je de mate van modulatie
+in het chorus effect;
+#X text 165 389 = in dit chorus effect zijn 4 modulatoren werkzaam.
+Met deze knop kan je de verhouding tussen de snelheid van deze modulatoren
+bepalen (1= *2 \, *4 en *8 t.o.v. de snelheid van modulator 1 \; 2=
+*4 \, *8 en *16 \, ...);
+#X text 49 11 Zoals de naam van het object zegt \, is dit een 'chorus'
+effect \, een effect dat een eenstemmig doet klinkt als een koor of
+ensemble van gelijke instrumenten. Dit effect werkt het beste als je
+de twee (stereo) uitgangen gebruikt.;
+#X text 24 725 outlet 2 =;
+#X text 115 724 (audio) (rechter) uitgang voor het bewerkte geluid
+;
+#X text 115 694 (audio) (linker) uitgang voor het bewerkte geluid;

@@ -1,0 +1,30 @@
+1 symbol 0 0 0 () norm 0 0 1-soutrx1 77.126 () norm 0 0 1-soutrx2 1
+() norm 0 0 1-soutrx3 100 () norm 0 0 1-soutrx4 1 () sym 0 0 1-grsry1
+string-fis3.wav () sym 0 0 1-grsry2 kxpqwmk () sym 0 0 1-grsry3 kxpqwmk
+() norm 0 0 1-grsrx1 27 () norm 0 0 1-grsrx2 462 () norm 0 0 1-grsrx3
+49.5909 () norm 0 0 1-grsrx4 0 () norm 0 0 1-grsrx5 260 () norm 0 0
+1-grsrx6 0.0707071 () norm 0 0 1-grsrx7 40 () norm 0 0 1-grsrx8 0.111111
+() norm 0 0 1-grsrx9 69 () norm 0 0 1-grsrx10 0 () norm 0 0 1-grsrx11
+0.3089 () norm 0 0 1-grsrx12 0.199981 () norm 0 0 1-grsrx13 65.55 ()
+norm 0 0 1-grsrx14 186.495 () norm 0 0 1-grsrx15 18.0909 () norm 0
+0 1-grsrx16 100 () norm 0 0 1-grsrx17 1070.17 () norm 0 0 1-grsrx18
+-0.010101 () norm 0 0 1-grsrx19 0.010101 () norm 0 0 1-grsrx20 -1 ()
+norm 0 0 1-grsrx21 0 () norm 0 0 1-grsrx22 0 () norm 0 0 1-grsrx23
+0 () norm 0 0 1-grsrx24 0 () norm 0 0 1-grsrx25 0 () norm 0 0 1-grsrx26
+0 () norm 0 0 1-grsrx27 0 () norm 0 0 1-grsrx28 0 () norm 0 0 1-grsrx29
+0 () norm 0 0 1-grsrx30 0;
+2 staccato 0 0 0 () norm 0 0 1-soutrx1 99.9528 () norm 0 0 1-soutrx2
+1 () norm 0 0 1-soutrx3 100 () norm 0 0 1-soutrx4 1 () sym 0 0 1-grsry1
+string-fis3.wav () sym 0 0 1-grsry2 kxpqwmk () sym 0 0 1-grsry3 kxpqwmk
+() norm 0 0 1-grsrx1 27 () norm 0 0 1-grsrx2 462 () norm 0 0 1-grsrx3
+49.5909 () norm 0 0 1-grsrx4 0 () norm 0 0 1-grsrx5 260 () norm 0 0
+1-grsrx6 0.0707071 () norm 0 0 1-grsrx7 6.92913 () norm 0 0 1-grsrx8
+0.111111 () norm 0 0 1-grsrx9 69 () norm 0 0 1-grsrx10 0 () norm 0
+0 1-grsrx11 0.3089 () norm 0 0 1-grsrx12 0.199981 () norm 0 0 1-grsrx13
+66 () norm 0 0 1-grsrx14 0 () norm 0 0 1-grsrx15 18.0909 () norm 0
+0 1-grsrx16 100 () norm 0 0 1-grsrx17 403.838 () norm 0 0 1-grsrx18
+-0.010101 () norm 0 0 1-grsrx19 0.010101 () norm 0 0 1-grsrx20 -1 ()
+norm 0 0 1-grsrx21 0 () norm 0 0 1-grsrx22 0 () norm 0 0 1-grsrx23
+0 () norm 0 0 1-grsrx24 0 () norm 0 0 1-grsrx25 0 () norm 0 0 1-grsrx26
+0 () norm 0 0 1-grsrx27 0 () norm 0 0 1-grsrx28 0 () norm 0 0 1-grsrx29
+0 () norm 0 0 1-grsrx30 0;

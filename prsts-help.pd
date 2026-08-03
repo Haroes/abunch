@@ -1,0 +1,6 @@
+#N canvas 586 444 716 416 16;
+#X text 31 249 zie voorlopig ook /home/hans/Music/patch/own/vanalles/mimba-voice-specific-algo-1.pd;
+#X text 33 25 werkt zoals [presets] maar volledig onafhankelijk van [presets]: the messages om presets te beginnen saven zijn verschillend maar het formaat van de txt preset file is identiek aan [presets], f 66;
+#X text 33 116 Net zoals met [presets] moet je in de abstraction of een deel van de file het [pd presets] systeem voorzien maar de 'save- of open-messages' hebben vooraan een p toegevoegd:, f 65;
+#X text 28 180 psavepresetn (was in [presets] savepresetn) \; psavepresetx (was in [presets] savepresetx) \; ptoextfile (om lists te ontvangen) (was in [presets] toextfile) \;, f 66;
+#X text 29 322 en misschien ook deze file (is wel 1 maand ouder dan file hierboven): /home/hans/Music/patch/own/vanalles/test-prst-spec.pd, f 66;

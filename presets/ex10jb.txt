@@ -1,0 +1,35 @@
+1 simpel 0 0 0 () norm 0 0 4-panrx1 0.509678 () norm 0 0 3-panrx1 0.490322
+() norm 0 0 3-ntorx1 1 () norm 0 0 3-ntorx2 1 () norm 0 0 3-ntorx3
+25 () norm 0 0 3-ntorx4 1 () norm 0 0 2-shcrx1 1 () norm 0 0 2-shcrx2
+-1 () norm 0 0 2-shcrx3 100 () norm 0 0 2-shcrx4 97 () norm 0 0 2-shcrx5
+0.001 () norm 0 0 2-shcrx6 59 () norm 0 0 2-shcrx7 41 () norm 0 0 2-shcrx8
+2 () norm 0 0 2-shcrx9 11 () norm 0 0 2-shcrx10 13 () norm 0 0 2-shcrx11
+11 () norm 0 0 2-shcrx12 0.58 () norm 0 0 2-shcrx13 0.0073 () norm
+0 0 2-shcrx14 0.77 () norm 0 0 2-shcrx15 0.48 () norm 0 0 2-shcrx16
+22000 () norm 0 0 2-shcrx17 0 () norm 0 0 2-shcrx18 1 () norm 0 0 2-shcrx19
+100 () norm 0 0 89-shcrx1 1 () norm 0 0 89-shcrx2 -1 () norm 0 0 89-shcrx3
+100 () norm 0 0 89-shcrx4 74 () norm 0 0 89-shcrx5 0.001 () norm 0
+0 89-shcrx6 61 () norm 0 0 89-shcrx7 39 () norm 0 0 89-shcrx8 2 ()
+norm 0 0 89-shcrx9 11 () norm 0 0 89-shcrx10 10 () norm 0 0 89-shcrx11
+11 () norm 0 0 89-shcrx12 0.63 () norm 0 0 89-shcrx13 0.005 () norm
+0 0 89-shcrx14 0.69 () norm 0 0 89-shcrx15 0.53 () norm 0 0 89-shcrx16
+22000 () norm 0 0 89-shcrx17 0 () norm 0 0 89-shcrx18 1 () norm 0 0
+89-shcrx19 100 () norm 0 0 6-revrx1 100 () norm 0 0 6-revrx2 80 ()
+norm 0 0 6-revrx3 5000 () norm 0 0 6-revrx4 0 () norm 0 0 6-revrx5
+1 () norm 0 0 1-nvarx1 3 () norm 0 0 1-nvarx2 3 () norm 0 0 1-nvarx3
+0 () norm 0 0 1-nvarx4 0 () norm 0 0 66-soutrx1 100 () norm 0 0 66-soutrx2
+1 () norm 0 0 66-soutrx3 100 () norm 0 0 66-soutrx4 1 () norm 0 0 66-soutrx5
+0 () norm 0 0 3-pmprx1 30 () norm 0 0 3-pmprx2 75 () norm 0 0 3-pmprx3
+0.04 () norm 0 0 3-pmprx4 3 () norm 0 0 3-pmprx5 -0.04 () norm 0 0
+3-pmprx6 1 () norm 0 0 3-pmprx7 0.5 () norm 0 0 3-pmprx8 1 () norm
+0 0 5-nssrx1 -1 () norm 0 0 5-nssrx2 0 () norm 0 0 5-nssrx3 0 () norm
+0 0 5-nssrx4 20 () norm 0 0 5-nssrx5 60 () norm 0 0 5-nssrx6 0 () norm
+0 0 5-nssrx7 200 () norm 0 0 5-nssrx8 0 () norm 0 0 5-nssrx9 0 () norm
+0 0 5-nssrx10 0 () norm 0 0 5-nssrx11 20 () norm 0 0 5-nssrx12 20 ()
+norm 0 0 5-nssrx13 0 () norm 0 0 7-shcrx1 0 () norm 0 0 7-shcrx2 -1
+() norm 0 0 7-shcrx3 100 () norm 0 0 7-shcrx4 50 () norm 0 0 7-shcrx5
+0.001 () norm 0 0 7-shcrx6 30 () norm 0 0 7-shcrx7 10 () norm 0 0 7-shcrx8
+2 () norm 0 0 7-shcrx9 0 () norm 0 0 7-shcrx10 10 () norm 0 0 7-shcrx11
+0 () norm 0 0 7-shcrx12 30 () norm 0 0 7-shcrx13 30 () norm 0 0 7-shcrx14
+1 () norm 0 0 7-shcrx15 0 () norm 0 0 7-shcrx16 22000 () norm 0 0 7-shcrx17
+0 () norm 0 0 7-shcrx18 1 () norm 0 0 7-shcrx19 100;

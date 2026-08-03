@@ -1,0 +1,16 @@
+1 ok-rec 0 0 0 () sym 0 0 4-plfry1 /home/hans/Music/abunch/mum-waves-Bb.wav
+() sym 0 0 4-plfry2 kxpqwmk () sym 0 0 4-plfry3 kxpqwmk () norm 0 0
+4-plfrx1 0 () norm 0 0 4-plfrx2 1 () norm 0 0 4-plfrx3 65 () norm 0
+0 3-ozzrx1 0 () norm 0 0 3-ozzrx2 0 () norm 0 0 3-ozzrx3 1 () norm
+0 0 3-ozzrx4 12 () norm 0 0 3-ozzrx5 0 () norm 0 0 3-ozzrx6 0 () norm
+0 0 3-ozzrx7 1 () norm 0 0 3-ozzrx8 0 () norm 0 0 3-ozzrx9 0 () norm
+0 0 3-ozzrx10 1 () norm 0 0 3-ozzrx11 50 () norm 0 0 3-ozzrx12 90 ()
+norm 0 0 3-ozzrx13 500 () norm 0 0 3-ozzrx14 12 () norm 0 0 3-ozzrx15
+50 () norm 0 0 3-ozzrx16 50 () norm 0 0 3-ozzrx17 500 () norm 0 0 3-ozzrx18
+2.5 () norm 0 0 3-ozzrx19 0 () norm 0 0 3-ozzrx20 0.3 () norm 0 0 3-wavrx1
+0 () norm 0 0 3-wavrx2 1 () norm 0 0 3-wavrx3 62.1702 () norm 0 0 3-wavrx4
+0.0629921 () norm 0 0 3-wavrx5 126 () norm 0 0 3-wavrx6 1 () norm 0
+0 3-soutrx1 100 () norm 0 0 3-soutrx2 1 () norm 0 0 3-soutrx3 100 ()
+norm 0 0 3-soutrx4 1 () norm 0 0 3-soutrx5 0 () sym 0 0 3-plfry1 /home/hans/Music/tunes/rona-archives/audio-stories/6-shifting/Billy-Audrey-Dream-Angus.wav
+() sym 0 0 3-plfry2 kxpqwmk () sym 0 0 3-plfry3 kxpqwmk () norm 0 0
+3-plfrx1 0 () norm 0 0 3-plfrx2 1 () norm 0 0 3-plfrx3 0;

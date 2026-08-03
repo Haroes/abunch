@@ -1,0 +1,44 @@
+#N canvas 405 31 674 721 12;
+#X obj 34 498 cnv 15 400 30 empty empty inlet 160 14 0 14 -233017 -66577
+0;
+#X obj 49 141 cnv 15 400 30 empty empty panel 160 14 0 14 -233017 -66577
+0;
+#X text 40 585 Inlet 1 =;
+#X text 40 638 Inlet 2 =;
+#X text 44 24 Soundout verstuurt het binnenkomende geluid naar de uitgang
+van de klankkaart van je computer. Je kan het volume voor de linker-
+en rechteruitgang instellen en er zijn twee uitgangen die het geluid
+weer uitsturen (om het vb op te nemen of om soundout enkel als een
+object voor geluidsterkte te gebruiken).;
+#X obj 49 289 tgl 15 1 goq koq link 17 7 0 10 -262144 -1 -1 0 1;
+#X text 47 209 schuiver 'L':;
+#X text 48 227 schuiver 'R':;
+#X text 164 208 Hiermee stel je de geluidsterkte in van het het geluid
+dat binnenkomt op de linkeringang en op de rechteringang (ingang 2)
+;
+#X text 79 533 (in- en uitgangen \, genummerd van links naar rechts)
+;
+#X text 162 288 Als je dit aankruist \, zijn de twee schuivers voor
+de geluidssterkte ('L' en 'R') met elkaar verbonden;
+#X obj 44 356 tgl 15 0 \$1-soutsby \$1-soutrby computerout 17 7 0 10
+-262144 -1 -1 0 1;
+#X text 191 349 Als dit aangekruist staat wordt het geluid (na de instelling
+van het volume door de schuiver L en R) naar de uitgang van de klankkaart
+van je computer gestuurd en ook naar de uitgang van dit object. Als
+dit uit staat \, dan wordt het geluid enkel naar de uitgangen van dit
+object soundout gestuurd en kun je dit object als een eenvoudig object
+om het volume in te stellen gebruiken.;
+#X text 129 635 (audio) ingang (Rechts) voor het geluid dat naar de
+rechteruitgang van de computer en van dit object gestuurd wordt;
+#X text 128 583 (audio) ingang (Links) voor het geluid dat naar de
+linkeruitgang van de computer en van dit object gestuurd wordt;
+#X text 40 690 Inlet 3 =;
+#X text 38 716 Inlet 4 =;
+#X text 39 747 Outlet 1 =;
+#X text 39 795 Outlet 2 =;
+#X text 131 751 (audio) uitgang voor het geluid dat van de linkeringang
+komt (na de aanpassing met schuiver 'L' van de luidsterkte);
+#X text 134 796 (audio) uitgang voor het geluid dat van de tweede ingang
+komt (na de aanpassing met schuiver 'R' van de luidsterkte);
+#X text 133 688 (event) ingang om de schuiver 'L' te controleren;
+#X text 133 716 (event) ingang om de schuiver 'R' te controleren;

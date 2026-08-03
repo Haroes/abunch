@@ -1,0 +1,11 @@
+prst 17 : zeer lange stilte en dan zeer traag grondtoon mi (12.1ms) die aanzwelt en weer diminuendo doet;
+prst 20: minutenlange eerst percussief tot ca. 200sec met een opbouw een crescendo, ook, dan drone (nog af en toe percussie-achtig) en dan vanaf ca. 250sec enkel unisono toon/drone met weinig variatie, al enkele keren getest. ok doen met Fdel4_ms = 7.22 ms;
+prst 21: lange unisono die heel geleidelijk uitsterft, na ca. 2 a minuten (logischerwijs wat afhankelijk van hoe luid main out staat...;
+prst 22: met eerst een korte opbouw crescendo en dan lange diminuendo naar stilte, duurt ook ca. 2 a 3 minuten, verschil ts prst 21 is enkel AMP_*_1-2 en beetje P_LOP1;
+prst 23: enige verschil met 20 (daarop gebaseerd) is P_LOP1 = 80 dus wat hoger dan in prst 20, deze begint ook percussief (alhoewel meer toonhoogte, wat karplus-string-achtig) maar wordt nooit of pas na echt 1 saaie toon unisono, die toon komt er ook later bij dan in prst 20 maar na ca. 360-380sec;
+prst 24 klok na ca. 280sec dus ca. 4.5min zit dit vast op 1 toon rond si 7.24ms, klinkt wel mooi;
+prst 25 klok deze blijft wel stabiel, dus wordt geen unisono na een tijdje, enkel gui prmtrs couple en P_LOP3 zijn anders tov prst 24, met Freq2 = 5.75ms klinkt dit nog beter, dit is eigenlijk een loop;
+prst 27: ook wijs met couple = 9000;
+prst 29 = prst 27 met volume out gelijk en couple = 9000, varieert ook op 'lange termijn' GOED. Ook met freq2 = 5.5 blijft de onregelmatige timing-curve;
+prst 33: werkt ook met andere toonhoogtes als Fdel1_ms, bv. 1.124ms (i.e. rond 81.18 midi pitch);
+Fdel3 veranderen van 'pitch' fdel1 en fdel2 blijven in buurt van oorspronkelijke waarden, fdel4 blijft zelfde;

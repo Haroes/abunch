@@ -1,0 +1,32 @@
+1 stoval1 0 0 0 () sym 0 0 29-plfry1 /home/hans/Music/tunes/rona-archives/hans-archives/stones/stones-prst3.wav
+() sym 0 0 29-plfry2 kxpqwmk () sym 0 0 29-plfry3 kxpqwmk () norm 0
+0 29-plfrx1 1 () norm 0 0 29-plfrx2 1 () norm 0 0 29-plfrx3 65 () sym
+0 0 21-samry1 /home/hans/Music/tunes/rona-archives/hans-archives/stones/stones-falling-sA1.wav
+() sym 0 0 21-samry2 kxpqwmk () sym 0 0 21-samry3 kxpqwmk () norm 0
+0 21-samrx1 -19 () norm 0 0 21-samrx2 0 () norm 0 0 21-samrx3 1 ()
+norm 0 0 21-samrx4 0 () norm 0 0 21-samrx5 0 () norm 0 0 21-samrx6
+0 () norm 0 0 21-samrx7 0 () norm 0 0 21-samrx8 0 () sym 0 0 22-samry1
+/home/hans/Music/tunes/rona-archives/hans-archives/stones/stones-falling-sD1.wav
+() sym 0 0 22-samry2 kxpqwmk () sym 0 0 22-samry3 kxpqwmk () norm 0
+0 22-samrx1 -19.07 () norm 0 0 22-samrx2 0 () norm 0 0 22-samrx3 1
+() norm 0 0 22-samrx4 0 () norm 0 0 22-samrx5 0 () norm 0 0 22-samrx6
+0 () norm 0 0 22-samrx7 0 () norm 0 0 22-samrx8 0 () sym 0 0 23-samry1
+/home/hans/Music/tunes/rona-archives/hans-archives/stones/stones-falling-sE1.wav
+() sym 0 0 23-samry2 kxpqwmk () sym 0 0 23-samry3 kxpqwmk () norm 0
+0 23-samrx1 -18.97 () norm 0 0 23-samrx2 0 () norm 0 0 23-samrx3 1
+() norm 0 0 23-samrx4 0 () norm 0 0 23-samrx5 0 () norm 0 0 23-samrx6
+0 () norm 0 0 23-samrx7 0 () norm 0 0 23-samrx8 0 () sym 0 0 24-samry1
+/home/hans/Music/tunes/rona-archives/hans-archives/stones/stones-falling-sB2.wav
+() sym 0 0 24-samry2 kxpqwmk () sym 0 0 24-samry3 kxpqwmk () norm 0
+0 24-samrx1 -18.96 () norm 0 0 24-samrx2 0 () norm 0 0 24-samrx3 1
+() norm 0 0 24-samrx4 0 () norm 0 0 24-samrx5 0 () norm 0 0 24-samrx6
+0 () norm 0 0 24-samrx7 0 () norm 0 0 24-samrx8 0 () sym 0 0 25-samry1
+/home/hans/Music/tunes/rona-archives/hans-archives/stones/stones-falling-sC2.wav
+() sym 0 0 25-samry2 kxpqwmk () sym 0 0 25-samry3 kxpqwmk () norm 0
+0 25-samrx1 -19.08 () norm 0 0 25-samrx2 0 () norm 0 0 25-samrx3 0.95
+() norm 0 0 25-samrx4 0 () norm 0 0 25-samrx5 0 () norm 0 0 25-samrx6
+0 () norm 0 0 25-samrx7 0 () norm 0 0 25-samrx8 0 () norm 0 0 25-panrx1
+0.448819 () norm 0 0 24-panrx1 0.574803 () norm 0 0 23-panrx1 0.409449
+() norm 0 0 22-panrx1 0.527559 () norm 0 0 21-panrx1 0.488189 () norm
+0 0 21-soutrx1 100 () norm 0 0 21-soutrx2 1 () norm 0 0 21-soutrx3
+100 () norm 0 0 21-soutrx4 1 () norm 0 0 21-soutrx5 0;

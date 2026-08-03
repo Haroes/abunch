@@ -1,0 +1,64 @@
+1 noise1 0 0 0 () sym 0 0 1-plfry1 kxpqwmk () sym 0 0 1-plfry2 kxpqwmk
+() sym 0 0 1-plfry3 kxpqwmk () norm 0 0 1-plfrx1 0 () norm 0 0 1-plfrx2
+0.6 () norm 0 0 1-plfrx3 0 () norm 0 0 3-revrx1 95.2756 () norm 0 0
+3-revrx2 80 () norm 0 0 3-revrx3 5000 () norm 0 0 3-revrx4 0 () norm
+0 0 3-revrx5 1 () norm 0 0 4-panrx1 0.110236 () norm 0 0 3-panrx1 0.645669
+() norm 0 0 2-panrx1 0.826772 () norm 0 0 1-panrx1 0.330709 () norm
+0 0 2-revrx1 98.4252 () norm 0 0 2-revrx2 82.0866 () norm 0 0 2-revrx3
+5000 () norm 0 0 2-revrx4 75 () norm 0 0 2-revrx5 1 () norm 0 0 1-revrx1
+85.0394 () norm 0 0 1-revrx2 93.8976 () norm 0 0 1-revrx3 5000 () norm
+0 0 1-revrx4 113 () norm 0 0 1-revrx5 1 () sym 0 0 2-grary1 /home/hans/Music/tunes/rona-archives/hans-archives/stones/stones-falling-sA1.wav
+() sym 0 0 2-grary2 kxpqwmk () norm 0 0 2-grarx1 1 () norm 0 0 2-grarx2
+100 () norm 0 0 2-grarx3 134.039 () norm 0 0 2-grarx4 10 () norm 0
+0 2-grarx5 327.465 () norm 0 0 2-grarx6 0.242424 () norm 0 0 2-grarx7
+53.5433 () norm 0 0 2-grarx8 0.0454545 () norm 0 0 2-grarx9 45 () norm
+0 0 2-grarx10 0.909091 () norm 0 0 2-grarx11 0.5 () norm 0 0 2-grarx12
+0.442126 () norm 0 0 2-grarx13 0 () norm 0 0 2-grarx14 0 () norm 0
+0 2-grarx15 5.74803 () norm 0 0 2-grarx16 69 () norm 0 0 2-grarx17
+0 () norm 0 0 2-grarx18 0 () sym 0 0 1-grary1 /home/hans/Music/tunes/rona-archives/hans-archives/stones/stones-falling-sB2.wav
+() sym 0 0 1-grary2 kxpqwmk () norm 0 0 1-grarx1 1 () norm 0 0 1-grarx2
+4.7619 () norm 0 0 1-grarx3 125.976 () norm 0 0 1-grarx4 0 () norm
+0 0 1-grarx5 233.354 () norm 0 0 1-grarx6 0.050505 () norm 0 0 1-grarx7
+43.3071 () norm 0 0 1-grarx8 0.030303 () norm 0 0 1-grarx9 44 () norm
+0 0 1-grarx10 0 () norm 0 0 1-grarx11 0.460404 () norm 0 0 1-grarx12
+0.349528 () norm 0 0 1-grarx13 0 () norm 0 0 1-grarx14 0 () norm 0
+0 1-grarx15 7.30709 () norm 0 0 1-grarx16 69 () norm 0 0 1-grarx17
+0 () norm 0 0 1-grarx18 0 () norm 0 0 1-soutrx1 100 () norm 0 0 1-soutrx2
+1 () norm 0 0 1-soutrx3 100 () norm 0 0 1-soutrx4 1 () norm 0 0 1-soutrx5
+0 () sym 0 0 1-samry1 /home/hans/Music/tunes/rona-archives/hans-archives/stones/stones-falling-rubbing-enkel-oprapen.wav
+() sym 0 0 1-samry2 kxpqwmk () sym 0 0 1-samry3 kxpqwmk () norm 0 0
+1-samrx1 -19 () norm 0 0 1-samrx2 0 () norm 0 0 1-samrx3 1 () norm
+0 0 1-samrx4 24 () norm 0 0 1-samrx5 0 () norm 0 0 1-samrx6 0 () norm
+0 0 1-samrx7 0 () norm 0 0 1-samrx8 0;
+2 noise1-pan 0 0 0 () sym 0 0 1-plfry1  () sym 0 0 1-plfry2 kxpqwmk
+() sym 0 0 1-plfry3 kxpqwmk () norm 0 0 1-plfrx1 0 () norm 0 0 1-plfrx2
+0.6 () norm 0 0 1-plfrx3 0 () norm 0 0 3-revrx1 95.2756 () norm 0 0
+3-revrx2 80 () norm 0 0 3-revrx3 5000 () norm 0 0 3-revrx4 0 () norm
+0 0 3-revrx5 1 () norm 0 0 4-panrx1 0.204724 () norm 0 0 3-panrx1 0.606299
+() norm 0 0 2-panrx1 0.76378 () norm 0 0 1-panrx1 0.393701 () norm
+0 0 2-revrx1 98.4252 () norm 0 0 2-revrx2 82.0866 () norm 0 0 2-revrx3
+5000 () norm 0 0 2-revrx4 75 () norm 0 0 2-revrx5 1 () norm 0 0 1-revrx1
+85.0394 () norm 0 0 1-revrx2 93.8976 () norm 0 0 1-revrx3 5000 () norm
+0 0 1-revrx4 113 () norm 0 0 1-revrx5 1 () sym 0 0 2-grary1 /home/hans/Music/tunes/rona-archives/hans-archives/stones/stones-falling-sA1.wav
+() sym 0 0 2-grary2 kxpqwmk () norm 0 0 2-grarx1 1 () norm 0 0 2-grarx2
+100 () norm 0 0 2-grarx3 134.039 () norm 0 0 2-grarx4 10 () norm 0
+0 2-grarx5 327.465 () norm 0 0 2-grarx6 0.242424 () norm 0 0 2-grarx7
+52.7622 () norm 0 0 2-grarx8 0.0454545 () norm 0 0 2-grarx9 45 () norm
+0 0 2-grarx10 0.909091 () norm 0 0 2-grarx11 0.5 () norm 0 0 2-grarx12
+0.442126 () norm 0 0 2-grarx13 0 () norm 0 0 2-grarx14 0 () norm 0
+0 2-grarx15 5.74803 () norm 0 0 2-grarx16 69 () norm 0 0 2-grarx17
+0 () norm 0 0 2-grarx18 0 () sym 0 0 1-grary1 /home/hans/Music/tunes/rona-archives/hans-archives/stones/stones-falling-sB2.wav
+() sym 0 0 1-grary2 kxpqwmk () norm 0 0 1-grarx1 1 () norm 0 0 1-grarx2
+4.7619 () norm 0 0 1-grarx3 125.976 () norm 0 0 1-grarx4 0 () norm
+0 0 1-grarx5 233.354 () norm 0 0 1-grarx6 0.050505 () norm 0 0 1-grarx7
+43.3071 () norm 0 0 1-grarx8 0.030303 () norm 0 0 1-grarx9 44 () norm
+0 0 1-grarx10 0 () norm 0 0 1-grarx11 0.460404 () norm 0 0 1-grarx12
+0.349528 () norm 0 0 1-grarx13 0 () norm 0 0 1-grarx14 0 () norm 0
+0 1-grarx15 7.30709 () norm 0 0 1-grarx16 69 () norm 0 0 1-grarx17
+0 () norm 0 0 1-grarx18 0 () norm 0 0 1-soutrx1 100 () norm 0 0 1-soutrx2
+1 () norm 0 0 1-soutrx3 100 () norm 0 0 1-soutrx4 1 () norm 0 0 1-soutrx5
+0 () sym 0 0 1-samry1 /home/hans/Music/tunes/rona-archives/hans-archives/stones/stones-falling-rubbing-enkel-oprapen.wav
+() sym 0 0 1-samry2 kxpqwmk () sym 0 0 1-samry3 kxpqwmk () norm 0 0
+1-samrx1 -19 () norm 0 0 1-samrx2 0 () norm 0 0 1-samrx3 1 () norm
+0 0 1-samrx4 24 () norm 0 0 1-samrx5 0 () norm 0 0 1-samrx6 0 () norm
+0 0 1-samrx7 0 () norm 0 0 1-samrx8 0;

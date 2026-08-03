@@ -1,0 +1,22 @@
+#N canvas 332 70 591 398 12;
+#X obj 135 132 multi-seqn 1;
+#X obj 14 185 simple-sampler 1;
+#X obj 147 183 simple-sampler 2;
+#X obj 282 185 simple-sampler 3;
+#X obj 150 265 dac~;
+#X obj 144 216 panning 1;
+#X obj 419 113 presets ex2n;
+#X text 22 324 Preset 1 openen \, in multi-seqn op 'start/reset' klikken
+en de eerste 4 patronen uitproberen (met 'read_pattern_nr'). Er is
+1 preset met 4 patronen (in multi-seqn).;
+#X text 14 9 Een voorbeeld van het gebruik van het 'multi-seqn' object.
+Elk van de drie tracks of voices in 'multi-seqn' bepaalt de toonhoogte
+in 1 van de 'simple-sampler' objecten.;
+#X connect 0 0 1 0;
+#X connect 0 1 2 0;
+#X connect 0 2 3 0;
+#X connect 1 0 4 0;
+#X connect 2 0 5 0;
+#X connect 3 0 4 1;
+#X connect 5 0 4 0;
+#X connect 5 1 4 1;

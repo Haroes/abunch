@@ -1,0 +1,3 @@
+prst 2: met notch-filter ON en iets meer (main) feedback voor hoog register (balans laag-hoog zit niet goed in mimbacat strijk-2 prst;
+3 zelfde als kordax 2 preset of mimbacat 945 maar enkel met velo-demping;
+preset 4 : zoals 3 maar poging om hoge, luide iets minder scherp te maken door wat meer hoge wegfilteren en hoogste velocities te clippen;

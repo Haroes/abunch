@@ -1,0 +1,123 @@
+1 voor-prst1 0 0 0 () norm 0 0 1-skarx1 0 () norm 0 0 1-skarx2 0 ()
+norm 0 0 1-skarx3 0 () arr 0 0 1-skaray1 0.12 1 2 3 4 5 6.62 7.12 8
+9 10 11 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+0 0 0 0 0 0 0 0 0 () norm 0 0 1-ntorx1 1 () norm 0 0 1-ntorx2 1 ()
+norm 0 0 1-ntorx3 25 () norm 0 0 1-ntorx4 1 () sym 0 0 2-p8nry1 kxpqwmk
+() sym 0 0 2-p8nry2 kxpqwmk () sym 0 0 2-p8nry3 kxpqwmk () sym 0 0
+2-p8nry4 kxpqwmk () sym 0 0 2-p8nry5 kxpqwmk () sym 0 0 2-p8nry6 kxpqwmk
+() sym 0 0 2-p8nry7 kxpqwmk () sym 0 0 2-p8nry8 kxpqwmk () sym 0 0
+2-p8nry9 kxpqwmk () sym 0 0 2-p8nry10 kxpqwmk () sym 0 0 2-p8nry11
+kxpqwmk () sym 0 0 2-p8nry12 kxpqwmk () norm 0 0 2-p8nrx1 0 () norm
+0 0 2-p8nrx2 0 () norm 0 0 2-p8nrx3 0 () norm 0 0 2-p8nrx4 0 () norm
+0 0 2-p8nrx5 1 () norm 0 0 2-p8nrx6 0 () norm 0 0 2-p8nrx7 1 () norm
+0 0 2-p8nrx8 1 () norm 0 0 2-p8nrx9 0 () norm 0 0 2-p8nrx10 0 () norm
+0 0 2-p8nrx11 0 () norm 0 0 2-p8nrx12 0 () norm 0 0 2-p8nrx13 0.52381
+() norm 0 0 2-p8nrx14 0.5 () norm 0 0 2-p8nrx15 0.936508 () norm 0
+0 2-p8nrx16 0.015873 () norm 0 0 2-p8nrx17 0.5 () norm 0 0 2-p8nrx18
+0.5 () norm 0 0 2-p8nrx19 0.5 () norm 0 0 2-p8nrx20 0.5 () norm 0 0
+2-p8nrx21 0 () norm 0 0 2-p8nrx22 0 () norm 0 0 2-p8nrx23 0 () norm
+0 0 2-p8nrx24 0 () norm 0 0 2-p8nrx25 0 () norm 0 0 2-p8nrx26 0 ()
+norm 0 0 2-p8nrx27 0 () norm 0 0 2-p8nrx28 0 () sym 0 0 1-p8nry1 kxpqwmk
+() sym 0 0 1-p8nry2 kxpqwmk () sym 0 0 1-p8nry3 kxpqwmk () sym 0 0
+1-p8nry4 kxpqwmk () sym 0 0 1-p8nry5 kxpqwmk () sym 0 0 1-p8nry6 kxpqwmk
+() sym 0 0 1-p8nry7 kxpqwmk () sym 0 0 1-p8nry8 kxpqwmk () sym 0 0
+1-p8nry9 kxpqwmk () sym 0 0 1-p8nry10 kxpqwmk () sym 0 0 1-p8nry11
+kxpqwmk () sym 0 0 1-p8nry12 kxpqwmk () norm 0 0 1-p8nrx1 0 () norm
+0 0 1-p8nrx2 0 () norm 0 0 1-p8nrx3 0 () norm 0 0 1-p8nrx4 0 () norm
+0 0 1-p8nrx5 1 () norm 0 0 1-p8nrx6 1 () norm 0 0 1-p8nrx7 1 () norm
+0 0 1-p8nrx8 1 () norm 0 0 1-p8nrx9 1 () norm 0 0 1-p8nrx10 1 () norm
+0 0 1-p8nrx11 0 () norm 0 0 1-p8nrx12 0 () norm 0 0 1-p8nrx13 0.0952381
+() norm 0 0 1-p8nrx14 0.285714 () norm 0 0 1-p8nrx15 0.84127 () norm
+0 0 1-p8nrx16 0.714286 () norm 0 0 1-p8nrx17 0.571429 () norm 0 0 1-p8nrx18
+0.428571 () norm 0 0 1-p8nrx19 0.5 () norm 0 0 1-p8nrx20 0.5 () norm
+0 0 1-p8nrx21 0 () norm 0 0 1-p8nrx22 0 () norm 0 0 1-p8nrx23 0 ()
+norm 0 0 1-p8nrx24 0 () norm 0 0 1-p8nrx25 0 () norm 0 0 1-p8nrx26
+0 () norm 0 0 1-p8nrx27 0 () norm 0 0 1-p8nrx28 0 () sym 0 0 1-plfry1
+/home/hans/Music/abunch/00blaasdemo1-metro.wav () sym 0 0 1-plfry2
+kxpqwmk () sym 0 0 1-plfry3 kxpqwmk () norm 0 0 1-plfrx1 0 () norm
+0 0 1-plfrx2 1 () norm 0 0 1-plfrx3 65 () norm 0 0 5-soutrx1 100 ()
+norm 0 0 5-soutrx2 1 () norm 0 0 5-soutrx3 81.8898 () norm 0 0 5-soutrx4
+1 () norm 0 0 5-soutrx5 1 () norm 0 0 1-metrx1 96 () norm 0 0 1-metrx2
+4 () norm 0 0 1-metrx3 0 () norm 0 0 1-metrx4 249.192 () norm 0 0 2-revrx1
+96.8504 () norm 0 0 2-revrx2 80.9055 () norm 0 0 2-revrx3 6877.56 ()
+norm 0 0 2-revrx4 102 () norm 0 0 2-revrx5 1 () norm 0 0 1-revrx1 96.8504
+() norm 0 0 1-revrx2 82.0866 () norm 0 0 1-revrx3 5000 () norm 0 0
+1-revrx4 109 () norm 0 0 1-revrx5 1 () norm 0 0 1-soutrx1 100 () norm
+0 0 1-soutrx2 1 () norm 0 0 1-soutrx3 100 () norm 0 0 1-soutrx4 1 ()
+norm 0 0 1-soutrx5 0;
+2 prst16 0 0 0 () norm 0 0 3-revrx1 99.2126 () norm 0 0 3-revrx2 80
+() norm 0 0 3-revrx3 5000 () norm 0 0 3-revrx4 0 () norm 0 0 3-revrx5
+1 () norm 0 0 1-pmprx1 35 () norm 0 0 1-pmprx2 75 () norm 0 0 1-pmprx3
+0 () norm 0 0 1-pmprx4 1 () norm 0 0 1-pmprx5 0 () norm 0 0 1-pmprx6
+1 () norm 0 0 1-pmprx7 0.5 () norm 0 0 1-pmprx8 1 () norm 0 0 2-ruvorx1
+-12 () norm 0 0 2-ruvorx2 101.01 () norm 0 0 2-ruvorx3 4 () norm 0
+0 2-ruvorx4 1 () norm 0 0 2-ruvorx5 145.455 () norm 0 0 2-ruvorx6 20.7071
+() norm 0 0 2-ruvorx7 1 () norm 0 0 2-txprx1 1 () norm 0 0 2-txprx2
+0 () norm 0 0 2-txprx3 2 () norm 0 0 2-txprx4 2 () norm 0 0 2-txprx5
+30 () norm 0 0 2-txprx6 5 () norm 0 0 2-txprx7 30 () norm 0 0 2-txprx8
+0 () norm 0 0 1-txprx1 1 () norm 0 0 1-txprx2 0 () norm 0 0 1-txprx3
+2 () norm 0 0 1-txprx4 2 () norm 0 0 1-txprx5 30 () norm 0 0 1-txprx6
+5 () norm 0 0 1-txprx7 30 () norm 0 0 1-txprx8 0 () norm 0 0 1-ruvorx1
+-12 () norm 0 0 1-ruvorx2 101.01 () norm 0 0 1-ruvorx3 4 () norm 0
+0 1-ruvorx4 1 () norm 0 0 1-ruvorx5 145.455 () norm 0 0 1-ruvorx6 20.7071
+() norm 0 0 1-ruvorx7 1 () norm 0 0 1-skarx1 0 () norm 0 0 1-skarx2
+0 () norm 0 0 1-skarx3 0 () arr 0 0 1-skaray1 0.12 1 2 3 4 4.88 6 7.12
+8.62 9 10 11 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+0 0 0 0 0 0 0 0 0 0 0 0 () norm 0 0 1-ntorx1 1 () norm 0 0 1-ntorx2
+1 () norm 0 0 1-ntorx3 25 () norm 0 0 1-ntorx4 1 () sym 0 0 2-p8nry1
+kxpqwmk () sym 0 0 2-p8nry2 kxpqwmk () sym 0 0 2-p8nry3 kxpqwmk ()
+sym 0 0 2-p8nry4 kxpqwmk () sym 0 0 2-p8nry5 kxpqwmk () sym 0 0 2-p8nry6
+kxpqwmk () sym 0 0 2-p8nry7 kxpqwmk () sym 0 0 2-p8nry8 kxpqwmk ()
+sym 0 0 2-p8nry9 kxpqwmk () sym 0 0 2-p8nry10 kxpqwmk () sym 0 0 2-p8nry11
+kxpqwmk () sym 0 0 2-p8nry12 kxpqwmk () norm 0 0 2-p8nrx1 0 () norm
+0 0 2-p8nrx2 0 () norm 0 0 2-p8nrx3 0 () norm 0 0 2-p8nrx4 0 () norm
+0 0 2-p8nrx5 1 () norm 0 0 2-p8nrx6 0 () norm 0 0 2-p8nrx7 1 () norm
+0 0 2-p8nrx8 1 () norm 0 0 2-p8nrx9 1 () norm 0 0 2-p8nrx10 1 () norm
+0 0 2-p8nrx11 1 () norm 0 0 2-p8nrx12 1 () norm 0 0 2-p8nrx13 0.52381
+() norm 0 0 2-p8nrx14 0.5 () norm 0 0 2-p8nrx15 0.936508 () norm 0
+0 2-p8nrx16 0.015873 () norm 0 0 2-p8nrx17 0.904762 () norm 0 0 2-p8nrx18
+0 () norm 0 0 2-p8nrx19 0.793651 () norm 0 0 2-p8nrx20 0.285714 ()
+norm 0 0 2-p8nrx21 0 () norm 0 0 2-p8nrx22 0 () norm 0 0 2-p8nrx23
+0 () norm 0 0 2-p8nrx24 0 () norm 0 0 2-p8nrx25 0 () norm 0 0 2-p8nrx26
+0 () norm 0 0 2-p8nrx27 0 () norm 0 0 2-p8nrx28 0 () sym 0 0 1-p8nry1
+kxpqwmk () sym 0 0 1-p8nry2 kxpqwmk () sym 0 0 1-p8nry3 kxpqwmk ()
+sym 0 0 1-p8nry4 kxpqwmk () sym 0 0 1-p8nry5 kxpqwmk () sym 0 0 1-p8nry6
+kxpqwmk () sym 0 0 1-p8nry7 kxpqwmk () sym 0 0 1-p8nry8 kxpqwmk ()
+sym 0 0 1-p8nry9 kxpqwmk () sym 0 0 1-p8nry10 kxpqwmk () sym 0 0 1-p8nry11
+kxpqwmk () sym 0 0 1-p8nry12 kxpqwmk () norm 0 0 1-p8nrx1 0 () norm
+0 0 1-p8nrx2 0 () norm 0 0 1-p8nrx3 0 () norm 0 0 1-p8nrx4 0 () norm
+0 0 1-p8nrx5 1 () norm 0 0 1-p8nrx6 1 () norm 0 0 1-p8nrx7 1 () norm
+0 0 1-p8nrx8 1 () norm 0 0 1-p8nrx9 1 () norm 0 0 1-p8nrx10 1 () norm
+0 0 1-p8nrx11 0 () norm 0 0 1-p8nrx12 0 () norm 0 0 1-p8nrx13 0.0952381
+() norm 0 0 1-p8nrx14 0.285714 () norm 0 0 1-p8nrx15 0.84127 () norm
+0 0 1-p8nrx16 0.714286 () norm 0 0 1-p8nrx17 0.571429 () norm 0 0 1-p8nrx18
+0.428571 () norm 0 0 1-p8nrx19 0.5 () norm 0 0 1-p8nrx20 0.5 () norm
+0 0 1-p8nrx21 0 () norm 0 0 1-p8nrx22 0 () norm 0 0 1-p8nrx23 0 ()
+norm 0 0 1-p8nrx24 0 () norm 0 0 1-p8nrx25 0 () norm 0 0 1-p8nrx26
+0 () norm 0 0 1-p8nrx27 0 () norm 0 0 1-p8nrx28 0 () sym 0 0 1-plfry1
+/home/hans/Music/abunch/00blaasdemo1-metro.wav () sym 0 0 1-plfry2
+kxpqwmk () sym 0 0 1-plfry3 kxpqwmk () norm 0 0 1-plfrx1 0 () norm
+0 0 1-plfrx2 1 () norm 0 0 1-plfrx3 65 () norm 0 0 5-soutrx1 100 ()
+norm 0 0 5-soutrx2 1 () norm 0 0 5-soutrx3 81.8898 () norm 0 0 5-soutrx4
+1 () norm 0 0 5-soutrx5 1 () norm 0 0 1-metrx1 96 () norm 0 0 1-metrx2
+4 () norm 0 0 1-metrx3 0 () norm 0 0 1-metrx4 249.192 () norm 0 0 2-revrx1
+96.8504 () norm 0 0 2-revrx2 80.9055 () norm 0 0 2-revrx3 6877.56 ()
+norm 0 0 2-revrx4 102 () norm 0 0 2-revrx5 1 () norm 0 0 1-revrx1 96.8504
+() norm 0 0 1-revrx2 82.0866 () norm 0 0 1-revrx3 5000 () norm 0 0
+1-revrx4 109 () norm 0 0 1-revrx5 1 () norm 0 0 1-soutrx1 100 () norm
+0 0 1-soutrx2 1 () norm 0 0 1-soutrx3 100 () norm 0 0 1-soutrx4 1 ()
+norm 0 0 1-soutrx5 0;

@@ -1,0 +1,69 @@
+#N canvas 71 3 694 737 12;
+#X obj 36 480 cnv 15 400 30 empty empty inlet_outlet 160 14 0 14 -233017
+-66577 0;
+#X obj 49 115 cnv 15 400 30 empty empty panel 160 14 0 14 -233017 -66577
+0;
+#X text 38 562 Inlet 1 =;
+#X text 17 244 schuiver 'tempo':;
+#X obj 50 183 tgl 30 0 zzzstart zzzrstart start -5 -8 0 10 -262144
+-1 -1 0 1;
+#X obj 42 285 bng 15 250 50 0 \$1-clmssync \$1-clmrsync sync 17 7 0
+10 -262144 -1 -1;
+#X text 110 282 = als je hierop klikt \, synchroniseer je de nevenklokken
+zodat ze op een tik van de hoofdklok beginnen.;
+#X obj 36 343 cnv 15 40 100 empty empty out2 0 6 0 10 -261149 -66577
+0;
+#X obj 78 343 cnv 15 40 100 empty empty out3 0 6 0 10 -148737 -66577
+0;
+#X obj 40 361 tgl 15 0 kkkiio ggggio / 20 7 0 10 -262144 -1 -1 0 1
+;
+#X obj 38 377 nbx 3 14 0 1e+037 0 0 rrrpio wwpio empty 0 -8 0 10 -262144
+-1 -1 0 256;
+#X obj 82 361 tgl 15 0 aaaio fffio / 20 7 0 10 -262144 -1 -1 0 1;
+#X obj 80 377 nbx 3 14 0 1e+037 0 0 qqqio wwwpio empty 0 -8 0 10 -262144
+-1 -1 0 256;
+#X text 74 522 (in- en uitgangen \, genummerd van links naar rechts)
+;
+#X text 37 697 Outlet 1;
+#X text 104 698 = uitgang voor het signaal van klok 1 (hoofdklok);
+#X text 37 718 Outlet 2;
+#X text 37 738 Outlet 3;
+#X text 37 758 Outlet 4;
+#X text 37 778 Outlet 5;
+#X text 103 719 = uitgang voor het signaal van klok 2 (nevenklok);
+#X text 104 739 = uitgang voor het signaal van klok 3 (nevenklok);
+#X text 107 758 = uitgang voor het signaal van klok 4 (nevenklok);
+#X text 104 779 = uitgang voor het signaal van klok 5 (nevenklok);
+#X text 37 798 Outlet 6;
+#X text 104 799 = uitgang voor het signaal van klok 6 (nevenklok);
+#X text 157 244 tempo voor de hoofdklok;
+#X obj 119 343 vradio 50 1 0 2 zapat zaat pattern 4 -8 0 10 -262144
+-1 -1 0;
+#X obj 40 404 tgl 15 0 kkkiio ggggio / 20 7 0 10 -262144 -1 -1 0 1
+;
+#X obj 38 420 nbx 3 14 0 1e+037 0 0 rrrpio wwpio empty 0 -8 0 10 -262144
+-1 -1 0 256;
+#X obj 82 404 tgl 15 0 aaaio fffio / 20 7 0 10 -262144 -1 -1 0 1;
+#X obj 80 420 nbx 3 14 0 1e+037 0 0 qqqio wwwpio empty 0 -8 0 10 -262144
+-1 -1 0 256;
+#X text 186 343 = In de kolom 'out2' stel je het tempo in van de tweede
+klok (nevenklok) als een verhouding tot de hoofdklok. Maal twee (*
+in de schakelaar \, 2 in de number box) is een dubbel zo traag tempo
+\, /2 is dubbel zo snel \, ... Op dezelfde manier kan je in de kolom
+'out3' het tempo van de derde klok veranderen. In de kolom pattern
+kun je door in het juiste vakje te klikken het patroon selecteren.
+;
+#X text 38 602 Inlet 2 =;
+#X text 48 26 'multi-clock' is een klok waarmee je verschillende -met
+elkaar verwante- tempi kunt uitsturen. Uitgang 1 verstuurt het signaal
+van de hoofdklok en de uitgangen 2 tot 6 de 'nevenklokken'.;
+#X text 125 602 ingang om de knoppen 'pattern' te controleren. Er zijn
+4 patronen \, patroon 1 wordt geselecteerd door de waarde 1 \, patroon
+2 door waarde 2 \, enz. te versturen naar deze ingang.;
+#X text 108 177 = hiermee zet je de hoofd- en nevenklokken aan (=aangekruist)
+\; zolang deze schakelaar niet aanstaat wordt er geen kloksignaal verstuurd.
+;
+#X text 125 562 ingang om de 'start' schakelaar van de klok aan te
+zetten (0 = uit \, positief getal = aan);
+#X text 125 657 ingang om de schuiver 'tempo' te controleren;
+#X text 38 657 Inlet 3 =;

@@ -1,0 +1,6 @@
+1 zero12 0 0 0 () norm 0 0 4-ntorx1 0 () norm 0 0 4-ntorx2 1 () norm
+0 0 4-ntorx3 34 () norm 0 0 4-ntorx4 0;
+2 t101 0 0 0 () norm 0 0 4-ntorx1 1 () norm 0 0 4-ntorx2 0 () norm
+0 0 4-ntorx3 101 () norm 0 0 4-ntorx4 1;
+3 allposit 0 0 0 () norm 0 0 4-ntorx1 1 () norm 0 0 4-ntorx2 1 () norm
+0 0 4-ntorx3 100 () norm 0 0 4-ntorx4 1;

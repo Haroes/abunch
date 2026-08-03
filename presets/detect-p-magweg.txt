@@ -1,0 +1,51 @@
+1 start 0 0 0 () norm 0 0 1-dtprx1 1 () norm 0 0 1-dtprx2 24 () norm
+0 0 1-dtprx3 120 () norm 0 0 1-dtprx4 35 () norm 0 0 1-dtprx5 75 ()
+norm 0 0 1-dtprx6 0.5 () norm 0 0 1-dtprx7 0 () norm 0 0 1-dtprx8 0
+() norm 0 0 1-dtprx9 0.01 () norm 0 0 1-dtprx10 48 () norm 0 0 1-dtprx11
+66 () norm 0 0 1-dtprx12 0 () norm 0 0 1-dtprx13 10 () norm 0 0 1-dtprx14
+0 () norm 0 0 1-dtprx15 0 () norm 0 0 102-wvtrx1 0 () norm 0 0 102-wvtrx2
+0 () norm 0 0 102-wvtrx3 0 () norm 0 0 102-wvtrx4 0 () norm 0 0 102-wvtrx5
+0 () norm 0 0 102-wvtrx6 0 () norm 0 0 102-wvtrx7 0 () norm 0 0 102-wvtrx8
+0 () norm 0 0 102-wvtrx9 0 () norm 0 0 102-wvtrx10 0 () norm 0 0 102-wvtrx11
+0 () norm 0 0 102-wvtrx12 0 () norm 0 0 102-wvtrx13 0 () norm 0 0 102-wvtrx14
+0 () norm 0 0 102-wvtrx15 0 () norm 0 0 102-wvtrx16 0 () norm 0 0 102-wvtrx17
+60 () norm 0 0 102-wvtrx18 0 () norm 0 0 102-wvtrx19 0 () norm 0 0
+102-wvtrx20 100 () norm 0 0 102-wavrx1 0 () norm 0 0 102-wavrx2 0 ()
+norm 0 0 102-wavrx3 0 () norm 0 0 102-wavrx4 0 () norm 0 0 102-wavrx5
+100 () norm 0 0 102-wavrx6 1 () norm 0 0 101-wavrx1 0 () norm 0 0 101-wavrx2
+0 () norm 0 0 101-wavrx3 0 () norm 0 0 101-wavrx4 0 () norm 0 0 101-wavrx5
+100 () norm 0 0 101-wavrx6 1;
+2 lowest 0 0 0 () norm 0 0 1-dtprx1 0 () norm 0 0 1-dtprx2 0 () norm
+0 0 1-dtprx3 0 () norm 0 0 1-dtprx4 0 () norm 0 0 1-dtprx5 0 () norm
+0 0 1-dtprx6 0 () norm 0 0 1-dtprx7 0 () norm 0 0 1-dtprx8 0 () norm
+0 0 1-dtprx9 0 () norm 0 0 1-dtprx10 0 () norm 0 0 1-dtprx11 0 () norm
+0 0 1-dtprx12 0 () norm 0 0 1-dtprx13 0 () norm 0 0 1-dtprx14 0 ()
+norm 0 0 1-dtprx15 0 () norm 0 0 102-wvtrx1 0 () norm 0 0 102-wvtrx2
+0 () norm 0 0 102-wvtrx3 0 () norm 0 0 102-wvtrx4 0 () norm 0 0 102-wvtrx5
+0 () norm 0 0 102-wvtrx6 0 () norm 0 0 102-wvtrx7 0 () norm 0 0 102-wvtrx8
+0 () norm 0 0 102-wvtrx9 0 () norm 0 0 102-wvtrx10 0 () norm 0 0 102-wvtrx11
+0 () norm 0 0 102-wvtrx12 0 () norm 0 0 102-wvtrx13 0 () norm 0 0 102-wvtrx14
+0 () norm 0 0 102-wvtrx15 0 () norm 0 0 102-wvtrx16 0 () norm 0 0 102-wvtrx17
+60 () norm 0 0 102-wvtrx18 0 () norm 0 0 102-wvtrx19 0 () norm 0 0
+102-wvtrx20 100 () norm 0 0 102-wavrx1 0 () norm 0 0 102-wavrx2 0 ()
+norm 0 0 102-wavrx3 0 () norm 0 0 102-wavrx4 0 () norm 0 0 102-wavrx5
+100 () norm 0 0 102-wavrx6 1 () norm 0 0 101-wavrx1 0 () norm 0 0 101-wavrx2
+0 () norm 0 0 101-wavrx3 0 () norm 0 0 101-wavrx4 0 () norm 0 0 101-wavrx5
+100 () norm 0 0 101-wavrx6 1;
+3 hi 0 0 0 () norm 0 0 1-dtprx1 3 () norm 0 0 1-dtprx2 24 () norm 0
+0 1-dtprx3 108 () norm 0 0 1-dtprx4 35 () norm 0 0 1-dtprx5 70 () norm
+0 0 1-dtprx6 0.9 () norm 0 0 1-dtprx7 1 () norm 0 0 1-dtprx8 1 () norm
+0 0 1-dtprx9 0.1 () norm 0 0 1-dtprx10 48 () norm 0 0 1-dtprx11 96
+() norm 0 0 1-dtprx12 1 () norm 0 0 1-dtprx13 10 () norm 0 0 1-dtprx14
+1 () norm 0 0 1-dtprx15 12 () norm 0 0 102-wvtrx1 0 () norm 0 0 102-wvtrx2
+0 () norm 0 0 102-wvtrx3 0 () norm 0 0 102-wvtrx4 0 () norm 0 0 102-wvtrx5
+0 () norm 0 0 102-wvtrx6 0 () norm 0 0 102-wvtrx7 0 () norm 0 0 102-wvtrx8
+0 () norm 0 0 102-wvtrx9 0 () norm 0 0 102-wvtrx10 0 () norm 0 0 102-wvtrx11
+0 () norm 0 0 102-wvtrx12 0 () norm 0 0 102-wvtrx13 0 () norm 0 0 102-wvtrx14
+0 () norm 0 0 102-wvtrx15 0 () norm 0 0 102-wvtrx16 0 () norm 0 0 102-wvtrx17
+60 () norm 0 0 102-wvtrx18 0 () norm 0 0 102-wvtrx19 0 () norm 0 0
+102-wvtrx20 100 () norm 0 0 102-wavrx1 0 () norm 0 0 102-wavrx2 0 ()
+norm 0 0 102-wavrx3 0 () norm 0 0 102-wavrx4 0 () norm 0 0 102-wavrx5
+100 () norm 0 0 102-wavrx6 1 () norm 0 0 101-wavrx1 0 () norm 0 0 101-wavrx2
+0 () norm 0 0 101-wavrx3 0 () norm 0 0 101-wavrx4 0 () norm 0 0 101-wavrx5
+100 () norm 0 0 101-wavrx6 1;

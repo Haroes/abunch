@@ -1,0 +1,41 @@
+1 symbol 0 0 0 () norm 0 0 7-pshrx1 0 () norm 0 0 7-pshrx2 0 () norm
+0 0 6-pshrx1 0 () norm 0 0 6-pshrx2 0 () norm 0 0 5-pshrx1 0 () norm
+0 0 5-pshrx2 0 () norm 0 0 4-pshrx1 -2 () norm 0 0 4-pshrx2 0 () sym
+0 0 2-lhfry1 kxpqwmk () sym 0 0 2-lhfry2 kxpqwmk () sym 0 0 2-lhfry3
+kxpqwmk () sym 0 0 2-lhfry4 kxpqwmk () sym 0 0 2-lhfry5 kxpqwmk ()
+sym 0 0 2-lhfry6 kxpqwmk () sym 0 0 2-lhfry7 kxpqwmk () sym 0 0 2-lhfry8
+kxpqwmk () sym 0 0 2-lhfry9 kxpqwmk () sym 0 0 2-lhfry10 kxpqwmk ()
+sym 0 0 2-lhfry11 kxpqwmk () sym 0 0 2-lhfry12 kxpqwmk () sym 0 0 2-lhfry13
+kxpqwmk () sym 0 0 2-lhfry14 kxpqwmk () sym 0 0 2-lhfry15 kxpqwmk ()
+sym 0 0 2-lhfry16 kxpqwmk () sym 0 0 2-lhfry17 kxpqwmk () sym 0 0 2-lhfry18
+kxpqwmk () sym 0 0 2-lhfry19 kxpqwmk () sym 0 0 2-lhfry20 kxpqwmk ()
+sym 0 0 2-lhfry21 kxpqwmk () sym 0 0 2-lhfry22 kxpqwmk () sym 0 0 2-lhfry23
+kxpqwmk () sym 0 0 2-lhfry24 kxpqwmk () sym 0 0 2-lhfry25 kxpqwmk ()
+sym 0 0 2-lhfry26 kxpqwmk () sym 0 0 2-lhfry27 kxpqwmk () sym 0 0 2-lhfry28
+kxpqwmk () sym 0 0 2-lhfry29 kxpqwmk () sym 0 0 2-lhfry30 kxpqwmk ()
+sym 0 0 2-lhfry31 kxpqwmk () sym 0 0 2-lhfry32 kxpqwmk () norm 0 0
+2-lhfrx1 1 () norm 0 0 2-lhfrx2 127 () norm 0 0 2-lhfrx3 100 () norm
+0 0 2-lhfrx4 0 () norm 0 0 2-lhfrx5 0 () norm 0 0 2-lhfrx6 0 () norm
+0 0 2-lhfrx7 0 () norm 0 0 2-lhfrx8 0 () arr 0 0 2-lhfray1 () sym 0
+0 1-lhfry1 kxpqwmk () sym 0 0 1-lhfry2 kxpqwmk () sym 0 0 1-lhfry3
+kxpqwmk () sym 0 0 1-lhfry4 kxpqwmk () sym 0 0 1-lhfry5 kxpqwmk ()
+sym 0 0 1-lhfry6 kxpqwmk () sym 0 0 1-lhfry7 kxpqwmk () sym 0 0 1-lhfry8
+kxpqwmk () sym 0 0 1-lhfry9 kxpqwmk () sym 0 0 1-lhfry10 kxpqwmk ()
+sym 0 0 1-lhfry11 kxpqwmk () sym 0 0 1-lhfry12 kxpqwmk () sym 0 0 1-lhfry13
+kxpqwmk () sym 0 0 1-lhfry14 kxpqwmk () sym 0 0 1-lhfry15 kxpqwmk ()
+sym 0 0 1-lhfry16 kxpqwmk () sym 0 0 1-lhfry17 kxpqwmk () sym 0 0 1-lhfry18
+kxpqwmk () sym 0 0 1-lhfry19 kxpqwmk () sym 0 0 1-lhfry20 kxpqwmk ()
+sym 0 0 1-lhfry21 kxpqwmk () sym 0 0 1-lhfry22 kxpqwmk () sym 0 0 1-lhfry23
+kxpqwmk () sym 0 0 1-lhfry24 kxpqwmk () sym 0 0 1-lhfry25 kxpqwmk ()
+sym 0 0 1-lhfry26 kxpqwmk () sym 0 0 1-lhfry27 kxpqwmk () sym 0 0 1-lhfry28
+kxpqwmk () sym 0 0 1-lhfry29 kxpqwmk () sym 0 0 1-lhfry30 kxpqwmk ()
+sym 0 0 1-lhfry31 kxpqwmk () sym 0 0 1-lhfry32 kxpqwmk () norm 0 0
+1-lhfrx1 0 () norm 0 0 1-lhfrx2 0 () norm 0 0 1-lhfrx3 0 () norm 0
+0 1-lhfrx4 0 () norm 0 0 1-lhfrx5 0 () norm 0 0 1-lhfrx6 0 () norm
+0 0 1-lhfrx7 0 () norm 0 0 1-lhfrx8 0 () arr 0 0 1-lhfray1 () norm
+0 0 1-ma4rx1 0 () norm 0 0 1-ma4rx2 0 () norm 0 0 1-ma4rx3 0 () norm
+0 0 1-ma4rx4 0 () norm 0 0 1-ma4rx5 0 () norm 0 0 1-ma4rx6 0 () norm
+0 0 1-ma4rx7 0 () norm 0 0 1-ma4rx8 0 () norm 0 0 1-ma4rx9 0 () norm
+0 0 1-ma4rx10 0 () norm 0 0 1-ma4rx11 0 () norm 0 0 1-ma4rx12 0 ()
+norm 0 0 1-ma4rx13 0 () norm 0 0 1-ma4rx14 0 () norm 0 0 1-ma4rx15
+0 () norm 0 0 1-ma4rx16 0;

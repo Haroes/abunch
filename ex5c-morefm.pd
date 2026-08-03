@@ -1,0 +1,39 @@
+#N canvas 396 27 693 461 12;
+#X obj 30 313 sound-out 1;
+#X obj 97 190 random-out 1;
+#X obj 147 65 keyboard-azerty 1;
+#X obj 37 29 clock 1;
+#X obj 404 319 presets ex5c;
+#X obj 37 234 simple-fm 1;
+#X obj 37 277 envelopes 1;
+#X obj 37 106 trigger bang float;
+#X text 201 104 -> eerst het kloksignaal versturen om een enveloppe
+te produceren;
+#X text 294 69 -> toonhoogtes (van toetsenbord);
+#X text 193 146 -> en dan de toonhoogte van 'keyboard-azerty' versturen
+als toonhoogte (pitch) voor de FM-synthese in 'simple-fm';
+#X text 207 189 -> willekeurige waarden om de index in 'simple-fm'
+te controleren;
+#X obj 37 145 float;
+#X text 136 277 -> amplitude enveloppe;
+#X text 142 233 -> produceren van een FM toon;
+#X obj 47 445 bng 10 250 50 0 empty empty empty 17 7 0 10 -258113 -1
+-1;
+#X text 20 360 <1> Preset 1 openen (er zijn maar 2 presets);
+#X text 18 383 <2> In 'clock 1' op start klikken.;
+#X text 19 406 <3> Met computerkeyboard spelen...;
+#X text 68 439 = basis Pd object (niet Abunch);
+#X obj 25 152 bng 10 250 50 0 empty empty empty 17 7 0 10 -258113 -1
+-1;
+#X obj 25 112 bng 10 250 50 0 empty empty empty 17 7 0 10 -258113 -1
+-1;
+#X connect 1 0 5 1;
+#X connect 2 0 12 1;
+#X connect 3 0 7 0;
+#X connect 3 1 1 2;
+#X connect 5 0 6 0;
+#X connect 6 0 0 0;
+#X connect 6 0 0 1;
+#X connect 7 0 12 0;
+#X connect 7 1 6 1;
+#X connect 12 0 5 0;

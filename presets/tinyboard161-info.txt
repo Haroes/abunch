@@ -1,0 +1,9 @@
+ruis-element in 'tinyboard' komt van MAIN-NOISE-IMP lange dur_ms;
+OPM: preset 1 hieronder is door vergissing weg, maar prst 7 is daar
+op gebaseerd.;
+1 postFB straigth-FB aan met lange holdT en enkel end-val. FB kan nog
+verfijnder afgesteld worden... Door gui 'real-end' (straigth-FB) te
+veranderen is de FB minder agressief-plots;
+2 dit is de originele prst 161 uit mimbacat;
+3 scherpere attack : vooral dur_main is nu korter, is 1 ipv 7, main-noise-imp
+ook korter en iets luider;

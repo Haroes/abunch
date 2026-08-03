@@ -1,0 +1,26 @@
+1 magweg 0 0 0 () sym 0 0 2139-samry1 /home/hans/Music/soundfonts/sfz-samples/Discord-SFZ-GM-Bank-master/Discord GM/Drums/001-Standard Kit/Clap_rr1.wav
+() sym 0 0 2139-samry2 kxpqwmk () sym 0 0 2139-samry3 kxpqwmk () norm
+0 0 2139-samrx1 0 () norm 0 0 2139-samrx2 0 () norm 0 0 2139-samrx3
+1 () norm 0 0 2139-samrx4 0 () norm 0 0 2139-samrx5 0 () norm 0 0 2139-samrx6
+0 () norm 0 0 2139-samrx7 0 () norm 0 0 2139-samrx8 0 () sym 0 0 2135-samry1
+/home/hans/Music/soundfonts/sfz-samples/Discord-SFZ-GM-Bank-master/Discord GM/Drums/001-Standard Kit/Kick 1.aif
+() sym 0 0 2135-samry2 kxpqwmk () sym 0 0 2135-samry3 kxpqwmk () norm
+0 0 2135-samrx1 0 () norm 0 0 2135-samrx2 0 () norm 0 0 2135-samrx3
+1 () norm 0 0 2135-samrx4 0 () norm 0 0 2135-samrx5 0 () norm 0 0 2135-samrx6
+0 () norm 0 0 2135-samrx7 0 () norm 0 0 2135-samrx8 0 () sym 0 0 2100-p8nry1
+kxpqwmk () sym 0 0 2100-p8nry2 kxpqwmk () sym 0 0 2100-p8nry3 kxpqwmk
+() sym 0 0 2100-p8nry4 kxpqwmk () sym 0 0 2100-p8nry5 kxpqwmk () sym
+0 0 2100-p8nry6 kxpqwmk () sym 0 0 2100-p8nry7 kxpqwmk () sym 0 0 2100-p8nry8
+kxpqwmk () sym 0 0 2100-p8nry9 kxpqwmk () sym 0 0 2100-p8nry10 kxpqwmk
+() sym 0 0 2100-p8nry11 kxpqwmk () sym 0 0 2100-p8nry12 kxpqwmk ()
+norm 0 0 2100-p8nrx1 0 () norm 0 0 2100-p8nrx2 0 () norm 0 0 2100-p8nrx3
+0 () norm 0 0 2100-p8nrx4 0 () norm 0 0 2100-p8nrx5 1 () norm 0 0 2100-p8nrx6
+0 () norm 0 0 2100-p8nrx7 0 () norm 0 0 2100-p8nrx8 0 () norm 0 0 2100-p8nrx9
+1 () norm 0 0 2100-p8nrx10 0 () norm 0 0 2100-p8nrx11 0 () norm 0 0
+2100-p8nrx12 0 () norm 0 0 2100-p8nrx13 0.5 () norm 0 0 2100-p8nrx14
+0.5 () norm 0 0 2100-p8nrx15 0.5 () norm 0 0 2100-p8nrx16 0.5 () norm
+0 0 2100-p8nrx17 0.587302 () norm 0 0 2100-p8nrx18 0.5 () norm 0 0
+2100-p8nrx19 0.5 () norm 0 0 2100-p8nrx20 0.5 () norm 0 0 2100-p8nrx21
+0 () norm 0 0 2100-p8nrx22 0 () norm 0 0 2100-p8nrx23 0 () norm 0 0
+2100-p8nrx24 0 () norm 0 0 2100-p8nrx25 0 () norm 0 0 2100-p8nrx26
+0 () norm 0 0 2100-p8nrx27 0 () norm 0 0 2100-p8nrx28 0;

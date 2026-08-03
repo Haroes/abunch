@@ -1,0 +1,25 @@
+1 inittt 0 0 0 () sym 0 0 1-mmbf1y1 init1 () sym 0 0 1-mmbf1y2 init2
+() sym 0 0 1-mmbf1y3 init3 () sym 0 0 1-mmbf1y4 init4 () sym 0 0 1-mmbf1y5
+init5 () sym 0 0 1-mmbf1y6 init6 () norm 0 0 1-mmbf1x1 2 () norm 0
+0 1-mmbf1x2 12 () norm 0 0 1-mmbf1x3 1 () norm 0 0 1-mmbf1x4 1 () norm
+0 0 1-mmbf1x5 3 () norm 0 0 1-mmbf1x6 0 () norm 0 0 1-mmbf1x7 0 ()
+norm 0 0 1-mmbf1x8 0 () norm 0 0 1-mmbf1x9 0 () norm 0 0 1-mmbf1x10
+0 () norm 0 0 1-mmbf1x11 0 () norm 0 0 1-mmbf1x12 0 () norm 0 0 1-mmbf1x13
+0 () norm 0 0 1-mmbf1x14 0 () norm 0 0 1-mmbf1x15 0 () norm 0 0 1-mmbf1x16
+0 () norm 0 0 1-mmbf1x17 0 () norm 0 0 1-mmbf1x18 0 () norm 0 0 1-mmbf1x19
+0 () norm 0 0 1-mmbf1x20 0 () norm 0 0 1-mmbf1x21 0 () norm 0 0 1-mmbf1x22
+0 () norm 0 0 1-mmbf1x23 0 () ttx 0 0 1-mmbf1text1 1-mmbf1lookuptext-1-inittt
+;
+2 other 0 0 0 () sym 0 0 1-mmbf1y1 dit () sym 0 0 1-mmbf1y2 is () sym
+0 0 1-mmbf1y3 maar () sym 0 0 1-mmbf1y4 een () sym 0 0 1-mmbf1y5 tweede
+() sym 0 0 1-mmbf1y6 preset () norm 0 0 1-mmbf1x1 5 () norm 0 0 1-mmbf1x2
+5 () norm 0 0 1-mmbf1x3 0 () norm 0 0 1-mmbf1x4 0 () norm 0 0 1-mmbf1x5
+5 () norm 0 0 1-mmbf1x6 1 () norm 0 0 1-mmbf1x7 1 () norm 0 0 1-mmbf1x8
+1 () norm 0 0 1-mmbf1x9 1 () norm 0 0 1-mmbf1x10 1 () norm 0 0 1-mmbf1x11
+1 () norm 0 0 1-mmbf1x12 6 () norm 0 0 1-mmbf1x13 7 () norm 0 0 1-mmbf1x14
+8 () norm 0 0 1-mmbf1x15 9 () norm 0 0 1-mmbf1x16 10 () norm 0 0 1-mmbf1x17
+11 () norm 0 0 1-mmbf1x18 12 () norm 0 0 1-mmbf1x19 13 () norm 0 0
+1-mmbf1x20 14 () norm 0 0 1-mmbf1x21 15 () norm 0 0 1-mmbf1x22 16 ()
+norm 0 0 1-mmbf1x23 17 () ttx 0 0 1-mmbf1text1 1-mmbf1lookuptext-2-other
+;
+3 inittt2 0 0 0;

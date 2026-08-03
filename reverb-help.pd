@@ -1,0 +1,47 @@
+#N canvas 40 13 680 673 12;
+#X obj 39 331 cnv 15 400 30 empty empty inlet 160 14 0 14 -233017 -66577
+0;
+#X obj 48 102 cnv 15 400 30 empty empty panel 160 14 0 14 -233017 -66577
+0;
+#X text 32 152 schuiver 'feedback':;
+#X text 37 284 schuiver 'level':;
+#X text 195 285 luidsterkte voor de output;
+#X text 49 402 Inlet 1 =;
+#X text 46 437 Inlet 2 =;
+#X text 47 480 Inlet 3 =;
+#X text 50 502 Inlet 4 =;
+#X text 49 525 Inlet 5 =;
+#X text 136 402 (audio) eerste ingang voor het geluid waaraan galm
+toegevoegd wordt;
+#X text 139 437 (audio) tweede ingang voor het geluid waaraan galm
+toegevoegd wordt;
+#X text 45 547 Inlet 6 =;
+#X text 37 592 Outlet 1 =;
+#X text 41 630 Outlet 2 =;
+#X text 129 629 (audio) rechter uitgang voor het geluid waaraan galm
+toegevoegd werd;
+#X text 125 591 (audio) linker uitgang voor het geluid waaraan galm
+toegevoegd werd;
+#X text 137 479 (event) ingang om de schuiver 'feed back' te controleren
+;
+#X text 134 548 (event) ingang om de schuiver 'level' (luidsterkte)
+te controleren;
+#X text 36 194 schuiver 'freq' :;
+#X text 197 193 frequentie in Hz voor de lowpass filter waardoor de
+galm passeert. Als deze frequentie laag is \, betekent dit dat hogere
+tonen gedempt worden.;
+#X text 46 31 Reverb voegt galm toe aan het binnenkomende (stereo)geluid.
+;
+#X text 42 66 Deze 'reverb' is gebaseerd op 'rev3~' van Miller Puckette.
+;
+#X text 40 368 (in- en uitgangen \, genummerd van links naar rechts)
+;
+#X text 192 255 hiermee verander je de luidsterkte van de lowpass filter.
+;
+#X text 194 154 hiermee verander je de hoeveelheid feedback (en dus
+ook lengte) van de galm;
+#X text 33 253 schuiver 'amp':;
+#X text 137 503 (event) ingang om de schuiver 'freq' te controleren
+;
+#X text 137 526 (event) ingang om de schuiver 'amp' te controleren
+;

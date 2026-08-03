@@ -1,0 +1,48 @@
+1 symbol 0 0 0 () norm 0 0 44-envrx1 0 () norm 0 0 44-envrx2 100 ()
+norm 0 0 44-envrx3 0 () norm 0 0 44-envrx4 0 () norm 0 0 44-envrx5
+0 () norm 0 0 44-envrx6 141.732 () norm 0 0 44-envrx7 0 () norm 0 0
+44-envrx8 0 () norm 0 0 44-envrx9 0 () norm 0 0 11-revrx1 96.8504 ()
+norm 0 0 11-revrx2 83.6614 () norm 0 0 11-revrx3 5000 () norm 0 0 11-revrx4
+127 () norm 0 0 11-revrx5 1 () norm 0 0 44-wavrx1 0 () norm 0 0 44-wavrx2
+0 () norm 0 0 44-wavrx3 76 () norm 0 0 44-wavrx4 0.173228 () norm 0
+0 44-wavrx5 100 () norm 0 0 44-wavrx6 1 () norm 0 0 2-revrx1 95.2756
+() norm 0 0 2-revrx2 84.4488 () norm 0 0 2-revrx3 5000 () norm 0 0
+2-revrx4 102 () norm 0 0 2-revrx5 1 () norm 0 0 5-envrx1 0 () norm
+0 0 5-envrx2 68.5354 () norm 0 0 5-envrx3 0 () norm 0 0 5-envrx4 0
+() norm 0 0 5-envrx5 0 () norm 0 0 5-envrx6 157.48 () norm 0 0 5-envrx7
+0 () norm 0 0 5-envrx8 0 () norm 0 0 5-envrx9 0 () norm 0 0 5-wavrx1
+2 () norm 0 0 5-wavrx2 0 () norm 0 0 5-wavrx3 93 () norm 0 0 5-wavrx4
+0.149606 () norm 0 0 5-wavrx5 100 () norm 0 0 5-wavrx6 0 () norm 0
+0 1-soutrx1 100 () norm 0 0 1-soutrx2 1 () norm 0 0 1-soutrx3 100 ()
+norm 0 0 1-soutrx4 1 () norm 0 0 1-soutrx5 0 () norm 0 0 1-revrx1 96.8504
+() norm 0 0 1-revrx2 83.6614 () norm 0 0 1-revrx3 5000 () norm 0 0
+1-revrx4 104 () norm 0 0 1-revrx5 1 () norm 0 0 4-wavrx1 0 () norm
+0 0 4-wavrx2 0 () norm 0 0 4-wavrx3 76 () norm 0 0 4-wavrx4 0.165354
+() norm 0 0 4-wavrx5 100 () norm 0 0 4-wavrx6 1 () norm 0 0 4-envrx1
+0 () norm 0 0 4-envrx2 100 () norm 0 0 4-envrx3 0 () norm 0 0 4-envrx4
+0 () norm 0 0 4-envrx5 0 () norm 0 0 4-envrx6 141.732 () norm 0 0 4-envrx7
+0 () norm 0 0 4-envrx8 0 () norm 0 0 4-envrx9 0;
+2 symbol 0 0 0 () norm 0 0 44-envrx1 0 () norm 0 0 44-envrx2 90.7087
+() norm 0 0 44-envrx3 0 () norm 0 0 44-envrx4 0 () norm 0 0 44-envrx5
+0 () norm 0 0 44-envrx6 141.732 () norm 0 0 44-envrx7 0 () norm 0 0
+44-envrx8 0 () norm 0 0 44-envrx9 0 () norm 0 0 11-revrx1 96.8504 ()
+norm 0 0 11-revrx2 83.6614 () norm 0 0 11-revrx3 15000 () norm 0 0
+11-revrx4 127 () norm 0 0 11-revrx5 1 () norm 0 0 44-wavrx1 0 () norm
+0 0 44-wavrx2 0 () norm 0 0 44-wavrx3 76 () norm 0 0 44-wavrx4 0.173228
+() norm 0 0 44-wavrx5 100 () norm 0 0 44-wavrx6 1 () norm 0 0 2-revrx1
+100 () norm 0 0 2-revrx2 84.4488 () norm 0 0 2-revrx3 5000 () norm
+0 0 2-revrx4 102 () norm 0 0 2-revrx5 1 () norm 0 0 5-envrx1 0 () norm
+0 0 5-envrx2 68.5354 () norm 0 0 5-envrx3 0 () norm 0 0 5-envrx4 0
+() norm 0 0 5-envrx5 0 () norm 0 0 5-envrx6 157.48 () norm 0 0 5-envrx7
+0 () norm 0 0 5-envrx8 0 () norm 0 0 5-envrx9 0 () norm 0 0 5-wavrx1
+3 () norm 0 0 5-wavrx2 0 () norm 0 0 5-wavrx3 88 () norm 0 0 5-wavrx4
+0.204724 () norm 0 0 5-wavrx5 100 () norm 0 0 5-wavrx6 0 () norm 0
+0 1-soutrx1 100 () norm 0 0 1-soutrx2 1 () norm 0 0 1-soutrx3 100 ()
+norm 0 0 1-soutrx4 1 () norm 0 0 1-soutrx5 0 () norm 0 0 1-revrx1 96.8504
+() norm 0 0 1-revrx2 83.6614 () norm 0 0 1-revrx3 15000 () norm 0 0
+1-revrx4 104 () norm 0 0 1-revrx5 1 () norm 0 0 4-wavrx1 0 () norm
+0 0 4-wavrx2 0 () norm 0 0 4-wavrx3 76 () norm 0 0 4-wavrx4 0.165354
+() norm 0 0 4-wavrx5 100 () norm 0 0 4-wavrx6 1 () norm 0 0 4-envrx1
+0 () norm 0 0 4-envrx2 92.7244 () norm 0 0 4-envrx3 0 () norm 0 0 4-envrx4
+0 () norm 0 0 4-envrx5 0 () norm 0 0 4-envrx6 141.732 () norm 0 0 4-envrx7
+0 () norm 0 0 4-envrx8 0 () norm 0 0 4-envrx9 0;

@@ -1,0 +1,12 @@
+1 symbol 0 0 0 () norm 0 0 1-revrx1 100 () norm 0 0 1-revrx2 93.7008
+() norm 0 0 1-revrx3 10291.3 () norm 0 0 1-revrx4 80 () norm 0 0 1-revrx5
+1 () norm 0 0 1-adxrx1 0.708661 () sym 0 0 1-plfry1 /home/hans/Music/kompositie/pieter/melanco/stil-gewoon-voetboebel.wav
+() sym 0 0 1-plfry2 kxpqwmk () sym 0 0 1-plfry3 kxpqwmk () norm 0 0
+1-plfrx1 1 () norm 0 0 1-plfrx2 0.454545 () norm 0 0 1-plfrx3 0 ()
+norm 0 0 1-soutrx1 100 () norm 0 0 1-soutrx2 1 () norm 0 0 1-soutrx3
+100 () norm 0 0 1-soutrx4 1 () norm 0 0 1-soutrx5 0 () norm 0 0 1-wsrx1
+1.2 () norm 0 0 1-wsrx2 100 () norm 0 0 1-wsrx3 50 () norm 0 0 1-wsrx4
+50 () norm 0 0 1-wsrx5 100 () norm 0 0 1-wsrx6 692.913 () norm 0 0
+1-wsrx7 3 () norm 0 0 1-wsrx8 0 () norm 0 0 1-wsrx9 0 () norm 0 0 1-wsrx10
+136.013 () norm 0 0 1-wsrx11 33.3701 () norm 0 0 1-wsrx12 1.35433 ()
+norm 0 0 1-wsrx13 1;

@@ -1,0 +1,11 @@
+prst 2 zoals 1 maar preset voor el-gtr speelt ook aangehouden sinussen maar enkel bij lang aangehouden noten. Tweede kleine verschil: de release curve en tijd van aangehouden sinusakkoorden is langer;
+;
+prst3 zoals 2 maar nu zit ook ped-trigoff in de preset txt file;
+;
+prst 5 : de pitch-mod is vreemd maar daardoor telkens andere pitch - bedoeling: geen 'bend' meer maar enkel nog de velocity die de pitch-bend verandert. Dus in pitch-mod zou enkel de velo-to-pitch-bend wel nog werken. Opgelet: de trig-order staat op 2 Met trig-order op 0 werkt dit wel zoals bedoeld.Met damp veel hoger klinkt dit goed scherp.;
+;
+prst 6 zoals prst 5 enkel wat hogere waarde voor damp;
+;
+prst10 is gelijk aan prst 3 maar de sinus akk in mimba 2 2 wat stillere dynamiek (main volume) en volume naar reverb;
+prst 10 27feb24 de panning nog wat verbreed & keytrack voor lvl-out van xtra-impulse ook verlaagd zodat alle pitches registers ca. even zacht klinken;
+;

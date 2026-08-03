@@ -1,0 +1,12 @@
+1 symbol 0 0 0 () norm 0 0 1-revrx1 100 () norm 0 0 1-revrx2 88.6614
+() norm 0 0 1-revrx3 4999.98 () norm 0 0 1-revrx4 103 () norm 0 0 1-revrx5
+1 () norm 0 0 1-rndrx1 0 () norm 0 0 1-rndrx2 0.5 () norm 0 0 1-rndrx3
+0 () norm 0 0 1-rndrx4 45.3248 () norm 0 0 1-rndrx5 0 () norm 0 0 1-rndrx6
+0.0448819 () norm 0 0 1-rndrx7 0 () norm 0 0 1-rndrx8 0.823622 () norm
+0 0 1-rndrx9 0.611024 () norm 0 0 1-rndrx10 1 () norm 0 0 1-soutrx1
+100 () norm 0 0 1-soutrx2 1 () norm 0 0 1-soutrx3 100 () norm 0 0 1-soutrx4
+1 () norm 0 0 1-tarrx1 12 () norm 0 0 1-tarrx2 103.072 () norm 0 0
+1-tarrx3 70 () norm 0 0 1-tarrx4 63.3496 () norm 0 0 1-tarrx5 9.99811
+() norm 0 0 1-tarrx6 155 () norm 0 0 1-tarrx7 10.0006 () norm 0 0 1-fdmrx1
+314.961 () norm 0 0 1-fdmrx2 0 () norm 0 0 1-fdmrx3 0 () norm 0 0 1-fdmrx4
+1 () norm 0 0 1-fdmrx5 0 () norm 0 0 1-fdmrx6 0;

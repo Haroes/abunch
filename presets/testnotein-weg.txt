@@ -1,0 +1,8 @@
+1 symbol 0 0 0 () norm 0 0 1-mnirx1 0 () norm 0 0 1-mnirx2 10 () norm
+0 0 1-mnirx3 11 () norm 0 0 1-mnirx4 60 () norm 0 0 1-mnirx5 61 ()
+norm 0 0 1-mnirx6 127 () norm 0 0 1-mnirx7 -10 () norm 0 0 1-mnirx8
+11 () norm 0 0 1-mnirx9 61;
+2 symbol 0 0 0 () norm 0 0 1-mnirx1 0 () norm 0 0 1-mnirx2 60 () norm
+0 0 1-mnirx3 40 () norm 0 0 1-mnirx4 80 () norm 0 0 1-mnirx5 70 ()
+norm 0 0 1-mnirx6 127 () norm 0 0 1-mnirx7 -12 () norm 0 0 1-mnirx8
+12 () norm 0 0 1-mnirx9 24;

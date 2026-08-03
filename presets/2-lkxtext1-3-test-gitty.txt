@@ -1,0 +1,12 @@
+1-mmbrxnoilop 70 1-mmbrburminthres 5 1-mmbrburstdur 1 0;
+1-mmbrxnoilop 70 1-mmbrburminthres 5 1-mmbrburstdur 1 0;
+1-mmbrxnoilop 70 1-mmbrburminthres 5 1-mmbrburstdur 1 2;
+1-mmbrxnoilop 100 1-mmbrburminthres 15 1-mmbrburstdur 0.9 3;
+1-mmbrxnoilop 70 1-mmbrburminthres 5 1-mmbrburstdur 1 4;
+1-mmbrxnoilop 70 1-mmbrburminthres 5 1-mmbrburstdur 1 0;
+1-mmbrxnoilop 70 1-mmbrburminthres 5 1-mmbrburstdur 1 6;
+1-mmbrxnoilop 70 1-mmbrburminthres 5 1-mmbrburstdur 1 0;
+1-mmbrxnoilop 50 1-mmbrburminthres 2 1-mmbrburstdur 1.1 8;
+1-mmbrxnoilop 30 1-mmbrburminthres 1 1-mmbrburstdur 1.4 9;
+1-mmbrxnoilop 70 1-mmbrburminthres 5 1-mmbrburstdur 1 0;
+1-mmbrxnoilop 100 1-mmbrburminthres 12 1-mmbrburstdur 0.7 11;

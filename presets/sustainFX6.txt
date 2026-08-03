@@ -1,0 +1,43 @@
+1 symbol 0 0 0 () sym 0 0 4-grary1 kxpqwmk () sym 0 0 4-grary2 kxpqwmk
+() norm 0 0 4-grarx1 0 () norm 0 0 4-grarx2 36.9048 () norm 0 0 4-grarx3
+105.819 () norm 0 0 4-grarx4 5 () norm 0 0 4-grarx5 201.984 () norm
+0 0 4-grarx6 0.10101 () norm 0 0 4-grarx7 35.4331 () norm 0 0 4-grarx8
+0.0606061 () norm 0 0 4-grarx9 69 () norm 0 0 4-grarx10 0 () norm 0
+0 4-grarx11 0.2 () norm 0 0 4-grarx12 0.2 () norm 0 0 4-grarx13 1 ()
+norm 0 0 4-grarx14 1 () norm 0 0 4-grarx15 1 () norm 0 0 4-grarx16
+69 () norm 0 0 4-grarx17 0 () norm 0 0 4-resrx1 2 () norm 0 0 4-resrx2
+0 () norm 0 0 2-revrx1 100 () norm 0 0 2-revrx2 84.3307 () norm 0 0
+2-revrx3 4999.98 () norm 0 0 2-revrx4 80 () norm 0 0 2-revrx5 1 ()
+norm 0 0 3-resrx1 2 () norm 0 0 3-resrx2 0 () norm 0 0 2-resrx1 2 ()
+norm 0 0 2-resrx2 0 () norm 0 0 1-resrx1 2 () norm 0 0 1-resrx2 0 ()
+sym 0 0 3-grary1  () sym 0 0 3-grary2 kxpqwmk () norm 0 0 3-grarx1
+0 () norm 0 0 3-grarx2 40 () norm 0 0 3-grarx3 102.11 () norm 0 0 3-grarx4
+11 () norm 0 0 3-grarx5 236.256 () norm 0 0 3-grarx6 0.050505 () norm
+0 0 3-grarx7 28.3465 () norm 0 0 3-grarx8 0.040404 () norm 0 0 3-grarx9
+69 () norm 0 0 3-grarx10 0 () norm 0 0 3-grarx11 0.200011 () norm 0
+0 3-grarx12 0.203839 () norm 0 0 3-grarx13 1 () norm 0 0 3-grarx14
+1 () norm 0 0 3-grarx15 1 () norm 0 0 3-grarx16 69 () norm 0 0 3-grarx17
+0 () sym 0 0 2-grary1  () sym 0 0 2-grary2 kxpqwmk () norm 0 0 2-grarx1
+0 () norm 0 0 2-grarx2 40 () norm 0 0 2-grarx3 73.8895 () norm 0 0
+2-grarx4 8 () norm 0 0 2-grarx5 229.433 () norm 0 0 2-grarx6 0.030303
+() norm 0 0 2-grarx7 31.4961 () norm 0 0 2-grarx8 0.030303 () norm
+0 0 2-grarx9 69 () norm 0 0 2-grarx10 0 () norm 0 0 2-grarx11 0.200011
+() norm 0 0 2-grarx12 0.199981 () norm 0 0 2-grarx13 1 () norm 0 0
+2-grarx14 1 () norm 0 0 2-grarx15 1 () norm 0 0 2-grarx16 69 () norm
+0 0 2-grarx17 0 () sym 0 0 1-grary1  () sym 0 0 1-grary2 kxpqwmk ()
+norm 0 0 1-grarx1 0 () norm 0 0 1-grarx2 40 () norm 0 0 1-grarx3 90.0154
+() norm 0 0 1-grarx4 9 () norm 0 0 1-grarx5 244.099 () norm 0 0 1-grarx6
+0.020202 () norm 0 0 1-grarx7 37.7953 () norm 0 0 1-grarx8 0.010101
+() norm 0 0 1-grarx9 69 () norm 0 0 1-grarx10 0 () norm 0 0 1-grarx11
+0.200011 () norm 0 0 1-grarx12 0.311871 () norm 0 0 1-grarx13 1 ()
+norm 0 0 1-grarx14 1 () norm 0 0 1-grarx15 1 () norm 0 0 1-grarx16
+69 () norm 0 0 1-grarx17 0 () norm 0 0 1-revrx1 100 () norm 0 0 1-revrx2
+87.2047 () norm 0 0 1-revrx3 4999.98 () norm 0 0 1-revrx4 94 () norm
+0 0 1-revrx5 1 () norm 0 0 1-rndrx1 0 () norm 0 0 1-rndrx2 0.437008
+() norm 0 0 1-rndrx3 0 () norm 0 0 1-rndrx4 35.9941 () norm 0 0 1-rndrx5
+0 () norm 0 0 1-rndrx6 0.1 () norm 0 0 1-rndrx7 0 () norm 0 0 1-rndrx8
+0.8 () norm 0 0 1-rndrx9 0.8 () norm 0 0 1-rndrx10 1 () norm 0 0 1-soutrx1
+100 () norm 0 0 1-soutrx2 1 () norm 0 0 1-soutrx3 100 () norm 0 0 1-soutrx4
+1 () norm 0 0 1-tarrx1 72 () norm 0 0 1-tarrx2 117.246 () norm 0 0
+1-tarrx3 70 () norm 0 0 1-tarrx4 35.0032 () norm 0 0 1-tarrx5 9.99811
+() norm 0 0 1-tarrx6 35 () norm 0 0 1-tarrx7 10.0006;

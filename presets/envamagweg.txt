@@ -1,0 +1,90 @@
+1 h01 0 0 0 () sym 0 0 7-nvary1 kxpqwmk () sym 0 0 7-nvary2 kxpqwmk
+() sym 0 0 7-nvary3 kxpqwmk () sym 0 0 7-nvary4 kxpqwmk () sym 0 0
+7-nvary5 kxpqwmk () sym 0 0 7-nvary6 kxpqwmk () sym 0 0 7-nvary7 kxpqwmk
+() sym 0 0 7-nvary8 kxpqwmk () sym 0 0 7-nvary9 kxpqwmk () sym 0 0
+7-nvary10 kxpqwmk () sym 0 0 7-nvary11 kxpqwmk () sym 0 0 7-nvary12
+kxpqwmk () sym 0 0 7-nvary13 kxpqwmk () sym 0 0 7-nvary14 kxpqwmk ()
+sym 0 0 7-nvary15 kxpqwmk () sym 0 0 7-nvary16 kxpqwmk () sym 0 0 7-nvary17
+kxpqwmk () sym 0 0 7-nvary18 kxpqwmk () sym 0 0 7-nvary19 kxpqwmk ()
+sym 0 0 7-nvary20 kxpqwmk () sym 0 0 7-nvary21 kxpqwmk () sym 0 0 7-nvary22
+kxpqwmk () sym 0 0 7-nvary23 kxpqwmk () sym 0 0 7-nvary24 kxpqwmk ()
+sym 0 0 7-nvary25 kxpqwmk () sym 0 0 7-nvary26 kxpqwmk () sym 0 0 7-nvary27
+kxpqwmk () sym 0 0 7-nvary28 kxpqwmk () sym 0 0 7-nvary29 kxpqwmk ()
+sym 0 0 7-nvary30 kxpqwmk () sym 0 0 7-nvary31 kxpqwmk () sym 0 0 7-nvary32
+kxpqwmk () norm 0 0 7-nvarx1 0 () norm 0 0 7-nvarx2 1 () sym 0 0 4-abcry1
+kxpqwmk () sym 0 0 4-abcry2 kxpqwmk () sym 0 0 4-abcry3 kxpqwmk ()
+sym 0 0 4-abcry4 kxpqwmk () sym 0 0 4-abcry5 kxpqwmk () sym 0 0 4-abcry6
+kxpqwmk () sym 0 0 4-abcry7 kxpqwmk () sym 0 0 4-abcry8 kxpqwmk ()
+sym 0 0 4-abcry9 kxpqwmk () sym 0 0 4-abcry10 kxpqwmk () sym 0 0 4-abcry11
+kxpqwmk () sym 0 0 4-abcry12 kxpqwmk () sym 0 0 4-abcry13 kxpqwmk ()
+sym 0 0 4-abcry14 kxpqwmk () sym 0 0 4-abcry15 kxpqwmk () sym 0 0 4-abcry16
+kxpqwmk () sym 0 0 4-abcry17 kxpqwmk () sym 0 0 4-abcry18 kxpqwmk ()
+sym 0 0 4-abcry19 kxpqwmk () sym 0 0 4-abcry20 kxpqwmk () sym 0 0 4-abcry21
+kxpqwmk () sym 0 0 4-abcry22 kxpqwmk () sym 0 0 4-abcry23 kxpqwmk ()
+sym 0 0 4-abcry24 kxpqwmk () sym 0 0 4-abcry25 kxpqwmk () sym 0 0 4-abcry26
+kxpqwmk () sym 0 0 4-abcry27 kxpqwmk () sym 0 0 4-abcry28 kxpqwmk ()
+sym 0 0 4-abcry29 kxpqwmk () sym 0 0 4-abcry30 kxpqwmk () sym 0 0 4-abcry31
+kxpqwmk () sym 0 0 4-abcry32 kxpqwmk () norm 0 0 4-abcrx1 0 () norm
+0 0 4-abcrx2 0 () norm 0 0 4-abcrx3 0 () norm 0 0 4-abcrx4 0 () norm
+0 0 4-abcrx5 0 () norm 0 0 4-abcrx6 0 () norm 0 0 4-abcrx7 0 () arr
+0 0 4-abcray1;
+2 h13 0 0 0 () sym 0 0 7-nvary1 kxpqwmk () sym 0 0 7-nvary2 kxpqwmk
+() sym 0 0 7-nvary3 kxpqwmk () sym 0 0 7-nvary4 kxpqwmk () sym 0 0
+7-nvary5 kxpqwmk () sym 0 0 7-nvary6 kxpqwmk () sym 0 0 7-nvary7 kxpqwmk
+() sym 0 0 7-nvary8 kxpqwmk () sym 0 0 7-nvary9 kxpqwmk () sym 0 0
+7-nvary10 kxpqwmk () sym 0 0 7-nvary11 kxpqwmk () sym 0 0 7-nvary12
+kxpqwmk () sym 0 0 7-nvary13 kxpqwmk () sym 0 0 7-nvary14 kxpqwmk ()
+sym 0 0 7-nvary15 kxpqwmk () sym 0 0 7-nvary16 kxpqwmk () sym 0 0 7-nvary17
+kxpqwmk () sym 0 0 7-nvary18 kxpqwmk () sym 0 0 7-nvary19 kxpqwmk ()
+sym 0 0 7-nvary20 kxpqwmk () sym 0 0 7-nvary21 kxpqwmk () sym 0 0 7-nvary22
+kxpqwmk () sym 0 0 7-nvary23 kxpqwmk () sym 0 0 7-nvary24 kxpqwmk ()
+sym 0 0 7-nvary25 kxpqwmk () sym 0 0 7-nvary26 kxpqwmk () sym 0 0 7-nvary27
+kxpqwmk () sym 0 0 7-nvary28 kxpqwmk () sym 0 0 7-nvary29 kxpqwmk ()
+sym 0 0 7-nvary30 kxpqwmk () sym 0 0 7-nvary31 kxpqwmk () sym 0 0 7-nvary32
+kxpqwmk () norm 0 0 7-nvarx1 1 () norm 0 0 7-nvarx2 3 () sym 0 0 4-abcry1
+kxpqwmk () sym 0 0 4-abcry2 kxpqwmk () sym 0 0 4-abcry3 kxpqwmk ()
+sym 0 0 4-abcry4 kxpqwmk () sym 0 0 4-abcry5 kxpqwmk () sym 0 0 4-abcry6
+kxpqwmk () sym 0 0 4-abcry7 kxpqwmk () sym 0 0 4-abcry8 kxpqwmk ()
+sym 0 0 4-abcry9 kxpqwmk () sym 0 0 4-abcry10 kxpqwmk () sym 0 0 4-abcry11
+kxpqwmk () sym 0 0 4-abcry12 kxpqwmk () sym 0 0 4-abcry13 kxpqwmk ()
+sym 0 0 4-abcry14 kxpqwmk () sym 0 0 4-abcry15 kxpqwmk () sym 0 0 4-abcry16
+kxpqwmk () sym 0 0 4-abcry17 kxpqwmk () sym 0 0 4-abcry18 kxpqwmk ()
+sym 0 0 4-abcry19 kxpqwmk () sym 0 0 4-abcry20 kxpqwmk () sym 0 0 4-abcry21
+kxpqwmk () sym 0 0 4-abcry22 kxpqwmk () sym 0 0 4-abcry23 kxpqwmk ()
+sym 0 0 4-abcry24 kxpqwmk () sym 0 0 4-abcry25 kxpqwmk () sym 0 0 4-abcry26
+kxpqwmk () sym 0 0 4-abcry27 kxpqwmk () sym 0 0 4-abcry28 kxpqwmk ()
+sym 0 0 4-abcry29 kxpqwmk () sym 0 0 4-abcry30 kxpqwmk () sym 0 0 4-abcry31
+kxpqwmk () sym 0 0 4-abcry32 kxpqwmk () norm 0 0 4-abcrx1 0 () norm
+0 0 4-abcrx2 0 () norm 0 0 4-abcrx3 0 () norm 0 0 4-abcrx4 0 () norm
+0 0 4-abcrx5 0 () norm 0 0 4-abcrx6 0 () norm 0 0 4-abcrx7 0 () arr
+0 0 4-abcray1;
+3 h44 0 0 0 () sym 0 0 7-nvary1 kxpqwmk () sym 0 0 7-nvary2 kxpqwmk
+() sym 0 0 7-nvary3 kxpqwmk () sym 0 0 7-nvary4 kxpqwmk () sym 0 0
+7-nvary5 kxpqwmk () sym 0 0 7-nvary6 kxpqwmk () sym 0 0 7-nvary7 kxpqwmk
+() sym 0 0 7-nvary8 kxpqwmk () sym 0 0 7-nvary9 kxpqwmk () sym 0 0
+7-nvary10 kxpqwmk () sym 0 0 7-nvary11 kxpqwmk () sym 0 0 7-nvary12
+kxpqwmk () sym 0 0 7-nvary13 kxpqwmk () sym 0 0 7-nvary14 kxpqwmk ()
+sym 0 0 7-nvary15 kxpqwmk () sym 0 0 7-nvary16 kxpqwmk () sym 0 0 7-nvary17
+kxpqwmk () sym 0 0 7-nvary18 kxpqwmk () sym 0 0 7-nvary19 kxpqwmk ()
+sym 0 0 7-nvary20 kxpqwmk () sym 0 0 7-nvary21 kxpqwmk () sym 0 0 7-nvary22
+kxpqwmk () sym 0 0 7-nvary23 kxpqwmk () sym 0 0 7-nvary24 kxpqwmk ()
+sym 0 0 7-nvary25 kxpqwmk () sym 0 0 7-nvary26 kxpqwmk () sym 0 0 7-nvary27
+kxpqwmk () sym 0 0 7-nvary28 kxpqwmk () sym 0 0 7-nvary29 kxpqwmk ()
+sym 0 0 7-nvary30 kxpqwmk () sym 0 0 7-nvary31 kxpqwmk () sym 0 0 7-nvary32
+kxpqwmk () norm 0 0 7-nvarx1 4 () norm 0 0 7-nvarx2 4 () sym 0 0 4-abcry1
+kxpqwmk () sym 0 0 4-abcry2 kxpqwmk () sym 0 0 4-abcry3 kxpqwmk ()
+sym 0 0 4-abcry4 kxpqwmk () sym 0 0 4-abcry5 kxpqwmk () sym 0 0 4-abcry6
+kxpqwmk () sym 0 0 4-abcry7 kxpqwmk () sym 0 0 4-abcry8 kxpqwmk ()
+sym 0 0 4-abcry9 kxpqwmk () sym 0 0 4-abcry10 kxpqwmk () sym 0 0 4-abcry11
+kxpqwmk () sym 0 0 4-abcry12 kxpqwmk () sym 0 0 4-abcry13 kxpqwmk ()
+sym 0 0 4-abcry14 kxpqwmk () sym 0 0 4-abcry15 kxpqwmk () sym 0 0 4-abcry16
+kxpqwmk () sym 0 0 4-abcry17 kxpqwmk () sym 0 0 4-abcry18 kxpqwmk ()
+sym 0 0 4-abcry19 kxpqwmk () sym 0 0 4-abcry20 kxpqwmk () sym 0 0 4-abcry21
+kxpqwmk () sym 0 0 4-abcry22 kxpqwmk () sym 0 0 4-abcry23 kxpqwmk ()
+sym 0 0 4-abcry24 kxpqwmk () sym 0 0 4-abcry25 kxpqwmk () sym 0 0 4-abcry26
+kxpqwmk () sym 0 0 4-abcry27 kxpqwmk () sym 0 0 4-abcry28 kxpqwmk ()
+sym 0 0 4-abcry29 kxpqwmk () sym 0 0 4-abcry30 kxpqwmk () sym 0 0 4-abcry31
+kxpqwmk () sym 0 0 4-abcry32 kxpqwmk () norm 0 0 4-abcrx1 0 () norm
+0 0 4-abcrx2 0 () norm 0 0 4-abcrx3 0 () norm 0 0 4-abcrx4 0 () norm
+0 0 4-abcrx5 0 () norm 0 0 4-abcrx6 0 () norm 0 0 4-abcrx7 0 () arr
+0 0 4-abcray1;

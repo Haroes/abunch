@@ -1,0 +1,60 @@
+1 all_right 0 0 0 () norm 0 0 3-soutrx1 100 () norm 0 0 3-soutrx2 1
+() norm 0 0 3-soutrx3 100 () norm 0 0 3-soutrx4 1 () norm 0 0 1-abcrx1
+31 () norm 0 0 1-abcrx2 56 () norm 0 0 1-abcrx3 4.91339 () norm 0 0
+1-abcrx4 36 () norm 0 0 1-abcrx5 0 () norm 0 0 1-abcrx6 92.1021 ()
+norm 0 0 1-abcrx7 0 () norm 0 0 1-abcrx8 1 () norm 0 0 1-abcrx9 0.694488
+() norm 0 0 1-abcrx10 1 () norm 0 0 1-abcrx11 25 () norm 0 0 1-abcrx12
+127 () sym 0 0 1-grsry1 C:/Program Files/pd/patch/own/les/abunch042/slap.wav
+() sym 0 0 1-grsry2 kxpqwmk () sym 0 0 1-grsry3 kxpqwmk () norm 0 0
+1-grsrx1 150 () norm 0 0 1-grsrx2 150 () norm 0 0 1-grsrx3 89.9846
+() norm 0 0 1-grsrx4 0 () norm 0 0 1-grsrx5 149.994 () norm 0 0 1-grsrx6
+0 () norm 0 0 1-grsrx7 40 () norm 0 0 1-grsrx8 0 () norm 0 0 1-grsrx9
+69 () norm 0 0 1-grsrx10 0 () norm 0 0 1-grsrx11 0.200011 () norm 0
+0 1-grsrx12 0.199981 () norm 0 0 1-grsrx13 69 () norm 0 0 1-grsrx14
+40.0208 () norm 0 0 1-grsrx15 40.001 () norm 0 0 1-grsrx16 90 () norm
+0 0 1-grsrx17 150.026 () norm 0 0 1-grsrx18 0 () norm 0 0 1-grsrx19
+0 () norm 0 0 1-grsrx20 0 () norm 0 0 1-grsrx21 0 () norm 0 0 1-grsrx22
+0 () norm 0 0 1-grsrx23 0 () norm 0 0 1-grsrx24 0 () norm 0 0 1-grsrx25
+0 () norm 0 0 1-grsrx26 0 () norm 0 0 1-grsrx27 0 () norm 0 0 1-grsrx28
+0 () norm 0 0 1-grsrx29 0 () norm 0 0 1-grsrx30 0 () norm 0 0 1-tarrx1
+35 () norm 0 0 1-tarrx2 70.0016 () norm 0 0 1-tarrx3 70 () norm 0 0
+1-tarrx4 35.0032 () norm 0 0 1-tarrx5 9.99811 () norm 0 0 1-tarrx6
+35 () norm 0 0 1-tarrx7 10.0006 () norm 0 0 1-wasrx1 2.38583 () norm
+0 0 1-wasrx2 146.575 () norm 0 0 1-wasrx3 32.252 () norm 0 0 1-wasrx4
+460 () norm 0 0 1-wasrx5 0.0275591 () norm 0 0 1-fm2rx1 79 () norm
+0 0 1-fm2rx2 10.5 () norm 0 0 1-fm2rx3 1 () norm 0 0 1-fm2rx4 10.281
+() norm 0 0 1-fm2rx5 7.05556 () norm 0 0 1-fm2rx6 304.762 () norm 0
+0 1-fm2rx7 63.4921 () norm 0 0 1-fm2rx8 20.1587 () norm 0 0 1-fm2rx9
+322.54 () norm 0 0 1-fm2rx10 1930.16 () norm 0 0 1-addrx1 0.48 () norm
+0 0 1-addrx2 0.415094 () norm 0 0 1-addrx3 0 () norm 0 0 1-addrx4 650
+() norm 0 0 1-addrx5 0.43 () norm 0 0 1-addrx6 2000 () norm 0 0 1-addrx7
+773 () norm 0 0 1-addrx8 0.5 () norm 0 0 1-addrx9 0.509434 () norm
+0 0 1-addrx10 1 () norm 0 0 1-addrx11 132 () norm 0 0 1-addrx12 0.24
+() norm 0 0 1-addrx13 264 () norm 0 0 1-addrx14 938 () norm 0 0 1-addrx15
+1 () norm 0 0 1-addrx16 0.226415 () norm 0 0 1-addrx17 0 () norm 0
+0 1-addrx18 119 () norm 0 0 1-addrx19 0.688679 () norm 0 0 1-addrx20
+544 () norm 0 0 1-addrx21 427 () norm 0 0 1-addrx22 2 () norm 0 0 1-addrx23
+0.716981 () norm 0 0 1-addrx24 0.83 () norm 0 0 1-addrx25 96 () norm
+0 0 1-addrx26 0 () norm 0 0 1-addrx27 297 () norm 0 0 1-addrx28 0 ()
+norm 0 0 1-addrx29 5.02 () norm 0 0 1-addrx30 0.0188679 () norm 0 0
+1-addrx31 0 () norm 0 0 1-addrx32 165 () norm 0 0 1-addrx33 0.35 ()
+norm 0 0 1-addrx34 3000 () norm 0 0 1-addrx35 767 () norm 0 0 1-addrx36
+4 () norm 0 0 1-addrx37 0.45283 () norm 0 0 1-addrx38 0.74 () norm
+0 0 1-addrx39 187 () norm 0 0 1-addrx40 0 () norm 0 0 1-addrx41 995
+() norm 0 0 1-addrx42 0 () norm 0 0 1-addrx43 5 () norm 0 0 1-addrx44
+0.943396 () norm 0 0 1-addrx45 0 () norm 0 0 1-addrx46 1000 () norm
+0 0 1-addrx47 0.29 () norm 0 0 1-addrx48 3000 () norm 0 0 1-addrx49
+1222 () norm 0 0 1-addrx50 6 () norm 0 0 1-addrx51 0.54717 () norm
+0 0 1-addrx52 0.24 () norm 0 0 1-addrx53 1400 () norm 0 0 1-addrx54
+0.27 () norm 0 0 1-addrx55 800 () norm 0 0 1-addrx56 857 () norm 0
+0 1-addrx57 4 () norm 0 0 1-addrx58 0 () norm 0 0 1-addrx59 4 () norm
+0 0 1-addrx60 0.763889 () norm 0 0 1-addrx61 0 () norm 0 0 1-addrx62
+0 () norm 0 0 1-addrx63 0.44 () norm 0 0 1-addrx64 0.28 () norm 0 0
+1-addrx65 0 () norm 0 0 1-qwerx1 1 () norm 0 0 1-qwerx2 0 () norm 0
+0 1-qwerx3 0 () norm 0 0 1-qwerx4 0 () norm 0 0 1-qwerx5 1 () norm
+0 0 1-qwerx6 0 () norm 0 0 1-rndrx1 0 () norm 0 0 1-rndrx2 0.397638
+() norm 0 0 1-rndrx3 0.1 () norm 0 0 1-rndrx4 54.6555 () norm 0 0 1-rndrx5
+0 () norm 0 0 1-rndrx6 0.1 () norm 0 0 1-rndrx7 0 () norm 0 0 1-rndrx8
+0.374803 () norm 0 0 1-rndrx9 0.8 () norm 0 0 1-rndrx10 1 () norm 0
+0 1-azerx1 1 () norm 0 0 1-azerx2 0 () norm 0 0 1-azerx3 0 () norm
+0 0 1-azerx4 0 () norm 0 0 1-azerx5 1 () norm 0 0 1-azerx6 500;

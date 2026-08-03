@@ -1,0 +1,2 @@
+1 init 0 0 0 () norm 0 0 1-pksrx1 1 () norm 0 0 1-pksrx2 35 () norm 0 0 1-pksrx3 75 () norm 0 0 1-pksrx4 0 () norm 0 0 1-pksrx5 0.02 () norm 0 0 1-pksrx6 1 () norm 0 0 1-pksrx7 1 () norm 0 0 1-ppkrx1 1 () norm 0 0 1-ppkrx2 35 () norm 0 0 1-ppkrx3 1;
+2 nul5 0 0 0 () norm 0 0 1-pksrx1 0 () norm 0 0 1-pksrx2 0 () norm 0 0 1-pksrx3 50 () norm 0 0 1-pksrx4 5 () norm 0 0 1-pksrx5 0.05 () norm 0 0 1-pksrx6 5 () norm 0 0 1-pksrx7 0.55 () norm 0 0 1-ppkrx1 0 () norm 0 0 1-ppkrx2 5 () norm 0 0 1-ppkrx3 0.5;

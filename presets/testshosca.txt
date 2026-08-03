@@ -1,0 +1,87 @@
+1 windy 0 0 0 () norm 0 0 3-ntorx1 1 () norm 0 0 3-ntorx2 1 () norm
+0 0 3-ntorx3 25 () norm 0 0 3-ntorx4 1 () norm 0 0 2-shcrx1 1 () norm
+0 0 2-shcrx2 -1 () norm 0 0 2-shcrx3 100 () norm 0 0 2-shcrx4 40 ()
+norm 0 0 2-shcrx5 0.001 () norm 0 0 2-shcrx6 59 () norm 0 0 2-shcrx7
+41 () norm 0 0 2-shcrx8 2 () norm 0 0 2-shcrx9 11 () norm 0 0 2-shcrx10
+13 () norm 0 0 2-shcrx11 11 () norm 0 0 2-shcrx12 0.58 () norm 0 0
+2-shcrx13 0.0073 () norm 0 0 2-shcrx14 0.77 () norm 0 0 2-shcrx15 0.48
+() norm 0 0 2-shcrx16 22000 () norm 0 0 2-shcrx17 0 () norm 0 0 89-shcrx1
+1 () norm 0 0 89-shcrx2 -1 () norm 0 0 89-shcrx3 100 () norm 0 0 89-shcrx4
+43 () norm 0 0 89-shcrx5 0.001 () norm 0 0 89-shcrx6 61 () norm 0 0
+89-shcrx7 39 () norm 0 0 89-shcrx8 2 () norm 0 0 89-shcrx9 11 () norm
+0 0 89-shcrx10 10 () norm 0 0 89-shcrx11 11 () norm 0 0 89-shcrx12
+0.63 () norm 0 0 89-shcrx13 0.005 () norm 0 0 89-shcrx14 0.69 () norm
+0 0 89-shcrx15 0.53 () norm 0 0 89-shcrx16 22000 () norm 0 0 89-shcrx17
+0 () norm 0 0 6-revrx1 100 () norm 0 0 6-revrx2 80 () norm 0 0 6-revrx3
+5000 () norm 0 0 6-revrx4 0 () norm 0 0 6-revrx5 1 () norm 0 0 1-nvarx1
+3 () norm 0 0 1-nvarx2 3 () norm 0 0 66-soutrx1 100 () norm 0 0 66-soutrx2
+1 () norm 0 0 66-soutrx3 100 () norm 0 0 66-soutrx4 1 () norm 0 0 66-soutrx5
+0 () norm 0 0 3-pmprx1 30 () norm 0 0 3-pmprx2 68 () norm 0 0 3-pmprx3
+0.04 () norm 0 0 3-pmprx4 3 () norm 0 0 3-pmprx5 -0.04 () norm 0 0
+3-pmprx6 1 () norm 0 0 3-pmprx7 0.5 () norm 0 0 3-pmprx8 1;
+2 lowPinsect 0 0 0 () norm 0 0 3-ntorx1 1 () norm 0 0 3-ntorx2 1 ()
+norm 0 0 3-ntorx3 25 () norm 0 0 3-ntorx4 1 () norm 0 0 2-shcrx1 1
+() norm 0 0 2-shcrx2 -1 () norm 0 0 2-shcrx3 100 () norm 0 0 2-shcrx4
+53 () norm 0 0 2-shcrx5 0.001 () norm 0 0 2-shcrx6 59 () norm 0 0 2-shcrx7
+28 () norm 0 0 2-shcrx8 2 () norm 0 0 2-shcrx9 11 () norm 0 0 2-shcrx10
+13 () norm 0 0 2-shcrx11 2 () norm 0 0 2-shcrx12 0.58 () norm 0 0 2-shcrx13
+0.08 () norm 0 0 2-shcrx14 0.77 () norm 0 0 2-shcrx15 0.48 () norm
+0 0 2-shcrx16 22000 () norm 0 0 2-shcrx17 0 () norm 0 0 89-shcrx1 1
+() norm 0 0 89-shcrx2 -1 () norm 0 0 89-shcrx3 109.524 () norm 0 0
+89-shcrx4 58 () norm 0 0 89-shcrx5 0.001 () norm 0 0 89-shcrx6 61 ()
+norm 0 0 89-shcrx7 25 () norm 0 0 89-shcrx8 2 () norm 0 0 89-shcrx9
+11 () norm 0 0 89-shcrx10 10 () norm 0 0 89-shcrx11 2 () norm 0 0 89-shcrx12
+0.62 () norm 0 0 89-shcrx13 0.005 () norm 0 0 89-shcrx14 0.75 () norm
+0 0 89-shcrx15 0.5 () norm 0 0 89-shcrx16 22000 () norm 0 0 89-shcrx17
+0 () norm 0 0 6-revrx1 94.4882 () norm 0 0 6-revrx2 80 () norm 0 0
+6-revrx3 5000 () norm 0 0 6-revrx4 0 () norm 0 0 6-revrx5 1 () norm
+0 0 1-nvarx1 1 () norm 0 0 1-nvarx2 3 () norm 0 0 66-soutrx1 100 ()
+norm 0 0 66-soutrx2 1 () norm 0 0 66-soutrx3 100 () norm 0 0 66-soutrx4
+1 () norm 0 0 66-soutrx5 0 () norm 0 0 3-pmprx1 29 () norm 0 0 3-pmprx2
+75 () norm 0 0 3-pmprx3 0.1 () norm 0 0 3-pmprx4 6 () norm 0 0 3-pmprx5
+-0.37 () norm 0 0 3-pmprx6 1 () norm 0 0 3-pmprx7 0.96 () norm 0 0
+3-pmprx8 1;
+3 suddencall 0 0 0 () norm 0 0 3-ntorx1 1 () norm 0 0 3-ntorx2 1 ()
+norm 0 0 3-ntorx3 25 () norm 0 0 3-ntorx4 1 () norm 0 0 2-shcrx1 1
+() norm 0 0 2-shcrx2 -1 () norm 0 0 2-shcrx3 200 () norm 0 0 2-shcrx4
+40 () norm 0 0 2-shcrx5 0.001 () norm 0 0 2-shcrx6 90 () norm 0 0 2-shcrx7
+28 () norm 0 0 2-shcrx8 2 () norm 0 0 2-shcrx9 10 () norm 0 0 2-shcrx10
+13 () norm 0 0 2-shcrx11 10 () norm 0 0 2-shcrx12 0.57 () norm 0 0
+2-shcrx13 0.07 () norm 0 0 2-shcrx14 0.77 () norm 0 0 2-shcrx15 0.48
+() norm 0 0 2-shcrx16 22000 () norm 0 0 2-shcrx17 0 () norm 0 0 89-shcrx1
+1 () norm 0 0 89-shcrx2 -1 () norm 0 0 89-shcrx3 195.238 () norm 0
+0 89-shcrx4 30 () norm 0 0 89-shcrx5 0.001 () norm 0 0 89-shcrx6 105
+() norm 0 0 89-shcrx7 25 () norm 0 0 89-shcrx8 2 () norm 0 0 89-shcrx9
+10 () norm 0 0 89-shcrx10 10 () norm 0 0 89-shcrx11 10 () norm 0 0
+89-shcrx12 0.68 () norm 0 0 89-shcrx13 0.0051 () norm 0 0 89-shcrx14
+0.75 () norm 0 0 89-shcrx15 0.5 () norm 0 0 89-shcrx16 22000 () norm
+0 0 89-shcrx17 0 () norm 0 0 6-revrx1 96.063 () norm 0 0 6-revrx2 80
+() norm 0 0 6-revrx3 5000 () norm 0 0 6-revrx4 0 () norm 0 0 6-revrx5
+1 () norm 0 0 1-nvarx1 1 () norm 0 0 1-nvarx2 2 () norm 0 0 66-soutrx1
+100 () norm 0 0 66-soutrx2 1 () norm 0 0 66-soutrx3 100 () norm 0 0
+66-soutrx4 1 () norm 0 0 66-soutrx5 0 () norm 0 0 3-pmprx1 35 () norm
+0 0 3-pmprx2 75 () norm 0 0 3-pmprx3 0.05 () norm 0 0 3-pmprx4 -10
+() norm 0 0 3-pmprx5 0.26 () norm 0 0 3-pmprx6 1 () norm 0 0 3-pmprx7
+0.96 () norm 0 0 3-pmprx8 1;
+4 thickwind 0 0 0 () norm 0 0 3-ntorx1 1 () norm 0 0 3-ntorx2 1 ()
+norm 0 0 3-ntorx3 25 () norm 0 0 3-ntorx4 1 () norm 0 0 2-shcrx1 1
+() norm 0 0 2-shcrx2 -1 () norm 0 0 2-shcrx3 138.095 () norm 0 0 2-shcrx4
+79 () norm 0 0 2-shcrx5 0 () norm 0 0 2-shcrx6 657 () norm 0 0 2-shcrx7
+185 () norm 0 0 2-shcrx8 2 () norm 0 0 2-shcrx9 11 () norm 0 0 2-shcrx10
+13 () norm 0 0 2-shcrx11 10 () norm 0 0 2-shcrx12 0.57 () norm 0 0
+2-shcrx13 0.14 () norm 0 0 2-shcrx14 0.77 () norm 0 0 2-shcrx15 0.48
+() norm 0 0 2-shcrx16 2000 () norm 0 0 2-shcrx17 0 () norm 0 0 89-shcrx1
+1 () norm 0 0 89-shcrx2 -1 () norm 0 0 89-shcrx3 142.857 () norm 0
+0 89-shcrx4 73 () norm 0 0 89-shcrx5 0 () norm 0 0 89-shcrx6 683 ()
+norm 0 0 89-shcrx7 195 () norm 0 0 89-shcrx8 2 () norm 0 0 89-shcrx9
+11 () norm 0 0 89-shcrx10 10 () norm 0 0 89-shcrx11 10 () norm 0 0
+89-shcrx12 0.68 () norm 0 0 89-shcrx13 0.09 () norm 0 0 89-shcrx14
+0.75 () norm 0 0 89-shcrx15 0.5 () norm 0 0 89-shcrx16 2000 () norm
+0 0 89-shcrx17 0 () norm 0 0 6-revrx1 99.2126 () norm 0 0 6-revrx2
+80 () norm 0 0 6-revrx3 5000 () norm 0 0 6-revrx4 0 () norm 0 0 6-revrx5
+1 () norm 0 0 1-nvarx1 5 () norm 0 0 1-nvarx2 5 () norm 0 0 66-soutrx1
+100 () norm 0 0 66-soutrx2 1 () norm 0 0 66-soutrx3 100 () norm 0 0
+66-soutrx4 1 () norm 0 0 66-soutrx5 0 () norm 0 0 3-pmprx1 25 () norm
+0 0 3-pmprx2 61 () norm 0 0 3-pmprx3 0.05 () norm 0 0 3-pmprx4 2 ()
+norm 0 0 3-pmprx5 0.26 () norm 0 0 3-pmprx6 1 () norm 0 0 3-pmprx7
+0.96 () norm 0 0 3-pmprx8 1;

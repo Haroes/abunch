@@ -1,0 +1,69 @@
+#N canvas 73 0 689 737 12;
+#X obj 52 434 cnv 15 400 30 empty empty inlet 160 14 0 14 -233017 -66577
+0;
+#X obj 57 92 cnv 15 400 30 empty empty panel 160 14 0 14 -233017 -66577
+0;
+#X text 57 499 Inlet 1 =;
+#X text 56 527 Inlet 2 =;
+#X text 58 572 Inlet 3 =;
+#X text 34 302 schuiver 'level';
+#X text 22 137 schuiver 'delay time';
+#X text 24 221 schuiver 'feed back';
+#X text 31 246 schuiver 'dry/wet';
+#X text 157 500 (audio) geluidsstroom die vertraagd wordt;
+#X text 208 248 = dry (schuiver staat onderaan) betekent dat enkel
+het vertraagde geluid te horen is \, wet = zowel het originele geluid
+aan de ingang als het vertraagde geluid laten horen;
+#X text 57 614 Inlet 4 =;
+#X text 54 661 Inlet 5 =;
+#X text 56 25 delay: vertraagt het binnenkomende geluid. Het verschil
+met het long-delay object is dat de delay tijd beperkt is tot maximum
+1 seconde.;
+#X text 48 471 (in- en uitgangen \, genummerd van links naar rechts)
+;
+#X text 49 760 Outlet 1 =;
+#X text 145 761 (audio) het geluid dat vertraagd werd;
+#X obj 54 800 cnv 15 400 30 empty empty !!!!! 160 14 0 14 -233017 -66577
+0;
+#X text 148 527 (event) ingang om de waarden van schuiver 'delay time'
+te controleren;
+#X text 149 570 (event) ingang om de waarden van schuiver 'feed back'
+te controleren;
+#X text 148 612 (event) ingang om de waarden van schuiver 'dry/wet'
+te controleren;
+#X text 145 659 (event) ingang om de waarden van schuiver 'level' te
+controleren;
+#X text 54 701 Inlet 6 =;
+#X text 145 699 (event) ingang om te verbinden met een externe klok
+(deze klok bepaalt dan de lengte van de delay - schuiver 'delay time')
+;
+#X obj 39 347 bng 10 250 50 0 paoptions mop extra_options 17 7 0 8
+-262144 -1 -1;
+#X text 151 342 = als je hierop klikt opent zich een venster met extra
+opties:;
+#X floatatom 97 385 5 0 2000 1 latency eopat taaat;
+#X text 204 386 : met deze number box kun je de latency (buffer) van
+je geluidskaart invullen (zie verdere uitleg onderaan);
+#X obj 34 177 nbx 5 14 -1e+037 1e+037 0 0 reoq qoer ms 58 8 0 10 -86277
+-260097 -86277 0 256;
+#X obj 33 193 nbx 5 14 -1e+037 1e+037 0 0 roer \$1-delrbpm bpm 58 8
+0 10 -86277 -260097 -86277 0 256;
+#X text 208 169 = toont de delay tijd in milliseconden;
+#X text 208 186 = toont de delay tijd in 'beats per minute' (zoals
+een metronoom);
+#X text 55 839 Als je dit (of een ander) delay effect gebruikt met
+een microfoon \, moet je ook de vertraging meerekenen van je computer
+(= latency of buffer genaamd). Je vindt deze waarde (in milliseconden)
+in het menu onder Media (of File > preferences in Mac). Als je een
+delay wil van exact 500ms en je hebt een latency van vb 50 ms dan moet
+je deze laatste maal twee doen (voor de in- en uitgang van je computer)
+en dit aftrekken van 500ms (dus 400 ms). Als je in het 'extra_options'
+de latency invult \, wordt die automatisch meegerekend bij de delay
+tijd \, je hoeft dus enkel '50' in te vullen (zoals gezegd: dit is
+enkel nodig voor toepassingen met een microfoon). delay tijd).;
+#X text 210 138 = hiermee verander je de tijd (van 1 tot 1000 milliseconden)
+van de delay;
+#X text 210 222 = met deze schuiver verander je de mate van feedback
+;
+#X text 208 303 = hiermee kun je de luidsterkte van het geluid dat
+naar de uitgang gaat aanpassen;

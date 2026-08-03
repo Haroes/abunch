@@ -1,0 +1,26 @@
+#N canvas 414 74 569 517 12;
+#X obj 63 174 play-file 1;
+#X obj 63 207 reverb 1;
+#X obj 63 242 reverb 2;
+#X obj 64 277 phaser 1;
+#X obj 20 163 adc~;
+#X obj 316 195 presets ex2b;
+#X text 77 116 <- ingang voor je micro (als je wil horen wat deze effecten
+veranderen aan de muziek die je live speelt);
+#X obj 50 327 sound-out 1;
+#X text 32 18 Je kan een abunch object of effect verschillende keren
+gebruiken in dezelfde hoofdfile. Vergeet niet om twee identieke obecten
+een verschillend nummer te geven (hier 'reverb 1' en 'reverb 2').;
+#X text 24 376 <1> In 'presets' number op 1 zetten en 'open_preset'
+klikken \, er is maar 1 preset in dit voorbeeld;
+#X text 24 414 <2> In 'play-file 1' op 'play' klikken om de geluidsfile
+af te spelen;
+#X text 26 455 <3> In 'play-file' kan je ook een andere geluidsfile
+openen \, in de 'reverb' en 'phaser' objecten kan je de effecten dan
+weer veranderen;
+#X connect 0 0 1 0;
+#X connect 1 0 2 0;
+#X connect 2 0 3 0;
+#X connect 3 0 7 0;
+#X connect 3 0 7 1;
+#X connect 4 0 1 0;

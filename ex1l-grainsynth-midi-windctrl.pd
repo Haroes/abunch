@@ -1,0 +1,66 @@
+#N canvas 662 131 588 548 12;
+#X obj 31 121 notein;
+#X obj 21 341 grain-synth 1;
+#X obj 350 213 presets ex1l;
+#X text 20 5 Een voorbeeld van de 'grain-synth' synthesizer met de
+standaard samples uit de abunch folder in 'grain-synth'.;
+#X text 90 118 -> toonhoogte en luidsterkte van je midi-toetsenbord
+;
+#X obj 76 164 keyboard-azerty 1;
+#X text 223 163 -> toonhoogtes van je computer toetsenbord;
+#X text 16 50 In dit voorbeeld kan je ofwel vanuit je midi toetsenbord
+of je computer toetsenbord toonhoogtes versturen naar de 'grain-synth'
+synthesizer.;
+#X obj 16 382 sound-out 1;
+#X text 351 332 Open 1 van de 5 presets.;
+#X obj 192 248 hsl 128 15 0 127 0 0 empty empty empty -2 -8 0 10 -262144
+-1 -1 0 1;
+#X obj 236 280 bendin;
+#X text 37 477 pitch bend (plate) controller \, enkel opgaande/stijgende
+pitch bend gebruiken om de random pitch schuiver van de grain-synth
+hoger te zetten;
+#X obj 293 431 s 1-grsrrndp;
+#X obj 174 200 ctlin 2;
+#X floatatom 113 360 5 0 0 0 - - -, f 5;
+#X obj 233 315 moses 8190;
+#X obj 294 350 - 8190;
+#X obj 294 374 / 8190;
+#X obj 293 409 * 0.15;
+#X obj 141 260 t b f;
+#X obj 123 292 -;
+#X obj 104 268 127;
+#X obj 160 424 pack;
+#X obj 160 448 print;
+#X obj 496 56 ctlin 66;
+#X floatatom 496 80 5 0 0 0 - - -, f 5;
+#X obj 459 21 pgmin;
+#X obj 475 95 print p;
+#X obj 207 399 e-scope 1;
+#X obj 202 361 ctlin 5;
+#X obj 365 377 ctlin 2;
+#X obj 365 401 e-scope 2;
+#X connect 0 0 1 0;
+#X connect 0 0 23 0;
+#X connect 0 1 1 1;
+#X connect 0 1 23 1;
+#X connect 1 0 8 0;
+#X connect 1 0 8 1;
+#X connect 5 0 1 0;
+#X connect 5 1 1 1;
+#X connect 11 0 15 0;
+#X connect 11 0 16 0;
+#X connect 14 0 20 0;
+#X connect 16 1 17 0;
+#X connect 17 0 18 0;
+#X connect 18 0 19 0;
+#X connect 19 0 13 0;
+#X connect 20 0 22 0;
+#X connect 20 1 21 1;
+#X connect 21 0 1 5;
+#X connect 22 0 21 0;
+#X connect 23 0 24 0;
+#X connect 25 0 26 0;
+#X connect 27 0 26 0;
+#X connect 27 0 28 0;
+#X connect 30 0 29 0;
+#X connect 31 0 32 0;

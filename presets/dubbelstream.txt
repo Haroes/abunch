@@ -1,0 +1,82 @@
+1 test1 0 0 0 () norm 0 0 5-revrx1 100 () norm 0 0 5-revrx2 80 () norm
+0 0 5-revrx3 5000 () norm 0 0 5-revrx4 0 () norm 0 0 5-revrx5 1 ()
+norm 0 0 1-ntorx1 0 () norm 0 0 1-ntorx2 1 () norm 0 0 1-ntorx3 50
+() norm 0 0 3-wrrrx1 2 () norm 0 0 3-wrrrx2 0 () norm 0 0 3-wrrrx3
+60 () norm 0 0 3-wrrrx4 0.228346 () norm 0 0 3-wrrrx5 100 () norm 0
+0 3-wrrrx6 1 () norm 0 0 3-wrrrx7 40 () norm 0 0 3-wrrrx8 0 () norm
+0 0 4-txprx1 1 () norm 0 0 4-txprx2 0 () norm 0 0 4-txprx3 2 () norm
+0 0 4-txprx4 4 () norm 0 0 4-txprx5 30 () norm 0 0 4-txprx6 5 () norm
+0 0 4-txprx7 30 () norm 0 0 4-txprx8 0 () norm 0 0 5-txprx1 1 () norm
+0 0 5-txprx2 0 () norm 0 0 5-txprx3 2 () norm 0 0 5-txprx4 4 () norm
+0 0 5-txprx5 30 () norm 0 0 5-txprx6 5 () norm 0 0 5-txprx7 30 () norm
+0 0 5-txprx8 0 () norm 0 0 2-wrrrx1 2 () norm 0 0 2-wrrrx2 0 () norm
+0 0 2-wrrrx3 60 () norm 0 0 2-wrrrx4 0.149606 () norm 0 0 2-wrrrx5
+100 () norm 0 0 2-wrrrx6 1 () norm 0 0 2-wrrrx7 40 () norm 0 0 2-wrrrx8
+0 () norm 0 0 1-wrrrx1 2 () norm 0 0 1-wrrrx2 0 () norm 0 0 1-wrrrx3
+60 () norm 0 0 1-wrrrx4 0.19685 () norm 0 0 1-wrrrx5 100 () norm 0
+0 1-wrrrx6 1 () norm 0 0 1-wrrrx7 40 () norm 0 0 1-wrrrx8 0 () norm
+0 0 4-wrrrx1 2 () norm 0 0 4-wrrrx2 0 () norm 0 0 4-wrrrx3 60 () norm
+0 0 4-wrrrx4 0.181102 () norm 0 0 4-wrrrx5 100 () norm 0 0 4-wrrrx6
+1 () norm 0 0 4-wrrrx7 40 () norm 0 0 4-wrrrx8 0 () norm 0 0 6-revrx1
+100 () norm 0 0 6-revrx2 80 () norm 0 0 6-revrx3 5000 () norm 0 0 6-revrx4
+0 () norm 0 0 6-revrx5 1 () sym 0 0 1-nvary1 kxpqwmk () sym 0 0 1-nvary2
+kxpqwmk () sym 0 0 1-nvary3 kxpqwmk () sym 0 0 1-nvary4 kxpqwmk ()
+sym 0 0 1-nvary5 kxpqwmk () sym 0 0 1-nvary6 kxpqwmk () sym 0 0 1-nvary7
+kxpqwmk () sym 0 0 1-nvary8 kxpqwmk () sym 0 0 1-nvary9 kxpqwmk ()
+sym 0 0 1-nvary10 kxpqwmk () sym 0 0 1-nvary11 kxpqwmk () sym 0 0 1-nvary12
+kxpqwmk () sym 0 0 1-nvary13 kxpqwmk () sym 0 0 1-nvary14 kxpqwmk ()
+sym 0 0 1-nvary15 kxpqwmk () sym 0 0 1-nvary16 kxpqwmk () sym 0 0 1-nvary17
+kxpqwmk () sym 0 0 1-nvary18 kxpqwmk () sym 0 0 1-nvary19 kxpqwmk ()
+sym 0 0 1-nvary20 kxpqwmk () sym 0 0 1-nvary21 kxpqwmk () sym 0 0 1-nvary22
+kxpqwmk () sym 0 0 1-nvary23 kxpqwmk () sym 0 0 1-nvary24 kxpqwmk ()
+sym 0 0 1-nvary25 kxpqwmk () sym 0 0 1-nvary26 kxpqwmk () sym 0 0 1-nvary27
+kxpqwmk () sym 0 0 1-nvary28 kxpqwmk () sym 0 0 1-nvary29 kxpqwmk ()
+sym 0 0 1-nvary30 kxpqwmk () sym 0 0 1-nvary31 kxpqwmk () sym 0 0 1-nvary32
+kxpqwmk () norm 0 0 1-nvarx1 3 () norm 0 0 1-nvarx2 3 () norm 0 0 66-soutrx1
+100 () norm 0 0 66-soutrx2 1 () norm 0 0 66-soutrx3 100 () norm 0 0
+66-soutrx4 1 () norm 0 0 66-soutrx5 0 () norm 0 0 3-pmprx1 30 () norm
+0 0 3-pmprx2 68 () norm 0 0 3-pmprx3 0 () norm 0 0 3-pmprx4 1 () norm
+0 0 3-pmprx5 -0.14 () norm 0 0 3-pmprx6 1 () norm 0 0 3-pmprx7 0.5
+() norm 0 0 3-pmprx8 1;
+2 test2-lo 0 0 0 () norm 0 0 5-esorx1 0 () norm 0 0 5-esorx2 127 ()
+norm 0 0 5-esorx3 100 () norm 0 0 5-esorx4 100 () norm 0 0 5-esorx5
+0 () norm 0 0 5-esorx6 0 () norm 0 0 5-revrx1 100 () norm 0 0 5-revrx2
+80 () norm 0 0 5-revrx3 5000 () norm 0 0 5-revrx4 0 () norm 0 0 5-revrx5
+1 () norm 0 0 1-ntorx1 0 () norm 0 0 1-ntorx2 1 () norm 0 0 1-ntorx3
+50 () norm 0 0 1-ntorx4 1 () norm 0 0 3-wrrrx1 34 () norm 0 0 3-wrrrx2
+0 () norm 0 0 3-wrrrx3 60 () norm 0 0 3-wrrrx4 0.228346 () norm 0 0
+3-wrrrx5 100 () norm 0 0 3-wrrrx6 1 () norm 0 0 3-wrrrx7 73 () norm
+0 0 3-wrrrx8 0 () norm 0 0 4-txprx1 1 () norm 0 0 4-txprx2 0 () norm
+0 0 4-txprx3 2 () norm 0 0 4-txprx4 1 () norm 0 0 4-txprx5 30 () norm
+0 0 4-txprx6 5 () norm 0 0 4-txprx7 30 () norm 0 0 4-txprx8 0 () norm
+0 0 5-txprx1 1 () norm 0 0 5-txprx2 0 () norm 0 0 5-txprx3 2 () norm
+0 0 5-txprx4 1 () norm 0 0 5-txprx5 30 () norm 0 0 5-txprx6 5 () norm
+0 0 5-txprx7 30 () norm 0 0 5-txprx8 0 () norm 0 0 2-wrrrx1 34 () norm
+0 0 2-wrrrx2 0 () norm 0 0 2-wrrrx3 60 () norm 0 0 2-wrrrx4 0.149606
+() norm 0 0 2-wrrrx5 100 () norm 0 0 2-wrrrx6 1 () norm 0 0 2-wrrrx7
+66 () norm 0 0 2-wrrrx8 0 () norm 0 0 1-wrrrx1 34 () norm 0 0 1-wrrrx2
+0 () norm 0 0 1-wrrrx3 60 () norm 0 0 1-wrrrx4 0.19685 () norm 0 0
+1-wrrrx5 100 () norm 0 0 1-wrrrx6 1 () norm 0 0 1-wrrrx7 67 () norm
+0 0 1-wrrrx8 0 () norm 0 0 4-wrrrx1 34 () norm 0 0 4-wrrrx2 0 () norm
+0 0 4-wrrrx3 60 () norm 0 0 4-wrrrx4 0.181102 () norm 0 0 4-wrrrx5
+100 () norm 0 0 4-wrrrx6 1 () norm 0 0 4-wrrrx7 74 () norm 0 0 4-wrrrx8
+0 () norm 0 0 6-revrx1 100 () norm 0 0 6-revrx2 80 () norm 0 0 6-revrx3
+5000 () norm 0 0 6-revrx4 0 () norm 0 0 6-revrx5 1 () sym 0 0 1-nvary1
+kxpqwmk () sym 0 0 1-nvary2 kxpqwmk () sym 0 0 1-nvary3 kxpqwmk ()
+sym 0 0 1-nvary4 kxpqwmk () sym 0 0 1-nvary5 kxpqwmk () sym 0 0 1-nvary6
+kxpqwmk () sym 0 0 1-nvary7 kxpqwmk () sym 0 0 1-nvary8 kxpqwmk ()
+sym 0 0 1-nvary9 kxpqwmk () sym 0 0 1-nvary10 kxpqwmk () sym 0 0 1-nvary11
+kxpqwmk () sym 0 0 1-nvary12 kxpqwmk () sym 0 0 1-nvary13 kxpqwmk ()
+sym 0 0 1-nvary14 kxpqwmk () sym 0 0 1-nvary15 kxpqwmk () sym 0 0 1-nvary16
+kxpqwmk () sym 0 0 1-nvary17 kxpqwmk () sym 0 0 1-nvary18 kxpqwmk ()
+sym 0 0 1-nvary19 kxpqwmk () sym 0 0 1-nvary20 kxpqwmk () sym 0 0 1-nvary21
+kxpqwmk () sym 0 0 1-nvary22 kxpqwmk () sym 0 0 1-nvary23 kxpqwmk ()
+sym 0 0 1-nvary24 kxpqwmk () sym 0 0 1-nvary25 kxpqwmk () sym 0 0 1-nvary26
+kxpqwmk () sym 0 0 1-nvary27 kxpqwmk () sym 0 0 1-nvary28 kxpqwmk ()
+sym 0 0 1-nvary29 kxpqwmk () sym 0 0 1-nvary30 kxpqwmk () sym 0 0 1-nvary31
+kxpqwmk () sym 0 0 1-nvary32 kxpqwmk () norm 0 0 1-nvarx1 5 () norm
+0 0 1-nvarx2 4 () norm 0 0 66-soutrx1 100 () norm 0 0 66-soutrx2 1
+() norm 0 0 66-soutrx3 100 () norm 0 0 66-soutrx4 1 () norm 0 0 66-soutrx5
+0 () norm 0 0 3-pmprx1 30 () norm 0 0 3-pmprx2 68 () norm 0 0 3-pmprx3
+0.02 () norm 0 0 3-pmprx4 0.12 () norm 0 0 3-pmprx5 -0.01 () norm 0
+0 3-pmprx6 1 () norm 0 0 3-pmprx7 0.95 () norm 0 0 3-pmprx8 1;

@@ -1,0 +1,34 @@
+1 start-pn;
+2 only-main-impulse;
+3 129tem137def;
+4 foute-ruis-in-reverb-out;
+5 testnew-11-magweg;
+6 newprsts-16sept;
+;
+;
+10 tune-main : only the main wave impulse going through the main and
+APF delay;
+11 T-mainwave-reso : main wave impuilse going through the main and
+APF delay with resonator;
+12 T-mainnoiseimp : main noise impulse without main wave impulse going
+through the main delay (no APF delay);
+13 T-mainnoiseimp-reso main noise impulse without main wave impulse
+going through the main delay (no APF delay) with resonator;
+15 T-noiseburst: noise burst (no main wave impulse) going through
+the main delay (no APF delay);
+16 T-noiseburst-reso: noise burst (no main wave impulse) going through
+the main delay (no APF delay) with resonator;
+17 T-reso: only the resonator, inaudibly triggered by the main wave
+impulse;
+18 T-reso-burst only the resonator, inaudibly getriggered by the
+noise burst impulse;
+19 all three impulses going through the main and APF delay with resonator;
+;
+20 only the main wave impulse going through the main delay;
+21 the main wave impulse with resonator going through the main and
+APF delay PLUS straigth feedback;
+25 main wave impuilse going through the main delay with resonator
+with duration = 8;
+27 T-noisebursta: noise burst (no main wave impulse) going through
+the main delay and APF delay;
+;

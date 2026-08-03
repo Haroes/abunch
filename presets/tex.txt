@@ -1,0 +1,19 @@
+1 blues 0 0 0 () norm 0 0 1-fm4rx1 0 () norm 0 0 1-fm4rx2 10.5 () norm
+0 0 1-fm4rx3 1 () norm 0 0 1-fm4rx4 10.281 () norm 0 0 1-fm4rx5 7.05556
+() norm 0 0 1-fm4rx6 304.762 () norm 0 0 1-fm4rx7 63.4921 () norm 0
+0 1-fm4rx8 20.1587 () norm 0 0 1-fm4rx9 322.54 () norm 0 0 1-fm4rx10
+1930.16 () norm 0 0 1-fm4rx11 90 () norm 0 0 1-fm4rx12 1.2 () norm
+0 0 1-fm4rx13 0 () norm 0 0 1-fm4rx14 0.6 () norm 0 0 1-fm4rx15 0.8
+() norm 0 0 1-fm4rx16 0 () norm 0 0 1-fm4rx17 0 () norm 0 0 1-fm4rx18
+0.1 () norm 0 0 1-fm4rx19 0 () norm 0 0 1-fm4rx20 0 () norm 0 0 1-fm4rx21
+0.1 () norm 0 0 1-fm4rx22 0 () norm 0 0 1-fm4rx23 0 () norm 0 0 1-fm4rx24
+0.1 () norm 0 0 1-fm4rx25 0 () norm 0 0 1-fm4rx26 0 () norm 0 0 1-fm4rx27
+0 () norm 0 0 1-fm4rx28 0 () norm 0 0 1-fm4rx29 0 () norm 0 0 1-fm4rx30
+0 () norm 0 0 1-fm4rx31 127 () norm 0 0 1-fm4rx32 0 () norm 0 0 1-fm4rx33
+127 () norm 0 0 1-fm4rx34 0 () norm 0 0 1-fm4rx35 0 () norm 0 0 1-scarx1
+2 () norm 0 0 1-scarx2 8 () norm 0 0 1-scarx3 0 () norm 0 0 1-abcrx1
+49 () norm 0 0 1-abcrx2 100 () norm 0 0 1-abcrx3 2.3622 () norm 0 0
+1-abcrx4 48 () norm 0 0 1-abcrx5 0 () norm 0 0 1-abcrx6 138.318 ()
+norm 0 0 1-abcrx7 0 () norm 0 0 1-abcrx8 1 () norm 0 0 1-abcrx9 0.6
+() norm 0 0 1-abcrx10 0 () norm 0 0 1-abcrx11 0 () norm 0 0 1-abcrx12
+127;

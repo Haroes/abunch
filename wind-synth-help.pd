@@ -1,0 +1,128 @@
+#N canvas 490 11 699 737 12;
+#X obj 54 1735 cnv 15 400 30 empty empty !!!!! 160 14 0 14 -233017
+-66577 0;
+#X obj 40 1396 cnv 15 400 30 empty empty inlet 160 14 0 14 -233017
+-66577 0;
+#X obj 47 57 cnv 15 400 30 empty empty panel 160 14 0 14 -233017 -66577
+0;
+#X text 36 1431 (in- en uitgangen \, genummerd van links naar rechts)
+;
+#X text 53 1693 outlet 1 =;
+#X text 60 1479 inlet 1 =;
+#X text 59 1508 inlet 2 =;
+#X text 33 1012 schuiver 'peak' =;
+#X text 32 1098 schuiver 'attack' =;
+#X text 35 1151 schuiver 'decay' =;
+#X text 36 1335 schuiver 'release' =;
+#X obj 114 382 hradio 15 1 0 6 hjkjhkj uoioiuzzuie envelope: -60 7
+0 10 -262144 -1 -1 0;
+#X text 39 1259 schuiver 'sustain' =;
+#X text 38 1206 schuiver 'hold' =;
+#X text 213 375 Hiermee kies je welke envelop je wil gebruiken. De
+naam van de gekozen envelop wordt weergegeven in het raampje onder
+deze schakelaars. De schuivers die voor de gekozen envelop onnodig
+zijn \, kleuren wit.;
+#X text 68 460 Een korte uitleg over de enveloppes die je kan kiezen:
+;
+#X text 192 1012 Hiermee verander je de piek-waarde van de attack van
+de envelope. Bijvoorbeeld 1.2 betekent dat de piek 1.2 maal de velocity
+(of in andere envelopes de sustain-waarde) bedraagt.;
+#X text 201 1095 De tijd (in milliseconden) die nodig is om de piek-waarde
+te bereiken.;
+#X text 199 1147 De tijd (in milliseconden) die nodig is om van de
+piek-waarde naar de aangehouden waarde (velocity of sustain) te gaan.
+;
+#X text 196 1207 Hiermee geef je de lengte (in milliseconden) aan van
+de angehouden toon (die wordt bereikt na de attack/peak);
+#X text 214 1337 Hiermee geef je de tijd aan waarin de waarde van de
+envelope terug naar 0 gaat;
+#X text 68 494 vad-envelope = attack \, decay envelope (enkel note-on)
+;
+#X text 68 519 vad-hold-envelope = attack \, hold \, decay envelope
+(aangehouden waarde kent een vaste duur)(enkel note-on);
+#X text 62 570 adsr-envelope = Of de velocity nu 30 of 110 is maakt
+niets uit \, 'sustain' bepaalt hoe luid de noot aangehouden wordt.(note-on
+en note-off vereist);
+#X text 62 627 adsr-velocity-sensitive-envelope = de binnenkomende
+velocity bepaalt de sterkte van de peak en sustain het percentage van
+de velocity als de aangehouden sterkte (note-on en note-off vereist)
+;
+#X text 57 696 adr-velocity-as-sustain-envelope = peak level vb tussen
+1 en 2 \, dit bepaalt niets meer van sustain level zoals in origineel
+Puckette \, sustain is hier gelijk aan velocity die binnenkomt (note-on
+en note-off vereist);
+#X text 59 775 adr-hold-retrigger-envelope = zoals hierboven adr-velocity-peak
+maar met hold (ms) \, beter voor snelle retrigger \, hierbij is attack
+de overgangstijd tussen de amplitude bij afbreken van de vorige noot
+en de peak van de huidige noot (enkel note-on);
+#X text 212 1259 Afhankelijk van welke envelope je kiest verander je
+hiermee ofwel de aangehouden waarde (0 tot 127 \, zoals velocity) ofwel
+het percentage (0 tot 100) van de binnenkomende velocity die geldt
+als aangehouden waarde;
+#X text 62 1865 outlet 2 =;
+#X text 159 1862 (audio) uitgang voor de eigenlijke envelope (de ramp)
+(te gebruiken om vb naar een oscilloscope te sturen);
+#X text 54 879 ad-envelope-quartic = attack \, decay envelope (enkel
+note-on) met een exponentiele curve;
+#X text 54 916 ad-envelope-linear = attack \, decay envelope (enkel
+note-on) met een lineaire curve;
+#X text 25 494 1;
+#X text 27 526 2;
+#X text 28 573 3;
+#X text 29 632 4;
+#X text 30 698 5;
+#X text 28 777 6;
+#X text 31 877 7;
+#X text 30 918 8;
+#X text 29 956 9;
+#X text 54 956 adsr-velocity-quartic-envelope = bijna identiek aan
+envelope 4 (adsr-velocity-sensitive-envelope) \, de curves tussen de
+envelope-punten zijn hier wel exponentieel.;
+#X text 44 15 Het wind-synth onject in Abunch is een synthesizer gemaakt
+met ruis en filters.;
+#X obj 48 102 hsl 128 15 0.1 50 0 0 q1uu mmrq1 Q -14 8 0 12 -262127
+-258113 -258113 0 1;
+#X obj 47 137 hsl 128 15 0 4 0 0 sso1zaz gfwsro1 O -14 8 0 12 -262127
+-258113 -258113 0 1;
+#X obj 47 203 hsl 128 15 0 30000 0 0 kkkkme imeg TIME -34 8 0 12 -262127
+-258113 -258113 0 1;
+#X text 115 357 1;
+#X text 131 356 2;
+#X text 146 356 3;
+#X text 162 356 4;
+#X text 176 356 5;
+#X text 191 357 6;
+#X text 218 202 Hiermee verander je de overgangstijd van de schuivers
+'Q' en 'O' om van de ene naar de andere waarde te gaan. Als deze schuiver
+rechts staat \, gebeuren de veranderingen in een andere schuiver heel
+geleidelijk (een lange overgangstijd). De overgangstijd (in milliseconden)
+wordt in de bruine numberbox getoond.;
+#X text 220 102 Hiermee verander je de resonantie van de filter;
+#X text 221 129 Hiermee verander je de mate waarin het geluid gedempt
+wordt. Als deze schuiver helemaal rechts staat \, passeert het geluid
+door 5 identieke filters. Staat hij helemaal links \, dan is er maar
+1 filter actief.;
+#X text 222 330 Hiermee verander je de luidsterkte van de output;
+#X obj 58 329 hsl 128 15 0 30000 0 0 kkkkme imeg LEVEL -40 8 0 12 -262127
+-258113 -258113 0 1;
+#X text 148 1479 (event) ingang voor de toonhoogte (pitch);
+#X text 147 1507 (event) ingang voor de luidsterkte (velocity) waarden
+;
+#X text 54 1562 inlet 4 =;
+#X text 139 1641 (event) ingang om de schuiver 'attack' te controleren
+;
+#X text 54 1535 inlet 3 =;
+#X text 139 1666 (event) ingang om de schuiver 'release' te controleren
+;
+#X text 57 1590 inlet 5 =;
+#X text 53 1612 inlet 6 =;
+#X text 55 1642 inlet 7 =;
+#X text 54 1667 inlet 8 =;
+#X text 143 1538 (event) ingang om de schuiver 'Q' te controleren;
+#X text 140 1563 (event) ingang om de schuiver 'O' te controleren;
+#X text 143 1589 (event) ingang om de schuiver 'time' te controleren
+;
+#X text 142 1614 (event) ingang om de schuiver 'level' te controleren
+;
+#X text 143 1692 (audio) uitgang voor het geluid van de synthesizer
+;

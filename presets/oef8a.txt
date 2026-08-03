@@ -1,0 +1,17 @@
+1 symbol 0 0 0 () norm 0 0 1-parrrx1 150.021 () norm 0 0 1-parrrx2
+0 () norm 0 0 1-parrrx3 0 () norm 0 0 1-parrrx4 24 () norm 0 0 1-parrrx5
+1 () norm 0 0 1-parrrx6 0 () norm 0 0 1-parrrx7 127 () arr 0 0 1-parrray1
+89.9152 90.9312 92.9632 95.5032 94.4872 93.9792 87.3752 93.4712 92.4552
+92.4552 92.9632 96.5192 95.5032 100.075 97.5352 96.0112 96.5192 88.8992
+91.4392 97.5352 98.0432 93.9792 90.9312 88.3912 () norm 0 0 1-azerx1
+1 () norm 0 0 1-azerx2 0 () norm 0 0 1-azerx3 0 () norm 0 0 1-azerx4
+0 () norm 0 0 1-azerx5 0 () norm 0 0 1-azerx6 0 () norm 0 0 1-soutrx1
+100 () norm 0 0 1-soutrx2 0.740157 () norm 0 0 1-soutrx3 100 () norm
+0 0 1-soutrx4 0.740157 () sym 0 0 3-sapry1 pianob7.wav () norm 0 0
+3-saprx1 60 () norm 0 0 3-saprx2 50 () norm 0 0 3-saprx3 127 () norm
+0 0 3-saprx4 0 () norm 0 0 3-saprx5 0.545455 () sym 0 0 2-sapry1 pianob7.wav
+() norm 0 0 2-saprx1 74 () norm 0 0 2-saprx2 62 () norm 0 0 2-saprx3
+62 () norm 0 0 2-saprx4 1 () norm 0 0 2-saprx5 0.909091 () sym 0 0
+1-sapry1 pianob7.wav () norm 0 0 1-saprx1 108 () norm 0 0 1-saprx2
+60 () norm 0 0 1-saprx3 60 () norm 0 0 1-saprx4 0 () norm 0 0 1-saprx5
+0.59596;

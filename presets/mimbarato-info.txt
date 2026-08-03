@@ -1,0 +1,17 @@
+;
+allemaal presets met apf-ratio 'bespeeld' via array of via gui fader
+randomize apf-ratio;
+1;
+2 hi-pinko, voor (zeer) hoog register, gebaseerd op mimbacat 19 gitaar
+;
+3 kraklogy-r helemaal gelijk aan mimbacat 716 enkel fader rndmize apf-ratio
+op 0.012 (ipv 0);
+4 percurat-io (> prst 111 percutar) enkele kleine wijzigingen aan parameters
++ ratio array gaat van 1.331 (pitch 36) naar 1.336 (p 108) volgens
+tweede curve (=1). Met velo_to_damping op hoge waarde klinkt ook goed
+, dan wel wat ander timbre, soort korte gedempte staccato pizz.;
+5 zoals 4 hierboven, met gui xfade_APF op hoge waarde (0.825) en meer
+gedempt (damp lager gezet), klank is meer inharmonisch, algehele
+'strength' is ook hoger gezet;
+6 nog wat meer afgeleid van 5 percuratio-2 hierboven;
+;

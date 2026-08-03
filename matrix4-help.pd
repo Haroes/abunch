@@ -1,0 +1,62 @@
+#N canvas 569 106 708 533 12;
+#X obj 54 350 cnv 15 400 30 empty empty inlet 160 14 0 14 -233017 -66577
+0;
+#X obj 48 114 cnv 15 400 30 empty empty panel 160 14 0 14 -233017 -66577
+0;
+#X text 50 388 (in- en uitgangen \, genummerd van links naar rechts)
+;
+#X text 46 426 Inlet 1 \, 2 \, 3 \, 4 =;
+#X text 54 32 Met matrix4 kan je kiezen welke van de vier binnenkomende
+audiostromen naar welke uitgang verstuurd wordt. Een ingang kan naar
+meerdere uitgangen verstuurd worden.;
+#X obj 55 180 tgl 30 1 \tpst1 \tprt1 empty 17 7 0 10 -262144
+-1 -1 0 1;
+#X obj 55 212 tgl 30 1 \tpst2 \tprt2 empty 17 7 0 10 -262144
+-1 -1 0 1;
+#X obj 55 244 tgl 30 1 \tpst3 \tprt3 empty 17 7 0 10 -262144
+-1 -1 0 1;
+#X obj 55 276 tgl 30 1 \tpst4 \tprt4 empty 17 7 0 10 -262144
+-1 -1 0 1;
+#X text 132 157 3;
+#X text 39 276 4;
+#X text 96 156 2;
+#X text 63 157 1;
+#X obj 90 180 tgl 30 1 \tpst5 \tprt5 empty 17 7 0 10 -262144
+-1 -1 0 1;
+#X obj 90 212 tgl 30 1 \tpst6 \tprt6 empty 17 7 0 10 -262144
+-1 -1 0 1;
+#X obj 90 244 tgl 30 1 \tpst7 \tprt7 empty 17 7 0 10 -262144
+-1 -1 0 1;
+#X obj 90 276 tgl 30 1 \tpst8 \tprt8 empty 17 7 0 10 -262144
+-1 -1 0 1;
+#X obj 124 180 tgl 30 1 \tpst9 \tprt9 empty 17 7 0 10 -262144
+-1 -1 0 1;
+#X obj 124 212 tgl 30 1 \tpst10 \tprt10 empty 17 7 0 10 -262144
+-1 -1 0 1;
+#X obj 124 244 tgl 30 1 \tpst11 \tprt11 empty 17 7 0 10 -262144
+-1 -1 0 1;
+#X obj 124 276 tgl 30 1 \tpst12 \tprt12 empty 17 7 0 10 -262144
+-1 -1 0 1;
+#X obj 158 180 tgl 30 1 \tpst13 \tprt13 empty 17 7 0 10 -262144
+-1 -1 0 1;
+#X obj 158 212 tgl 30 1 \tpst14 \tprt14 empty 17 7 0 10 -262144
+-1 -1 0 1;
+#X obj 158 244 tgl 30 1 \tpst15 \tprt15 empty 17 7 0 10 -262144
+-1 -1 0 1;
+#X obj 158 276 tgl 30 1 \tpst16 \tprt16 empty 17 7 0 10 -262144
+-1 -1 0 1;
+#X text 39 185 1;
+#X text 40 215 2;
+#X text 38 245 3;
+#X text 165 157 4;
+#X text 47 470 Outlet 1 \, 2 \, 3 \, 4 =;
+#X text 204 426 (audio) ingangen voor het geluid dat naar 1 van de
+uitgangen verstuurd kan worden;
+#X text 209 470 (audio) uitgang voor het geluid dat naar uitgang 1
+\, 2 \, 3 of 4 verstuurd werd.;
+#X text 201 191 De ingangen staan verticaal onder elkaar en de uitgangen
+staan horizontaal naast elkaar. Je verbindt een ingang met een uitgang
+door de juiste schakelaar aan te zetten. Bijvoorbeeld: als je ingang
+1 met uitgang 1 wil verbinden \, moet je de schakelaar linksboven aanzettten
+(= kruis). Als je ingang 4 met uitgang 4 wil verbinden moet je de schakelaar
+rechts onderaan aanzetten.;

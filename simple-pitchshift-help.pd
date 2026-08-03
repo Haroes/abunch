@@ -1,0 +1,28 @@
+#N canvas 398 46 681 525 12;
+#X obj 52 261 cnv 15 400 30 empty empty inlet 160 14 0 14 -233017 -66577
+0;
+#X obj 46 107 cnv 15 400 30 empty empty panel 160 14 0 14 -233017 -66577
+0;
+#X text 52 302 (in- en uitgangen \, genummerd van links naar rechts)
+;
+#X text 59 339 inlet 1 =;
+#X text 58 391 inlet 2 =;
+#X text 42 19 'simple-pitchshift' verhoogt of verlaagt de toonhoogte
+van de binnenkomende geluidstroom. Dit is een eenvoudige basistechniek
+door middel van een delay (gebaseerd op G09.pitchshift.pd in doc/audio.files
+van Miller Puckette).;
+#X text 42 148 schuiver 'pitch';
+#X text 184 151 = hiermee voer je het aantal halve tonen in waarmee
+het geluid verhoogd of verlaagd wordt;
+#X text 46 206 schuiver 'delay' =;
+#X text 205 205 hiermee voer je de tijd (in milliseconden) in waarmee
+het geluid vertraagd wordt;
+#X text 145 340 (audio) ingang voor de geluidstroom die verhoogd of
+verlaagd zal worden;
+#X text 62 434 inlet 3 =;
+#X text 56 482 outlet 1 =;
+#X text 150 482 (audio) uitgang voor het bewerkte geluid;
+#X text 150 434 (event) ingang om de waarden van de schuiver 'delay'
+te controleren;
+#X text 146 391 (event) ingang om de waarden van de schuiver 'pitch'
+te controleren (0 op schuiver = 64 aan ingang);

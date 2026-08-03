@@ -1,0 +1,24 @@
+#N canvas 600 90 610 367 12;
+#X obj 37 150 waves-add 1;
+#X obj 74 185 envelopes 1;
+#X obj 452 243 presets ex2i;
+#X obj 37 67 random-out 1;
+#X obj 37 119 int;
+#X text 133 149 -> golfvorm (rechtsklikken op help voor meer info)
+;
+#X text 171 186 -> luidsterkte enveloppe;
+#X text 57 13 Voorbeeld van een (1stemmige) synthesizer gebaseerd op
+additieve synthese.;
+#X text 134 116 -> afronden naar een geheel getal (basisobject in Pd)
+;
+#X obj 67 220 sound-out 1;
+#X text 142 66 -> verstuurt willekeurige toonhoogtes (linkeruitgang)
+en luidsterktes (rechteruitgang);
+#X text 15 264 Eerst een preset openen en in 'random-out' de ON/OFF
+schakelaar aanzetten. Er zijn 8 presets.;
+#X connect 0 0 1 0;
+#X connect 1 0 9 0;
+#X connect 1 0 9 1;
+#X connect 3 0 4 0;
+#X connect 3 1 1 1;
+#X connect 4 0 0 0;

@@ -1,0 +1,20 @@
+1 stijgend 0 0 0 () norm 0 0 1-soutrx1 100 () norm 0 0 1-soutrx2 1
+() norm 0 0 1-soutrx3 100 () norm 0 0 1-soutrx4 1 () norm 0 0 1-flarx1
+7.59102 () norm 0 0 1-flarx2 5.88976 () norm 0 0 1-flarx3 0.436535
+() norm 0 0 1-flarx4 12.2835 () norm 0 0 1-flarx5 0.562992;
+2 dalend 0 0 0 () norm 0 0 1-soutrx1 100 () norm 0 0 1-soutrx2 1 ()
+norm 0 0 1-soutrx3 100 () norm 0 0 1-soutrx4 1 () norm 0 0 1-flarx1
+16.8509 () norm 0 0 1-flarx2 9.54331 () norm 0 0 1-flarx3 0.514488
+() norm 0 0 1-flarx4 7.55906 () norm 0 0 1-flarx5 0.248031;
+3 downup 0 0 0 () norm 0 0 1-pharx1 1.1 () norm 0 0 1-pharx2 0.23622
+() norm 0 0 1-pharx3 1.5748 () norm 0 0 1-pharx4 0.61811 () norm 0
+0 1-soutrx1 100 () norm 0 0 1-soutrx2 1 () norm 0 0 1-soutrx3 100 ()
+norm 0 0 1-soutrx4 1 () norm 0 0 1-flarx1 22.3312 () norm 0 0 1-flarx2
+12.6929 () norm 0 0 1-flarx3 0.654803 () norm 0 0 1-flarx4 13.6063
+() norm 0 0 1-flarx5 0.444882;
+4 steady 0 0 0 () norm 0 0 1-pharx1 3.1 () norm 0 0 1-pharx2 0.244094
+() norm 0 0 1-pharx3 1.07087 () norm 0 0 1-pharx4 0.271654 () norm
+0 0 1-soutrx1 100 () norm 0 0 1-soutrx2 1 () norm 0 0 1-soutrx3 100
+() norm 0 0 1-soutrx4 1 () norm 0 0 1-flarx1 5.32331 () norm 0 0 1-flarx2
+3.37008 () norm 0 0 1-flarx3 0.218268 () norm 0 0 1-flarx4 5.29134
+() norm 0 0 1-flarx5 0.224409;

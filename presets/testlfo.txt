@@ -1,0 +1,57 @@
+1 alles1 0 0 0 () sym 0 0 1-lfory1 kxpqwmk () sym 0 0 1-lfory2 kxpqwmk
+() sym 0 0 1-lfory3 kxpqwmk () sym 0 0 1-lfory4 kxpqwmk () sym 0 0
+1-lfory5 kxpqwmk () sym 0 0 1-lfory6 kxpqwmk () sym 0 0 1-lfory7 kxpqwmk
+() sym 0 0 1-lfory8 kxpqwmk () sym 0 0 1-lfory9 kxpqwmk () sym 0 0
+1-lfory10 kxpqwmk () sym 0 0 1-lfory11 kxpqwmk () sym 0 0 1-lfory12
+kxpqwmk () sym 0 0 1-lfory13 kxpqwmk () sym 0 0 1-lfory14 kxpqwmk ()
+sym 0 0 1-lfory15 kxpqwmk () sym 0 0 1-lfory16 kxpqwmk () sym 0 0 1-lfory17
+kxpqwmk () sym 0 0 1-lfory18 kxpqwmk () sym 0 0 1-lfory19 kxpqwmk ()
+sym 0 0 1-lfory20 kxpqwmk () sym 0 0 1-lfory21 kxpqwmk () sym 0 0 1-lfory22
+kxpqwmk () sym 0 0 1-lfory23 kxpqwmk () sym 0 0 1-lfory24 kxpqwmk ()
+sym 0 0 1-lfory25 kxpqwmk () sym 0 0 1-lfory26 kxpqwmk () sym 0 0 1-lfory27
+kxpqwmk () sym 0 0 1-lfory28 kxpqwmk () sym 0 0 1-lfory29 kxpqwmk ()
+sym 0 0 1-lfory30 kxpqwmk () sym 0 0 1-lfory31 kxpqwmk () sym 0 0 1-lfory32
+kxpqwmk () norm 0 0 1-lforx1 2.00646 () norm 0 0 1-lforx2 0 () norm
+0 0 1-lforx3 1 () norm 0 0 1-lforx4 1 () norm 0 0 1-lforx5 0 () norm
+0 0 1-lforx6 1 () norm 0 0 1-lforx7 1 () norm 0 0 1-lforx8 1 () arr
+0 0 1-lforay1 () norm 0 0 1-osorx1 0 () norm 0 0 1-osorx2 3026 () norm
+0 0 1-osorx3 1 () norm 0 0 1-osorx4 0 () norm 0 0 1-osorx5 30.2598
+;
+2 alles2 0 0 0 () sym 0 0 1-lfory1 kxpqwmk () sym 0 0 1-lfory2 kxpqwmk
+() sym 0 0 1-lfory3 kxpqwmk () sym 0 0 1-lfory4 kxpqwmk () sym 0 0
+1-lfory5 kxpqwmk () sym 0 0 1-lfory6 kxpqwmk () sym 0 0 1-lfory7 kxpqwmk
+() sym 0 0 1-lfory8 kxpqwmk () sym 0 0 1-lfory9 kxpqwmk () sym 0 0
+1-lfory10 kxpqwmk () sym 0 0 1-lfory11 kxpqwmk () sym 0 0 1-lfory12
+kxpqwmk () sym 0 0 1-lfory13 kxpqwmk () sym 0 0 1-lfory14 kxpqwmk ()
+sym 0 0 1-lfory15 kxpqwmk () sym 0 0 1-lfory16 kxpqwmk () sym 0 0 1-lfory17
+kxpqwmk () sym 0 0 1-lfory18 kxpqwmk () sym 0 0 1-lfory19 kxpqwmk ()
+sym 0 0 1-lfory20 kxpqwmk () sym 0 0 1-lfory21 kxpqwmk () sym 0 0 1-lfory22
+kxpqwmk () sym 0 0 1-lfory23 kxpqwmk () sym 0 0 1-lfory24 kxpqwmk ()
+sym 0 0 1-lfory25 kxpqwmk () sym 0 0 1-lfory26 kxpqwmk () sym 0 0 1-lfory27
+kxpqwmk () sym 0 0 1-lfory28 kxpqwmk () sym 0 0 1-lfory29 kxpqwmk ()
+sym 0 0 1-lfory30 kxpqwmk () sym 0 0 1-lfory31 kxpqwmk () sym 0 0 1-lfory32
+kxpqwmk () norm 0 0 1-lforx1 2.00646 () norm 0 0 1-lforx2 0 () norm
+0 0 1-lforx3 0.425197 () norm 0 0 1-lforx4 0 () norm 0 0 1-lforx5 0
+() norm 0 0 1-lforx6 2 () norm 0 0 1-lforx7 1 () norm 0 0 1-lforx8
+2 () arr 0 0 1-lforay1 () norm 0 0 1-osorx1 1 () norm 0 0 1-osorx2
+3026 () norm 0 0 1-osorx3 1 () norm 0 0 1-osorx4 0 () norm 0 0 1-osorx5
+30.2598;
+3 alles1 0 0 0 () sym 0 0 1-lfory1 kxpqwmk () sym 0 0 1-lfory2 kxpqwmk
+() sym 0 0 1-lfory3 kxpqwmk () sym 0 0 1-lfory4 kxpqwmk () sym 0 0
+1-lfory5 kxpqwmk () sym 0 0 1-lfory6 kxpqwmk () sym 0 0 1-lfory7 kxpqwmk
+() sym 0 0 1-lfory8 kxpqwmk () sym 0 0 1-lfory9 kxpqwmk () sym 0 0
+1-lfory10 kxpqwmk () sym 0 0 1-lfory11 kxpqwmk () sym 0 0 1-lfory12
+kxpqwmk () sym 0 0 1-lfory13 kxpqwmk () sym 0 0 1-lfory14 kxpqwmk ()
+sym 0 0 1-lfory15 kxpqwmk () sym 0 0 1-lfory16 kxpqwmk () sym 0 0 1-lfory17
+kxpqwmk () sym 0 0 1-lfory18 kxpqwmk () sym 0 0 1-lfory19 kxpqwmk ()
+sym 0 0 1-lfory20 kxpqwmk () sym 0 0 1-lfory21 kxpqwmk () sym 0 0 1-lfory22
+kxpqwmk () sym 0 0 1-lfory23 kxpqwmk () sym 0 0 1-lfory24 kxpqwmk ()
+sym 0 0 1-lfory25 kxpqwmk () sym 0 0 1-lfory26 kxpqwmk () sym 0 0 1-lfory27
+kxpqwmk () sym 0 0 1-lfory28 kxpqwmk () sym 0 0 1-lfory29 kxpqwmk ()
+sym 0 0 1-lfory30 kxpqwmk () sym 0 0 1-lfory31 kxpqwmk () sym 0 0 1-lfory32
+kxpqwmk () norm 0 0 1-lforx1 2.00646 () norm 0 0 1-lforx2 0 () norm
+0 0 1-lforx3 0.503937 () norm 0 0 1-lforx4 1 () norm 0 0 1-lforx5 0
+() norm 0 0 1-lforx6 1 () norm 0 0 1-lforx7 1 () norm 0 0 1-lforx8
+1 () arr 0 0 1-lforay1 () norm 0 0 1-osorx1 0 () norm 0 0 1-osorx2
+3026 () norm 0 0 1-osorx3 1 () norm 0 0 1-osorx4 0 () norm 0 0 1-osorx5
+30.2598;

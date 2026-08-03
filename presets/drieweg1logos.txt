@@ -1,0 +1,16 @@
+1 symbol 0 0 0 () norm 0 0 2-fm2rx1 73 () norm 0 0 2-fm2rx2 1 () norm
+0 0 2-fm2rx3 1 () norm 0 0 2-fm2rx4 10.281 () norm 0 0 2-fm2rx5 80.6349
+() norm 0 0 2-fm2rx6 304.762 () norm 0 0 2-fm2rx7 11.1111 () norm 0
+0 2-fm2rx8 262.064 () norm 0 0 2-fm2rx9 322.54 () norm 0 0 2-fm2rx10
+507.936 () norm 0 0 1-panrx1 0.440945 () norm 0 0 1-soutrx1 100 ()
+norm 0 0 1-soutrx2 1 () norm 0 0 1-soutrx3 100 () norm 0 0 1-soutrx4
+1 () norm 0 0 3-fm2rx1 39 () norm 0 0 3-fm2rx2 10.5 () norm 0 0 3-fm2rx3
+1 () norm 0 0 3-fm2rx4 10.281 () norm 0 0 3-fm2rx5 7.05556 () norm
+0 0 3-fm2rx6 304.762 () norm 0 0 3-fm2rx7 63.4921 () norm 0 0 3-fm2rx8
+20.1587 () norm 0 0 3-fm2rx9 322.54 () norm 0 0 3-fm2rx10 203.175 ()
+norm 0 0 2-soutrx1 84.7087 () norm 0 0 2-soutrx2 0 () norm 0 0 2-soutrx3
+100 () norm 0 0 2-soutrx4 0 () norm 0 0 1-fm2rx1 71 () norm 0 0 1-fm2rx2
+10.5 () norm 0 0 1-fm2rx3 1 () norm 0 0 1-fm2rx4 10.281 () norm 0 0
+1-fm2rx5 7.05556 () norm 0 0 1-fm2rx6 304.762 () norm 0 0 1-fm2rx7
+63.4921 () norm 0 0 1-fm2rx8 20.1587 () norm 0 0 1-fm2rx9 322.54 ()
+norm 0 0 1-fm2rx10 203.175;

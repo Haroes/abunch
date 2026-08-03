@@ -1,0 +1,17 @@
+#N canvas 492 150 601 565 12;
+#X obj 40 663 cnv 15 400 30 empty empty !!!!! 160 14 0 14 #e0e0e0 #404040 0;
+#X obj 35 367 cnv 15 400 30 empty empty inlet 160 14 0 14 #e0e0e0 #404040 0;
+#X obj 49 196 cnv 15 400 30 empty empty panel 160 14 0 14 #e0e0e0 #404040 0;
+#X text 80 402 (in- en uitgangen \, genummerd van links naar rechts);
+#X text 133 438 (audio);
+#X text 48 590 outlet 1 =;
+#X text 45 438 inlet 1 =;
+#X text 44 19 input signal goes to a (cascade of five) low pass filters \, next to a reverb and finally both the filtered and reverbed signal are amplified/softened.;
+#X text 49 79 Adapt this distance effect by changing the values in the four arrays in the subpatch 'pd specificarrays'.;
+#X text 46 124 The distance effect is applied identically to both the left and right input audio signal.;
+#X text 37 261 fader 'near' =;
+#X text 133 468 (audio);
+#X text 45 468 inlet 2 =;
+#X text 40 513 inlet 3 =;
+#X text 124 513 (event) inlet for the events controlling the near-far fader (0-127);
+#X text 47 162 The reverb used in this abstractions is rev3~ by M. Puckette., f 59;

@@ -1,0 +1,68 @@
+1 1234deel 0 0 0 () sym 0 0 1-wrwry1 ee () sym 0 0 1-wrwry2 tw () sym
+0 0 1-wrwry3 dr () sym 0 0 1-wrwry4 vi () sym 0 0 1-wrwry5 kxpqwmk
+() sym 0 0 1-wrwry6 kxpqwmk () sym 0 0 1-wrwry7 kxpqwmk () sym 0 0
+1-wrwry8 kxpqwmk () sym 0 0 1-wrwry9 kxpqwmk () sym 0 0 1-wrwry10 kxpqwmk
+() sym 0 0 1-wrwry11 kxpqwmk () sym 0 0 1-wrwry12 kxpqwmk () norm 0
+0 1-wrwx1 1 () norm 0 0 1-wrwx2 2 () norm 0 0 1-wrwx3 3 () norm 0 0
+1-wrwx4 4 () norm 0 0 1-wrwx5 0 () norm 0 0 1-wrwx6 0 () norm 0 0 1-wrwx7
+0 () norm 0 0 1-wrwx8 0 () norm 0 0 1-wrwx9 0 () norm 0 0 1-wrwx10
+0 () norm 0 0 1-wrwx11 0 () norm 0 0 1-wrwx12 0 () norm 0 0 1-wrwx13
+0 () norm 0 0 1-wrwx14 0 () norm 0 0 1-wrwx15 0 () norm 0 0 1-wrwx16
+0 () norm 0 0 1-wrwx17 0 () norm 0 0 1-wrwx18 0 () norm 0 0 1-wrwx19
+0 () norm 0 0 1-wrwx20 0 () norm 0 0 1-wrwx21 0 () norm 0 0 1-wrwx22
+0 () norm 0 0 1-wrwx23 0 () norm 0 0 1-wrwx24 0 () norm 0 0 1-wrwx25
+0 () norm 0 0 1-wrwx26 0 () norm 0 0 1-wrwx27 0 () norm 0 0 1-wrwx28
+0 () norm 0 0 1-wrwx29 0 () norm 0 0 1-wrwx30 0 () norm 0 0 1-wrwx31
+0;
+2 1234beter 0 0 0 () sym 0 0 1-wrwy1 ee () sym 0 0 1-wrwy2 tw () sym
+0 0 1-wrwy3 dr () sym 0 0 1-wrwy4 vi () sym 0 0 1-wrwy5 kxpqwmk ()
+sym 0 0 1-wrwy6 kxpqwmk () sym 0 0 1-wrwy7 kxpqwmk () sym 0 0 1-wrwy8
+kxpqwmk () sym 0 0 1-wrwy9 kxpqwmk () sym 0 0 1-wrwy10 kxpqwmk () sym
+0 0 1-wrwy11 kxpqwmk () sym 0 0 1-wrwy12 kxpqwmk () norm 0 0 1-wrwx1
+1 () norm 0 0 1-wrwx2 2 () norm 0 0 1-wrwx3 3 () norm 0 0 1-wrwx4 4
+() norm 0 0 1-wrwx5 0 () norm 0 0 1-wrwx6 0 () norm 0 0 1-wrwx7 0 ()
+norm 0 0 1-wrwx8 0 () norm 0 0 1-wrwx9 0 () norm 0 0 1-wrwx10 0 ()
+norm 0 0 1-wrwx11 0 () norm 0 0 1-wrwx12 0 () norm 0 0 1-wrwx13 0 ()
+norm 0 0 1-wrwx14 0 () norm 0 0 1-wrwx15 0 () norm 0 0 1-wrwx16 0 ()
+norm 0 0 1-wrwx17 0 () norm 0 0 1-wrwx18 0 () norm 0 0 1-wrwx19 0 ()
+norm 0 0 1-wrwx20 0 () norm 0 0 1-wrwx21 0 () norm 0 0 1-wrwx22 0 ()
+norm 0 0 1-wrwx23 0 () norm 0 0 1-wrwx24 0 () norm 0 0 1-wrwx25 0 ()
+norm 0 0 1-wrwx26 0 () norm 0 0 1-wrwx27 0 () norm 0 0 1-wrwx28 0 ()
+norm 0 0 1-wrwx29 0 () norm 0 0 1-wrwx30 0 () norm 0 0 1-wrwx31 0;
+3 123meer 0 0 0 () sym 0 0 1-wrwy1 ee () sym 0 0 1-wrwy2 tw () sym
+0 0 1-wrwy3 dr () sym 0 0 1-wrwy4 vi () sym 0 0 1-wrwy5 vi () sym 0
+0 1-wrwy6 ze () sym 0 0 1-wrwy7 kxpqwmk () sym 0 0 1-wrwy8 kxpqwmk
+() sym 0 0 1-wrwy9 kxpqwmk () sym 0 0 1-wrwy10 kxpqwmk () sym 0 0 1-wrwy11
+kxpqwmk () sym 0 0 1-wrwy12 kxpqwmk () sym 0 0 1-wrwy13 de () norm
+0 0 1-wrwx1 1 () norm 0 0 1-wrwx2 2 () norm 0 0 1-wrwx3 3 () norm 0
+0 1-wrwx4 4 () norm 0 0 1-wrwx5 5 () norm 0 0 1-wrwx6 6 () norm 0 0
+1-wrwx7 0 () norm 0 0 1-wrwx8 0 () norm 0 0 1-wrwx9 0 () norm 0 0 1-wrwx10
+0 () norm 0 0 1-wrwx11 0 () norm 0 0 1-wrwx12 0 () norm 0 0 1-wrwx13
+0 () norm 0 0 1-wrwx14 0 () norm 0 0 1-wrwx15 0 () norm 0 0 1-wrwx16
+0 () norm 0 0 1-wrwx17 0 () norm 0 0 1-wrwx18 0 () norm 0 0 1-wrwx19
+0 () norm 0 0 1-wrwx20 0 () norm 0 0 1-wrwx21 0 () norm 0 0 1-wrwx22
+0 () norm 0 0 1-wrwx23 0 () norm 0 0 1-wrwx24 0 () norm 0 0 1-wrwx25
+0 () norm 0 0 1-wrwx26 0 () norm 0 0 1-wrwx27 0 () norm 0 0 1-wrwx28
+0 () norm 0 0 1-wrwx29 0 () norm 0 0 1-wrwx30 30 () norm 0 0 1-wrwx31
+0;
+4 all 0 0 0 () sym 0 0 1-wrwy1 ee () sym 0 0 1-wrwy2 tw () sym 0 0
+1-wrwy3 dr () sym 0 0 1-wrwy4 vi () sym 0 0 1-wrwy5 vi () sym 0 0 1-wrwy6
+ze () sym 0 0 1-wrwy7 ze () sym 0 0 1-wrwy8 ac  () sym 0 0 1-wrwy9
+ne () sym 0 0 1-wrwy10 ti () sym 0 0 1-wrwy11 el () sym 0 0 1-wrwy12
+tw () sym 0 0 1-wrwy13 de () sym 0 0 1-wrwy14 ve () sym 0 0 1-wrwy15
+vi () sym 0 0 1-wrwy16 ze () sym 0 0 1-wrwy17 ze () sym 0 0 1-wrwy18
+ac () sym 0 0 1-wrwy19 ne () sym 0 0 1-wrwy20 tw () sym 0 0 1-wrwy21
+ee () sym 0 0 1-wrwy22 tw () sym 0 0 1-wrwy23 dr () sym 0 0 1-wrwy24
+vi () sym 0 0 1-wrwy25 vi () sym 0 0 1-wrwy26 ze () sym 0 0 1-wrwy27
+ze () sym 0 0 1-wrwy28 ac () sym 0 0 1-wrwy29 ne () sym 0 0 1-wrwy30
+de () norm 0 0 1-wrwx1 1 () norm 0 0 1-wrwx2 2 () norm 0 0 1-wrwx3
+3 () norm 0 0 1-wrwx4 4 () norm 0 0 1-wrwx5 5 () norm 0 0 1-wrwx6 6
+() norm 0 0 1-wrwx7 7 () norm 0 0 1-wrwx8 8 () norm 0 0 1-wrwx9 9 ()
+norm 0 0 1-wrwx10 10 () norm 0 0 1-wrwx11 11 () norm 0 0 1-wrwx12 12
+() norm 0 0 1-wrwx13 13 () norm 0 0 1-wrwx14 14 () norm 0 0 1-wrwx15
+15 () norm 0 0 1-wrwx16 16 () norm 0 0 1-wrwx17 17 () norm 0 0 1-wrwx18
+18 () norm 0 0 1-wrwx19 19 () norm 0 0 1-wrwx20 20 () norm 0 0 1-wrwx21
+21 () norm 0 0 1-wrwx22 22 () norm 0 0 1-wrwx23 23 () norm 0 0 1-wrwx24
+24 () norm 0 0 1-wrwx25 25 () norm 0 0 1-wrwx26 26 () norm 0 0 1-wrwx27
+27 () norm 0 0 1-wrwx28 28 () norm 0 0 1-wrwx29 29 () norm 0 0 1-wrwx30
+30 () norm 0 0 1-wrwx31 0;

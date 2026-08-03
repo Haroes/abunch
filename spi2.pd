@@ -1,0 +1,15 @@
+#N canvas 0 0 409 214 16;
+#X obj 47 89 inlet;
+#X obj 47 151 spigot;
+#X obj 47 180 outlet;
+#X obj 187 149 spigot;
+#X obj 187 178 outlet;
+#X obj 244 40 inlet;
+#X obj 104 88 == 0;
+#X connect 0 0 1 0;
+#X connect 0 0 3 0;
+#X connect 1 0 2 0;
+#X connect 3 0 4 0;
+#X connect 5 0 6 0;
+#X connect 5 0 3 1;
+#X connect 6 0 1 1;

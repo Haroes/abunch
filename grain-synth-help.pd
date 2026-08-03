@@ -1,0 +1,170 @@
+#N canvas 325 62 772 737 12;
+#X obj 28 1992 cnv 15 400 30 empty empty !!!!! 160 14 0 14 -233017
+-66577 0;
+#X obj 29 1618 cnv 15 400 30 empty empty inlet 160 14 0 14 -233017
+-66577 0;
+#X obj 41 273 cnv 15 400 30 empty empty panel 160 14 0 14 -233017 -66577
+0;
+#X text 35 1651 (in- en uitgangen \, genummerd van links naar rechts)
+;
+#X text 29 1952 outlet 1 =;
+#X obj 38 1482 bng 15 250 50 0 \$1-grasopen \$1-graropen open_file
+17 7 0 10 -262144 -1 -1;
+#X obj 37 1152 hsl 128 15 2 500 0 0 \$1-graslen \$1-grarlen length
+-2 -8 0 10 -262144 -1 -1 0 1;
+#X obj 38 1202 hsl 100 15 0 0.5 0 0 \$1-grasrndlen \$1-grarrndlen random_length
+-2 -8 0 8 -262144 -1 -1 0 1;
+#X obj 38 1058 hsl 128 15 0 100 0 0 \$1-graspos \$1-grarpos position
+-2 -8 0 10 -262144 -1 -1 0 1;
+#X obj 37 1005 hsl 100 15 0 99 0 0 \$1-grasrndtempo \$1-grarrndtempo
+random_tempo -2 -8 0 8 -262144 -1 -1 0 1;
+#X obj 33 1418 hsl 100 15 0.01 0.5 0 0 \$1-grasatt \$1-graratt attack_grain
+-2 -8 0 10 -262144 -1 -1 0 1;
+#X obj 34 1458 hsl 128 15 0.01 0.5 0 0 \$1-grasdec \$1-grardec decay_grain
+-2 -8 0 10 -262144 -1 -1 0 1;
+#X obj 37 1099 hsl 100 15 0 0.5 0 0 \$1-grasrndpos \$1-grarrndpos random_pos
+-2 -8 0 8 -262144 -1 -1 0 1;
+#X obj 40 1523 cnv 15 80 50 empty empty max_grains 0 12 0 6 -233017
+-66577 0;
+#X obj 42 1545 nbx 3 14 -1e+037 1e+037 0 0 empty \$1-crrnrvoices empty
+0 -8 0 10 -262144 -1 -1 0 256;
+#X text 190 952 = dit bepaalt de snelheid waarmee telkens een nieuwe
+'grain' gelezen wordt;
+#X text 174 997 = dit bepaalt de variatie op het tempo waarop nieuwe
+'grains' gelezen worden;
+#X text 187 1052 = hiermee verander je de plaats in de geluidsfile
+die gelezen wordt;
+#X text 176 1095 = dit bepaalt de variatie op het positie in de geluidsfile
+waarop nieuwe 'grains' gelezen worden;
+#X text 184 1147 = hiermee verander je de lengte van 1 grain \, een
+langere lengte verlaagt ook de toonhoogte;
+#X text 177 1199 = dit bepaalt de variatie waarmee telkens de lengte
+van een nieuwe grain bepaald wordt;
+#X text 166 1414 = dit bepaalt de aanslagtijd van de luidsterkte-envelope
+van 1 grain;
+#X text 175 1455 = dit bepaalt de uitsterftijd van de luidsterkte-envelope
+van 1 grain;
+#X text 39 1694 inlet 1 =;
+#X text 36 1721 inlet 2 =;
+#X text 39 1752 inlet 3 =;
+#X text 35 1799 inlet 4 =;
+#X text 114 1919 (event) ingang om de 'length' schuiver te bepalen
+;
+#X text 30 1846 inlet 5 =;
+#X text 32 1884 inlet 6 =;
+#X text 31 1923 inlet 7 =;
+#X text 114 1883 (event) ingang om de 'position' schuiver te controleren
+;
+#X text 166 1486 = door hierop te klikken kun je een geluidsfile openen
+(.wav of .aiff file) om granulaire synthese op toe te passen;
+#X obj 32 1370 hsl 100 15 0 0.5 0 0 \$1-grasrndlen \$1-grarrndlen random_pitch
+-2 -8 0 8 -262144 -1 -1 0 1;
+#X obj 19 1271 nbx 5 14 -1e+037 1e+037 0 0 \$1-grlsorip \$1-grlrorip
+original_pitch 50 7 0 8 -262144 -1 -1 0 256;
+#X text 171 1364 = dit bepaalt de mate waarin een willekeurige waarde
+aan de tranpositie (pitch) toegevoegd wordt.;
+#X obj 39 956 hsl 128 15 30 543 0 0 artuyto deduop tempo_in_ms -2 -9
+0 10 -262144 -1 -1 0 1;
+#X text 80 1543 / 10;
+#X obj 39 328 cnv 15 120 150 empty empty amplitude 5 145 0 12 -233017
+-66577 0;
+#X obj 49 344 vsl 15 100 0 499 0 0 rtatt yuatt A 3 -9 0 10 -262144
+-1 -1 0 1;
+#X obj 71 344 vsl 15 100 0 199 0 0 yiyoec eeyec D 3 -9 0 10 -262144
+-1 -1 0 1;
+#X obj 93 344 vsl 15 100 1 100 0 0 ryrkus zrztus S 3 -9 0 10 -262144
+-1 -1 0 1;
+#X obj 116 344 vsl 15 100 0 1999 0 0 zzrztel zrztrel R 3 -9 0 10 -262144
+-1 -1 0 1;
+#X text 182 360 Hier kun je waarden ingeven voor de enveloppe van de
+luidsterkte: A (attack/aanslag) in millisecondes \, D (decay) in millisecondes
+\, S (sustain/aanhouden) in percentages van de binnenkomende velocity
+(note-on \, ingang 2) waarden en R (release/uitsterven) in milliseconden.
+;
+#X obj 112 713 tgl 15 0 \$1-grssect1 \$1-grsrect1 1 3 8 0 11 -241291
+-1 -258699 0 1;
+#X text 38 718 send to:;
+#X obj 130 713 tgl 15 0 \$1-grssect2 \$1-grsrect2 2 3 8 0 11 -241291
+-1 -258699 0 1;
+#X obj 147 713 tgl 15 0 \$1-grssect3 \$1-grsrect3 3 3 8 0 11 -241291
+-1 -258699 0 1;
+#X obj 164 713 tgl 15 0 \$1-grssect4 \$1-grsrect4 4 3 8 0 11 -241291
+-1 -258699 0 1;
+#X obj 181 713 tgl 15 0 \$1-grssect5 \$1-grsrect5 5 3 8 0 11 -241291
+-1 -258699 0 1;
+#X obj 113 730 tgl 15 0 \$1-grssect6 \$1-grsrect6 6 3 8 0 11 -241291
+-1 -258699 0 1;
+#X obj 130 730 tgl 15 0 \$1-grssect7 \$1-grsrect7 7 3 8 0 11 -241291
+-1 -258699 0 1;
+#X obj 147 730 tgl 15 0 \$1-grssect8 \$1-grsrect8 8 3 8 0 11 -241291
+-1 -258699 0 1;
+#X obj 165 730 tgl 15 0 \$1-grssect9 \$1-grsrect9 9 3 8 0 11 -241291
+-1 -258699 0 1;
+#X obj 182 730 tgl 15 0 \$1-grssect10 \$1-grsrect10 P 3 8 0 11 -241291
+-1 -258699 0 1;
+#X obj 37 487 cnv 15 170 150 empty empty empty 20 12 0 14 -237127 -66577
+0;
+#X obj 52 505 vsl 15 100 -1 1 0 0 \$1-grsseatt \$1-grsreatt A 3 -9
+0 10 -262144 -1 -1 0 1;
+#X obj 104 505 vsl 15 100 -1 1 0 0 \$1-grssesus \$1-grsresus S 3 -9
+0 10 -262144 -1 -1 0 1;
+#X obj 149 505 vsl 15 100 -1 1 0 0 \$1-grsserel \$1-grsrerel R 3 -9
+0 10 -262144 -1 -1 0 1;
+#X obj 51 623 nbx 5 14 0 1e+037 0 0 \$1-grssesti \$1-grsresti A_dur
+8 -8 0 8 -262144 -1 -1 0 256;
+#X obj 149 623 nbx 5 14 0 1e+037 0 0 \$1-grsserti \$1-grsrerti R_dur
+7 -8 0 8 -262144 -1 -1 0 256;
+#X text 23 546 0;
+#X text 182 546 0;
+#X text 30 545 -------------------;
+#X text 88 806 Samengevat:;
+#X text 206 807 Stel dat 'A' op de laagste stand staat \, 'S' op 0
+(midden) \, 'R' op de hoogste stand \, A_dur op 200 \, R_dur op 500
+\, 1 in 'send to' aangekruist staat en de hoofdschuiver 1 (tempo in
+ms) ongeveer in het midden staat \, dan zal (als een pitch en velocity
+in inlet 1 en 2 arriveert) \, het tempo eerst trager zijn \, dan op
+200 ms naar de stand in het midden gaan en tenslotte -als de note-off
+arriveert- zal op 500 ms tijd het vertragen (de schuiver gaat als het
+ware meer naar rechts);
+#X text 220 495 Hier kun je de waarden ingeven voor de enveloppe die
+je naar 1 van de 9 hoofdschuivers kan sturen. Deze waarden worden toegevoegd
+aan de waarde van de hoofdschuiver. Waarden die hoger of lager zijn
+dan het maximum of minimum van deze hoofdschuivers worden beperkt tot
+dit maximum of minimum.;
+#X text 211 708 Als je 1 van deze cijfers aankruist wordt de enveloppe
+naar de hoofdschuiver met hetzelfde nummer verstuurd (dus vb 1 = naar
+'tempo_in_ms'). De laatste keuze is 'P': toonhoogte (maximum 4 halve
+tonen onder of boven de toonhoogte die op ingang 1 binnenkomt).;
+#X text 216 593 Met 'A_dur' en 'R_dur' kan je de tijd (in milliseconden)
+veranderen die nodig is om van de attack naar de sustain te gaan en
+van de lengte van de release van deze enveloppe. De release tijd 'R_dur'
+heel groot maken (vb 2000) terwijl de R(elease) van de amplitude enveloppe
+vrij laag blijft \, is vrij absurd \, omdat de luidsterkte/amplitude
+al 0 zal zijn \, voor de veranderingen merkbaar worden.;
+#X text 119 1695 (event) ingang voor de toonhoogte/pitch;
+#X text 121 1722 (event) ingang voor de luidsterkte/velocity;
+#X text 115 1754 (event) ingang om de hoofdschuiver 'A' (attack van
+amplitude) te controleren;
+#X text 113 1800 (event) ingang om de hoofdschuiver 'R' (release van
+amplitude) te controleren;
+#X text 113 1845 (event) ingang om de 'tempo_in_ms' schuiver te controleren
+;
+#X text 117 1951 (audio) geluid geproduceerd door de grain-synth;
+#X text 47 26 Grain-synth is een synthesizer waarin een sample granulair
+bewerkt wordt. De lengte en de transpositie (pitch) van de grains gebeuren
+onafhankelijk van elkaar (net zoals in grain-sample). Deze synth is
+momenteel driestemmig met telkens maximum 10 grains gelijktijdig per
+stem. Omdat het aantal simultane grains beperkt is tot 10 \, is de
+lengte van de grains en de snelheid (tempo_in_ms) beperkt i.v.m. het
+grain-sample object.;
+#X text 45 168 Grain-synth werkt pas als je een geluidsfile opent (met
+'open file') en pitch-velocity waarden naar ingang 1 en 2 stuurt. Deze
+synth heeft note-on en note-off waarden nodig.;
+#X text 195 1270 = De toonhoogte van de geopende sample (met 'open_file')
+moet je eerst instellen met deze number box 'original_pitch'. Als die
+vb 60 is en de pitch (die binnenkomt via ingang 1) is 65 dan wordt
+elke grain 5 halve tonen hoger getransponeerd.;
+#X text 165 1533 = hier zie je het aantal gelijktijdige grains dat
+je nodig hebt om de granulaire synthese toe te passen (benvloed door
+de lengte en het tempo van de grains) \; probeer altijd onder het maximum
+10 te blijven!;

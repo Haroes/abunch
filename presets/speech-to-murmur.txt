@@ -1,0 +1,26 @@
+1 just-one 0 0 0 () norm 0 0 11-revrx1 100 () norm 0 0 11-revrx2 87.5984
+() norm 0 0 11-revrx3 5000 () norm 0 0 11-revrx4 86 () norm 0 0 11-revrx5
+1 () norm 0 0 1-soutrx1 100 () norm 0 0 1-soutrx2 1 () norm 0 0 1-soutrx3
+100 () norm 0 0 1-soutrx4 1 () norm 0 0 1-soutrx5 0 () sym 0 0 11-grary1
+/home/hans/Music/tunes/rona-archives/hans-archives/main-soundtrack/10-191015-DAD_3.wav
+() sym 0 0 11-grary2 kxpqwmk () norm 0 0 11-grarx1 1 () norm 0 0 11-grarx2
+100 () norm 0 0 11-grarx3 218.701 () norm 0 0 11-grarx4 15 () norm
+0 0 11-grarx5 464.709 () norm 0 0 11-grarx6 0.0606061 () norm 0 0 11-grarx7
+100 () norm 0 0 11-grarx8 0.0909091 () norm 0 0 11-grarx9 68.64 ()
+norm 0 0 11-grarx10 0.387879 () norm 0 0 11-grarx11 0.5 () norm 0 0
+11-grarx12 0.5 () norm 0 0 11-grarx13 0 () norm 0 0 11-grarx14 0 ()
+norm 0 0 11-grarx15 1 () norm 0 0 11-grarx16 69 () norm 0 0 11-grarx17
+0 () norm 0 0 11-grarx18 0;
+2 more-rnd 0 0 0 () norm 0 0 11-revrx1 100 () norm 0 0 11-revrx2 87.5984
+() norm 0 0 11-revrx3 5000 () norm 0 0 11-revrx4 86 () norm 0 0 11-revrx5
+1 () norm 0 0 1-soutrx1 100 () norm 0 0 1-soutrx2 1 () norm 0 0 1-soutrx3
+100 () norm 0 0 1-soutrx4 1 () norm 0 0 1-soutrx5 0 () sym 0 0 11-grary1
+/home/hans/Music/tunes/rona-archives/hans-archives/main-soundtrack/10-191015-DAD_3.wav
+() sym 0 0 11-grary2 kxpqwmk () norm 0 0 11-grarx1 1 () norm 0 0 11-grarx2
+100 () norm 0 0 11-grarx3 218.701 () norm 0 0 11-grarx4 45 () norm
+0 0 11-grarx5 464.709 () norm 0 0 11-grarx6 0.0606061 () norm 0 0 11-grarx7
+43.5356 () norm 0 0 11-grarx8 0.0909091 () norm 0 0 11-grarx9 68.64
+() norm 0 0 11-grarx10 0.387879 () norm 0 0 11-grarx11 0.5 () norm
+0 0 11-grarx12 0.5 () norm 0 0 11-grarx13 0 () norm 0 0 11-grarx14
+0 () norm 0 0 11-grarx15 1 () norm 0 0 11-grarx16 69 () norm 0 0 11-grarx17
+0 () norm 0 0 11-grarx18 0;

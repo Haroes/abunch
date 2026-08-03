@@ -1,0 +1,28 @@
+1 symbol 0 0 0 () norm 0 0 4-revrx1 100 () norm 0 0 4-revrx2 99.5 ()
+norm 0 0 4-revrx3 6877.56 () norm 0 0 4-revrx4 81 () norm 0 0 4-revrx5
+1 () norm 0 0 3-revrx1 100 () norm 0 0 3-revrx2 99.7 () norm 0 0 3-revrx3
+6288.98 () norm 0 0 3-revrx4 74 () norm 0 0 3-revrx5 1 () sym 0 0 1-plfry1
+/home/hans/Music/abunch/00blaasdemo1-metro.wav () sym 0 0 1-plfry2
+kxpqwmk () sym 0 0 1-plfry3 kxpqwmk () norm 0 0 1-plfrx1 0 () norm
+0 0 1-plfrx2 1 () norm 0 0 1-plfrx3 65 () norm 0 0 5-soutrx1 100 ()
+norm 0 0 5-soutrx2 1 () norm 0 0 5-soutrx3 81.8898 () norm 0 0 5-soutrx4
+1 () norm 0 0 5-soutrx5 1 () norm 0 0 1-metrx1 96 () norm 0 0 1-metrx2
+4 () norm 0 0 1-metrx3 0 () norm 0 0 1-metrx4 249.192 () norm 0 0 1-abcrx1
+0 () norm 0 0 1-abcrx2 127 () norm 0 0 1-abcrx3 12 () norm 0 0 1-abcrx4
+0 () norm 0 0 1-abcrx5 0 () norm 0 0 1-abcrx6 60 () norm 0 0 1-abcrx7
+0 () norm 0 0 1-abcrx8 0 () norm 0 0 1-abcrx9 0.6 () norm 0 0 1-abcrx10
+0 () norm 0 0 1-abcrx11 0 () norm 0 0 1-abcrx12 127 () norm 0 0 1-ldlrx1
+0 () norm 0 0 1-ldlrx2 0 () norm 0 0 1-ldlrx3 0 () norm 0 0 1-ldlrx4
+1 () norm 0 0 1-ldlrx5 0 () norm 0 0 1-ldlrx6 1 () norm 0 0 4-wavrx1
+3 () norm 0 0 4-wavrx2 0 () norm 0 0 4-wavrx3 74.28 () norm 0 0 4-wavrx4
+0 () norm 0 0 4-wavrx5 100 () norm 0 0 4-wavrx6 1 () norm 0 0 3-wavrx1
+3 () norm 0 0 3-wavrx2 0 () norm 0 0 3-wavrx3 74 () norm 0 0 3-wavrx4
+0 () norm 0 0 3-wavrx5 100 () norm 0 0 3-wavrx6 1 () norm 0 0 5-panrx1
+0.566929 () norm 0 0 4-panrx1 0.314961 () norm 0 0 3-panrx1 0.598425
+() norm 0 0 2-panrx1 0.606299 () norm 0 0 1-panrx1 0.362205 () norm
+0 0 2-revrx1 99.2126 () norm 0 0 2-revrx2 80.9055 () norm 0 0 2-revrx3
+6877.56 () norm 0 0 2-revrx4 102 () norm 0 0 2-revrx5 1 () norm 0 0
+1-revrx1 99.2126 () norm 0 0 1-revrx2 82.0866 () norm 0 0 1-revrx3
+5000 () norm 0 0 1-revrx4 109 () norm 0 0 1-revrx5 1 () norm 0 0 1-soutrx1
+100 () norm 0 0 1-soutrx2 1 () norm 0 0 1-soutrx3 100 () norm 0 0 1-soutrx4
+1 () norm 0 0 1-soutrx5 0;

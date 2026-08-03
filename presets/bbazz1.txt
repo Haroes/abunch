@@ -1,0 +1,374 @@
+1 beo1 0 0 0 () norm 0 0 1-delrx1 208.33 () norm 0 0 1-delrx2 0.472441
+() norm 0 0 1-delrx3 0 () norm 0 0 1-delrx4 1 () norm 0 0 1-delrx5
+0 () norm 0 0 1-delrx6 1 () sym 0 0 101-plfry1 kxpqwmk () sym 0 0 101-plfry2
+kxpqwmk () sym 0 0 101-plfry3 kxpqwmk () norm 0 0 101-plfrx1 0 () norm
+0 0 101-plfrx2 0.6 () norm 0 0 101-plfrx3 0 () norm 0 0 2-revrx1 0
+() norm 0 0 2-revrx2 80 () norm 0 0 2-revrx3 5000 () norm 0 0 2-revrx4
+0 () norm 0 0 2-revrx5 1 () norm 0 0 1-revrx1 0 () norm 0 0 1-revrx2
+80 () norm 0 0 1-revrx3 5000 () norm 0 0 1-revrx4 0 () norm 0 0 1-revrx5
+1 () sym 0 0 8-ediry1 kxpqwmk () norm 0 0 8-edirx1 0 () norm 0 0 8-edirx2
+0 () norm 0 0 8-edirx3 0 () norm 0 0 8-edirx4 0 () norm 0 0 8-edirx5
+0 () norm 0 0 8-edirx6 0 () norm 0 0 8-edirx7 0 () norm 0 0 8-edirx8
+0 () norm 0 0 8-edirx9 0 () norm 0 0 8-edirx10 127 () norm 0 0 8-edirx11
+64 () norm 0 0 8-edirx12 0 () sym 0 0 7-ediry1 kxpqwmk () norm 0 0
+7-edirx1 2 () norm 0 0 7-edirx2 6 () norm 0 0 7-edirx3 4 () norm 0
+0 7-edirx4 0 () norm 0 0 7-edirx5 6 () norm 0 0 7-edirx6 0 () norm
+0 0 7-edirx7 0 () norm 0 0 7-edirx8 0 () norm 0 0 7-edirx9 0 () norm
+0 0 7-edirx10 86 () norm 0 0 7-edirx11 64 () norm 0 0 7-edirx12 0 ()
+sym 0 0 6-ediry1 kxpqwmk () norm 0 0 6-edirx1 0 () norm 0 0 6-edirx2
+0 () norm 0 0 6-edirx3 0 () norm 0 0 6-edirx4 0 () norm 0 0 6-edirx5
+0 () norm 0 0 6-edirx6 0 () norm 0 0 6-edirx7 0 () norm 0 0 6-edirx8
+0 () norm 0 0 6-edirx9 0 () norm 0 0 6-edirx10 127 () norm 0 0 6-edirx11
+64 () norm 0 0 6-edirx12 0 () sym 0 0 5-ediry1 kxpqwmk () norm 0 0
+5-edirx1 1 () norm 0 0 5-edirx2 1 () norm 0 0 5-edirx3 2 () norm 0
+0 5-edirx4 0 () norm 0 0 5-edirx5 27 () norm 0 0 5-edirx6 0 () norm
+0 0 5-edirx7 0 () norm 0 0 5-edirx8 0 () norm 0 0 5-edirx9 0 () norm
+0 0 5-edirx10 107 () norm 0 0 5-edirx11 64 () norm 0 0 5-edirx12 0
+() sym 0 0 42-plfry1 /home/hans/Music/tunes/los-tunes/Beabass/beabass-drumloops-temp.wav
+() sym 0 0 42-plfry2 kxpqwmk () sym 0 0 42-plfry3 kxpqwmk () norm 0
+0 42-plfrx1 0 () norm 0 0 42-plfrx2 0.828283 () norm 0 0 42-plfrx3
+65 () norm 0 0 13-soutrx1 100 () norm 0 0 13-soutrx2 1 () norm 0 0
+13-soutrx3 100 () norm 0 0 13-soutrx4 1 () norm 0 0 13-soutrx5 0 ()
+sym 0 0 4-ediry1 kxpqwmk () norm 0 0 4-edirx1 2 () norm 0 0 4-edirx2
+5 () norm 0 0 4-edirx3 3 () norm 0 0 4-edirx4 8 () norm 0 0 4-edirx5
+61 () norm 0 0 4-edirx6 0 () norm 0 0 4-edirx7 0 () norm 0 0 4-edirx8
+0 () norm 0 0 4-edirx9 0 () norm 0 0 4-edirx10 127 () norm 0 0 4-edirx11
+64 () norm 0 0 4-edirx12 0 () sym 0 0 3-ediry1 /home/hans/Music/soundfonts/GeneralUser-v1_44.sf2
+() norm 0 0 3-edirx1 2 () norm 0 0 3-edirx2 3 () norm 0 0 3-edirx3
+2 () norm 0 0 3-edirx4 0 () norm 0 0 3-edirx5 4 () norm 0 0 3-edirx6
+0 () norm 0 0 3-edirx7 0 () norm 0 0 3-edirx8 0 () norm 0 0 3-edirx9
+0 () norm 0 0 3-edirx10 127 () norm 0 0 3-edirx11 64 () norm 0 0 3-edirx12
+0 () sym 0 0 2-ediry1 /home/hans/Music/soundfonts/GeneralUser-v1_44.sf2
+() norm 0 0 2-edirx1 2 () norm 0 0 2-edirx2 2 () norm 0 0 2-edirx3
+1 () norm 0 0 2-edirx4 0 () norm 0 0 2-edirx5 1 () norm 0 0 2-edirx6
+0 () norm 0 0 2-edirx7 0 () norm 0 0 2-edirx8 0 () norm 0 0 2-edirx9
+0 () norm 0 0 2-edirx10 127 () norm 0 0 2-edirx11 64 () norm 0 0 2-edirx12
+0 () sym 0 0 1-ediry1 /home/hans/Music/soundfonts/GeneralUser-v1_44.sf2
+() norm 0 0 1-edirx1 1 () norm 0 0 1-edirx2 1 () norm 0 0 1-edirx3
+1 () norm 0 0 1-edirx4 12 () norm 0 0 1-edirx5 0 () norm 0 0 1-edirx6
+0 () norm 0 0 1-edirx7 0 () norm 0 0 1-edirx8 0 () norm 0 0 1-edirx9
+0 () norm 0 0 1-edirx10 122 () norm 0 0 1-edirx11 64 () norm 0 0 1-edirx12
+0;
+2 T1-in-Zyn 0 0 0 () norm 0 0 1-delrx1 208.33 () norm 0 0 1-delrx2
+0.472441 () norm 0 0 1-delrx3 0 () norm 0 0 1-delrx4 0.96063 () norm
+0 0 1-delrx5 0 () norm 0 0 1-delrx6 1 () sym 0 0 101-plfry1 set symbol
+() sym 0 0 101-plfry2 kxpqwmk () sym 0 0 101-plfry3 kxpqwmk () norm
+0 0 101-plfrx1 0 () norm 0 0 101-plfrx2 0.6 () norm 0 0 101-plfrx3
+0 () norm 0 0 2-revrx1 0 () norm 0 0 2-revrx2 80 () norm 0 0 2-revrx3
+5000 () norm 0 0 2-revrx4 0 () norm 0 0 2-revrx5 1 () norm 0 0 1-revrx1
+0 () norm 0 0 1-revrx2 80 () norm 0 0 1-revrx3 5000 () norm 0 0 1-revrx4
+0 () norm 0 0 1-revrx5 1 () sym 0 0 8-ediry1 kxpqwmk () norm 0 0 8-edirx1
+0 () norm 0 0 8-edirx2 0 () norm 0 0 8-edirx3 0 () norm 0 0 8-edirx4
+0 () norm 0 0 8-edirx5 0 () norm 0 0 8-edirx6 0 () norm 0 0 8-edirx7
+0 () norm 0 0 8-edirx8 0 () norm 0 0 8-edirx9 0 () norm 0 0 8-edirx10
+127 () norm 0 0 8-edirx11 64 () norm 0 0 8-edirx12 0 () sym 0 0 7-ediry1
+/home/hans/Music/soundfonts/GeneralUser-v1_44.sf2 () norm 0 0 7-edirx1
+2 () norm 0 0 7-edirx2 6 () norm 0 0 7-edirx3 4 () norm 0 0 7-edirx4
+0 () norm 0 0 7-edirx5 6 () norm 0 0 7-edirx6 0 () norm 0 0 7-edirx7
+0 () norm 0 0 7-edirx8 0 () norm 0 0 7-edirx9 0 () norm 0 0 7-edirx10
+86 () norm 0 0 7-edirx11 64 () norm 0 0 7-edirx12 0 () sym 0 0 6-ediry1
+kxpqwmk () norm 0 0 6-edirx1 0 () norm 0 0 6-edirx2 0 () norm 0 0 6-edirx3
+0 () norm 0 0 6-edirx4 0 () norm 0 0 6-edirx5 0 () norm 0 0 6-edirx6
+0 () norm 0 0 6-edirx7 0 () norm 0 0 6-edirx8 0 () norm 0 0 6-edirx9
+0 () norm 0 0 6-edirx10 127 () norm 0 0 6-edirx11 64 () norm 0 0 6-edirx12
+0 () sym 0 0 5-ediry1 /home/hans/Music/soundfonts/GeneralUser-v1_44.sf2
+() norm 0 0 5-edirx1 1 () norm 0 0 5-edirx2 23 () norm 0 0 5-edirx3
+2 () norm 0 0 5-edirx4 0 () norm 0 0 5-edirx5 27 () norm 0 0 5-edirx6
+0 () norm 0 0 5-edirx7 0 () norm 0 0 5-edirx8 0 () norm 0 0 5-edirx9
+0 () norm 0 0 5-edirx10 0 () norm 0 0 5-edirx11 64 () norm 0 0 5-edirx12
+0 () sym 0 0 42-plfry1 /home/hans/Music/tunes/los-tunes/Beabass/beabass-drumloops-temp.wav
+() sym 0 0 42-plfry2 kxpqwmk () sym 0 0 42-plfry3 kxpqwmk () norm 0
+0 42-plfrx1 0 () norm 0 0 42-plfrx2 0.828283 () norm 0 0 42-plfrx3
+65 () norm 0 0 13-soutrx1 100 () norm 0 0 13-soutrx2 1 () norm 0 0
+13-soutrx3 100 () norm 0 0 13-soutrx4 1 () norm 0 0 13-soutrx5 0 ()
+sym 0 0 4-ediry1 /home/hans/Music/soundfonts/GeneralUser-v1_44.sf2
+() norm 0 0 4-edirx1 2 () norm 0 0 4-edirx2 5 () norm 0 0 4-edirx3
+3 () norm 0 0 4-edirx4 8 () norm 0 0 4-edirx5 61 () norm 0 0 4-edirx6
+0 () norm 0 0 4-edirx7 0 () norm 0 0 4-edirx8 0 () norm 0 0 4-edirx9
+0 () norm 0 0 4-edirx10 127 () norm 0 0 4-edirx11 64 () norm 0 0 4-edirx12
+0 () sym 0 0 3-ediry1 /home/hans/Music/soundfonts/GeneralUser-v1_44.sf2
+() norm 0 0 3-edirx1 2 () norm 0 0 3-edirx2 3 () norm 0 0 3-edirx3
+2 () norm 0 0 3-edirx4 0 () norm 0 0 3-edirx5 4 () norm 0 0 3-edirx6
+0 () norm 0 0 3-edirx7 0 () norm 0 0 3-edirx8 0 () norm 0 0 3-edirx9
+0 () norm 0 0 3-edirx10 127 () norm 0 0 3-edirx11 64 () norm 0 0 3-edirx12
+0 () sym 0 0 2-ediry1 /home/hans/Music/soundfonts/AegeanSymphonicOrchestra-v2_5-universal.sf2
+() norm 0 0 2-edirx1 3 () norm 0 0 2-edirx2 2 () norm 0 0 2-edirx3
+1 () norm 0 0 2-edirx4 0 () norm 0 0 2-edirx5 0 () norm 0 0 2-edirx6
+0 () norm 0 0 2-edirx7 0 () norm 0 0 2-edirx8 0 () norm 0 0 2-edirx9
+0 () norm 0 0 2-edirx10 127 () norm 0 0 2-edirx11 64 () norm 0 0 2-edirx12
+0 () sym 0 0 1-ediry1 /home/hans/Music/soundfonts/GeneralUser-v1_44.sf2
+() norm 0 0 1-edirx1 1 () norm 0 0 1-edirx2 11 () norm 0 0 1-edirx3
+1 () norm 0 0 1-edirx4 12 () norm 0 0 1-edirx5 4 () norm 0 0 1-edirx6
+1 () norm 0 0 1-edirx7 0 () norm 0 0 1-edirx8 0 () norm 0 0 1-edirx9
+0 () norm 0 0 1-edirx10 124 () norm 0 0 1-edirx11 64 () norm 0 0 1-edirx12
+0;
+3 T1-in-Zyn 0 0 0 () norm 0 0 2-delrx1 208.33 () norm 0 0 2-delrx2
+0.346457 () norm 0 0 2-delrx3 0 () norm 0 0 2-delrx4 0.952756 () norm
+0 0 2-delrx5 0 () norm 0 0 2-delrx6 1 () norm 0 0 1-delrx1 208.33 ()
+norm 0 0 1-delrx2 0.370079 () norm 0 0 1-delrx3 0 () norm 0 0 1-delrx4
+0.96063 () norm 0 0 1-delrx5 0 () norm 0 0 1-delrx6 1 () sym 0 0 101-plfry1
+set symbol () sym 0 0 101-plfry2 kxpqwmk () sym 0 0 101-plfry3 kxpqwmk
+() norm 0 0 101-plfrx1 0 () norm 0 0 101-plfrx2 0.6 () norm 0 0 101-plfrx3
+0 () norm 0 0 2-revrx1 0 () norm 0 0 2-revrx2 80 () norm 0 0 2-revrx3
+5000 () norm 0 0 2-revrx4 0 () norm 0 0 2-revrx5 1 () norm 0 0 1-revrx1
+0 () norm 0 0 1-revrx2 80 () norm 0 0 1-revrx3 5000 () norm 0 0 1-revrx4
+0 () norm 0 0 1-revrx5 1 () sym 0 0 8-ediry1 kxpqwmk () norm 0 0 8-edirx1
+0 () norm 0 0 8-edirx2 0 () norm 0 0 8-edirx3 0 () norm 0 0 8-edirx4
+0 () norm 0 0 8-edirx5 0 () norm 0 0 8-edirx6 0 () norm 0 0 8-edirx7
+0 () norm 0 0 8-edirx8 0 () norm 0 0 8-edirx9 0 () norm 0 0 8-edirx10
+127 () norm 0 0 8-edirx11 64 () norm 0 0 8-edirx12 0 () sym 0 0 7-ediry1
+kxpqwmk () norm 0 0 7-edirx1 2 () norm 0 0 7-edirx2 6 () norm 0 0 7-edirx3
+4 () norm 0 0 7-edirx4 0 () norm 0 0 7-edirx5 6 () norm 0 0 7-edirx6
+0 () norm 0 0 7-edirx7 0 () norm 0 0 7-edirx8 0 () norm 0 0 7-edirx9
+0 () norm 0 0 7-edirx10 86 () norm 0 0 7-edirx11 64 () norm 0 0 7-edirx12
+0 () sym 0 0 6-ediry1 kxpqwmk () norm 0 0 6-edirx1 0 () norm 0 0 6-edirx2
+0 () norm 0 0 6-edirx3 0 () norm 0 0 6-edirx4 0 () norm 0 0 6-edirx5
+0 () norm 0 0 6-edirx6 0 () norm 0 0 6-edirx7 0 () norm 0 0 6-edirx8
+0 () norm 0 0 6-edirx9 0 () norm 0 0 6-edirx10 127 () norm 0 0 6-edirx11
+64 () norm 0 0 6-edirx12 0 () sym 0 0 5-ediry1 kxpqwmk () norm 0 0
+5-edirx1 1 () norm 0 0 5-edirx2 23 () norm 0 0 5-edirx3 2 () norm 0
+0 5-edirx4 0 () norm 0 0 5-edirx5 27 () norm 0 0 5-edirx6 0 () norm
+0 0 5-edirx7 0 () norm 0 0 5-edirx8 0 () norm 0 0 5-edirx9 0 () norm
+0 0 5-edirx10 0 () norm 0 0 5-edirx11 64 () norm 0 0 5-edirx12 0 ()
+sym 0 0 42-plfry1 /home/hans/Music/tunes/los-tunes/Beabass/beabass-drumloops-temp.wav
+() sym 0 0 42-plfry2 kxpqwmk () sym 0 0 42-plfry3 kxpqwmk () norm 0
+0 42-plfrx1 0 () norm 0 0 42-plfrx2 0.828283 () norm 0 0 42-plfrx3
+65 () norm 0 0 13-soutrx1 100 () norm 0 0 13-soutrx2 1 () norm 0 0
+13-soutrx3 100 () norm 0 0 13-soutrx4 1 () norm 0 0 13-soutrx5 0 ()
+sym 0 0 4-ediry1 kxpqwmk () norm 0 0 4-edirx1 2 () norm 0 0 4-edirx2
+5 () norm 0 0 4-edirx3 3 () norm 0 0 4-edirx4 8 () norm 0 0 4-edirx5
+61 () norm 0 0 4-edirx6 0 () norm 0 0 4-edirx7 0 () norm 0 0 4-edirx8
+0 () norm 0 0 4-edirx9 0 () norm 0 0 4-edirx10 127 () norm 0 0 4-edirx11
+64 () norm 0 0 4-edirx12 0 () sym 0 0 3-ediry1 kxpqwmk () norm 0 0
+3-edirx1 2 () norm 0 0 3-edirx2 3 () norm 0 0 3-edirx3 2 () norm 0
+0 3-edirx4 0 () norm 0 0 3-edirx5 4 () norm 0 0 3-edirx6 0 () norm
+0 0 3-edirx7 0 () norm 0 0 3-edirx8 0 () norm 0 0 3-edirx9 0 () norm
+0 0 3-edirx10 127 () norm 0 0 3-edirx11 64 () norm 0 0 3-edirx12 0
+() sym 0 0 2-ediry1 kxpqwmk () norm 0 0 2-edirx1 3 () norm 0 0 2-edirx2
+2 () norm 0 0 2-edirx3 1 () norm 0 0 2-edirx4 0 () norm 0 0 2-edirx5
+0 () norm 0 0 2-edirx6 0 () norm 0 0 2-edirx7 0 () norm 0 0 2-edirx8
+0 () norm 0 0 2-edirx9 0 () norm 0 0 2-edirx10 127 () norm 0 0 2-edirx11
+64 () norm 0 0 2-edirx12 0 () sym 0 0 1-ediry1 kxpqwmk () norm 0 0
+1-edirx1 1 () norm 0 0 1-edirx2 27 () norm 0 0 1-edirx3 1 () norm 0
+0 1-edirx4 12 () norm 0 0 1-edirx5 4 () norm 0 0 1-edirx6 1 () norm
+0 0 1-edirx7 0 () norm 0 0 1-edirx8 0 () norm 0 0 1-edirx9 0 () norm
+0 0 1-edirx10 124 () norm 0 0 1-edirx11 64 () norm 0 0 1-edirx12 0
+;
+4 empty;
+5 P3-orgel 0 0 0 () norm 0 0 1-delrx1 208.33 () norm 0 0 1-delrx2 0.472441
+() norm 0 0 1-delrx3 0 () norm 0 0 1-delrx4 0.96063 () norm 0 0 1-delrx5
+0 () norm 0 0 1-delrx6 1 () sym 0 0 101-plfry1 set symbol () sym 0
+0 101-plfry2 kxpqwmk () sym 0 0 101-plfry3 kxpqwmk () norm 0 0 101-plfrx1
+0 () norm 0 0 101-plfrx2 0.6 () norm 0 0 101-plfrx3 0 () norm 0 0 2-revrx1
+0 () norm 0 0 2-revrx2 80 () norm 0 0 2-revrx3 5000 () norm 0 0 2-revrx4
+0 () norm 0 0 2-revrx5 1 () norm 0 0 1-revrx1 0 () norm 0 0 1-revrx2
+80 () norm 0 0 1-revrx3 5000 () norm 0 0 1-revrx4 0 () norm 0 0 1-revrx5
+1 () sym 0 0 8-ediry1 kxpqwmk () norm 0 0 8-edirx1 0 () norm 0 0 8-edirx2
+0 () norm 0 0 8-edirx3 0 () norm 0 0 8-edirx4 0 () norm 0 0 8-edirx5
+0 () norm 0 0 8-edirx6 0 () norm 0 0 8-edirx7 0 () norm 0 0 8-edirx8
+0 () norm 0 0 8-edirx9 0 () norm 0 0 8-edirx10 127 () norm 0 0 8-edirx11
+64 () norm 0 0 8-edirx12 0 () sym 0 0 7-ediry1 /home/hans/Music/soundfonts/GeneralUser-v1_44.sf2
+() norm 0 0 7-edirx1 2 () norm 0 0 7-edirx2 6 () norm 0 0 7-edirx3
+4 () norm 0 0 7-edirx4 0 () norm 0 0 7-edirx5 6 () norm 0 0 7-edirx6
+0 () norm 0 0 7-edirx7 0 () norm 0 0 7-edirx8 0 () norm 0 0 7-edirx9
+0 () norm 0 0 7-edirx10 86 () norm 0 0 7-edirx11 64 () norm 0 0 7-edirx12
+0 () sym 0 0 6-ediry1 kxpqwmk () norm 0 0 6-edirx1 0 () norm 0 0 6-edirx2
+0 () norm 0 0 6-edirx3 0 () norm 0 0 6-edirx4 0 () norm 0 0 6-edirx5
+0 () norm 0 0 6-edirx6 0 () norm 0 0 6-edirx7 0 () norm 0 0 6-edirx8
+0 () norm 0 0 6-edirx9 0 () norm 0 0 6-edirx10 127 () norm 0 0 6-edirx11
+64 () norm 0 0 6-edirx12 0 () sym 0 0 5-ediry1 /home/hans/Music/soundfonts/GeneralUser-v1_44.sf2
+() norm 0 0 5-edirx1 1 () norm 0 0 5-edirx2 23 () norm 0 0 5-edirx3
+2 () norm 0 0 5-edirx4 0 () norm 0 0 5-edirx5 27 () norm 0 0 5-edirx6
+0 () norm 0 0 5-edirx7 0 () norm 0 0 5-edirx8 0 () norm 0 0 5-edirx9
+0 () norm 0 0 5-edirx10 0 () norm 0 0 5-edirx11 64 () norm 0 0 5-edirx12
+0 () sym 0 0 42-plfry1 /home/hans/Music/tunes/los-tunes/Beabass/Beobass-syncmix-temp.wav
+() sym 0 0 42-plfry2 kxpqwmk () sym 0 0 42-plfry3 kxpqwmk () norm 0
+0 42-plfrx1 0 () norm 0 0 42-plfrx2 0.828283 () norm 0 0 42-plfrx3
+65 () norm 0 0 13-soutrx1 100 () norm 0 0 13-soutrx2 1 () norm 0 0
+13-soutrx3 100 () norm 0 0 13-soutrx4 1 () norm 0 0 13-soutrx5 0 ()
+sym 0 0 4-ediry1 /home/hans/Music/soundfonts/GeneralUser-v1_44.sf2
+() norm 0 0 4-edirx1 2 () norm 0 0 4-edirx2 5 () norm 0 0 4-edirx3
+3 () norm 0 0 4-edirx4 8 () norm 0 0 4-edirx5 61 () norm 0 0 4-edirx6
+0 () norm 0 0 4-edirx7 0 () norm 0 0 4-edirx8 0 () norm 0 0 4-edirx9
+0 () norm 0 0 4-edirx10 127 () norm 0 0 4-edirx11 64 () norm 0 0 4-edirx12
+0 () sym 0 0 3-ediry1 /home/hans/Music/soundfonts/GeneralUser-v1_44.sf2
+() norm 0 0 3-edirx1 2 () norm 0 0 3-edirx2 3 () norm 0 0 3-edirx3
+2 () norm 0 0 3-edirx4 0 () norm 0 0 3-edirx5 4 () norm 0 0 3-edirx6
+1 () norm 0 0 3-edirx7 0 () norm 0 0 3-edirx8 0 () norm 0 0 3-edirx9
+0 () norm 0 0 3-edirx10 127 () norm 0 0 3-edirx11 64 () norm 0 0 3-edirx12
+0 () sym 0 0 2-ediry1 /home/hans/Music/soundfonts/AegeanSymphonicOrchestra-v2_5-universal.sf2
+() norm 0 0 2-edirx1 3 () norm 0 0 2-edirx2 2 () norm 0 0 2-edirx3
+1 () norm 0 0 2-edirx4 0 () norm 0 0 2-edirx5 0 () norm 0 0 2-edirx6
+0 () norm 0 0 2-edirx7 0 () norm 0 0 2-edirx8 0 () norm 0 0 2-edirx9
+0 () norm 0 0 2-edirx10 127 () norm 0 0 2-edirx11 64 () norm 0 0 2-edirx12
+0 () sym 0 0 1-ediry1 /home/hans/Music/soundfonts/GeneralUser-v1_44.sf2
+() norm 0 0 1-edirx1 1 () norm 0 0 1-edirx2 11 () norm 0 0 1-edirx3
+1 () norm 0 0 1-edirx4 12 () norm 0 0 1-edirx5 4 () norm 0 0 1-edirx6
+1 () norm 0 0 1-edirx7 0 () norm 0 0 1-edirx8 0 () norm 0 0 1-edirx9
+0 () norm 0 0 1-edirx10 124 () norm 0 0 1-edirx11 64 () norm 0 0 1-edirx12
+0;
+6 P6-klcb 0 0 0 () norm 0 0 2-delrx1 208.33 () norm 0 0 2-delrx2 0.354331
+() norm 0 0 2-delrx3 0 () norm 0 0 2-delrx4 0.968504 () norm 0 0 2-delrx5
+0 () norm 0 0 2-delrx6 1 () norm 0 0 1-delrx1 208.33 () norm 0 0 1-delrx2
+0.472441 () norm 0 0 1-delrx3 0 () norm 0 0 1-delrx4 0.96063 () norm
+0 0 1-delrx5 0 () norm 0 0 1-delrx6 1 () sym 0 0 101-plfry1 /home/hans/Music/abunch/P3-orgel-Gnre.wav
+() sym 0 0 101-plfry2 kxpqwmk () sym 0 0 101-plfry3 kxpqwmk () norm
+0 0 101-plfrx1 0 () norm 0 0 101-plfrx2 0.6 () norm 0 0 101-plfrx3
+0 () norm 0 0 2-revrx1 0 () norm 0 0 2-revrx2 80 () norm 0 0 2-revrx3
+5000 () norm 0 0 2-revrx4 0 () norm 0 0 2-revrx5 1 () norm 0 0 1-revrx1
+0 () norm 0 0 1-revrx2 80 () norm 0 0 1-revrx3 5000 () norm 0 0 1-revrx4
+0 () norm 0 0 1-revrx5 1 () sym 0 0 8-ediry1 kxpqwmk () norm 0 0 8-edirx1
+0 () norm 0 0 8-edirx2 0 () norm 0 0 8-edirx3 0 () norm 0 0 8-edirx4
+0 () norm 0 0 8-edirx5 0 () norm 0 0 8-edirx6 0 () norm 0 0 8-edirx7
+0 () norm 0 0 8-edirx8 0 () norm 0 0 8-edirx9 0 () norm 0 0 8-edirx10
+127 () norm 0 0 8-edirx11 64 () norm 0 0 8-edirx12 0 () sym 0 0 7-ediry1
+/home/hans/Music/soundfonts/GeneralUser-v1_44.sf2 () norm 0 0 7-edirx1
+2 () norm 0 0 7-edirx2 6 () norm 0 0 7-edirx3 4 () norm 0 0 7-edirx4
+0 () norm 0 0 7-edirx5 6 () norm 0 0 7-edirx6 1 () norm 0 0 7-edirx7
+0 () norm 0 0 7-edirx8 0 () norm 0 0 7-edirx9 0 () norm 0 0 7-edirx10
+113 () norm 0 0 7-edirx11 64 () norm 0 0 7-edirx12 0 () sym 0 0 6-ediry1
+kxpqwmk () norm 0 0 6-edirx1 0 () norm 0 0 6-edirx2 0 () norm 0 0 6-edirx3
+0 () norm 0 0 6-edirx4 0 () norm 0 0 6-edirx5 0 () norm 0 0 6-edirx6
+0 () norm 0 0 6-edirx7 0 () norm 0 0 6-edirx8 0 () norm 0 0 6-edirx9
+0 () norm 0 0 6-edirx10 127 () norm 0 0 6-edirx11 64 () norm 0 0 6-edirx12
+0 () sym 0 0 5-ediry1 /home/hans/Music/soundfonts/GeneralUser-v1_44.sf2
+() norm 0 0 5-edirx1 1 () norm 0 0 5-edirx2 23 () norm 0 0 5-edirx3
+2 () norm 0 0 5-edirx4 0 () norm 0 0 5-edirx5 27 () norm 0 0 5-edirx6
+0 () norm 0 0 5-edirx7 0 () norm 0 0 5-edirx8 0 () norm 0 0 5-edirx9
+0 () norm 0 0 5-edirx10 0 () norm 0 0 5-edirx11 64 () norm 0 0 5-edirx12
+0 () sym 0 0 42-plfry1 /home/hans/Music/tunes/los-tunes/Beabass/Beobass-syncmix-temp.wav
+() sym 0 0 42-plfry2 kxpqwmk () sym 0 0 42-plfry3 kxpqwmk () norm 0
+0 42-plfrx1 0 () norm 0 0 42-plfrx2 0.828283 () norm 0 0 42-plfrx3
+65 () norm 0 0 13-soutrx1 100 () norm 0 0 13-soutrx2 1 () norm 0 0
+13-soutrx3 100 () norm 0 0 13-soutrx4 1 () norm 0 0 13-soutrx5 0 ()
+sym 0 0 4-ediry1 /home/hans/Music/soundfonts/GeneralUser-v1_44.sf2
+() norm 0 0 4-edirx1 2 () norm 0 0 4-edirx2 5 () norm 0 0 4-edirx3
+3 () norm 0 0 4-edirx4 8 () norm 0 0 4-edirx5 61 () norm 0 0 4-edirx6
+0 () norm 0 0 4-edirx7 0 () norm 0 0 4-edirx8 0 () norm 0 0 4-edirx9
+0 () norm 0 0 4-edirx10 127 () norm 0 0 4-edirx11 64 () norm 0 0 4-edirx12
+0 () sym 0 0 3-ediry1 /home/hans/Music/soundfonts/GeneralUser-v1_44.sf2
+() norm 0 0 3-edirx1 2 () norm 0 0 3-edirx2 3 () norm 0 0 3-edirx3
+2 () norm 0 0 3-edirx4 0 () norm 0 0 3-edirx5 4 () norm 0 0 3-edirx6
+1 () norm 0 0 3-edirx7 0 () norm 0 0 3-edirx8 0 () norm 0 0 3-edirx9
+0 () norm 0 0 3-edirx10 127 () norm 0 0 3-edirx11 64 () norm 0 0 3-edirx12
+0 () sym 0 0 2-ediry1 /home/hans/Music/soundfonts/AegeanSymphonicOrchestra-v2_5-universal.sf2
+() norm 0 0 2-edirx1 3 () norm 0 0 2-edirx2 2 () norm 0 0 2-edirx3
+1 () norm 0 0 2-edirx4 0 () norm 0 0 2-edirx5 0 () norm 0 0 2-edirx6
+0 () norm 0 0 2-edirx7 0 () norm 0 0 2-edirx8 0 () norm 0 0 2-edirx9
+0 () norm 0 0 2-edirx10 127 () norm 0 0 2-edirx11 64 () norm 0 0 2-edirx12
+0 () sym 0 0 1-ediry1 /home/hans/Music/soundfonts/GeneralUser-v1_44.sf2
+() norm 0 0 1-edirx1 1 () norm 0 0 1-edirx2 11 () norm 0 0 1-edirx3
+1 () norm 0 0 1-edirx4 12 () norm 0 0 1-edirx5 4 () norm 0 0 1-edirx6
+1 () norm 0 0 1-edirx7 0 () norm 0 0 1-edirx8 0 () norm 0 0 1-edirx9
+0 () norm 0 0 1-edirx10 124 () norm 0 0 1-edirx11 64 () norm 0 0 1-edirx12
+0;
+7 P5-blazers 0 0 0 () norm 0 0 2-delrx1 208.33 () norm 0 0 2-delrx2
+0.354331 () norm 0 0 2-delrx3 0 () norm 0 0 2-delrx4 0.968504 () norm
+0 0 2-delrx5 0 () norm 0 0 2-delrx6 1 () norm 0 0 1-delrx1 208.33 ()
+norm 0 0 1-delrx2 0.472441 () norm 0 0 1-delrx3 0 () norm 0 0 1-delrx4
+0.96063 () norm 0 0 1-delrx5 0 () norm 0 0 1-delrx6 1 () sym 0 0 101-plfry1
+/home/hans/Music/abunch/P3-orgel-Gnre.wav () sym 0 0 101-plfry2 kxpqwmk
+() sym 0 0 101-plfry3 kxpqwmk () norm 0 0 101-plfrx1 0 () norm 0 0
+101-plfrx2 0.6 () norm 0 0 101-plfrx3 0 () norm 0 0 2-revrx1 0 () norm
+0 0 2-revrx2 80 () norm 0 0 2-revrx3 5000 () norm 0 0 2-revrx4 0 ()
+norm 0 0 2-revrx5 1 () norm 0 0 1-revrx1 0 () norm 0 0 1-revrx2 80
+() norm 0 0 1-revrx3 5000 () norm 0 0 1-revrx4 0 () norm 0 0 1-revrx5
+1 () sym 0 0 8-ediry1 kxpqwmk () norm 0 0 8-edirx1 0 () norm 0 0 8-edirx2
+0 () norm 0 0 8-edirx3 0 () norm 0 0 8-edirx4 0 () norm 0 0 8-edirx5
+0 () norm 0 0 8-edirx6 0 () norm 0 0 8-edirx7 0 () norm 0 0 8-edirx8
+0 () norm 0 0 8-edirx9 0 () norm 0 0 8-edirx10 127 () norm 0 0 8-edirx11
+64 () norm 0 0 8-edirx12 0 () sym 0 0 7-ediry1 /home/hans/Music/soundfonts/GeneralUser-v1_44.sf2
+() norm 0 0 7-edirx1 2 () norm 0 0 7-edirx2 6 () norm 0 0 7-edirx3
+4 () norm 0 0 7-edirx4 0 () norm 0 0 7-edirx5 6 () norm 0 0 7-edirx6
+1 () norm 0 0 7-edirx7 0 () norm 0 0 7-edirx8 0 () norm 0 0 7-edirx9
+0 () norm 0 0 7-edirx10 113 () norm 0 0 7-edirx11 64 () norm 0 0 7-edirx12
+0 () sym 0 0 6-ediry1 kxpqwmk () norm 0 0 6-edirx1 0 () norm 0 0 6-edirx2
+0 () norm 0 0 6-edirx3 0 () norm 0 0 6-edirx4 0 () norm 0 0 6-edirx5
+0 () norm 0 0 6-edirx6 0 () norm 0 0 6-edirx7 0 () norm 0 0 6-edirx8
+0 () norm 0 0 6-edirx9 0 () norm 0 0 6-edirx10 127 () norm 0 0 6-edirx11
+64 () norm 0 0 6-edirx12 0 () sym 0 0 5-ediry1 /home/hans/Music/soundfonts/GeneralUser-v1_44.sf2
+() norm 0 0 5-edirx1 1 () norm 0 0 5-edirx2 23 () norm 0 0 5-edirx3
+2 () norm 0 0 5-edirx4 0 () norm 0 0 5-edirx5 27 () norm 0 0 5-edirx6
+0 () norm 0 0 5-edirx7 0 () norm 0 0 5-edirx8 0 () norm 0 0 5-edirx9
+0 () norm 0 0 5-edirx10 0 () norm 0 0 5-edirx11 64 () norm 0 0 5-edirx12
+0 () sym 0 0 42-plfry1 /home/hans/Music/tunes/los-tunes/Beabass/Beobass-syncmix-temp.wav
+() sym 0 0 42-plfry2 kxpqwmk () sym 0 0 42-plfry3 kxpqwmk () norm 0
+0 42-plfrx1 0 () norm 0 0 42-plfrx2 0.828283 () norm 0 0 42-plfrx3
+65 () norm 0 0 13-soutrx1 100 () norm 0 0 13-soutrx2 1 () norm 0 0
+13-soutrx3 100 () norm 0 0 13-soutrx4 1 () norm 0 0 13-soutrx5 0 ()
+sym 0 0 4-ediry1 /home/hans/Music/soundfonts/GeneralUser-v1_44.sf2
+() norm 0 0 4-edirx1 2 () norm 0 0 4-edirx2 5 () norm 0 0 4-edirx3
+3 () norm 0 0 4-edirx4 8 () norm 0 0 4-edirx5 61 () norm 0 0 4-edirx6
+0 () norm 0 0 4-edirx7 0 () norm 0 0 4-edirx8 0 () norm 0 0 4-edirx9
+0 () norm 0 0 4-edirx10 127 () norm 0 0 4-edirx11 64 () norm 0 0 4-edirx12
+0 () sym 0 0 3-ediry1 /home/hans/Music/soundfonts/GeneralUser-v1_44.sf2
+() norm 0 0 3-edirx1 2 () norm 0 0 3-edirx2 3 () norm 0 0 3-edirx3
+2 () norm 0 0 3-edirx4 0 () norm 0 0 3-edirx5 4 () norm 0 0 3-edirx6
+1 () norm 0 0 3-edirx7 0 () norm 0 0 3-edirx8 0 () norm 0 0 3-edirx9
+0 () norm 0 0 3-edirx10 127 () norm 0 0 3-edirx11 64 () norm 0 0 3-edirx12
+0 () sym 0 0 2-ediry1 /home/hans/Music/soundfonts/AegeanSymphonicOrchestra-v2_5-universal.sf2
+() norm 0 0 2-edirx1 3 () norm 0 0 2-edirx2 2 () norm 0 0 2-edirx3
+1 () norm 0 0 2-edirx4 0 () norm 0 0 2-edirx5 0 () norm 0 0 2-edirx6
+0 () norm 0 0 2-edirx7 0 () norm 0 0 2-edirx8 0 () norm 0 0 2-edirx9
+0 () norm 0 0 2-edirx10 127 () norm 0 0 2-edirx11 64 () norm 0 0 2-edirx12
+0 () sym 0 0 1-ediry1 /home/hans/Music/soundfonts/GeneralUser-v1_44.sf2
+() norm 0 0 1-edirx1 1 () norm 0 0 1-edirx2 11 () norm 0 0 1-edirx3
+1 () norm 0 0 1-edirx4 12 () norm 0 0 1-edirx5 4 () norm 0 0 1-edirx6
+1 () norm 0 0 1-edirx7 0 () norm 0 0 1-edirx8 0 () norm 0 0 1-edirx9
+0 () norm 0 0 1-edirx10 124 () norm 0 0 1-edirx11 64 () norm 0 0 1-edirx12
+0;
+8 P5-blazers 0 0 0 () norm 0 0 2-delrx1 208.33 () norm 0 0 2-delrx2
+0.354331 () norm 0 0 2-delrx3 0 () norm 0 0 2-delrx4 0.968504 () norm
+0 0 2-delrx5 0 () norm 0 0 2-delrx6 1 () norm 0 0 1-delrx1 208.33 ()
+norm 0 0 1-delrx2 0.472441 () norm 0 0 1-delrx3 0 () norm 0 0 1-delrx4
+0.96063 () norm 0 0 1-delrx5 0 () norm 0 0 1-delrx6 1 () sym 0 0 101-plfry1
+/home/hans/Music/abunch/P5-blazers-FrHorns.wav () sym 0 0 101-plfry2
+kxpqwmk () sym 0 0 101-plfry3 kxpqwmk () norm 0 0 101-plfrx1 0 () norm
+0 0 101-plfrx2 1 () norm 0 0 101-plfrx3 65 () norm 0 0 2-revrx1 0 ()
+norm 0 0 2-revrx2 80 () norm 0 0 2-revrx3 5000 () norm 0 0 2-revrx4
+0 () norm 0 0 2-revrx5 1 () norm 0 0 1-revrx1 0 () norm 0 0 1-revrx2
+80 () norm 0 0 1-revrx3 5000 () norm 0 0 1-revrx4 0 () norm 0 0 1-revrx5
+1 () sym 0 0 8-ediry1 kxpqwmk () norm 0 0 8-edirx1 0 () norm 0 0 8-edirx2
+0 () norm 0 0 8-edirx3 0 () norm 0 0 8-edirx4 0 () norm 0 0 8-edirx5
+0 () norm 0 0 8-edirx6 0 () norm 0 0 8-edirx7 0 () norm 0 0 8-edirx8
+0 () norm 0 0 8-edirx9 0 () norm 0 0 8-edirx10 127 () norm 0 0 8-edirx11
+64 () norm 0 0 8-edirx12 0 () sym 0 0 7-ediry1 /home/hans/Music/soundfonts/GeneralUser-v1_44.sf2
+() norm 0 0 7-edirx1 2 () norm 0 0 7-edirx2 6 () norm 0 0 7-edirx3
+4 () norm 0 0 7-edirx4 0 () norm 0 0 7-edirx5 6 () norm 0 0 7-edirx6
+1 () norm 0 0 7-edirx7 0 () norm 0 0 7-edirx8 0 () norm 0 0 7-edirx9
+0 () norm 0 0 7-edirx10 113 () norm 0 0 7-edirx11 64 () norm 0 0 7-edirx12
+0 () sym 0 0 6-ediry1 kxpqwmk () norm 0 0 6-edirx1 0 () norm 0 0 6-edirx2
+0 () norm 0 0 6-edirx3 0 () norm 0 0 6-edirx4 0 () norm 0 0 6-edirx5
+0 () norm 0 0 6-edirx6 0 () norm 0 0 6-edirx7 0 () norm 0 0 6-edirx8
+0 () norm 0 0 6-edirx9 0 () norm 0 0 6-edirx10 127 () norm 0 0 6-edirx11
+64 () norm 0 0 6-edirx12 0 () sym 0 0 5-ediry1 /home/hans/Music/soundfonts/GeneralUser-v1_44.sf2
+() norm 0 0 5-edirx1 1 () norm 0 0 5-edirx2 23 () norm 0 0 5-edirx3
+2 () norm 0 0 5-edirx4 0 () norm 0 0 5-edirx5 27 () norm 0 0 5-edirx6
+0 () norm 0 0 5-edirx7 0 () norm 0 0 5-edirx8 0 () norm 0 0 5-edirx9
+0 () norm 0 0 5-edirx10 0 () norm 0 0 5-edirx11 64 () norm 0 0 5-edirx12
+0 () sym 0 0 42-plfry1 /home/hans/Music/tunes/los-tunes/Beabass/Beobass-syncmix-temp.wav
+() sym 0 0 42-plfry2 kxpqwmk () sym 0 0 42-plfry3 kxpqwmk () norm 0
+0 42-plfrx1 0 () norm 0 0 42-plfrx2 0.828283 () norm 0 0 42-plfrx3
+65 () norm 0 0 13-soutrx1 100 () norm 0 0 13-soutrx2 1 () norm 0 0
+13-soutrx3 100 () norm 0 0 13-soutrx4 1 () norm 0 0 13-soutrx5 0 ()
+sym 0 0 4-ediry1 /home/hans/Music/soundfonts/GeneralUser-v1_44.sf2
+() norm 0 0 4-edirx1 2 () norm 0 0 4-edirx2 5 () norm 0 0 4-edirx3
+3 () norm 0 0 4-edirx4 40 () norm 0 0 4-edirx5 60 () norm 0 0 4-edirx6
+0 () norm 0 0 4-edirx7 0 () norm 0 0 4-edirx8 0 () norm 0 0 4-edirx9
+0 () norm 0 0 4-edirx10 127 () norm 0 0 4-edirx11 64 () norm 0 0 4-edirx12
+0 () sym 0 0 3-ediry1 /home/hans/Music/soundfonts/GeneralUser-v1_44.sf2
+() norm 0 0 3-edirx1 2 () norm 0 0 3-edirx2 3 () norm 0 0 3-edirx3
+2 () norm 0 0 3-edirx4 0 () norm 0 0 3-edirx5 4 () norm 0 0 3-edirx6
+1 () norm 0 0 3-edirx7 0 () norm 0 0 3-edirx8 0 () norm 0 0 3-edirx9
+0 () norm 0 0 3-edirx10 127 () norm 0 0 3-edirx11 64 () norm 0 0 3-edirx12
+0 () sym 0 0 2-ediry1 /home/hans/Music/soundfonts/AegeanSymphonicOrchestra-v2_5-universal.sf2
+() norm 0 0 2-edirx1 3 () norm 0 0 2-edirx2 2 () norm 0 0 2-edirx3
+1 () norm 0 0 2-edirx4 0 () norm 0 0 2-edirx5 0 () norm 0 0 2-edirx6
+0 () norm 0 0 2-edirx7 0 () norm 0 0 2-edirx8 0 () norm 0 0 2-edirx9
+0 () norm 0 0 2-edirx10 127 () norm 0 0 2-edirx11 64 () norm 0 0 2-edirx12
+0 () sym 0 0 1-ediry1 /home/hans/Music/soundfonts/GeneralUser-v1_44.sf2
+() norm 0 0 1-edirx1 1 () norm 0 0 1-edirx2 11 () norm 0 0 1-edirx3
+1 () norm 0 0 1-edirx4 12 () norm 0 0 1-edirx5 4 () norm 0 0 1-edirx6
+1 () norm 0 0 1-edirx7 0 () norm 0 0 1-edirx8 0 () norm 0 0 1-edirx9
+0 () norm 0 0 1-edirx10 124 () norm 0 0 1-edirx11 64 () norm 0 0 1-edirx12
+0;

@@ -1,0 +1,21 @@
+1 symbol 0 0 0 () sym 0 0 532-plfry1 kxpqwmk () sym 0 0 532-plfry2
+kxpqwmk () sym 0 0 532-plfry3 kxpqwmk () norm 0 0 532-plfrx1 0 () norm
+0 0 532-plfrx2 0.6 () norm 0 0 532-plfrx3 0 () sym 0 0 1-plfry1 /home/hans/Music/tunes/FX-tunes/howlin-wind1/howlin-v3-B-comprss.wav
+() sym 0 0 1-plfry2 kxpqwmk () sym 0 0 1-plfry3 kxpqwmk () norm 0 0
+1-plfrx1 1 () norm 0 0 1-plfrx2 0.646465 () norm 0 0 1-plfrx3 65 ()
+norm 0 0 5-soutrx1 100 () norm 0 0 5-soutrx2 1 () norm 0 0 5-soutrx3
+81.8898 () norm 0 0 5-soutrx4 1 () norm 0 0 5-soutrx5 1 () norm 0 0
+1-metrx1 96 () norm 0 0 1-metrx2 4 () norm 0 0 1-metrx3 0 () norm 0
+0 1-metrx4 249.192 () norm 0 0 1-abcrx1 0 () norm 0 0 1-abcrx2 127
+() norm 0 0 1-abcrx3 12 () norm 0 0 1-abcrx4 0 () norm 0 0 1-abcrx5
+0 () norm 0 0 1-abcrx6 60 () norm 0 0 1-abcrx7 0 () norm 0 0 1-abcrx8
+0 () norm 0 0 1-abcrx9 0.6 () norm 0 0 1-abcrx10 0 () norm 0 0 1-abcrx11
+0 () norm 0 0 1-abcrx12 127 () norm 0 0 5-panrx1 0.566929 () norm 0
+0 4-panrx1 0.598425 () norm 0 0 3-panrx1 0.779528 () norm 0 0 2-panrx1
+0.346457 () norm 0 0 1-panrx1 0.275591 () norm 0 0 2-revrx1 96.8504
+() norm 0 0 2-revrx2 80.9055 () norm 0 0 2-revrx3 6877.56 () norm 0
+0 2-revrx4 102 () norm 0 0 2-revrx5 1 () norm 0 0 1-revrx1 96.8504
+() norm 0 0 1-revrx2 82.0866 () norm 0 0 1-revrx3 5000 () norm 0 0
+1-revrx4 109 () norm 0 0 1-revrx5 1 () norm 0 0 1-soutrx1 100 () norm
+0 0 1-soutrx2 1 () norm 0 0 1-soutrx3 100 () norm 0 0 1-soutrx4 1 ()
+norm 0 0 1-soutrx5 0;

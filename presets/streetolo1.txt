@@ -1,0 +1,18 @@
+1 symbol 0 0 0 () norm 0 0 4-envrx1 0 () norm 0 0 4-envrx2 8.06299
+() norm 0 0 4-envrx3 0 () norm 0 0 4-envrx4 18.1417 () norm 0 0 4-envrx5
+0 () norm 0 0 4-envrx6 47.2441 () norm 0 0 4-envrx7 1 () norm 0 0 4-envrx8
+0 () norm 0 0 4-envrx9 0 () norm 0 0 3-envrx1 0 () norm 0 0 3-envrx2
+4.0315 () norm 0 0 3-envrx3 0 () norm 0 0 3-envrx4 20.1575 () norm
+0 0 3-envrx5 0 () norm 0 0 3-envrx6 47.2441 () norm 0 0 3-envrx7 1
+() norm 0 0 3-envrx8 0 () norm 0 0 3-envrx9 0 () norm 0 0 2-envrx1
+0 () norm 0 0 2-envrx2 10.0787 () norm 0 0 2-envrx3 0 () norm 0 0 2-envrx4
+22.1732 () norm 0 0 2-envrx5 0 () norm 0 0 2-envrx6 47.2441 () norm
+0 0 2-envrx7 1 () norm 0 0 2-envrx8 0 () norm 0 0 2-envrx9 0 () norm
+0 0 1-envrx1 0 () norm 0 0 1-envrx2 6.04724 () norm 0 0 1-envrx3 0
+() norm 0 0 1-envrx4 20.1575 () norm 0 0 1-envrx5 0 () norm 0 0 1-envrx6
+15.748 () norm 0 0 1-envrx7 1 () norm 0 0 1-envrx8 0 () norm 0 0 1-envrx9
+0 () norm 0 0 4-pshrx1 -11 () norm 0 0 4-pshrx2 0 () norm 0 0 3-pshrx1
+-2 () norm 0 0 3-pshrx2 0 () norm 0 0 2-pshrx1 -4 () norm 0 0 2-pshrx2
+0 () norm 0 0 1-soutrx1 100 () norm 0 0 1-soutrx2 1 () norm 0 0 1-soutrx3
+100 () norm 0 0 1-soutrx4 1 () norm 0 0 1-soutrx5 0 () norm 0 0 1-pshrx1
+-7 () norm 0 0 1-pshrx2 0;

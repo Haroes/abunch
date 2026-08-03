@@ -1,0 +1,42 @@
+#N canvas 605 392 595 438 12;
+#X obj 40 891 cnv 15 400 30 empty empty !!!!! 160 14 0 14 -233017 -66577
+0;
+#X obj 37 592 cnv 15 400 30 empty empty inlet 160 14 0 14 -233017 -66577
+0;
+#X obj 40 502 cnv 15 400 30 empty empty panel 160 14 0 14 -233017 -66577
+0;
+#X text 82 627 (in- en uitgangen \, genummerd van links naar rechts)
+;
+#X text 45 742 outlet 1 =;
+#X text 47 663 inlet 1 =;
+#X text 44 696 inlet 2 =;
+#X text 39 296 In latere versies wordt hopelijk nog andere functies
+aan 'analyse' toegevoegd \, namelijk:;
+#X text 42 342 een analyse van de grondtoon telkens een nieuwe noot
+gespeeld wordt \, ritmedetectie \, ...;
+#X text 39 220 'Analyse' is nu vooral gebaseerd op het object 'sigmund'
+van Miller Puckette (voor meer info hierover \, rechtsklikken op het
+sigmund object in de subpatch 'spectanalysis' in 'analyse').;
+#X text 42 26 Dit is de eerste versie van het 'analyse' object. Als
+je op 'snapshot' klikt wordt een analyse gemaakt van het geluid dat
+binnenkomt op ingang 1 en wordt deze analyse naar uitgang 3 verstuurd.
+De analyse is een spectrumanalyse waarbij -in een volgorde van luidsterkte-
+telkens de frequentie en de luidsterkte van de boventonen gegeven wordt.
+Deze analyse kan verstuurd worden naar het object 'addy' (additieve
+synthesizer) en dan worden de frequenties en luidsterkte van deze additieve
+synthesizer ingesteld volgens de analyse. De grondtoon wordt geprint
+in het hoofd Pd-venster.;
+#X text 129 697 (event) elk positief getal naar deze ingang controleert
+de 'snapshot' knop en produceert dus een spectrum analyse;
+#X text 135 663 (audio) ingang voor het geluid dat geanalyseerd zal
+worden;
+#X text 44 772 outlet 2 =;
+#X text 48 800 outlet 3 =;
+#X text 138 800 (event) uitgang voor de spectrum analyse (door de 'snapshot')
+knop;
+#X obj 38 409 nbx 5 14 1 1e+37 0 0 empty empty nr_analyses 0 -8 0 10
+-262144 -1 -1 1 256;
+#X obj 114 409 nbx 5 14 5 1e+37 0 0 empty empty tempo 0 -8 0 10 -262144
+-1 -1 5 256;
+#X text 36 425 aantal analyses die per X ms (opgegeven in tempo) worden
+uitgevoerd.;

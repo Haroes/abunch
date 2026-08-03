@@ -1,0 +1,297 @@
+1 met5 0 0 0 () norm 0 0 1-sqnrx1 0 () norm 0 0 1-sqnrx2 16 () norm
+0 0 1-sqnrx3 0 () norm 0 0 1-sqnrx4 0 () norm 0 0 1-sqnrx5 1 () norm
+0 0 1-sqnrx6 0 () norm 0 0 1-sqnrx7 0.529412 () norm 0 0 1-sqnrx8 0
+() norm 0 0 1-sqnrx9 0 () arr 0 0 1-sqnray1 0 0 3 0 0 0.529412 0 16
+18 0 0 0 22 0 0 0 28 0 0 0 39 0 0 0 0 0 3 4 5 6 0 16 0 0 28 0 0 22
+0 0 0 0 31 0 0 0 17 0 0 0 3 4 5 6 0 16 55 0 0 0 0 0 48 0 17 0 0 0 0
+0 18 0 0 0 3 4 5 6 0 16 0 0 0 0 0 0 0 11.5 11.5 0 0 0 0 0 0 15 1 26.9841
+3 4 5 6 0 16 7 7 0 13 0 81 96 0 8 1 106 76 -6 0 0 0 1 38.0952 3 4 5
+6 0 16 4 0 9 4 0 -0.65 0 13 0 0 0 112 79 112 117 84 0 0 3 0 0 0.341176
+0 16 18 18 0 0 22 0 0 0 28 0 0 0 39 0 0 0 0 0 3 4 5 6 0 16 0 0 28 0
+0 22 0 0 0 0 31 0 0 0 103 103 1 0 3 4 5 6 0 16 25 0 0 0 0 0 48 48 29
+0 0 0 0 0 80 80 0 0 3 4 5 6 0 16 0 0 0 0 0 0 0 29 29 0 0 0 0 0 0 15
+0 0 3 4 5 6 0 16 54 0 0 32 0 0 0 0 85 85 0 0 60 0 0 0 0 0 3 4 5 6 0
+16 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 3 0 0 0.341176 0 16 -2 0 0 80
+-3 0 80 0 14 80 80 99 4 0 0 0 0 0 3 4 5 6 0 16 0 0 2 0 0 -1 0 0 99
+99 2 0 99 99 4 99 0 0 3 4 5 6 0 16 25 0 0 0 0 0 48 48 29 0 0 0 0 0
+29 0 0 0 3 4 5 6 0 16 0 0 0 0 0 0 0 29 29 0 0 0 0 0 0 15 0 0 3 4 5
+6 0 16 54 0 0 32 0 0 0 0 85 85 0 0 60 0 0 0 0 0 3 4 5 6 0 16 0 0 0
+0 0 0 0 0 0 0 0 0 0 0 0 0 1 0 3 0 0 0.341176 0 16 -2 0 0 80 -3 0 80
+0 14 80 80 99 4 0 0 0 0 0 3 4 5 6 0 16 0 0 2 0 0 -1 0 0 99 99 2 0 99
+99 4 99 0 0 3 4 5 6 0 16 25 0 0 0 0 0 48 48 29 0 0 0 0 0 29 0 0 0 3
+4 5 6 0 16 0 0 0 0 0 0 0 29 29 0 0 0 0 0 0 15 0 0 3 4 5 6 0 16 54 0
+0 32 0 0 0 0 85 85 0 0 60 0 0 0 0 0 3 4 5 6 0 16 0 0 0 0 0 0 0 0 0
+0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+0 0 () sym 0 0 2142-samry1 () sym 0 0 2142-samry2 kxpqwmk () sym 0
+0 2142-samry3 kxpqwmk () norm 0 0 2142-samrx1 0 () norm 0 0 2142-samrx2
+0 () norm 0 0 2142-samrx3 0.95 () norm 0 0 2142-samrx4 0 () norm 0
+0 2142-samrx5 0 () norm 0 0 2142-samrx6 0 () norm 0 0 2142-samrx7 0
+() norm 0 0 2142-samrx8 0 () sym 0 0 2141-samry1 () sym 0 0 2141-samry2
+kxpqwmk () sym 0 0 2141-samry3 kxpqwmk () norm 0 0 2141-samrx1 0 ()
+norm 0 0 2141-samrx2 0 () norm 0 0 2141-samrx3 0.95 () norm 0 0 2141-samrx4
+0 () norm 0 0 2141-samrx5 0 () norm 0 0 2141-samrx6 0 () norm 0 0 2141-samrx7
+0 () norm 0 0 2141-samrx8 0 () sym 0 0 2140-samry1 /home/hans/Music/soundfonts/sfz-samples/Discord-SFZ-GM-Bank-master/Discord
+GM/Drums/001-Standard Kit/wood_click_ff.wav () sym 0 0 2140-samry2
+kxpqwmk () sym 0 0 2140-samry3 kxpqwmk () norm 0 0 2140-samrx1 0 ()
+norm 0 0 2140-samrx2 0 () norm 0 0 2140-samrx3 0.95 () norm 0 0 2140-samrx4
+0 () norm 0 0 2140-samrx5 0 () norm 0 0 2140-samrx6 0 () norm 0 0 2140-samrx7
+0 () norm 0 0 2140-samrx8 0 () sym 0 0 2139-samry1 /home/hans/Music/soundfonts/sfz-samples/Discord-SFZ-GM-Bank-master/Discord
+GM/Drums/001-Standard Kit/Snare2_stick_v1_rr1_Mid.wav () sym 0 0 2139-samry2
+kxpqwmk () sym 0 0 2139-samry3 kxpqwmk () norm 0 0 2139-samrx1 0 ()
+norm 0 0 2139-samrx2 0 () norm 0 0 2139-samrx3 0.95 () norm 0 0 2139-samrx4
+0 () norm 0 0 2139-samrx5 0 () norm 0 0 2139-samrx6 0 () norm 0 0 2139-samrx7
+0 () norm 0 0 2139-samrx8 0 () sym 0 0 2138-samry1 /home/hans/Music/soundfonts/sfz-samples/Discord-SFZ-GM-Bank-master/Discord
+GM/Drums/001-Standard Kit/low hit 15.wav () sym 0 0 2138-samry2 kxpqwmk
+() sym 0 0 2138-samry3 kxpqwmk () norm 0 0 2138-samrx1 0 () norm 0
+0 2138-samrx2 0 () norm 0 0 2138-samrx3 1 () norm 0 0 2138-samrx4 0
+() norm 0 0 2138-samrx5 0 () norm 0 0 2138-samrx6 0 () norm 0 0 2138-samrx7
+0 () norm 0 0 2138-samrx8 0 () sym 0 0 2137-samry1 /home/hans/Music/soundfonts/sfz-samples/Discord-SFZ-GM-Bank-master/Discord
+GM/Drums/001-Standard Kit/Clap_rr1.wav () sym 0 0 2137-samry2 kxpqwmk
+() sym 0 0 2137-samry3 kxpqwmk () norm 0 0 2137-samrx1 0 () norm 0
+0 2137-samrx2 0 () norm 0 0 2137-samrx3 0.95 () norm 0 0 2137-samrx4
+0 () norm 0 0 2137-samrx5 0 () norm 0 0 2137-samrx6 0 () norm 0 0 2137-samrx7
+0 () norm 0 0 2137-samrx8 0 () sym 0 0 2136-samry1 /home/hans/Music/soundfonts/sfz-samples/Discord-SFZ-GM-Bank-master/Discord
+GM/Drums/001-Standard Kit/191227__seidhepriest__cuica-low-2.wav ()
+sym 0 0 2136-samry2 kxpqwmk () sym 0 0 2136-samry3 kxpqwmk () norm
+0 0 2136-samrx1 0 () norm 0 0 2136-samrx2 0 () norm 0 0 2136-samrx3
+0.95 () norm 0 0 2136-samrx4 0 () norm 0 0 2136-samrx5 0 () norm 0
+0 2136-samrx6 0 () norm 0 0 2136-samrx7 0 () norm 0 0 2136-samrx8 0
+() sym 0 0 2100-p8nry1 kxpqwmk () sym 0 0 2100-p8nry2 kxpqwmk () sym
+0 0 2100-p8nry3 kxpqwmk () sym 0 0 2100-p8nry4 kxpqwmk () sym 0 0 2100-p8nry5
+kxpqwmk () sym 0 0 2100-p8nry6 kxpqwmk () sym 0 0 2100-p8nry7 kxpqwmk
+() sym 0 0 2100-p8nry8 kxpqwmk () sym 0 0 2100-p8nry9 kxpqwmk () sym
+0 0 2100-p8nry10 kxpqwmk () sym 0 0 2100-p8nry11 kxpqwmk () sym 0 0
+2100-p8nry12 kxpqwmk () norm 0 0 2100-p8nrx1 0 () norm 0 0 2100-p8nrx2
+0 () norm 0 0 2100-p8nrx3 0 () norm 0 0 2100-p8nrx4 0 () norm 0 0 2100-p8nrx5
+0.708661 () norm 0 0 2100-p8nrx6 1 () norm 0 0 2100-p8nrx7 0.929134
+() norm 0 0 2100-p8nrx8 0.700787 () norm 0 0 2100-p8nrx9 1 () norm
+0 0 2100-p8nrx10 0.440945 () norm 0 0 2100-p8nrx11 0 () norm 0 0 2100-p8nrx12
+0 () norm 0 0 2100-p8nrx13 0.904762 () norm 0 0 2100-p8nrx14 0.190476
+() norm 0 0 2100-p8nrx15 0.380952 () norm 0 0 2100-p8nrx16 0.507937
+() norm 0 0 2100-p8nrx17 0.68254 () norm 0 0 2100-p8nrx18 0.174603
+() norm 0 0 2100-p8nrx19 0.5 () norm 0 0 2100-p8nrx20 0.5 () norm 0
+0 2100-p8nrx21 0 () norm 0 0 2100-p8nrx22 0 () norm 0 0 2100-p8nrx23
+0 () norm 0 0 2100-p8nrx24 0 () norm 0 0 2100-p8nrx25 0 () norm 0 0
+2100-p8nrx26 0 () norm 0 0 2100-p8nrx27 0 () norm 0 0 2100-p8nrx28
+0 () sym 0 0 2135-samry1 /home/hans/Music/soundfonts/sfz-samples/Discord-SFZ-GM-Bank-master/Discord
+GM/Drums/001-Standard Kit/BellTree_Stroke_6_Mid.wav () sym 0 0 2135-samry2
+kxpqwmk () sym 0 0 2135-samry3 kxpqwmk () norm 0 0 2135-samrx1 0 ()
+norm 0 0 2135-samrx2 0 () norm 0 0 2135-samrx3 0.95 () norm 0 0 2135-samrx4
+0 () norm 0 0 2135-samrx5 0 () norm 0 0 2135-samrx6 0 () norm 0 0 2135-samrx7
+0 () norm 0 0 2135-samrx8 0 () sym 0 0 1-fakry1 BellTree_Stroke_6_Mid.wav
+() sym 0 0 1-fakry2 191227__seidhepriest__cuica-low-2.wav () sym 0
+0 1-fakry3 Clap_rr1.wav () sym 0 0 1-fakry4 low hit 15.wav () sym 0
+0 1-fakry5 Snare2_stick_v1_rr1_Mid.wav () sym 0 0 1-fakry6 wood_click_ff.wav
+() sym 0 0 1-fakry7 kxpqwmk () sym 0 0 1-fakry8 kxpqwmk () sym 0 0
+1-fakry9 kxpqwmk () sym 0 0 1-fakry10 kxpqwmk () sym 0 0 1-fakry11
+kxpqwmk () sym 0 0 1-fakry12 kxpqwmk () norm 0 0 1-fakrx1 0.708661
+() norm 0 0 1-fakrx2 0 () norm 0 0 1-fakrx3 0.929134 () norm 0 0 1-fakrx4
+0.700787 () norm 0 0 1-fakrx5 1 () norm 0 0 1-fakrx6 0.440945 () norm
+0 0 1-fakrx7 4 () norm 0 0 1-fakrx8 2 () norm 0 0 1-fakrx9 2 () norm
+0 0 1-fakrx10 4 () norm 0 0 1-fakrx11 4 () norm 0 0 1-fakrx12 4 ()
+norm 0 0 1-fakrx13 0 () norm 0 0 1-fakrx14 0 () norm 0 0 1-fakrx15
+0 () norm 0 0 1-fakrx16 0 () norm 0 0 1-fakrx17 0 () norm 0 0 1-fakrx18
+0.174603 () norm 0 0 1-fakrx19 0 () norm 0 0 1-fakrx20 0 () norm 0
+0 1-fakrx21 0 () norm 0 0 1-fakrx22 0 () norm 0 0 1-fakrx23 0 () norm
+0 0 1-fakrx24 0 () norm 0 0 6-soutrx1 100 () norm 0 0 6-soutrx2 1 ()
+norm 0 0 6-soutrx3 100 () norm 0 0 6-soutrx4 1 () norm 0 0 6-soutrx5
+0;
+2 all-chaos 0 0 0 () norm 0 0 1-sqnrx1 0 () norm 0 0 1-sqnrx2 16 ()
+norm 0 0 1-sqnrx3 0 () norm 0 0 1-sqnrx4 0 () norm 0 0 1-sqnrx5 5 ()
+norm 0 0 1-sqnrx6 0 () norm 0 0 1-sqnrx7 0.529412 () norm 0 0 1-sqnrx8
+0.551181 () norm 0 0 1-sqnrx9 0 () arr 0 0 1-sqnray1 0 0 3 0 0 0.529412
+0 16 18 0 0 0 22 0 0 0 28 0 0 0 39 0 0 0 0 0 3 4 5 6 0 16 0 0 28 0
+0 22 0 0 0 0 31 0 0 0 17 0 0 0 3 4 5 6 0 16 55 0 0 0 0 0 48 0 17 0
+0 0 0 0 18 0 0 0 3 4 5 6 0 16 0 0 0 0 0 0 0 11.5 11.5 0 0 0 0 0 0 15
+1 26.9841 3 4 5 6 0 16 7 7 0 13 0 81 96 0 8 1 106 76 -6 0 0 0 1 38.0952
+3 4 5 6 0 16 4 0 9 4 0 -0.65 0 13 0 0 0 112 79 112 117 84 0 0 3 0 0
+0.341176 0 16 18 18 0 0 22 0 0 0 28 0 0 0 39 0 0 0 0 0 3 4 5 6 0 16
+0 0 28 0 0 22 0 0 0 0 31 0 0 0 103 103 1 0 3 4 5 6 0 16 25 0 0 0 0
+0 48 48 29 0 0 0 0 0 80 80 0 0 3 4 5 6 0 16 0 0 0 0 0 0 0 29 29 0 0
+0 0 0 0 15 0 0 3 4 5 6 0 16 54 0 0 32 0 0 0 0 85 85 0 0 60 0 0 0 0
+0 3 4 5 6 0 16 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 3 0 0 0.341176 0
+16 -2 0 0 80 -3 0 80 0 14 80 80 99 4 0 0 0 0 0 3 4 5 6 0 16 0 0 2 0
+0 -1 0 0 99 99 2 0 99 99 4 99 0 0 3 4 5 6 0 16 25 0 0 0 0 0 48 48 29
+0 0 0 0 0 29 0 0 0 3 4 5 6 0 16 0 0 0 0 0 0 0 29 29 0 0 0 0 0 0 15
+0 0 3 4 5 6 0 16 54 0 0 32 0 0 0 0 85 85 0 0 60 0 0 0 0 0 3 4 5 6 0
+16 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 0 3 0 0 0.341176 0 16 -2 0 0 80
+-3 0 80 0 14 80 80 99 4 0 0 0 0 0 3 4 5 6 0 16 0 0 2 0 0 -1 0 0 99
+99 2 0 99 99 4 99 0 0 3 4 5 6 0 16 25 0 0 0 0 0 48 48 29 0 0 0 0 0
+29 0 0 0 3 4 5 6 0 16 0 0 0 0 0 0 0 29 29 0 0 0 0 0 0 15 0 0 3 4 5
+6 0 16 54 0 0 32 0 0 0 0 85 85 0 0 60 0 0 0 0 0 3 4 5 6 0 16 0 0 0
+0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 3 0.551181 0 0.529412 0 16 18 0 94 82
+-5 0 0 0 3 104 0 0 5 89 92 95 0 0 3 4 5 6 0 16 0 0 28 0 0 22 0 0 0
+0 31 0 0 0 17 0 0 0 3 4 5 6 0 16 55 0 0 0 0 0 48 0 17 0 0 0 0 0 18
+0 1 0 3 4 5 6 0 16 0 0 0 0 0 0 0 1.24 103.88 0 0 0 0 0 0 66.13 0 26.9841
+3 4 5 6 0 16 7 7 0 -5 0 61 96 0 8 1 106 76 -6 0 0 0 0 38.0952 3 4 5
+6 0 16 4 0 9 4 0 -0.65 0 13 0 0 0 112 79 112 117 84 0 0 0 0 0 0 0 0
+0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+0 0 0 0 0 0 0 0 0 0 0 0 0 () sym 0 0 2142-samry1 /home/hans/Music/soundfonts/mysamples/01-SM_LOBP_Reaper/01-midtom-T269c04.wav
+() sym 0 0 2142-samry2 kxpqwmk () sym 0 0 2142-samry3 kxpqwmk () norm
+0 0 2142-samrx1 5 () norm 0 0 2142-samrx2 0 () norm 0 0 2142-samrx3
+0.95 () norm 0 0 2142-samrx4 0 () norm 0 0 2142-samrx5 0 () norm 0
+0 2142-samrx6 0 () norm 0 0 2142-samrx7 0 () norm 0 0 2142-samrx8 0
+() sym 0 0 2141-samry1 /home/hans/Music/soundfonts/mysamples/01-SM_LOBP_Reaper/01-kick-K68c01.wav
+() sym 0 0 2141-samry2 kxpqwmk () sym 0 0 2141-samry3 kxpqwmk () norm
+0 0 2141-samrx1 1.24 () norm 0 0 2141-samrx2 0 () norm 0 0 2141-samrx3
+0.95 () norm 0 0 2141-samrx4 0 () norm 0 0 2141-samrx5 0 () norm 0
+0 2141-samrx6 0 () norm 0 0 2141-samrx7 0 () norm 0 0 2141-samrx8 0
+() sym 0 0 2140-samry1 /home/hans/Music/soundfonts/sfz-samples/Discord-SFZ-GM-Bank-master/Discord GM/Drums/001-Standard Kit/wood_click_ff.wav
+() sym 0 0 2140-samry2 kxpqwmk () sym 0 0 2140-samry3 kxpqwmk () norm
+0 0 2140-samrx1 0 () norm 0 0 2140-samrx2 0 () norm 0 0 2140-samrx3
+0.95 () norm 0 0 2140-samrx4 0 () norm 0 0 2140-samrx5 0 () norm 0
+0 2140-samrx6 0 () norm 0 0 2140-samrx7 0 () norm 0 0 2140-samrx8 0
+() sym 0 0 2139-samry1 /home/hans/Music/soundfonts/sfz-samples/Discord-SFZ-GM-Bank-master/Discord GM/Drums/001-Standard Kit/Snare2_stick_v1_rr1_Mid.wav
+() sym 0 0 2139-samry2 kxpqwmk () sym 0 0 2139-samry3 kxpqwmk () norm
+0 0 2139-samrx1 8 () norm 0 0 2139-samrx2 0 () norm 0 0 2139-samrx3
+0.95 () norm 0 0 2139-samrx4 0 () norm 0 0 2139-samrx5 0 () norm 0
+0 2139-samrx6 0 () norm 0 0 2139-samrx7 0 () norm 0 0 2139-samrx8 0
+() sym 0 0 2138-samry1 /home/hans/Music/soundfonts/sfz-samples/Discord-SFZ-GM-Bank-master/Discord GM/Drums/001-Standard Kit/low hit 15.wav
+() sym 0 0 2138-samry2 kxpqwmk () sym 0 0 2138-samry3 kxpqwmk () norm
+0 0 2138-samrx1 1.24 () norm 0 0 2138-samrx2 0 () norm 0 0 2138-samrx3
+1 () norm 0 0 2138-samrx4 0 () norm 0 0 2138-samrx5 0 () norm 0 0 2138-samrx6
+0 () norm 0 0 2138-samrx7 0 () norm 0 0 2138-samrx8 0 () sym 0 0 2137-samry1
+/home/hans/Music/soundfonts/sfz-samples/Discord-SFZ-GM-Bank-master/Discord GM/Drums/001-Standard Kit/Clap_rr1.wav
+() sym 0 0 2137-samry2 kxpqwmk () sym 0 0 2137-samry3 kxpqwmk () norm
+0 0 2137-samrx1 0 () norm 0 0 2137-samrx2 0 () norm 0 0 2137-samrx3
+0.95 () norm 0 0 2137-samrx4 0 () norm 0 0 2137-samrx5 0 () norm 0
+0 2137-samrx6 0 () norm 0 0 2137-samrx7 0 () norm 0 0 2137-samrx8 0
+() sym 0 0 2136-samry1 /home/hans/Music/soundfonts/sfz-samples/Discord-SFZ-GM-Bank-master/Discord GM/Drums/001-Standard Kit/191227__seidhepriest__cuica-low-2.wav
+() sym 0 0 2136-samry2 kxpqwmk () sym 0 0 2136-samry3 kxpqwmk () norm
+0 0 2136-samrx1 0 () norm 0 0 2136-samrx2 0 () norm 0 0 2136-samrx3
+0.95 () norm 0 0 2136-samrx4 0 () norm 0 0 2136-samrx5 0 () norm 0
+0 2136-samrx6 0 () norm 0 0 2136-samrx7 0 () norm 0 0 2136-samrx8 0
+() sym 0 0 2100-p8nry1 kxpqwmk () sym 0 0 2100-p8nry2 kxpqwmk () sym
+0 0 2100-p8nry3 kxpqwmk () sym 0 0 2100-p8nry4 kxpqwmk () sym 0 0 2100-p8nry5
+kxpqwmk () sym 0 0 2100-p8nry6 kxpqwmk () sym 0 0 2100-p8nry7 kxpqwmk
+() sym 0 0 2100-p8nry8 kxpqwmk () sym 0 0 2100-p8nry9 kxpqwmk () sym
+0 0 2100-p8nry10 kxpqwmk () sym 0 0 2100-p8nry11 kxpqwmk () sym 0 0
+2100-p8nry12 kxpqwmk () norm 0 0 2100-p8nrx1 0 () norm 0 0 2100-p8nrx2
+0 () norm 0 0 2100-p8nrx3 0 () norm 0 0 2100-p8nrx4 0 () norm 0 0 2100-p8nrx5
+0.708661 () norm 0 0 2100-p8nrx6 1 () norm 0 0 2100-p8nrx7 0.929134
+() norm 0 0 2100-p8nrx8 0 () norm 0 0 2100-p8nrx9 1 () norm 0 0 2100-p8nrx10
+0.440945 () norm 0 0 2100-p8nrx11 0.661417 () norm 0 0 2100-p8nrx12
+0.669291 () norm 0 0 2100-p8nrx13 0.904762 () norm 0 0 2100-p8nrx14
+0.190476 () norm 0 0 2100-p8nrx15 0.380952 () norm 0 0 2100-p8nrx16
+0.507937 () norm 0 0 2100-p8nrx17 0.68254 () norm 0 0 2100-p8nrx18
+0.174603 () norm 0 0 2100-p8nrx19 0.587302 () norm 0 0 2100-p8nrx20
+0.47619 () norm 0 0 2100-p8nrx21 0 () norm 0 0 2100-p8nrx22 0 () norm
+0 0 2100-p8nrx23 0 () norm 0 0 2100-p8nrx24 0 () norm 0 0 2100-p8nrx25
+0 () norm 0 0 2100-p8nrx26 0 () norm 0 0 2100-p8nrx27 0 () norm 0 0
+2100-p8nrx28 0 () sym 0 0 2135-samry1 /home/hans/Music/soundfonts/sfz-samples/Discord-SFZ-GM-Bank-master/Discord GM/Drums/001-Standard Kit/BellTree_Stroke_6_Mid.wav
+() sym 0 0 2135-samry2 kxpqwmk () sym 0 0 2135-samry3 kxpqwmk () norm
+0 0 2135-samrx1 5 () norm 0 0 2135-samrx2 0 () norm 0 0 2135-samrx3
+0.95 () norm 0 0 2135-samrx4 0 () norm 0 0 2135-samrx5 0 () norm 0
+0 2135-samrx6 0 () norm 0 0 2135-samrx7 0 () norm 0 0 2135-samrx8 0
+() sym 0 0 1-fakry1 BellTree_Stroke_6_Mid.wav () sym 0 0 1-fakry2 191227__seidhepriest__cuica-low-2.wav
+() sym 0 0 1-fakry3 Clap_rr1.wav () sym 0 0 1-fakry4 low hit 15.wav
+() sym 0 0 1-fakry5 Snare2_stick_v1_rr1_Mid.wav () sym 0 0 1-fakry6
+wood_click_ff.wav () sym 0 0 1-fakry7 01-kick-K68c01.wav () sym 0 0
+1-fakry8 01-midtom-T269c04.wav () sym 0 0 1-fakry9 kxpqwmk () sym 0
+0 1-fakry10 kxpqwmk () sym 0 0 1-fakry11 kxpqwmk () sym 0 0 1-fakry12
+kxpqwmk () norm 0 0 1-fakrx1 0 () norm 0 0 1-fakrx2 0 () norm 0 0 1-fakrx3
+0 () norm 0 0 1-fakrx4 0 () norm 0 0 1-fakrx5 0 () norm 0 0 1-fakrx6
+0 () norm 0 0 1-fakrx7 4 () norm 0 0 1-fakrx8 2 () norm 0 0 1-fakrx9
+2 () norm 0 0 1-fakrx10 4 () norm 0 0 1-fakrx11 4 () norm 0 0 1-fakrx12
+4 () norm 0 0 1-fakrx13 0 () norm 0 0 1-fakrx14 0 () norm 0 0 1-fakrx15
+0 () norm 0 0 1-fakrx16 0 () norm 0 0 1-fakrx17 0 () norm 0 0 1-fakrx18
+0 () norm 0 0 1-fakrx19 0.661417 () norm 0 0 1-fakrx20 0.669291 ()
+norm 0 0 1-fakrx21 4 () norm 0 0 1-fakrx22 3 () norm 0 0 1-fakrx23
+0.587302 () norm 0 0 1-fakrx24 0.47619 () norm 0 0 6-soutrx1 100 ()
+norm 0 0 6-soutrx2 1 () norm 0 0 6-soutrx3 100 () norm 0 0 6-soutrx4
+1 () norm 0 0 6-soutrx5 0;

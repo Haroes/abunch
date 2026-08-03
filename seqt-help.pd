@@ -1,0 +1,9 @@
+#N canvas 290 253 637 463 16;
+#X msg 25 123 \; pd open seqr-help.pd /home/hans/Music/ownpd/;
+#X text 20 22 seqt is bijna hetzelfde als seqr \, verschil: de seaquens w in een [text] object opgeslagen.;
+#X text 19 87 help file met meer uitleg van seqr :;
+#X text 18 195 kleine verschillen:;
+#X msg 18 349 \; pd open ex-seqt-simple.pd /home/hans/Music/ownpd/;
+#X text 18 313 voorbeeld file:;
+#X text 19 220 'silence' werkt enkel als er 1 float per lijn in [text] staat \, anders gewoon uitzetten en outlet van seqr naar pasob sturen (en daar hradio 'pass none' ev. kiezen);
+#X obj 291 421 pasob 2;

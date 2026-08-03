@@ -1,0 +1,124 @@
+#N canvas 532 37 706 860 12;
+#X obj 33 1966 cnv 15 400 30 empty empty !!!!! 160 14 0 14 -233017
+-66577 0;
+#X obj 29 1509 cnv 15 400 30 empty empty inlet 160 14 0 14 -233017
+-66577 0;
+#X obj 48 162 cnv 15 400 30 empty empty panel 160 14 0 14 -233017 -66577
+0;
+#X text 35 1542 (in- en uitgangen \, genummerd van links naar rechts)
+;
+#X text 25 1931 outlet 1 =;
+#X obj 33 438 hsl 128 15 1 513 0 0 \$1-grastempo \$1-grartempo tempo
+133 10 0 10 -262144 -1 -1 0 1;
+#X obj 40 214 tgl 15 1 \$1-grason \$1-graron on_off 17 7 0 10 -262144
+-1 -1 0 1;
+#X obj 30 651 hsl 128 15 2 500 0 0 zzlen wxccccn pitch -2 -8 0 10 -262144
+-1 -1 0 1;
+#X obj 30 377 hsl 100 15 0 100 0 0 \$1-graslev \$1-grarlev level -2
+-8 0 10 -262144 -1 -1 0 1;
+#X obj 32 751 hsl 100 15 0 0.5 0 0 \$1-grasrndlen \$1-grarrndlen random_pitch
+-2 -8 0 8 -262144 -1 -1 0 1;
+#X obj 34 555 hsl 128 15 0 100 0 0 zazas popopos delay_in_ms -2 -8
+0 10 -262144 -1 -1 0 1;
+#X obj 32 492 hsl 100 15 0 99 0 0 \$1-grasrndtempo \$1-grarrndtempo
+random_tempo -2 -8 0 8 -262144 -1 -1 0 1;
+#X obj 29 1006 hsl 100 15 0.01 0.5 0 0 \$1-grasatt \$1-graratt attack
+-2 -8 0 10 -262144 -1 -1 0 1;
+#X obj 30 1046 hsl 128 15 0.01 0.5 0 0 \$1-grasdec \$1-grardec decay
+-2 -8 0 10 -262144 -1 -1 0 1;
+#X obj 33 596 hsl 100 15 0 0.5 0 0 \$1-grasrndpos \$1-grarrndpos random_delay
+-2 -8 0 8 -262144 -1 -1 0 1;
+#X obj 26 890 cnv 15 80 50 empty empty max_voices 0 12 0 6 -233017
+-66577 0;
+#X obj 28 912 nbx 3 14 -1e+037 1e+037 0 0 empty \$1-crrnrvoices empty
+0 -8 0 10 -262144 -1 -1 0 256;
+#X text 233 438 = dit bepaalt de snelheid waarmee telkens een nieuwe
+'grain' gelezen wordt;
+#X text 169 484 = dit bepaalt de variatie op het tempo waarop nieuwe
+'grains' gelezen worden;
+#X text 183 549 = hiermee verander je de plaats in de geluidsfile die
+gelezen wordt;
+#X text 172 592 = dit bepaalt de variatie op het positie in de geluidsfile
+waarop nieuwe 'grains' gelezen worden;
+#X text 162 1002 = dit bepaalt de aanslagtijd van de luidsterkte-envelope
+van 1 grain;
+#X text 171 1043 = dit bepaalt de uitsterftijd van de luidsterkte-envelope
+van 1 grain;
+#X obj 24 1190 bng 10 250 50 0 zerraoptions empty extra_options 17
+7 0 8 -262144 -1 -1;
+#X text 176 1190 = dit opent een apart venster met deze mogelijkheden:
+;
+#X text 37 1568 inlet 1 =;
+#X text 34 1595 inlet 2 =;
+#X text 117 1569 (event) ingang om de 'on_off' schakelaar te controleren
+;
+#X text 119 1596 (event) ingang om de 'level' schuiver te bepalen;
+#X text 113 1628 (event) ingang om de 'tempo' schuiver te bepalen;
+#X text 112 1660 (event) ingang om de 'random_tempo' schuiver te bepalen
+;
+#X text 37 1626 inlet 3 =;
+#X text 34 1657 inlet 4 =;
+#X text 112 1789 (event) ingang om de 'random_length' schuiver te bepalen
+;
+#X text 112 1759 (event) ingang om de 'length' schuiver te bepalen
+;
+#X text 30 1691 inlet 5 =;
+#X text 33 1719 inlet 6 =;
+#X text 32 1758 inlet 7 =;
+#X text 29 1793 inlet 8 =;
+#X text 28 1825 inlet 9 =;
+#X text 114 1823 (event) ingang om de 'zone' schuiver te controleren
+;
+#X text 111 1851 (event) ingang om de 'random_zone' schuiver te controleren
+;
+#X text 111 1691 (event) ingang om de 'position' schuiver te controleren
+;
+#X text 114 1718 (event) ingang om de 'random-position' schuiver te
+controleren;
+#X text 112 1883 (event) ingang om te verbinden met 'record-sample'
+om 'use_live_recorded_file' mogelijk te maken;
+#X text 24 1851 inlet 10 =;
+#X text 25 1888 inlet 11 =;
+#X text 114 1931 (audio) geluid geproduceerd door de granulaire synthese
+;
+#X obj 23 811 hsl 128 15 1 10 0 0 aytyten wwwwwen density -2 -8 0 10
+-262144 -1 -1 0 1;
+#X text 172 805 = hiermee verander je de densiteit. Hoe hoger de densiteit
+\, hoe meer grains samen klinken (Bij een hogere densiteit worden met
+een kleine random marge qua timing grains afgevuurd met dezelfde 'length'
+en 'zone' ).;
+#X text 66 910 / 20;
+#X obj 38 258 tgl 15 1 \$1-grason \$1-graron freeze 17 7 0 10 -262144
+-1 -1 0 1;
+#X text 181 214 = hiermee zet je het object 'grain-live' (en dus ook
+het geluid) aan of uit;
+#X text 189 257 = hiermee 'bevries' je de huidige delay buffer. Nieuwe
+audio input wordt niet meer naar deze delay buffer geschreven. De delay
+buffer is 1000 ms lang \, dit beteknt dat op het moment dat je 'freeze'
+aan zet \, het geluid van de seconde (1000 ms) daarvoor blijft klinken
+of beter gezegd: bewerkt kan worden met granulaire technieken.;
+#X text 184 374 = hiermee bepaal je de luidsterkte van de output (van
+grain-live);
+#X text 47 19 Met 'grain-live' kan je een live geluid graulair bewerken.
+Binnenkomende geluiden worden naar een 'delay' geschreven en hieruit
+worden 'grains' gesneden. In feite is het dus een 'granular delay'.
+Net als grain-sample kan grain-live maximum 20 grains terzelfdertijd
+afspelen. Ook de lengte en de transpositie (pitch) van de grain gebeuren
+onafhankelijk van elkaar.;
+#X obj 13 684 nbx 5 14 -1e+037 1e+037 0 0 \$1-grlsorip \$1-grlrorip
+original_pitch 50 7 0 8 -262144 -1 -1 0 256;
+#X text 177 646 = hiermee verander je de transpositie van de grains.
+De toonhoogte van de sample moet je eerst instellen met de number box
+'original_pitch'. Als die vb 60 is en de schuiver pitch staat op 65
+dan wordt elke grain 5 halve tonen hoger getransponeerd.;
+#X text 171 745 = dit bepaalt de mate waarin een willekeurige waarde
+aan de tranpositie (pitch) toegevoegd wordt.;
+#X text 151 900 = hier zie je het aantal stemmen dat je nodig hebt
+om de granulaire synthese toe te passen \; probeer altijd onder het
+maximum 20 te blijven \, anders riskeer je digitale 'krakjes' te horen!
+;
+#X obj 25 1101 hsl 128 15 0 1 0 0 \$1-grlsfbk \$1-grlrfbk feedback
+-2 -8 0 10 -262144 -1 -1 0 1;
+#X text 166 1101 = hiermee bepaal je de mate waarin je de grains (de
+output) opnieuw naar de delay buffer (de input) stuurt en dus opnieuw
+granulair bewerkt.;

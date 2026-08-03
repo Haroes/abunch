@@ -1,0 +1,45 @@
+1 init 0 0 0 () norm 0 0 1-glmrx1 1 () norm 0 0 1-glmrx2 1 () norm
+0 0 1-glmrx3 35 () norm 0 0 1-glmrx4 35 () norm 0 0 1-glmrx5 35 ()
+norm 0 0 1-glmrx6 35 () norm 0 0 1-glmrx7 1 () norm 0 0 1-glmrx8 0
+() norm 0 0 1-glmrx9 0 () norm 0 0 1-glmrx10 0 () norm 0 0 1-glmrx11
+0 () norm 0 0 1-glmrx12 0 () norm 0 0 1-glmrx13 0 () norm 0 0 1-glmrx14
+0 () norm 0 0 1-glmrx15 0 () norm 0 0 1-glmrx16 0 () norm 0 0 1-glmrx17
+0 () norm 0 0 1-glmrx18 0 () norm 0 0 1-glmrx19 1 () norm 0 0 1-glmrx20
+0 () norm 0 0 1-glmrx21 0 () norm 0 0 1-glmrx22 0 () norm 0 0 1-glmrx23
+0 () norm 0 0 1-glmrx24 0 () norm 0 0 1-glmrx25 2 () norm 0 0 1-glmrx26
+2 () norm 0 0 1-glmrx27 2 () norm 0 0 1-glmrx28 2 () norm 0 0 1-glmrx29
+0 () norm 0 0 1-glmrx30 0 () norm 0 0 1-glmrx31 0 () norm 0 0 1-glmrx32
+2 () norm 0 0 1-glmrx33 0 () norm 0 0 1-glmrx34 0 () norm 0 0 1-glmrx35
+0 () norm 0 0 1-glmrx36 0 () norm 0 0 1-glmrx37 0 () norm 0 0 1-glmrx38
+2 () norm 0 0 1-glmrx39 0 () norm 0 0 1-glmrx40 0 () norm 0 0 1-glmrx41
+0 () norm 0 0 1-glmrx42 0 () norm 0 0 1-glmrx43 1 () norm 0 0 1-glmrx44
+1 () norm 0 0 1-glmrx45 1 () norm 0 0 1-glmrx46 1 () norm 0 0 1-glmrx47
+-24 () norm 0 0 1-glmrx48 24 () norm 0 0 1-glmrx49 0 () norm 0 0 1-glmrx50
+0 () norm 0 0 1-glmrx51 0 () norm 0 0 1-glmrx52 0 () norm 0 0 1-glmrx53
+10 () norm 0 0 1-glmrx54 1 () norm 0 0 1-glmrx55 1 () norm 0 0 1-glmrx56
+1 () norm 0 0 1-glmrx57 1 () norm 0 0 1-glmrx58 1 () norm 0 0 1-glmrx59
+1000 () norm 0 0 1-glmrx60 0 () norm 0 0 1-glmrx61 0 () norm 0 0 1-glmrx62
+0 () norm 0 0 1-glmrx63 0 () norm 0 0 1-glmrx64 1;
+2 crescendo 0 0 0 () norm 0 0 1-glmrx1 3 () norm 0 0 1-glmrx2 8 ()
+norm 0 0 1-glmrx3 4 () norm 0 0 1-glmrx4 5 () norm 0 0 1-glmrx5 6 ()
+norm 0 0 1-glmrx6 7 () norm 0 0 1-glmrx7 0 () norm 0 0 1-glmrx8 9 ()
+norm 0 0 1-glmrx9 1 () norm 0 0 1-glmrx10 1 () norm 0 0 1-glmrx11 1
+() norm 0 0 1-glmrx12 1 () norm 0 0 1-glmrx13 1 () norm 0 0 1-glmrx14
+1 () norm 0 0 1-glmrx15 0 () norm 0 0 1-glmrx16 0 () norm 0 0 1-glmrx17
+0 () norm 0 0 1-glmrx18 10 () norm 0 0 1-glmrx19 11 () norm 0 0 1-glmrx20
+1 () norm 0 0 1-glmrx21 0 () norm 0 0 1-glmrx22 1 () norm 0 0 1-glmrx23
+1 () norm 0 0 1-glmrx24 1 () norm 0 0 1-glmrx25 12 () norm 0 0 1-glmrx26
+13 () norm 0 0 1-glmrx27 15 () norm 0 0 1-glmrx28 14 () norm 0 0 1-glmrx29
+0 () norm 0 0 1-glmrx30 0 () norm 0 0 1-glmrx31 0 () norm 0 0 1-glmrx32
+0 () norm 0 0 1-glmrx33 1 () norm 0 0 1-glmrx34 1 () norm 0 0 1-glmrx35
+1 () norm 0 0 1-glmrx36 1 () norm 0 0 1-glmrx37 1 () norm 0 0 1-glmrx38
+16 () norm 0 0 1-glmrx39 1 () norm 0 0 1-glmrx40 1 () norm 0 0 1-glmrx41
+1 () norm 0 0 1-glmrx42 1 () norm 0 0 1-glmrx43 17 () norm 0 0 1-glmrx44
+18 () norm 0 0 1-glmrx45 19 () norm 0 0 1-glmrx46 20 () norm 0 0 1-glmrx47
+-21 () norm 0 0 1-glmrx48 22 () norm 0 0 1-glmrx49 0.88 () norm 0 0
+1-glmrx50 0.86 () norm 0 0 1-glmrx51 0.86 () norm 0 0 1-glmrx52 0.68
+() norm 0 0 1-glmrx53 23 () norm 0 0 1-glmrx54 25 () norm 0 0 1-glmrx55
+26 () norm 0 0 1-glmrx56 27 () norm 0 0 1-glmrx57 28 () norm 0 0 1-glmrx58
+29 () norm 0 0 1-glmrx59 30 () norm 0 0 1-glmrx60 0.22 () norm 0 0
+1-glmrx61 0.24 () norm 0 0 1-glmrx62 0.84 () norm 0 0 1-glmrx63 0.98
+() norm 0 0 1-glmrx64 24;

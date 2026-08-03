@@ -1,0 +1,2 @@
+1 init 0 0 0 () norm 0 0 1-pnwrx1 1 () norm 0 0 1-pnwrx2 1;
+2 almostzero 0 0 0 () norm 0 0 1-pnwrx1 0.05 () norm 0 0 1-pnwrx2 0;

@@ -1,0 +1,24 @@
+#N canvas 463 87 560 475 12;
+#X obj 191 156 multi-clock 1;
+#X obj 270 224 grain-sample 3;
+#X obj 198 275 dac~;
+#X obj 19 224 grain-sample 1;
+#X obj 147 224 grain-sample 2;
+#X obj 389 226 grain-sample 4;
+#X obj 392 87 presets ex2l;
+#X text 28 339 <1> Open een preset (er zijn er 3).;
+#X text 18 16 Een externe klok kan het tempo van de grains (in grain-sample')
+bepalen. In dit voorbeeld bepaalt 'multi-clock' de 4 tempi van de grain-sample
+objecten.;
+#X text 22 411 (Alle presets gebruiken de waterdrop.wav sample in de
+abunch folder.);
+#X text 29 369 <2> In 'multi-clock' de schakelaar 'start' aankruisen.
+Er zijn telkens 4 patronen (per preset) in 'multi-clock'.;
+#X connect 0 0 3 10;
+#X connect 0 1 4 10;
+#X connect 0 2 1 10;
+#X connect 0 3 5 10;
+#X connect 1 0 2 1;
+#X connect 3 0 2 0;
+#X connect 4 0 2 0;
+#X connect 5 0 2 1;

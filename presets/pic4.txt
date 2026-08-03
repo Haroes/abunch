@@ -1,0 +1,10 @@
+1 symbol 0 0 0 () norm 0 0 1-parrrx1 150.021 () norm 0 0 1-parrrx2
+0 () norm 0 0 1-parrrx3 0 () norm 0 0 1-parrrx4 24 () norm 0 0 1-parrrx5
+1 () norm 0 0 1-parrrx6 0 () norm 0 0 1-parrrx7 1 () arr 0 0 1-parrray1
+0.504 0.504 0.504 0.504 0.5 0.488 0.472 0.448001 0.428001 0.392001
+0.360002 0.336002 0.336002 0.388001 0.428001 0.48 0.543999 0.607999
+0.643998 0.647998 0.631998 0.579999 0.524 0.504 () norm 0 0 1-panrx1
+0.5 () norm 0 0 1-soutrx1 100 () norm 0 0 1-soutrx2 1 () norm 0 0 1-soutrx3
+100 () norm 0 0 1-soutrx4 1 () sym 0 0 1-plfry1 C:/Program Files/pd/patch/own/voice.wav
+() sym 0 0 1-plfry2 kxpqwmk () sym 0 0 1-plfry3 kxpqwmk () norm 0 0
+1-plfrx1 0 () norm 0 0 1-plfrx2 0.6 () norm 0 0 1-plfrx3 0;

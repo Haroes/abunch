@@ -1,0 +1,15 @@
+1 symbol 0 0 0 () sym 0 0 1-fakry1 boven () sym 0 0 1-fakry2 kxpqwmk
+() sym 0 0 1-fakry3 kxpqwmk () sym 0 0 1-fakry4 kxpqwmk () sym 0 0
+1-fakry5 kxpqwmk () sym 0 0 1-fakry6 kxpqwmk () sym 0 0 1-fakry7 kxpqwmk
+() sym 0 0 1-fakry8 kxpqwmk () sym 0 0 1-fakry9 kxpqwmk () sym 0 0
+1-fakry10 kxpqwmk () sym 0 0 1-fakry11 kxpqwmk () sym 0 0 1-fakry12
+kxpqwmk () sym 0 0 1-fakry13 kxpqwmk () sym 0 0 1-fakry14 kxpqwmk ()
+sym 0 0 1-fakry15 kxpqwmk () sym 0 0 1-fakry16 kxpqwmk () sym 0 0 1-fakry17
+kxpqwmk () sym 0 0 1-fakry18 kxpqwmk () sym 0 0 1-fakry19 kxpqwmk ()
+sym 0 0 1-fakry20 kxpqwmk () sym 0 0 1-fakry21 kxpqwmk () sym 0 0 1-fakry22
+kxpqwmk () sym 0 0 1-fakry23 kxpqwmk () sym 0 0 1-fakry24 kxpqwmk ()
+sym 0 0 1-fakry25 kxpqwmk () sym 0 0 1-fakry26 kxpqwmk () sym 0 0 1-fakry27
+kxpqwmk () sym 0 0 1-fakry28 kxpqwmk () sym 0 0 1-fakry29 kxpqwmk ()
+sym 0 0 1-fakry30 kxpqwmk () sym 0 0 1-fakry31 kxpqwmk () sym 0 0 1-fakry32
+kxpqwmk () norm 0 0 1-fakrx1 118 () norm 0 0 1-fakrx2 502 () norm 0
+0 1-fakrx3 0.875 () norm 0 0 1-fakrx4 0.929688;

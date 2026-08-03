@@ -1,0 +1,15 @@
+1 studylow1 0 0 0 () norm 0 0 1-soutrx1 100 () norm 0 0 1-soutrx2 1
+() norm 0 0 1-soutrx3 100 () norm 0 0 1-soutrx4 1 () norm 0 0 1-fm4rx1
+0 () norm 0 0 1-fm4rx2 7.275 () norm 0 0 1-fm4rx3 2 () norm 0 0 1-fm4rx4
+40.3175 () norm 0 0 1-fm4rx5 463.651 () norm 0 0 1-fm4rx6 2336.51 ()
+norm 0 0 1-fm4rx7 82.5397 () norm 0 0 1-fm4rx8 463.651 () norm 0 0
+1-fm4rx9 584.603 () norm 0 0 1-fm4rx10 2336.51 () norm 0 0 1-fm4rx11
+89.999 () norm 0 0 1-fm4rx12 0.628571 () norm 0 0 1-fm4rx13 1 () norm
+0 0 1-fm4rx14 0.661224 () norm 0 0 1-fm4rx15 0.840816 () norm 0 0 1-fm4rx16
+-12 () norm 0 0 1-fm4rx17 0 () norm 0 0 1-fm4rx18 0.1 () norm 0 0 1-fm4rx19
+0 () norm 0 0 1-fm4rx20 0 () norm 0 0 1-fm4rx21 0.1 () norm 0 0 1-fm4rx22
+0 () norm 0 0 1-fm4rx23 0 () norm 0 0 1-fm4rx24 0.1 () norm 0 0 1-fm4rx25
+0 () norm 0 0 1-fm4rx26 0.01 () norm 0 0 1-fm4rx27 0 () norm 0 0 1-fm4rx28
+0 () norm 0 0 1-fm4rx29 1 () norm 0 0 1-fm4rx30 0 () norm 0 0 1-fm4rx31
+127 () norm 0 0 1-fm4rx32 2 () norm 0 0 1-fm4rx33 16 () norm 0 0 1-fm4rx34
+0 () norm 0 0 1-fm4rx35 1;

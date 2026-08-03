@@ -1,0 +1,140 @@
+#N canvas 442 0 809 737 12;
+#X obj 33 1825 cnv 15 400 30 empty empty !!!!! 160 14 0 14 -233017
+-66577 0;
+#X obj 29 1368 cnv 15 400 30 empty empty inlet 160 14 0 14 -233017
+-66577 0;
+#X obj 48 162 cnv 15 400 30 empty empty panel 160 14 0 14 -233017 -66577
+0;
+#X text 35 1401 (in- en uitgangen \, genummerd van links naar rechts)
+;
+#X text 25 1790 outlet 1 =;
+#X obj 38 357 hsl 128 15 1 513 0 0 \$1-grastempo \$1-grartempo tempo
+133 10 0 10 -262144 -1 -1 0 1;
+#X obj 37 264 tgl 15 1 \$1-grason \$1-graron on_off 17 7 0 10 -262144
+-1 -1 0 1;
+#X obj 38 209 bng 15 250 50 0 \$1-grasopen \$1-graropen open_file 17
+7 0 10 -262144 -1 -1;
+#X obj 37 558 hsl 128 15 2 500 0 0 \$1-graslen \$1-grarlen length -2
+-8 0 10 -262144 -1 -1 0 1;
+#X obj 40 322 hsl 100 15 0 100 0 0 \$1-graslev \$1-grarlev level -2
+-8 0 10 -262144 -1 -1 0 1;
+#X obj 38 608 hsl 100 15 0 0.5 0 0 \$1-grasrndlen \$1-grarrndlen random_length
+-2 -8 0 8 -262144 -1 -1 0 1;
+#X obj 38 464 hsl 128 15 0 100 0 0 \$1-graspos \$1-grarpos position
+-2 -8 0 10 -262144 -1 -1 0 1;
+#X obj 36 661 hsl 128 15 0 100 0 0 \$1-graszon \$1-grarzon zone -2
+-8 0 10 -262144 -1 -1 0 1;
+#X obj 35 783 cnv 15 80 50 empty empty pitch_shift 0 12 0 6 -233017
+-66577 0;
+#X obj 37 411 hsl 100 15 0 99 0 0 \$1-grasrndtempo \$1-grarrndtempo
+random_tempo -2 -8 0 8 -262144 -1 -1 0 1;
+#X obj 37 805 nbx 7 20 -1e+037 1e+037 0 0 empty \$1-grashowpitch empty
+0 -8 0 10 -262144 -1 -1 0 256;
+#X obj 34 1040 hsl 100 15 0.01 0.5 0 0 \$1-grasatt \$1-graratt attack
+-2 -8 0 10 -262144 -1 -1 0 1;
+#X obj 35 1080 hsl 128 15 0.01 0.5 0 0 \$1-grasdec \$1-grardec decay
+-2 -8 0 10 -262144 -1 -1 0 1;
+#X obj 36 727 hsl 100 15 0 0.5 0 0 \$1-grasrndzon \$1-grarrndzon random_zone
+-2 -8 0 8 -262144 -1 -1 0 1;
+#X obj 37 505 hsl 100 15 0 0.5 0 0 \$1-grasrndpos \$1-grarrndpos random_pos
+-2 -8 0 8 -262144 -1 -1 0 1;
+#X obj 34 848 cnv 15 80 50 empty empty max_voices 0 12 0 6 -233017
+-66577 0;
+#X obj 36 870 nbx 3 14 -1e+037 1e+037 0 0 empty \$1-crrnrvoices empty
+0 -8 0 10 -262144 -1 -1 0 256;
+#X text 52 766 show:;
+#X text 174 311 = hiermee bepaal je de luidsterkte;
+#X text 238 357 = dit bepaalt de snelheid waarmee telkens een nieuwe
+'grain' gelezen wordt;
+#X text 174 403 = dit bepaalt de variatie op het tempo waarop nieuwe
+'grains' gelezen worden;
+#X text 187 458 = hiermee verander je de plaats in de geluidsfile die
+gelezen wordt;
+#X text 176 501 = dit bepaalt de variatie op het positie in de geluidsfile
+waarop nieuwe 'grains' gelezen worden;
+#X text 184 553 = hiermee verander je de lengte van 1 grain \, een
+langere lengte verlaagt ook de toonhoogte;
+#X text 177 605 = dit bepaalt de variatie waarmee telkens de lengte
+van een nieuwe grain bepaald wordt;
+#X text 185 719 = dit bepaalt de variatie waarmee de zone door de vorige
+schuiver bepaald wordt;
+#X text 165 785 = hierin is de toonhoogteverandering (in halve tonen)
+ten opzichte van de originele toonhoogte van de gebruikte sample. De
+verandering in toonhoogte wordt veroorzaakt door de schuivers 'length'
+en 'zone'.;
+#X text 167 1036 = dit bepaalt de aanslagtijd van de luidsterkte-envelope
+van 1 grain;
+#X text 176 1077 = dit bepaalt de uitsterftijd van de luidsterkte-envelope
+van 1 grain;
+#X obj 34 1131 bng 10 250 50 0 zerraoptions empty extra_options 17
+7 0 8 -262144 -1 -1;
+#X obj 33 1173 tgl 15 0 \$1-grasuse \$1-graruse use_live_recorded_file
+17 7 0 10 -262144 -1 -1 0 1;
+#X obj 32 1265 tgl 15 0 \$1-grasautorec \$1-grarautorec start_playing_after_rec
+17 7 0 10 -262144 -1 -1 0 1;
+#X text 182 1130 = dit opent een apart venster met deze mogelijkheden:
+;
+#X text 284 1167 = dit aankruisen maakt het mogelijk om in combinatie
+met het 'record-sample' object \, een onmiddelijk daarvoor opgenomen
+geluid te gebruiken in dit 'grain-sample' object (zie voor beeld ex........pd)
+;
+#X text 37 1427 inlet 1 =;
+#X text 34 1454 inlet 2 =;
+#X text 117 1428 (event) ingang om de 'on_off' schakelaar te controleren
+;
+#X text 119 1455 (event) ingang om de 'level' schuiver te bepalen;
+#X text 113 1487 (event) ingang om de 'tempo' schuiver te bepalen;
+#X text 112 1519 (event) ingang om de 'random_tempo' schuiver te bepalen
+;
+#X text 37 1485 inlet 3 =;
+#X text 34 1516 inlet 4 =;
+#X text 112 1648 (event) ingang om de 'random_length' schuiver te bepalen
+;
+#X text 112 1618 (event) ingang om de 'length' schuiver te bepalen
+;
+#X text 30 1550 inlet 5 =;
+#X text 33 1578 inlet 6 =;
+#X text 32 1617 inlet 7 =;
+#X text 29 1652 inlet 8 =;
+#X text 28 1684 inlet 9 =;
+#X text 114 1682 (event) ingang om de 'zone' schuiver te controleren
+;
+#X text 111 1710 (event) ingang om de 'random_zone' schuiver te controleren
+;
+#X text 111 1550 (event) ingang om de 'position' schuiver te controleren
+;
+#X text 114 1577 (event) ingang om de 'random-position' schuiver te
+controleren;
+#X text 112 1742 (event) ingang om te verbinden met 'record-sample'
+om 'use_live_recorded_file' mogelijk te maken;
+#X text 24 1710 inlet 10 =;
+#X text 25 1747 inlet 11 =;
+#X text 114 1790 (audio) geluid geproduceerd door de granulaire synthese
+;
+#X obj 34 943 hsl 128 15 1 10 0 0 aytyten wwwwwen density -2 -8 0 10
+-262144 -1 -1 0 1;
+#X text 183 937 = hiermee verander je de densiteit. Hoe hoger de densiteit
+\, hoe meer grains samen klinken (Bij een hogere densiteit worden met
+een kleine random marge qua timing grains afgevuurd met dezelfde 'length'
+en 'zone' ).;
+#X text 47 19 Graino-sample is een object om granulaire synthese toe
+te passen op een geluidssample. Graino-sample is een eenvoudige basisvorm
+van granulaire synthese met maximum 20 gelijktijdige stemmen. Het verschil
+met het 'grain-sample' object is dat hier de lengte van een grain en
+het traject van deze grain binnen de sample onafhankelijk van elkaar
+bepaald kan worden. De lengte en het traject bepalen samen de verandering
+in toonhoogte (pitch_shift);
+#X text 294 1261 = als dit en 'use_live_recorded_file' aangekruist
+staat \, begint de granulaire synthese onmiddelijk nadat de opname
+(met het 'record-sample' object) gestopt is;
+#X text 175 206 = door hierop te klikken kun je een geluidsfile openen
+(.wav of .aiff file) om granulaire synthese op toe te passen;
+#X text 178 264 = hiermee zet je het object 'graino-sample' (en dus
+ook het geluid) aan of uit;
+#X text 74 868 / 20;
+#X text 159 858 = hier zie je het aantal stemmen dat je nodig hebt
+om de granulaire synthese toe te passen \; probeer altijd onder het
+maximum 20 te blijven!;
+#X text 181 655 = het gebied in de geluidsfile dat door 1 grain gelezen
+wordt \, wordt door deze schuiver bepaalt. De toonhoogte verandert
+ook door deze schuiver.;

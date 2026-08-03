@@ -1,0 +1,36 @@
+1 achter-naar-voor 0 0 0 () norm 0 0 1-ctirx1 0 () norm 0 0 1-ctirx2
+0 () norm 0 0 1-ctirx3 0 () norm 0 0 1-ctirx4 0 () norm 0 0 1-ctirx5
+0 () norm 0 0 1-ctirx6 0 () norm 0 0 1-ctirx7 0 () norm 0 0 1-ctirx8
+0 () norm 0 0 1-ctirx9 1 () norm 0 0 1-ctirx10 4 () norm 0 0 1-parrrx1
+53.3598 () norm 0 0 1-parrrx2 0 () norm 0 0 1-parrrx3 0 () norm 0 0
+1-parrrx4 100 () norm 0 0 1-parrrx5 0 () norm 0 0 1-parrrx6 0 () norm
+0 0 1-parrrx7 127 () arr 0 0 1-parrray1 126.999 126.491 125.475 125.475
+125.983 124.967 123.443 123.443 123.443 122.935 122.935 122.427 121.411
+121.411 119.887 119.887 119.379 118.363 118.871 118.871 117.347 116.331
+116.331 114.807 114.299 114.299 113.283 112.775 112.521 112.267 111.759
+110.743 110.743 108.711 108.711 108.203 106.679 105.663 103.123 102.107
+100.075 99.5671 98.5511 95.5032 91.9472 89.9152 88.8992 86.3593 84.3273
+83.3113 81.7873 79.7553 79.2473 78.7393 77.2153 75.6913 74.6754 72.6434
+71.6274 69.5954 68.5794 66.0394 64.0074 60.9595 58.4195 56.8955 55.3715
+53.8475 52.8315 49.7836 47.2436 44.7036 41.6556 36.5757 30.4797 25.9078
+22.8598 18.2878 17.2719 12.6999 10.6679 9.65192 8.63593 7.11194 6.60394
+6.60394 6.09595 5.58795 5.07996 4.57196 4.06396 4.06396 4.06396 3.55597
+3.55597 3.04797 2.53998 2.03198 1.52399 1.52399 () norm 0 0 2-panrx1
+0 () norm 0 0 1-panrx1 0 () sym 0 0 2-grary1 C:/Documents and Settings/hroe502/Mijn documenten/opnames/mondstuk blokfluit deinze/lage-druk2.wav
+() sym 0 0 2-grary2 kxpqwmk () norm 0 0 2-grarx1 0 () norm 0 0 2-grarx2
+90 () norm 0 0 2-grarx3 90.0154 () norm 0 0 2-grarx4 0 () norm 0 0
+2-grarx5 149.988 () norm 0 0 2-grarx6 0 () norm 0 0 2-grarx7 40 ()
+norm 0 0 2-grarx8 0 () norm 0 0 2-grarx9 69 () norm 0 0 2-grarx10 0
+() norm 0 0 2-grarx11 0.200011 () norm 0 0 2-grarx12 0.199981 () norm
+0 0 2-grarx13 0 () norm 0 0 2-grarx14 0 () norm 0 0 2-grarx15 1 ()
+norm 0 0 2-grarx16 69 () norm 0 0 2-grarx17 0 () norm 0 0 1-soutrx1
+100 () norm 0 0 1-soutrx2 1 () norm 0 0 1-soutrx3 100 () norm 0 0 1-soutrx4
+1 () sym 0 0 1-grary1 C:/Documents and Settings/hroe502/Mijn documenten/opnames/mondstuk blokfluit deinze/lage-druk2.wav
+() sym 0 0 1-grary2 kxpqwmk () norm 0 0 1-grarx1 1 () norm 0 0 1-grarx2
+73.8095 () norm 0 0 1-grarx3 33.5745 () norm 0 0 1-grarx4 2 () norm
+0 0 1-grarx5 134.303 () norm 0 0 1-grarx6 0.030303 () norm 0 0 1-grarx7
+1.19685 () norm 0 0 1-grarx8 0.0606061 () norm 0 0 1-grarx9 60.87 ()
+norm 0 0 1-grarx10 0.00757576 () norm 0 0 1-grarx11 0.20798 () norm
+0 0 1-grarx12 0.111241 () norm 0 0 1-grarx13 0 () norm 0 0 1-grarx14
+0 () norm 0 0 1-grarx15 1.35433 () norm 0 0 1-grarx16 69 () norm 0
+0 1-grarx17 0;

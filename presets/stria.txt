@@ -1,0 +1,6 @@
+1 nop1 0 0 0 () norm 0 0 1-fm2rx1 49.89 () norm 0 0 1-fm2rx2 5 () norm
+0 0 1-fm2rx3 1.6175 () norm 0 0 1-fm2rx4 100.794 () norm 0 0 1-fm2rx5
+241.905 () norm 0 0 1-fm2rx6 1117.46 () norm 0 0 1-fm2rx7 100 () norm
+0 0 1-fm2rx8 342.698 () norm 0 0 1-fm2rx9 161.27 () norm 0 0 1-fm2rx10
+1219.05 () norm 0 0 1-soutrx1 100 () norm 0 0 1-soutrx2 0.740157 ()
+norm 0 0 1-soutrx3 100 () norm 0 0 1-soutrx4 0.740157;

@@ -1,0 +1,4 @@
+1 testt1 0 0 0 () arr 0 0 1-lip1 10 11 12 13 ezel 14 15 stop () arr
+0 0 1-lip2 9 7 5 yuyu 3 final () arr 0 0 1-lip3 () arr 0 0 1-lip4;
+2 symbol 0 0 0 () arr 0 0 1-lip1 boter 5 3 66 87 9 () arr 0 0 1-lip2
+kaas 4 2 90 () arr 0 0 1-lip3 () arr 0 0 1-lip4;

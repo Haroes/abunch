@@ -1,0 +1,42 @@
+#N canvas 317 17 611 633 12;
+#X obj 63 108 analyse 1;
+#X obj 35 201 addy 1;
+#X obj 101 200 addy 2;
+#X obj 66 75 adc~;
+#X text 121 74 -> ingang voor microfoon;
+#X text 147 106 -> analyse van spectrum maken en versturen;
+#X obj 66 242 dac~;
+#X obj 47 143 notein;
+#X obj 330 554 hradio 15 1 0 4 empty empty empty 0 -8 0 10 -262144
+-1 -1 0;
+#X text 21 568 zodat deze synthesizer de analyse van de tweede groep
+van 8 boventonen ontvangt en [addy 1] de eerste groep van boventonen)
+;
+#X text 165 200 -> 2 additieve synthesizers ontvangen analyse;
+#X obj 266 235 presets ex2k;
+#X text 12 6 Een analyse van de boventonen maken en deze toonhoogtes
+en luidsterktes instellen als waarden voor de additieve synthesizer
+'addy'.;
+#X text 151 147 -> pitch en velocity waarden van midi-keyboard om 'addy'
+synthesizer te doen spelen;
+#X text 15 551 (in 'extra options' van [addy 2] staat;
+#X text 400 550 op 2;
+#X text 33 366 <1> Preset 1 openen \, zingen of een instrument bespelen
+aan de microfoon \, ondertussen in 'analyse' op 'snapshot' klikken.
+;
+#X text 33 421 <2> Op je midi toetsenbord spelen om de sythese op basis
+van de analyse te horen. (in het Pd hoofdvenster wordt de basistoonhoogte
+van het geluid uitgeprint als 'fundamental'.;
+#X text 19 481 De analyse vult in 'addy 1' en 'addy 2' enkel de 'partial
+number' en de 'hold amp' in \, je kan zelf per boventoon een attack
+en release geven aan de synthesizer.;
+#X connect 0 2 1 2;
+#X connect 0 2 2 2;
+#X connect 1 0 6 0;
+#X connect 2 0 6 1;
+#X connect 3 0 0 0;
+#X connect 3 1 0 0;
+#X connect 7 0 1 0;
+#X connect 7 0 2 0;
+#X connect 7 1 1 1;
+#X connect 7 1 2 1;

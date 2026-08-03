@@ -1,0 +1,12 @@
+1 1705notgl 0 0 0 () sym 0 0 2-ediry1 /home/hans/Music/soundfonts/GeneralUser-v1_44.sf2
+() sym 0 0 2-ediry2 kxpqwmk () sym 0 0 2-ediry3 kxpqwmk () sym 0 0
+2-ediry4 kxpqwmk () sym 0 0 2-ediry5 kxpqwmk () sym 0 0 2-ediry6 kxpqwmk
+() sym 0 0 2-ediry7 kxpqwmk () sym 0 0 2-ediry8 kxpqwmk () sym 0 0
+2-ediry9 kxpqwmk () sym 0 0 2-ediry10 kxpqwmk () sym 0 0 2-ediry11
+kxpqwmk () sym 0 0 2-ediry12 kxpqwmk () norm 0 0 2-edirx1 1 () norm
+0 0 2-edirx2 1 () norm 0 0 2-edirx3 7 () norm 0 0 2-edirx4 0 () norm
+0 0 2-edirx5 5 () norm 0 0 2-edirx6 0 () norm 0 0 2-edirx7 0 () norm
+0 0 2-edirx8 0 () norm 0 0 2-edirx9 0 () norm 0 0 2-edirx10 127 ()
+norm 0 0 2-edirx11 64 () norm 0 0 2-edirx12 0 () norm 0 0 55-soutrx1
+100 () norm 0 0 55-soutrx2 1 () norm 0 0 55-soutrx3 100 () norm 0 0
+55-soutrx4 1 () norm 0 0 55-soutrx5 0;

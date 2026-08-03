@@ -1,0 +1,9 @@
+1 all0 0 0 0 () norm 0 0 1-ruvorx1 0 () norm 0 0 1-ruvorx2 0 () norm
+0 0 1-ruvorx3 0 () norm 0 0 1-ruvorx4 0 () norm 0 0 1-ruvorx5 0 ()
+norm 0 0 1-ruvorx6 0 () norm 0 0 1-ruvorx7 0;
+2 allmax 0 0 0 () norm 0 0 1-ruvorx1 24 () norm 0 0 1-ruvorx2 400 ()
+norm 0 0 1-ruvorx3 4 () norm 0 0 1-ruvorx4 1 () norm 0 0 1-ruvorx5
+300 () norm 0 0 1-ruvorx6 50 () norm 0 0 1-ruvorx7 1;
+3 midchaos 0 0 0 () norm 0 0 1-ruvorx1 -48 () norm 0 0 1-ruvorx2 185.859
+() norm 0 0 1-ruvorx3 2 () norm 0 0 1-ruvorx4 0 () norm 0 0 1-ruvorx5
+118.182 () norm 0 0 1-ruvorx6 26.2626 () norm 0 0 1-ruvorx7 1;

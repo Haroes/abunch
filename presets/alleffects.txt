@@ -1,0 +1,26 @@
+1 all_right 0 0 0 () norm 0 0 2-pshrx1 0 () norm 0 0 2-pshrx2 0 ()
+norm 0 0 2-parrrx1 560.832 () norm 0 0 2-parrrx2 0 () norm 0 0 2-parrrx3
+0 () norm 0 0 2-parrrx4 24 () norm 0 0 2-parrrx5 1 () norm 0 0 2-parrrx6
+0 () norm 0 0 2-parrrx7 127 () arr 0 0 2-parrray1 83.3113 84.8353 82.8033
+81.2793 79.7553 80.7713 79.7553 81.7873 98.5511 92.4552 78.7393 79.2473
+84.3273 91.9472 86.3593 82.8033 81.2793 80.7713 78.7393 86.3593 79.2473
+81.2793 83.3113 80.7713 () norm 0 0 1-ma4rx1 0 () norm 0 0 1-ma4rx2
+0 () norm 0 0 1-ma4rx3 0 () norm 0 0 1-ma4rx4 0 () norm 0 0 1-ma4rx5
+0 () norm 0 0 1-ma4rx6 0 () norm 0 0 1-ma4rx7 0 () norm 0 0 1-ma4rx8
+0 () norm 0 0 1-ma4rx9 0 () norm 0 0 1-ma4rx10 0 () norm 0 0 1-ma4rx11
+0 () norm 0 0 1-ma4rx12 0 () norm 0 0 1-ma4rx13 0 () norm 0 0 1-ma4rx14
+0 () norm 0 0 1-ma4rx15 0 () norm 0 0 1-ma4rx16 0 () norm 0 0 1-parrrx1
+544.722 () norm 0 0 1-parrrx2 0 () norm 0 0 1-parrrx3 0 () norm 0 0
+1-parrrx4 15 () norm 0 0 1-parrrx5 1 () norm 0 0 1-parrrx6 0 () norm
+0 0 1-parrrx7 127 () arr 0 0 1-parrray1 38.0997 29.9717 33.5277 37.0837
+40.1317 44.1956 51.3076 52.8315 47.7516 54.8635 41.6556 45.7196 39.1157
+35.0517 41.6556 () norm 0 0 1-pshrx1 14 () norm 0 0 1-pshrx2 0 () norm
+0 0 1-soutrx1 100 () norm 0 0 1-soutrx2 1 () norm 0 0 1-soutrx3 100
+() norm 0 0 1-soutrx4 1 () norm 0 0 3-ldlrx1 7165.35 () norm 0 0 3-ldlrx2
+0.0472441 () norm 0 0 3-ldlrx3 0 () norm 0 0 3-ldlrx4 0.818898 () norm
+0 0 3-ldlrx5 0 () norm 0 0 3-ldlrx6 1 () norm 0 0 2-ldlrx1 3464.57
+() norm 0 0 2-ldlrx2 0.354331 () norm 0 0 2-ldlrx3 0 () norm 0 0 2-ldlrx4
+0.874016 () norm 0 0 2-ldlrx5 0 () norm 0 0 2-ldlrx6 1 () norm 0 0
+1-ldlrx1 1102.36 () norm 0 0 1-ldlrx2 0.0708661 () norm 0 0 1-ldlrx3
+0.559055 () norm 0 0 1-ldlrx4 0.811024 () norm 0 0 1-ldlrx5 0 () norm
+0 0 1-ldlrx6 1;

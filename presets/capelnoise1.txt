@@ -1,0 +1,108 @@
+1 symbol 0 0 0 () norm 0 0 1-abcrx1 0 () norm 0 0 1-abcrx2 100 () norm
+0 0 1-abcrx3 6.29921 () norm 0 0 1-abcrx4 0 () norm 0 0 1-abcrx5 0
+() norm 0 0 1-abcrx6 118.259 () norm 0 0 1-abcrx7 0 () norm 0 0 1-abcrx8
+0 () norm 0 0 1-abcrx9 0.6 () norm 0 0 1-abcrx10 0 () norm 0 0 1-abcrx11
+0 () norm 0 0 1-abcrx12 127 () norm 0 0 1-revrx1 100 () norm 0 0 1-revrx2
+98.622 () norm 0 0 1-revrx3 12292.5 () norm 0 0 1-revrx4 127 () norm
+0 0 1-revrx5 1 () norm 0 0 2-bflrx1 0 () norm 0 0 2-bflrx2 20 () norm
+0 0 2-bflrx3 81.7723 () norm 0 0 2-bflrx4 0 () norm 0 0 2-bflrx5 0
+() norm 0 0 2-bflrx6 5.15 () norm 0 0 2-bflrx7 82.8606 () norm 0 0
+2-bflrx8 0 () norm 0 0 2-bflrx9 0 () norm 0 0 2-bflrx10 5.15 () norm
+0 0 2-bflrx11 86.6217 () norm 0 0 2-bflrx12 0 () norm 0 0 2-bflrx13
+0 () norm 0 0 2-bflrx14 5.15 () norm 0 0 2-bflrx15 88.7516 () norm
+0 0 2-bflrx16 0 () norm 0 0 2-bflrx17 0 () norm 0 0 2-bflrx18 5.15
+() norm 0 0 2-bflrx19 93.846 () norm 0 0 2-bflrx20 0 () norm 0 0 2-bflrx21
+0 () norm 0 0 2-bflrx22 5.15 () norm 0 0 2-bflrx23 97.8218 () norm
+0 0 2-bflrx24 0 () norm 0 0 2-bflrx25 0 () norm 0 0 2-bflrx26 5.15
+() norm 0 0 2-bflrx27 101.076 () norm 0 0 2-bflrx28 0 () norm 0 0 2-bflrx29
+0 () norm 0 0 2-bflrx30 5.15 () norm 0 0 2-bflrx31 102.999 () norm
+0 0 2-bflrx32 0 () norm 0 0 2-bflrx33 0 () norm 0 0 2-bflrx34 5.15
+() norm 0 0 2-bflrx35 0 () norm 0 0 1-bflrx1 0 () norm 0 0 1-bflrx2
+20 () norm 0 0 1-bflrx3 40.5719 () norm 0 0 1-bflrx4 0 () norm 0 0
+1-bflrx5 0 () norm 0 0 1-bflrx6 5.15 () norm 0 0 1-bflrx7 47.9804 ()
+norm 0 0 1-bflrx8 0 () norm 0 0 1-bflrx9 0 () norm 0 0 1-bflrx10 5.15
+() norm 0 0 1-bflrx11 54.194 () norm 0 0 1-bflrx12 0 () norm 0 0 1-bflrx13
+0 () norm 0 0 1-bflrx14 5.15 () norm 0 0 1-bflrx15 59.9863 () norm
+0 0 1-bflrx16 0 () norm 0 0 1-bflrx17 0 () norm 0 0 1-bflrx18 5.15
+() norm 0 0 1-bflrx19 66.3128 () norm 0 0 1-bflrx20 0 () norm 0 0 1-bflrx21
+0 () norm 0 0 1-bflrx22 5.15 () norm 0 0 1-bflrx23 68.92 () norm 0
+0 1-bflrx24 0 () norm 0 0 1-bflrx25 0 () norm 0 0 1-bflrx26 5.15 ()
+norm 0 0 1-bflrx27 72.1983 () norm 0 0 1-bflrx28 0 () norm 0 0 1-bflrx29
+0 () norm 0 0 1-bflrx30 5.15 () norm 0 0 1-bflrx31 75.2618 () norm
+0 0 1-bflrx32 0 () norm 0 0 1-bflrx33 0 () norm 0 0 1-bflrx34 5.15
+() norm 0 0 1-bflrx35 0 () norm 0 0 1-soutrx1 100 () norm 0 0 1-soutrx2
+1 () norm 0 0 1-soutrx3 100 () norm 0 0 1-soutrx4 1 () norm 0 0 1-soutrx5
+0;
+2 symbol 0 0 0 () norm 0 0 1-delrx1 645.669 () norm 0 0 1-delrx2 0.11811
+() norm 0 0 1-delrx3 0 () norm 0 0 1-delrx4 1 () norm 0 0 1-delrx5
+0 () norm 0 0 1-delrx6 1 () norm 0 0 2-bflrx1 0 () norm 0 0 2-bflrx2
+20 () norm 0 0 2-bflrx3 79.5 () norm 0 0 2-bflrx4 0 () norm 0 0 2-bflrx5
+0 () norm 0 0 2-bflrx6 5.6 () norm 0 0 2-bflrx7 82.5 () norm 0 0 2-bflrx8
+8.62652e-05 () norm 0 0 2-bflrx9 0 () norm 0 0 2-bflrx10 5.6 () norm
+0 0 2-bflrx11 85.5 () norm 0 0 2-bflrx12 2.45421e-06 () norm 0 0 2-bflrx13
+0 () norm 0 0 2-bflrx14 5.6 () norm 0 0 2-bflrx15 88.5 () norm 0 0
+2-bflrx16 1.17388e-05 () norm 0 0 2-bflrx17 0 () norm 0 0 2-bflrx18
+5.6 () norm 0 0 2-bflrx19 91.5 () norm 0 0 2-bflrx20 0 () norm 0 0
+2-bflrx21 0 () norm 0 0 2-bflrx22 5.6 () norm 0 0 2-bflrx23 97.5 ()
+norm 0 0 2-bflrx24 0 () norm 0 0 2-bflrx25 0 () norm 0 0 2-bflrx26
+5.6 () norm 0 0 2-bflrx27 98.5 () norm 0 0 2-bflrx28 0 () norm 0 0
+2-bflrx29 0 () norm 0 0 2-bflrx30 5.6 () norm 0 0 2-bflrx31 120.189
+() norm 0 0 2-bflrx32 0 () norm 0 0 2-bflrx33 0 () norm 0 0 2-bflrx34
+5.6 () norm 0 0 2-bflrx35 0.032603 () norm 0 0 1-bflrx1 0 () norm 0
+0 1-bflrx2 20 () norm 0 0 1-bflrx3 37 () norm 0 0 1-bflrx4 1.60603e-06
+() norm 0 0 1-bflrx5 0 () norm 0 0 1-bflrx6 5.6 () norm 0 0 1-bflrx7
+47 () norm 0 0 1-bflrx8 1.42732e-07 () norm 0 0 1-bflrx9 0 () norm
+0 0 1-bflrx10 5.6 () norm 0 0 1-bflrx11 53 () norm 0 0 1-bflrx12 2.64251e-07
+() norm 0 0 1-bflrx13 0 () norm 0 0 1-bflrx14 5.6 () norm 0 0 1-bflrx15
+59.9273 () norm 0 0 1-bflrx16 0.000171045 () norm 0 0 1-bflrx17 0 ()
+norm 0 0 1-bflrx18 5.6 () norm 0 0 1-bflrx19 64 () norm 0 0 1-bflrx20
+5.9529e-05 () norm 0 0 1-bflrx21 0 () norm 0 0 1-bflrx22 5.6 () norm
+0 0 1-bflrx23 68 () norm 0 0 1-bflrx24 0.000180476 () norm 0 0 1-bflrx25
+0 () norm 0 0 1-bflrx26 5.6 () norm 0 0 1-bflrx27 72 () norm 0 0 1-bflrx28
+7.50799e-38 () norm 0 0 1-bflrx29 0 () norm 0 0 1-bflrx30 5.6 () norm
+0 0 1-bflrx31 76 () norm 0 0 1-bflrx32 0 () norm 0 0 1-bflrx33 0 ()
+norm 0 0 1-bflrx34 5.6 () norm 0 0 1-bflrx35 0.032603 () norm 0 0 1-abcrx1
+0 () norm 0 0 1-abcrx2 100 () norm 0 0 1-abcrx3 6.29921 () norm 0 0
+1-abcrx4 0 () norm 0 0 1-abcrx5 0 () norm 0 0 1-abcrx6 118.259 () norm
+0 0 1-abcrx7 0 () norm 0 0 1-abcrx8 0 () norm 0 0 1-abcrx9 0.6 () norm
+0 0 1-abcrx10 0 () norm 0 0 1-abcrx11 0 () norm 0 0 1-abcrx12 127 ()
+norm 0 0 1-revrx1 100 () norm 0 0 1-revrx2 98.622 () norm 0 0 1-revrx3
+12292.5 () norm 0 0 1-revrx4 127 () norm 0 0 1-revrx5 1 () norm 0 0
+1-soutrx1 100 () norm 0 0 1-soutrx2 1 () norm 0 0 1-soutrx3 100 ()
+norm 0 0 1-soutrx4 1 () norm 0 0 1-soutrx5 0;
+3 symbol 0 0 0 () norm 0 0 1-chorx1 0.8 () norm 0 0 1-chorx2 2.85938
+() norm 0 0 1-chorx3 0 () norm 0 0 1-chorx4 1 () norm 0 0 1-delrx1
+645.669 () norm 0 0 1-delrx2 0.11811 () norm 0 0 1-delrx3 0 () norm
+0 0 1-delrx4 1 () norm 0 0 1-delrx5 0 () norm 0 0 1-delrx6 1 () norm
+0 0 2-bflrx1 0 () norm 0 0 2-bflrx2 20 () norm 0 0 2-bflrx3 79.5 ()
+norm 0 0 2-bflrx4 0 () norm 0 0 2-bflrx5 0 () norm 0 0 2-bflrx6 5 ()
+norm 0 0 2-bflrx7 82.5 () norm 0 0 2-bflrx8 0 () norm 0 0 2-bflrx9
+0 () norm 0 0 2-bflrx10 5 () norm 0 0 2-bflrx11 85.5 () norm 0 0 2-bflrx12
+0 () norm 0 0 2-bflrx13 0 () norm 0 0 2-bflrx14 5 () norm 0 0 2-bflrx15
+88.5 () norm 0 0 2-bflrx16 0 () norm 0 0 2-bflrx17 0 () norm 0 0 2-bflrx18
+5 () norm 0 0 2-bflrx19 91.5 () norm 0 0 2-bflrx20 0 () norm 0 0 2-bflrx21
+0 () norm 0 0 2-bflrx22 5 () norm 0 0 2-bflrx23 94.5 () norm 0 0 2-bflrx24
+0 () norm 0 0 2-bflrx25 0 () norm 0 0 2-bflrx26 5 () norm 0 0 2-bflrx27
+101 () norm 0 0 2-bflrx28 0 () norm 0 0 2-bflrx29 0 () norm 0 0 2-bflrx30
+5 () norm 0 0 2-bflrx31 102.5 () norm 0 0 2-bflrx32 0 () norm 0 0 2-bflrx33
+0 () norm 0 0 2-bflrx34 5 () norm 0 0 2-bflrx35 0 () norm 0 0 1-bflrx1
+0 () norm 0 0 1-bflrx2 20 () norm 0 0 1-bflrx3 37 () norm 0 0 1-bflrx4
+0 () norm 0 0 1-bflrx5 0 () norm 0 0 1-bflrx6 5 () norm 0 0 1-bflrx7
+47 () norm 0 0 1-bflrx8 0 () norm 0 0 1-bflrx9 0 () norm 0 0 1-bflrx10
+5 () norm 0 0 1-bflrx11 53 () norm 0 0 1-bflrx12 0 () norm 0 0 1-bflrx13
+0 () norm 0 0 1-bflrx14 5 () norm 0 0 1-bflrx15 59 () norm 0 0 1-bflrx16
+0 () norm 0 0 1-bflrx17 0 () norm 0 0 1-bflrx18 5 () norm 0 0 1-bflrx19
+64 () norm 0 0 1-bflrx20 0 () norm 0 0 1-bflrx21 0 () norm 0 0 1-bflrx22
+5 () norm 0 0 1-bflrx23 68 () norm 0 0 1-bflrx24 0 () norm 0 0 1-bflrx25
+0 () norm 0 0 1-bflrx26 5 () norm 0 0 1-bflrx27 72 () norm 0 0 1-bflrx28
+0 () norm 0 0 1-bflrx29 0 () norm 0 0 1-bflrx30 5 () norm 0 0 1-bflrx31
+76 () norm 0 0 1-bflrx32 0 () norm 0 0 1-bflrx33 0 () norm 0 0 1-bflrx34
+5 () norm 0 0 1-bflrx35 0 () norm 0 0 1-abcrx1 0 () norm 0 0 1-abcrx2
+100 () norm 0 0 1-abcrx3 6.29921 () norm 0 0 1-abcrx4 0 () norm 0 0
+1-abcrx5 0 () norm 0 0 1-abcrx6 118.259 () norm 0 0 1-abcrx7 0 () norm
+0 0 1-abcrx8 0 () norm 0 0 1-abcrx9 0.6 () norm 0 0 1-abcrx10 0 ()
+norm 0 0 1-abcrx11 0 () norm 0 0 1-abcrx12 127 () norm 0 0 1-revrx1
+100 () norm 0 0 1-revrx2 98.622 () norm 0 0 1-revrx3 12292.5 () norm
+0 0 1-revrx4 92 () norm 0 0 1-revrx5 1 () norm 0 0 1-soutrx1 100 ()
+norm 0 0 1-soutrx2 1 () norm 0 0 1-soutrx3 100 () norm 0 0 1-soutrx4
+1 () norm 0 0 1-soutrx5 0;

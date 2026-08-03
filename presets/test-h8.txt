@@ -1,0 +1,6 @@
+1 init 0 0 0 () norm 0 0 21-scarx1 0 () norm 0 0 21-scarx2 0 () norm
+0 0 21-scarx3 0 () norm 0 0 20-scarx1 0 () norm 0 0 20-scarx2 0 ()
+norm 0 0 20-scarx3 0;
+2 7748op 0 0 0 () norm 0 0 21-scarx1 4 () norm 0 0 21-scarx2 8 () norm
+0 0 21-scarx3 0 () norm 0 0 20-scarx1 7 () norm 0 0 20-scarx2 7 ()
+norm 0 0 20-scarx3 0;

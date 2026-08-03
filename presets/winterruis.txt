@@ -1,0 +1,50 @@
+1 symbol 0 0 0 () norm 0 0 1-ctirx1 74 () norm 0 0 1-ctirx2 71 () norm
+0 0 1-ctirx3 0 () norm 0 0 1-ctirx4 0 () norm 0 0 1-ctirx5 0 () norm
+0 0 1-ctirx6 0 () norm 0 0 1-ctirx7 0 () norm 0 0 1-ctirx8 0 () norm
+0 0 1-ctirx9 1 () norm 0 0 1-ctirx10 4 () norm 0 0 1-parrrx1 126.661
+() norm 0 0 1-parrrx2 1 () norm 0 0 1-parrrx3 0 () norm 0 0 1-parrrx4
+73 () norm 0 0 1-parrrx5 1 () norm 0 0 1-parrrx6 0 () norm 0 0 1-parrrx7
+127 () arr 0 0 1-parrray1 96.012 96.52 97.536 98.044 98.044 99.06 99.06
+98.552 97.028 97.028 95.504 92.456 92.964 93.472 94.488 92.456 92.456
+93.472 94.488 93.472 97.536 98.044 96.52 96.52 99.568 101.6 102.108
+103.632 104.648 103.632 101.6 101.092 102.108 99.06 95.504 96.012 93.98
+94.488 93.472 91.44 89.916 89.4081 89.916 90.932 90.932 93.472 93.472
+92.964 94.996 95.504 94.996 95.504 94.996 94.996 95.504 97.028 98.044
+99.06 100.584 102.108 101.6 98.552 97.028 95.504 94.488 97.536 102.108
+106.68 107.188 103.632 101.092 99.568 100.076 () norm 0 0 1-panrx1
+0.653543 () sym 0 0 3-lhfry1 kxpqwmk () sym 0 0 3-lhfry2 kxpqwmk ()
+sym 0 0 3-lhfry3 kxpqwmk () sym 0 0 3-lhfry4 kxpqwmk () sym 0 0 3-lhfry5
+kxpqwmk () sym 0 0 3-lhfry6 kxpqwmk () sym 0 0 3-lhfry7 kxpqwmk ()
+sym 0 0 3-lhfry8 kxpqwmk () sym 0 0 3-lhfry9 kxpqwmk () sym 0 0 3-lhfry10
+kxpqwmk () sym 0 0 3-lhfry11 kxpqwmk () sym 0 0 3-lhfry12 kxpqwmk ()
+sym 0 0 3-lhfry13 kxpqwmk () sym 0 0 3-lhfry14 kxpqwmk () sym 0 0 3-lhfry15
+kxpqwmk () sym 0 0 3-lhfry16 kxpqwmk () sym 0 0 3-lhfry17 kxpqwmk ()
+sym 0 0 3-lhfry18 kxpqwmk () sym 0 0 3-lhfry19 kxpqwmk () sym 0 0 3-lhfry20
+kxpqwmk () sym 0 0 3-lhfry21 kxpqwmk () sym 0 0 3-lhfry22 kxpqwmk ()
+sym 0 0 3-lhfry23 kxpqwmk () sym 0 0 3-lhfry24 kxpqwmk () sym 0 0 3-lhfry25
+kxpqwmk () sym 0 0 3-lhfry26 kxpqwmk () sym 0 0 3-lhfry27 kxpqwmk ()
+sym 0 0 3-lhfry28 kxpqwmk () sym 0 0 3-lhfry29 kxpqwmk () sym 0 0 3-lhfry30
+kxpqwmk () sym 0 0 3-lhfry31 kxpqwmk () sym 0 0 3-lhfry32 kxpqwmk ()
+norm 0 0 3-lhfrx1 1 () norm 0 0 3-lhfrx2 125.6 () norm 0 0 3-lhfrx3
+80.9524 () norm 0 0 3-lhfrx4 1 () norm 0 0 3-lhfrx5 0 () norm 0 0 3-lhfrx6
+84.6667 () norm 0 0 3-lhfrx7 0 () norm 0 0 3-lhfrx8 0 () arr 0 0 3-lhfray1
+() norm 0 0 1-soutrx1 100 () norm 0 0 1-soutrx2 1 () norm 0 0 1-soutrx3
+100 () norm 0 0 1-soutrx4 1 () norm 0 0 1-soutrx5 0 () sym 0 0 1-lhfry1
+kxpqwmk () sym 0 0 1-lhfry2 kxpqwmk () sym 0 0 1-lhfry3 kxpqwmk ()
+sym 0 0 1-lhfry4 kxpqwmk () sym 0 0 1-lhfry5 kxpqwmk () sym 0 0 1-lhfry6
+kxpqwmk () sym 0 0 1-lhfry7 kxpqwmk () sym 0 0 1-lhfry8 kxpqwmk ()
+sym 0 0 1-lhfry9 kxpqwmk () sym 0 0 1-lhfry10 kxpqwmk () sym 0 0 1-lhfry11
+kxpqwmk () sym 0 0 1-lhfry12 kxpqwmk () sym 0 0 1-lhfry13 kxpqwmk ()
+sym 0 0 1-lhfry14 kxpqwmk () sym 0 0 1-lhfry15 kxpqwmk () sym 0 0 1-lhfry16
+kxpqwmk () sym 0 0 1-lhfry17 kxpqwmk () sym 0 0 1-lhfry18 kxpqwmk ()
+sym 0 0 1-lhfry19 kxpqwmk () sym 0 0 1-lhfry20 kxpqwmk () sym 0 0 1-lhfry21
+kxpqwmk () sym 0 0 1-lhfry22 kxpqwmk () sym 0 0 1-lhfry23 kxpqwmk ()
+sym 0 0 1-lhfry24 kxpqwmk () sym 0 0 1-lhfry25 kxpqwmk () sym 0 0 1-lhfry26
+kxpqwmk () sym 0 0 1-lhfry27 kxpqwmk () sym 0 0 1-lhfry28 kxpqwmk ()
+sym 0 0 1-lhfry29 kxpqwmk () sym 0 0 1-lhfry30 kxpqwmk () sym 0 0 1-lhfry31
+kxpqwmk () sym 0 0 1-lhfry32 kxpqwmk () norm 0 0 1-lhfrx1 0 () norm
+0 0 1-lhfrx2 0 () norm 0 0 1-lhfrx3 0 () norm 0 0 1-lhfrx4 0 () norm
+0 0 1-lhfrx5 1 () norm 0 0 1-lhfrx6 101.6 () norm 0 0 1-lhfrx7 55.877
+() norm 0 0 1-lhfrx8 2 () arr 0 0 1-lhfray1 () sym 0 0 1-plfry1 /home/hans/Music/tunes/winterreise-feb21/winterreise-tekst-1-temp.wav
+() sym 0 0 1-plfry2 kxpqwmk () sym 0 0 1-plfry3 kxpqwmk () norm 0 0
+1-plfrx1 0 () norm 0 0 1-plfrx2 0.969697 () norm 0 0 1-plfrx3 0;

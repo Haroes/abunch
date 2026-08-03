@@ -1,0 +1,49 @@
+1 thuis 0 0 0 () norm 0 0 30-panrx1 0.952756 () norm 0 0 30-revrx1
+100 () norm 0 0 30-revrx2 89.6063 () norm 0 0 30-revrx3 5000 () norm
+0 0 30-revrx4 0 () norm 0 0 30-revrx5 1 () norm 0 0 30-pshrx1 0 ()
+norm 0 0 30-pshrx2 0 () norm 0 0 32-ldlrx1 5445.67 () norm 0 0 32-ldlrx2
+0 () norm 0 0 32-ldlrx3 0 () norm 0 0 32-ldlrx4 1 () norm 0 0 32-ldlrx5
+0 () norm 0 0 32-ldlrx6 1 () norm 0 0 31-ldlrx1 5400 () norm 0 0 31-ldlrx2
+0 () norm 0 0 31-ldlrx3 0 () norm 0 0 31-ldlrx4 1 () norm 0 0 31-ldlrx5
+0 () norm 0 0 31-ldlrx6 1 () norm 0 0 30-soutrx1 100 () norm 0 0 30-soutrx2
+1 () norm 0 0 30-soutrx3 100 () norm 0 0 30-soutrx4 1 () norm 0 0 30-soutrx5
+0 () norm 0 0 10-soutrx1 100 () norm 0 0 10-soutrx2 1 () norm 0 0 10-soutrx3
+100 () norm 0 0 10-soutrx4 1 () norm 0 0 10-soutrx5 0 () sym 0 0 1-gtary1
+kxpqwmk () sym 0 0 1-gtary2 kxpqwmk () sym 0 0 1-gtary3 kxpqwmk ()
+sym 0 0 1-gtary4 kxpqwmk () sym 0 0 1-gtary5 kxpqwmk () sym 0 0 1-gtary6
+kxpqwmk () sym 0 0 1-gtary7 kxpqwmk () sym 0 0 1-gtary8 kxpqwmk ()
+sym 0 0 1-gtary9 kxpqwmk () sym 0 0 1-gtary10 kxpqwmk () sym 0 0 1-gtary11
+kxpqwmk () sym 0 0 1-gtary12 kxpqwmk () sym 0 0 1-gtary13 kxpqwmk ()
+sym 0 0 1-gtary14 kxpqwmk () sym 0 0 1-gtary15 kxpqwmk () sym 0 0 1-gtary16
+kxpqwmk () sym 0 0 1-gtary17 kxpqwmk () sym 0 0 1-gtary18 kxpqwmk ()
+sym 0 0 1-gtary19 kxpqwmk () sym 0 0 1-gtary20 kxpqwmk () sym 0 0 1-gtary21
+kxpqwmk () sym 0 0 1-gtary22 kxpqwmk () sym 0 0 1-gtary23 kxpqwmk ()
+sym 0 0 1-gtary24 kxpqwmk () sym 0 0 1-gtary25 kxpqwmk () sym 0 0 1-gtary26
+kxpqwmk () sym 0 0 1-gtary27 kxpqwmk () sym 0 0 1-gtary28 kxpqwmk ()
+sym 0 0 1-gtary29 kxpqwmk () sym 0 0 1-gtary30 kxpqwmk () sym 0 0 1-gtary31
+kxpqwmk () sym 0 0 1-gtary32 kxpqwmk () norm 0 0 1-gtarx1 1 () norm
+0 0 1-gtarx2 20 () norm 0 0 1-gtarx3 11.0236 () norm 0 0 1-gtarx4 1.25984
+() norm 0 0 1-gtarx5 0.543307 () norm 0 0 1-gtarx6 0 () norm 0 0 1-gtarx7
+12 () norm 0 0 1-gtarx8 0 () norm 0 0 1-gtarx9 1 () arr 0 0 1-gtaray1
+() norm 0 0 101-soutrx1 100 () norm 0 0 101-soutrx2 0 () norm 0 0 101-soutrx3
+100 () norm 0 0 101-soutrx4 0 () norm 0 0 101-soutrx5 1 () sym 0 0
+52-plfry1 /home/hans/Music/kompositie/street-sonatas/schommelen/00-troskurk-1.wav
+() sym 0 0 52-plfry2 kxpqwmk () sym 0 0 52-plfry3 kxpqwmk () norm 0
+0 52-plfrx1 1 () norm 0 0 52-plfrx2 0.6 () norm 0 0 52-plfrx3 0 ()
+norm 0 0 10-revrx1 100 () norm 0 0 10-revrx2 89.6063 () norm 0 0 10-revrx3
+5000 () norm 0 0 10-revrx4 0 () norm 0 0 10-revrx5 1 () norm 0 0 10-pshrx1
+0 () norm 0 0 10-pshrx2 0 () norm 0 0 12-ldlrx1 8145.67 () norm 0 0
+12-ldlrx2 0 () norm 0 0 12-ldlrx3 0 () norm 0 0 12-ldlrx4 1 () norm
+0 0 12-ldlrx5 0 () norm 0 0 12-ldlrx6 1 () norm 0 0 11-ldlrx1 8100
+() norm 0 0 11-ldlrx2 0 () norm 0 0 11-ldlrx3 0 () norm 0 0 11-ldlrx4
+1 () norm 0 0 11-ldlrx5 0 () norm 0 0 11-ldlrx6 1 () norm 0 0 20-delrx1
+251.969 () norm 0 0 20-delrx2 0 () norm 0 0 20-delrx3 0 () norm 0 0
+20-delrx4 1 () norm 0 0 20-delrx5 0 () norm 0 0 20-delrx6 1 () norm
+0 0 20-revrx1 0 () norm 0 0 20-revrx2 89.6063 () norm 0 0 20-revrx3
+5000 () norm 0 0 20-revrx4 0 () norm 0 0 20-revrx5 1 () norm 0 0 20-pshrx1
+0 () norm 0 0 20-pshrx2 0 () norm 0 0 1-revrx1 0 () norm 0 0 1-revrx2
+80 () norm 0 0 1-revrx3 5000 () norm 0 0 1-revrx4 0 () norm 0 0 1-revrx5
+1 () norm 0 0 1-pshrx1 0 () norm 0 0 1-pshrx2 0 () norm 0 0 20-panrx1
+0.614173 () norm 0 0 10-panrx1 0.0551181 () norm 0 0 1-panrx1 0.362205
+() norm 0 0 1-soutrx1 100 () norm 0 0 1-soutrx2 0 () norm 0 0 1-soutrx3
+100 () norm 0 0 1-soutrx4 1 () norm 0 0 1-soutrx5 1;

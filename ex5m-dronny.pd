@@ -1,0 +1,74 @@
+#N canvas 399 50 750 577 12;
+#X obj 105 465 sound-out 1;
+#X obj 82 200 sequencer 1;
+#X obj 82 282 crackle 1;
+#X obj 5 155 random-out 1;
+#X obj 259 82 clock 1;
+#X obj 116 153 random-out 2;
+#X obj 113 349 panning 1;
+#X obj 219 56 tgl 15 0 empty empty empty 17 7 0 10 -262144 -1 -1 0
+1;
+#X obj 238 154 random-out 3;
+#X obj 238 214 line;
+#X msg 238 187 \$1 4000;
+#X obj 380 150 random-out 4;
+#X obj 380 212 line;
+#X msg 380 182 \$1 8000;
+#X obj 302 307 *;
+#X obj 302 278 t b f;
+#X text 244 53 -> start;
+#X obj 25 421 2mod-fm 1;
+#X obj 391 17 presets ex5m;
+#X text 99 15 Een (FM) drone...;
+#X text 421 213 -> geleidelijke overgangen van de ene;
+#X text 387 234 random waarde naar de andere (zie ook help-;
+#X text 387 253 file van basis Pd oject 'line');
+#X text 202 348 -> verdeling over het stereo-beeld van de 'crackles'
+\, de 'left mid right' schuiver wordt gecontroleerd door de random
+waarden van 'random-out 3'.;
+#X text 195 419 -> produceren van een FM-toon;
+#X text 19 489 Een preset openen en bovenaan op 'start' klikken. Er
+zijn 2 presets. Verder bespelen door ritme te veranderen in 'sequencer'
+\, 'index1' en 'index2' langzaam te wijzigen in '2mod-fm' \, ...;
+#X obj 464 557 bng 10 250 50 0 empty empty empty 17 7 0 10 -258113
+-1 -1;
+#X text 478 551 = basis Pd object (niet Abunch);
+#X obj 366 219 bng 10 250 50 0 empty empty empty 17 7 0 10 -258113
+-1 -1;
+#X obj 366 189 bng 10 250 50 0 empty empty empty 17 7 0 10 -258113
+-1 -1;
+#X obj 288 283 bng 10 250 50 0 empty empty empty 17 7 0 10 -258113
+-1 -1;
+#X obj 289 311 bng 10 250 50 0 empty empty empty 17 7 0 10 -258113
+-1 -1;
+#X obj 226 219 bng 10 250 50 0 empty empty empty 17 7 0 10 -258113
+-1 -1;
+#X obj 226 192 bng 10 250 50 0 empty empty empty 17 7 0 10 -258113
+-1 -1;
+#X text 448 182 ('message' voor line object);
+#X obj 205 59 bng 10 250 50 0 empty empty empty 17 7 0 10 -258113 -1
+-1;
+#X connect 1 0 2 0;
+#X connect 2 0 6 0;
+#X connect 3 0 17 4;
+#X connect 4 1 3 2;
+#X connect 4 1 5 2;
+#X connect 4 1 8 2;
+#X connect 4 2 11 2;
+#X connect 5 0 2 1;
+#X connect 6 0 0 0;
+#X connect 6 1 0 1;
+#X connect 7 0 4 0;
+#X connect 7 0 1 3;
+#X connect 7 0 15 0;
+#X connect 8 0 10 0;
+#X connect 9 0 6 1;
+#X connect 10 0 9 0;
+#X connect 11 0 13 0;
+#X connect 12 0 14 0;
+#X connect 13 0 12 0;
+#X connect 14 0 17 5;
+#X connect 15 0 14 0;
+#X connect 15 1 14 1;
+#X connect 17 0 0 0;
+#X connect 17 0 0 1;

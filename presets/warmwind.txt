@@ -1,0 +1,48 @@
+1 golvend1 0 0 0 () norm 0 0 3-soutrx1 100 () norm 0 0 3-soutrx2 1
+() norm 0 0 3-soutrx3 92.9134 () norm 0 0 3-soutrx4 1 () norm 0 0 3-soutrx5
+0 () norm 0 0 2-revrx1 89.7638 () norm 0 0 2-revrx2 94.0945 () norm
+0 0 2-revrx3 5000 () norm 0 0 2-revrx4 40 () norm 0 0 2-revrx5 1 ()
+norm 0 0 1-revrx1 89.7638 () norm 0 0 1-revrx2 93.7008 () norm 0 0
+1-revrx3 5000 () norm 0 0 1-revrx4 23 () norm 0 0 1-revrx5 1 () norm
+0 0 2-abcrx1 0 () norm 0 0 2-abcrx2 100 () norm 0 0 2-abcrx3 12 ()
+norm 0 0 2-abcrx4 50 () norm 0 0 2-abcrx5 0 () norm 0 0 2-abcrx6 190.471
+() norm 0 0 2-abcrx7 0 () norm 0 0 2-abcrx8 0 () norm 0 0 2-abcrx9
+0.6 () norm 0 0 2-abcrx10 0 () norm 0 0 2-abcrx11 0 () norm 0 0 2-abcrx12
+127 () norm 0 0 1-abcrx1 0 () norm 0 0 1-abcrx2 100 () norm 0 0 1-abcrx3
+12 () norm 0 0 1-abcrx4 60 () norm 0 0 1-abcrx5 0 () norm 0 0 1-abcrx6
+246.635 () norm 0 0 1-abcrx7 0 () norm 0 0 1-abcrx8 0 () norm 0 0 1-abcrx9
+0.6 () norm 0 0 1-abcrx10 1 () norm 0 0 1-abcrx11 0.4 () norm 0 0 1-abcrx12
+0.58 () norm 0 0 1-panrx1 0.464 () norm 0 0 2-panrx1 0.556;
+2 golf2 0 0 0 () norm 0 0 3-soutrx1 100 () norm 0 0 3-soutrx2 1 ()
+norm 0 0 3-soutrx3 96.063 () norm 0 0 3-soutrx4 1 () norm 0 0 3-soutrx5
+0 () norm 0 0 2-revrx1 100 () norm 0 0 2-revrx2 89.1732 () norm 0 0
+2-revrx3 5000 () norm 0 0 2-revrx4 23 () norm 0 0 2-revrx5 1 () norm
+0 0 1-revrx1 87.4016 () norm 0 0 1-revrx2 87.4016 () norm 0 0 1-revrx3
+5000 () norm 0 0 1-revrx4 23 () norm 0 0 1-revrx5 1 () norm 0 0 2-abcrx1
+0 () norm 0 0 2-abcrx2 100 () norm 0 0 2-abcrx3 12 () norm 0 0 2-abcrx4
+50 () norm 0 0 2-abcrx5 0 () norm 0 0 2-abcrx6 190.471 () norm 0 0
+2-abcrx7 0 () norm 0 0 2-abcrx8 0 () norm 0 0 2-abcrx9 0.6 () norm
+0 0 2-abcrx10 0 () norm 0 0 2-abcrx11 0 () norm 0 0 2-abcrx12 127 ()
+norm 0 0 1-abcrx1 0 () norm 0 0 1-abcrx2 100 () norm 0 0 1-abcrx3 12
+() norm 0 0 1-abcrx4 60 () norm 0 0 1-abcrx5 0 () norm 0 0 1-abcrx6
+246.635 () norm 0 0 1-abcrx7 0 () norm 0 0 1-abcrx8 0 () norm 0 0 1-abcrx9
+0.6 () norm 0 0 1-abcrx10 1 () norm 0 0 1-abcrx11 0.4 () norm 0 0 1-abcrx12
+0.58 () norm 0 0 1-panrx1 0.466 () norm 0 0 2-panrx1 0.501333;
+3 golf3 0 0 0 () sym 0 0 3-plfry1 /home/hans/Music/abunch/warmwind-1-prst3.wav
+() sym 0 0 3-plfry2 kxpqwmk () sym 0 0 3-plfry3 kxpqwmk () norm 0 0
+3-plfrx1 0 () norm 0 0 3-plfrx2 1 () norm 0 0 3-plfrx3 65 () norm 0
+0 3-soutrx1 100 () norm 0 0 3-soutrx2 1 () norm 0 0 3-soutrx3 0 ()
+norm 0 0 3-soutrx4 1 () norm 0 0 3-soutrx5 0 () norm 0 0 2-revrx1 95.2756
+() norm 0 0 2-revrx2 88.189 () norm 0 0 2-revrx3 3346.06 () norm 0
+0 2-revrx4 127 () norm 0 0 2-revrx5 1 () norm 0 0 1-revrx1 87.4016
+() norm 0 0 1-revrx2 87.4016 () norm 0 0 1-revrx3 5000 () norm 0 0
+1-revrx4 23 () norm 0 0 1-revrx5 1 () norm 0 0 2-abcrx1 0 () norm 0
+0 2-abcrx2 100 () norm 0 0 2-abcrx3 12 () norm 0 0 2-abcrx4 50 () norm
+0 0 2-abcrx5 0 () norm 0 0 2-abcrx6 190.471 () norm 0 0 2-abcrx7 0
+() norm 0 0 2-abcrx8 0 () norm 0 0 2-abcrx9 0.6 () norm 0 0 2-abcrx10
+0 () norm 0 0 2-abcrx11 0 () norm 0 0 2-abcrx12 127 () norm 0 0 1-abcrx1
+0 () norm 0 0 1-abcrx2 100 () norm 0 0 1-abcrx3 12 () norm 0 0 1-abcrx4
+60 () norm 0 0 1-abcrx5 0 () norm 0 0 1-abcrx6 246.635 () norm 0 0
+1-abcrx7 0 () norm 0 0 1-abcrx8 0 () norm 0 0 1-abcrx9 0.6 () norm
+0 0 1-abcrx10 1 () norm 0 0 1-abcrx11 0.4 () norm 0 0 1-abcrx12 0.58
+() norm 0 0 1-panrx1 0.544 () norm 0 0 2-panrx1 0.517333;

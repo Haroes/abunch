@@ -1,0 +1,2 @@
+1 init 0 0 0 () norm 0 0 2-prtrx1 0 () norm 0 0 2-prtrx2 500;
+2 een 0 0 0 () norm 0 0 2-prtrx1 1 () norm 0 0 2-prtrx2 1;

@@ -1,0 +1,15 @@
+1 allmin 0 0 0 () norm 0 0 3-plgrx1 0 () norm 0 0 3-plgrx2 0 () norm
+0 0 3-plgrx3 0 () norm 0 0 3-plgrx4 0 () norm 0 0 3-plgrx5 0 () norm
+0 0 3-plgrx6 10 () norm 0 0 3-plgrx7 0 () norm 0 0 3-plgrx8 0 () norm
+0 0 3-plgrx9 2 () norm 0 0 3-plgrx10 0 () norm 0 0 3-plgrx11 0 () norm
+0 0 3-plgrx12 0;
+2 allmax 0 0 0 () norm 0 0 3-plgrx1 1 () norm 0 0 3-plgrx2 4 () norm
+0 0 3-plgrx3 24 () norm 0 0 3-plgrx4 1000 () norm 0 0 3-plgrx5 1 ()
+norm 0 0 3-plgrx6 1000 () norm 0 0 3-plgrx7 1 () norm 0 0 3-plgrx8
+1 () norm 0 0 3-plgrx9 20 () norm 0 0 3-plgrx10 100 () norm 0 0 3-plgrx11
+1 () norm 0 0 3-plgrx12 1;
+3 chaos 0 0 0 () norm 0 0 3-plgrx1 0 () norm 0 0 3-plgrx2 1 () norm
+0 0 3-plgrx3 2 () norm 0 0 3-plgrx4 3 () norm 0 0 3-plgrx5 1 () norm
+0 0 3-plgrx6 10 () norm 0 0 3-plgrx7 0 () norm 0 0 3-plgrx8 1 () norm
+0 0 3-plgrx9 20 () norm 0 0 3-plgrx10 0 () norm 0 0 3-plgrx11 1 ()
+norm 0 0 3-plgrx12 1;

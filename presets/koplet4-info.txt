@@ -1,0 +1,2 @@
+prst 3 = prst 2 maar volume van (de fortissimo's van) kopl 3 en kopl 2 wat stiller proberen maken - ook de panning wat logischer gemaakt (maar misschien was panning van prst 2 toch beter?);
+prst 4 = zoals prst 3 maar kopl 2 is wat anders;

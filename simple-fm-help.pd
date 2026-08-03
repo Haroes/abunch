@@ -1,0 +1,66 @@
+#N canvas 386 46 678 685 12;
+#X obj 40 1091 cnv 15 400 30 empty empty !!!!! 160 14 0 14 -233017
+-66577 0;
+#X obj 37 792 cnv 15 400 30 empty empty inlet 160 14 0 14 -233017 -66577
+0;
+#X obj 49 112 cnv 15 400 30 empty empty panel 160 14 0 14 -233017 -66577
+0;
+#X text 82 827 (in- en uitgangen \, genummerd van links naar rechts)
+;
+#X text 44 1017 outlet 1 =;
+#X text 33 171 schuiver 'pitch' =;
+#X text 36 229 schuiver 'index' =;
+#X text 36 280 schuiver 'ratio' =;
+#X text 35 445 schuiver 'level' =;
+#X text 201 171 Hiermee geef je de hoofdtoonhoogte in voor de toon
+die gemaakt wordt.;
+#X text 202 226 Hiermee geef je de mate in waarin de frequentie/hoofdtoonhoogte
+gemoduleerd wordt.;
+#X text 195 444 Hiermee verander je de luidsterkte van de geproduceerde
+FM-toon;
+#X obj 43 519 tgl 15 0 \$1-fm1sion \$1-fm1rion index 17 7 0 10 -262144
+-1 -1 0 1;
+#X obj 43 554 tgl 15 0 \$1-fm1sron \$1-fm1rron pitch 17 7 0 10 -262144
+-1 -1 0 1;
+#X text 150 516 = Als je dit aankruist \, krijg je vloeiende overgangen
+tussen de verschillende waarden van de index-schuiver;
+#X text 151 553 = Als je dit aankruist \, krijg je vloeiende overgangen
+tussen de verschillende waarden van de ratio-schuiver;
+#X text 47 863 inlet 1 =;
+#X text 44 900 inlet 2 =;
+#X text 135 863 (event) ingang om de schuiver 'pitch' te controleren
+;
+#X text 135 898 (event) ingang om de schuiver 'index' te controleren
+;
+#X text 44 937 inlet 3 =;
+#X text 41 974 inlet 4 =;
+#X text 132 937 (event) ingang om de schuiver 'ratio' te controleren
+;
+#X text 132 972 (event) ingang om de schuiver 'level' te controleren
+;
+#X text 141 1016 (audio) uitgang voor de geproduceerde FM-klanken;
+#X text 51 19 Met het 'simple-fm' object kan je eenvoudige FM-geluiden
+(Frequency Modulation) geluiden maken. In dit object wordt een hoofdoscillator
+(de 'carrier') gemoduleerd door een tweede oscillator (de 'modulator').
+;
+#X text 192 279 Hiermee geef je de verhouding in tussen de toonhoogte
+van de hoofdoscillator en die van de modulerende oscillator. Als dit
+bijvoorbeeld 4 is \, is de toonhoogte van de modulator gelijk aan de
+toonhoogte (in Hertz) van de hoofdoscillator vermenigvuldigd met 4
+Als de schakelaar 'fixed_pitch' aangekruist staat \, geeft deze schuiver
+de toonhoogte van de modulator weer. Je kan dan deze toonhoogte onafhankelijk
+van de toonhoogte (pitch) van de hoofdoscillator. Deze schuiver heeft
+in dit geval het label 'p-mod' van 'pitch-of-modulator'.;
+#X text 35 492 GLIDE:;
+#X text 29 590 FIXED_PITCH:;
+#X text 143 606 = Als je deze schakelaar aankruist \, kan je met de
+'ratio' schuiver niet de verhouding maar de vaste toonhoogte veranderen
+van de modulator (zie ook schuiver 'ratio').;
+#X text 27 662 LOW_PITCH_(LFO):;
+#X text 142 682 =Als je deze schakelaar aan zet \, kan je met de 'ratio'
+schuiver niet de verhouding maar de vaste toonhoogte veranderen van
+de modulator (zie ook schuiver 'ratio'). De toonhoogte schuiver is
+in dit geval afgesteld op heel lage toonhoogtes net als in een Low
+Frequency Oscillator (LFO).;
+#X obj 37 688 tgl 15 0 oek last empty 17 7 0 10 -262144 -1 -1 0 1;
+#X obj 36 614 tgl 15 0 oek lats empty 17 7 0 10 -262144 -1 -1 0 1;

@@ -1,0 +1,40 @@
+#N canvas 459 105 690 677 12;
+#X obj 42 753 cnv 15 400 30 empty empty !!!!! 160 14 0 14 -233017 -66577
+0;
+#X obj 39 357 cnv 15 400 30 empty empty inlet 160 14 0 14 -233017 -66577
+0;
+#X obj 53 110 cnv 15 400 30 empty empty panel 160 14 0 14 -233017 -66577
+0;
+#X text 58 37 'Phaser' is een effect dat een faseverschuiving veroorzaakt
+in het binnenkomende geluid.;
+#X text 45 159 schuiver 'speed':;
+#X text 48 202 schuiver 'base':;
+#X text 46 253 schuiver 'range':;
+#X text 47 298 schuiver 'level':;
+#X text 45 476 Inlet 2 =;
+#X text 45 528 Inlet 3 =;
+#X text 42 583 Inlet 4 =;
+#X text 37 643 Inlet 5 =;
+#X text 199 161 snelheid van de phaser;
+#X text 188 203 basis waarboven de faseverschuiving wordt toegepast
+;
+#X text 190 251 bereik boven 'basis' van de faseverschuiving;
+#X text 193 298 luidsterkte voor het buitengaande geluid;
+#X text 49 428 Inlet 1 =;
+#X text 84 392 (in- en uitgangen \, genummerd van links naar rechts)
+;
+#X text 39 695 Outlet 1 =;
+#X text 127 694 (audio) uitgang voor het geluid waarop de faseverschuiving
+werd toegepast;
+#X text 134 429 (audio) ingang voor het geluid waarop de faseverschuiving
+zal toegepast worden;
+#X text 130 479 (event) ingang om de snelheid (zie schuiver 'speed')
+te controleren;
+#X text 128 529 (event) ingang om de basis (zie schuiver 'base') te
+controleren;
+#X text 132 581 (event) ingang om het bereik (zie schuiver 'range')
+te controleren;
+#X text 127 644 (event) ingang om de luidsterkte (zie schuiver 'level')
+te controleren;
+#X text 48 789 Een 'phaser' werkt best met een geluid met een rijk
+spectrum of veel boventonen.;

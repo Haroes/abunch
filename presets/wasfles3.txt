@@ -1,0 +1,52 @@
+1 ritme-conti 0 0 0 () norm 0 0 1-delrx1 141.732 () norm 0 0 1-delrx2
+0.440945 () norm 0 0 1-delrx3 0 () norm 0 0 1-delrx4 1 () norm 0 0
+1-delrx5 0 () norm 0 0 1-delrx6 1 () norm 0 0 2-pshrx1 -6.5 () norm
+0 0 2-pshrx2 0 () sym 0 0 1-lhfry1 kxpqwmk () sym 0 0 1-lhfry2 kxpqwmk
+() sym 0 0 1-lhfry3 kxpqwmk () sym 0 0 1-lhfry4 kxpqwmk () sym 0 0
+1-lhfry5 kxpqwmk () sym 0 0 1-lhfry6 kxpqwmk () sym 0 0 1-lhfry7 kxpqwmk
+() sym 0 0 1-lhfry8 kxpqwmk () sym 0 0 1-lhfry9 kxpqwmk () sym 0 0
+1-lhfry10 kxpqwmk () sym 0 0 1-lhfry11 kxpqwmk () sym 0 0 1-lhfry12
+kxpqwmk () sym 0 0 1-lhfry13 kxpqwmk () sym 0 0 1-lhfry14 kxpqwmk ()
+sym 0 0 1-lhfry15 kxpqwmk () sym 0 0 1-lhfry16 kxpqwmk () sym 0 0 1-lhfry17
+kxpqwmk () sym 0 0 1-lhfry18 kxpqwmk () sym 0 0 1-lhfry19 kxpqwmk ()
+sym 0 0 1-lhfry20 kxpqwmk () sym 0 0 1-lhfry21 kxpqwmk () sym 0 0 1-lhfry22
+kxpqwmk () sym 0 0 1-lhfry23 kxpqwmk () sym 0 0 1-lhfry24 kxpqwmk ()
+sym 0 0 1-lhfry25 kxpqwmk () sym 0 0 1-lhfry26 kxpqwmk () sym 0 0 1-lhfry27
+kxpqwmk () sym 0 0 1-lhfry28 kxpqwmk () sym 0 0 1-lhfry29 kxpqwmk ()
+sym 0 0 1-lhfry30 kxpqwmk () sym 0 0 1-lhfry31 kxpqwmk () sym 0 0 1-lhfry32
+kxpqwmk () norm 0 0 1-lhfrx1 0 () norm 0 0 1-lhfrx2 0 () norm 0 0 1-lhfrx3
+0 () norm 0 0 1-lhfrx4 0 () norm 0 0 1-lhfrx5 0 () norm 0 0 1-lhfrx6
+0 () norm 0 0 1-lhfrx7 0 () norm 0 0 1-lhfrx8 0 () arr 0 0 1-lhfray1
+() sym 0 0 1-plfry1 kxpqwmk () sym 0 0 1-plfry2 kxpqwmk () sym 0 0
+1-plfry3 kxpqwmk () norm 0 0 1-plfrx1 0 () norm 0 0 1-plfrx2 0.6 ()
+norm 0 0 1-plfrx3 0 () norm 0 0 2-revrx1 98.4252 () norm 0 0 2-revrx2
+80 () norm 0 0 2-revrx3 5000 () norm 0 0 2-revrx4 0 () norm 0 0 2-revrx5
+1 () norm 0 0 1-ma4rx1 1 () norm 0 0 1-ma4rx2 0 () norm 0 0 1-ma4rx3
+0 () norm 0 0 1-ma4rx4 0 () norm 0 0 1-ma4rx5 0 () norm 0 0 1-ma4rx6
+0 () norm 0 0 1-ma4rx7 0 () norm 0 0 1-ma4rx8 0 () norm 0 0 1-ma4rx9
+0 () norm 0 0 1-ma4rx10 0 () norm 0 0 1-ma4rx11 0 () norm 0 0 1-ma4rx12
+0 () norm 0 0 1-ma4rx13 0 () norm 0 0 1-ma4rx14 0 () norm 0 0 1-ma4rx15
+0 () norm 0 0 1-ma4rx16 0 () sym 0 0 1-fakry1 kxpqwmk () sym 0 0 1-fakry2
+kxpqwmk () sym 0 0 1-fakry3 kxpqwmk () sym 0 0 1-fakry4 kxpqwmk ()
+sym 0 0 1-fakry5 kxpqwmk () sym 0 0 1-fakry6 kxpqwmk () sym 0 0 1-fakry7
+kxpqwmk () sym 0 0 1-fakry8 kxpqwmk () sym 0 0 1-fakry9 kxpqwmk ()
+sym 0 0 1-fakry10 kxpqwmk () sym 0 0 1-fakry11 kxpqwmk () sym 0 0 1-fakry12
+kxpqwmk () norm 0 0 1-fakrx1 0 () norm 0 0 1-fakrx2 130 () norm 0 0
+1-fakrx3 0 () norm 0 0 1-fakrx4 0 () norm 0 0 1-fakrx5 0 () norm 0
+0 1-fakrx6 0 () norm 0 0 1-fakrx7 0 () norm 0 0 1-fakrx8 0 () norm
+0 0 1-fakrx9 0 () norm 0 0 1-fakrx10 0 () norm 0 0 1-fakrx11 0 () norm
+0 0 1-fakrx12 0 () norm 0 0 1-fakrx13 0 () norm 0 0 1-fakrx14 0 ()
+norm 0 0 1-fakrx15 0 () norm 0 0 1-fakrx16 0 () norm 0 0 1-fakrx17
+112.598 () norm 0 0 1-fakrx18 50 () norm 0 0 1-fakrx19 0.5 () norm
+0 0 1-fakrx20 0 () norm 0 0 1-fakrx21 0 () norm 0 0 1-fakrx22 0 ()
+norm 0 0 1-fakrx23 0 () norm 0 0 1-fakrx24 0 () norm 0 0 1-fakrx25
+0 () norm 0 0 1-fakrx26 0 () norm 0 0 1-fakrx27 0 () norm 0 0 1-fakrx28
+0 () norm 0 0 1-fakrx29 0 () norm 0 0 1-fakrx30 0 () norm 0 0 1-fakrx31
+0 () norm 0 0 1-fakrx32 0 () norm 0 0 1-dstrx1 48 () norm 0 0 1-dstrx2
+50 () norm 0 0 1-dstrx3 0.5 () norm 0 0 1-dstrx4 0 () norm 0 0 1-revrx1
+96.8504 () norm 0 0 1-revrx2 82.6772 () norm 0 0 1-revrx3 5000 () norm
+0 0 1-revrx4 77 () norm 0 0 1-revrx5 1 () norm 0 0 1-pshrx1 -12 ()
+norm 0 0 1-pshrx2 0 () norm 0 0 43-soutrx1 100 () norm 0 0 43-soutrx2
+1 () norm 0 0 43-soutrx3 100 () norm 0 0 43-soutrx4 1 () norm 0 0 43-soutrx5
+0 () norm 0 0 65-soutrx1 100 () norm 0 0 65-soutrx2 1 () norm 0 0 65-soutrx3
+100 () norm 0 0 65-soutrx4 1 () norm 0 0 65-soutrx5 0;

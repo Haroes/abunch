@@ -1,0 +1,70 @@
+#N canvas 384 64 541 543 12;
+#X obj 33 171 play-sample 1;
+#X obj 22 240 simple-pitchshift 1;
+#X obj 109 373 sound-out 1;
+#X obj 90 263 simple-pitchshift 2;
+#X obj 169 293 simple-pitchshift 3;
+#X obj 233 317 simple-pitchshift 4;
+#X obj 329 204 presets ex5e;
+#N canvas 0 0 600 329 calculate 0;
+#X obj 31 100 * -1;
+#X obj 62 142 + 12;
+#X obj 103 142 - 12;
+#X obj 148 140 - 24;
+#X obj 31 73 receive 1-samstrans;
+#X obj 31 173 send 1-pshrp;
+#X obj 50 195 send 2-pshrp;
+#X obj 80 215 send 3-pshrp;
+#X obj 151 238 send 4-pshrp;
+#X obj 172 299 bng 10 250 50 0 empty empty empty 17 7 0 10 -258113
+-1 -1;
+#X obj 12 79 bng 10 250 50 0 empty empty empty 17 7 0 10 -258113 -1
+-1;
+#X obj 12 105 bng 10 250 50 0 empty empty empty 17 7 0 10 -258113 -1
+-1;
+#X obj 42 148 bng 10 250 50 0 empty empty empty 17 7 0 10 -258113 -1
+-1;
+#X obj 12 179 bng 10 250 50 0 empty empty empty 17 7 0 10 -258113 -1
+-1;
+#X text 23 30 ontvang de waarden van de number box 'transpose' in 'play-sample
+1';
+#X text 87 102 omdraaien: omhoog transponeren wordt nu omlaag transponeren
+(dus vb +24 wordt -24);
+#X text 192 138 omhoog of omlaag transponeren met 1 of 2 octaven;
+#X text 174 181 stuur deze waarden naar de schuiver 'pitch' in;
+#X text 192 201 'simple-pitchshift 1 2 3 en 4';
+#X text 188 293 = origineel Pd object (niet Abunch);
+#X connect 0 0 5 0;
+#X connect 0 0 1 0;
+#X connect 0 0 2 0;
+#X connect 0 0 3 0;
+#X connect 1 0 6 0;
+#X connect 2 0 7 0;
+#X connect 3 0 8 0;
+#X connect 4 0 0 0;
+#X restore 185 172 pd calculate;
+#X text 290 173 -> klikken om te openen;
+#X text 33 436 <1> Open preset 1 (er zijn 2 presets).;
+#X text 35 461 <2> Open 'play-sample 1' en klik op de 'play_sample'
+knop. Probeer ook de mate van transpositie te veranderen met de 'transpose'
+number box. Probeer ook een andere geluidsfile te openen in 'play-sample
+1'.;
+#X text 21 17 Een geluidsfile wordt een aantal tonen getransponeerd
+door die trager of sneller af te spelen in 'play-sample 1' en wordt
+vervolgens terug naar de originele toonhoogte getransponeerd met 'simple-pitchshift
+1'. De berekening gebeurt in de subpatch 'calculate'. Als je heel hoge
+of kleine waarden gebruikt voor de transpositie (zoals -44 in preset
+2) wordt niet zozeer de toonhoogte als wel het ganse spectrum en timbre
+vervormd van de originele geluidsfile.;
+#X connect 0 0 1 0;
+#X connect 0 0 3 0;
+#X connect 0 0 4 0;
+#X connect 0 0 5 0;
+#X connect 1 0 2 0;
+#X connect 1 0 2 1;
+#X connect 3 0 2 1;
+#X connect 3 0 2 0;
+#X connect 4 0 2 1;
+#X connect 4 0 2 0;
+#X connect 5 0 2 0;
+#X connect 5 0 2 1;

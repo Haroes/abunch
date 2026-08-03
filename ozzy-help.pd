@@ -1,0 +1,130 @@
+#N canvas 438 9 717 565 12;
+#X obj 36 1510 cnv 15 400 30 empty empty inlet 160 14 0 14 -233017
+-66577 0;
+#X obj 38 172 cnv 15 400 30 empty empty panel 160 14 0 14 -233017 -66577
+0;
+#X text 36 1541 (in- en uitgangen \, genummerd van links naar rechts)
+;
+#X text 20 1853 outlet 1 =;
+#X text 122 1607 (event) ingang voor de luidsterkte van de te spelen
+toon. Zoals normaal bij velocity-waarden in midi \, omvat dit een waarde
+(groter dan 0) als de noot aangeslagen wordt \, en de waarde 0 als
+de noot beeindigd wordt.;
+#X text 39 1572 inlet 1 =;
+#X text 38 1606 inlet 2 =;
+#X text 28 1685 inlet 3 =;
+#X text 27 1727 inlet 4 =;
+#X text 32 1775 inlet 5 =;
+#X text 28 1805 inlet 6 =;
+#X text 112 1851 (audio) uitgang voor de geproduceerde toon van de
+synthesizer;
+#X obj 9 228 cnv 15 190 200 empty empty OSC1 85 194 0 14 -208065 -1
+0;
+#X text 9 235 schuiver 'add_pitch1' =;
+#X obj 118 300 vradio 15 1 0 4 eowav1 qqwav1 wave -5 -8 0 10 -262144
+-1 -1 0;
+#X text 137 294 sin;
+#X text 136 309 tri;
+#X text 137 323 sq;
+#X text 138 339 pu;
+#X text 57 387 schuiver 'amp' =;
+#X obj 10 445 cnv 15 100 120 empty empty OSC2 35 114 0 14 -208065 -1
+0;
+#X text 125 449 De schuivers 'add_pitch2' \, 'wave' en 'amp' hebben
+dezelfde functie als die van oscillator 1 (zie hierboven) \, ze veranderen
+nu wel de waarden van de tweede oscillator.;
+#X text 124 503 De schuiver 'detune' verandert de toonhoogte (in cents
+of hondersten van een halve toon) van de tweede oscillator. Deze waarde
+wordt toegevoegd aan de waarde van de schuiver 'add_pitch2' en de pitch
+waarde die binnenkomt op ingang 1;
+#X obj 10 594 cnv 15 120 100 empty empty LFO 45 94 0 14 -208065 -1
+0;
+#X text 10 596 schuiver 'freq';
+#X text 143 594 Deze schuiver verandert de frequentie of snelheid van
+de LFO (low frequency oscillator) die de toonhoogte van oscillator
+1 moduleert.;
+#X text 10 646 schuiver 'dept';
+#X text 144 645 Deze schuiver verandert de mate waarin de LFO oscillator
+1 moduleert.;
+#X obj 14 717 cnv 15 120 20 empty empty AMPLITUDE 25 14 0 14 -208065
+-1 0;
+#X text 162 713 De onderstaande schuivers beïnvloeden de amplitude
+(luidsterkte) envelope van oscillator 1 en 2;
+#X obj 13 889 cnv 15 120 20 empty empty FILTER 25 14 0 14 -208065 -1
+0;
+#X text 163 885 De onderstaande schuivers beïnvloeden de cutoff frequentie
+van de filter van oscillator 1 en 2;
+#X text 15 759 schuiver 'A' =;
+#X text 20 784 schuiver 'D' =;
+#X text 22 822 schuiver 'S' =;
+#X text 25 847 schuiver 'R' =;
+#X text 157 758 bepaalt de aanslagtijd (attack) van de envelope;
+#X text 161 820 hiermee regel je sterkte van de aangehouden toon (sustain)
+;
+#X text 163 843 hiermee regel je de tijd die de klank nodig heeft om
+uit te sterven (release);
+#X text 15 939 schuiver 'A' =;
+#X text 20 964 schuiver 'D' =;
+#X text 21 1008 schuiver 'S' =;
+#X text 24 1041 schuiver 'R' =;
+#X text 157 938 bepaalt de aanslagtijd (attack) van de envelope;
+#X text 151 963 bepaalt de overgangstijd (decay) van de aanslag naar
+de 'sustain' van de envelope;
+#X text 151 783 bepaalt de overgangstijd (decay) van de aanslag naar
+de 'sustain' van de envelope;
+#X text 160 1006 hiermee regel je cutoff frequentie van de aangehouden
+toon (sustain);
+#X text 162 1042 hiermee regel je de tijd nodig om van de (cutoff frequentie)
+waarde van sustain terug naar 0 te gaan (release);
+#X text 23 1111 schuiver 'LEVEL' =;
+#X text 182 1111 hiermee regel je de luidsterkte van oscillator 1 en
+2 samen (eigenlijk van de output luidsterkte).;
+#X obj 24 1166 nbx 4 14 -1e+037 1e+037 0 0 hghhnp ooozzrownp preset
+0 -8 0 10 -262144 -1 -1 0 256;
+#X text 143 1160 =hiermee open je een lokale preset van de synthesizer
+'ozzy' (dit is een preset die in 'ozzy' wordt opgeslagen \; dit is
+verschillend van de globale presets die in het abunch object 'presets'
+worden opgeslagen).;
+#X text 224 300 Met deze rij knoppen kan je de golfvorm van de eerste
+oscillator veranderen (sin = sinus \, tri = triangle of driehoeksgolf
+\, sq = square of rechthoekige golf \, pu = puls);
+#X text 231 387 Met deze schuiver verander je de luidsterkte van oscillator
+1;
+#X text 228 230 Met deze schuiver verander je de toonhoogte (in halve
+tonen) van de eerste oscillator. Deze toonhoogte wordt toegevoegd aan
+de toonhoogte die binnenkomt op ingang 1;
+#X text 42 25 Het Abunch object 'ozzy' is een klassieke synthesizer
+met twee oscillatoren \, een filter met envelope en een amplitude envelope.
+Net zoals nij de meeste andere synthesizers in Abunch moet je een pitch
+(toonhoogte) en velocity (luidsterkte) waarde naar ingang 1 en 2 versturen
+om de synthesizer klank te doen produceren.;
+#X text 116 1571 (event) ingang voor de toonhoogte (pitch) van de synthesizer
+;
+#X obj 28 1245 bng 10 250 50 0 ofteroptions empty extra -3 -6 0 8 -262144
+-1 -1;
+#X text 126 1237 Als je op deze knop klikt springt een venster met
+extra opties open;
+#X obj 20 1306 bng 15 250 50 0 fuittreceives empty print_names_of_receives
+17 7 0 10 -262144 -1 -1;
+#X obj 15 1392 cnv 15 200 60 empty empty write_own_preset 35 5 0 14
+-208065 -1 0;
+#X obj 140 1421 bng 15 250 50 0 westerwnpb wezterrownpb write 17 7
+0 10 -258113 -1 -1;
+#X obj 23 1419 nbx 3 14 1 10 0 0 oomownpr \$1-ozzrownpr preset_nr 40
+7 0 10 -262144 -1 -1 1 256;
+#X text 235 1382 Als je op de knop 'write' klikt wordt een preset (van
+de stand van alle schuivers en knoppen op dat moment) opgeslagen in
+'ozzy' die je later kan openen met de 'preset' number box in het hoofdvenster
+van ozzy. Met de number box 'preset_nr' bepaal je naar welke preset
+de waarden opgeslagen worden.;
+#X text 222 1301 Als je hierop klikt worden alle namen van de 'receives'
+van schuivers en knoppen uitgeprint in het hoofdvenster van Pd (handig
+om te gebruiken met Abunch objecten als read-score);
+#X text 113 1685 (event) ingang om de schuiver 'amp' van oscillator
+1 te controleren;
+#X text 113 1727 (event) ingang om de schuiver 'amp' van oscillator
+2 te controleren;
+#X text 114 1774 (event) ingang om de schuiver 'freq' (LFO) te controleren
+;
+#X text 112 1803 (event) ingang om de schuiver 'dept' (LFO) te controleren
+;

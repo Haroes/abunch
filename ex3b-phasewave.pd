@@ -1,0 +1,31 @@
+#N canvas 411 13 706 558 12;
+#X obj 321 310 phaser 1;
+#X obj 322 347 simple-delay 1;
+#X obj 293 230 waves 1;
+#X obj 372 248 sequencer 1;
+#X obj 328 201 keyboard-azerty 1;
+#X obj 33 29 presets ex3b;
+#X obj 314 278 envelopes 1;
+#X obj 514 200 multi-clock 1;
+#X obj 308 384 sound-out 1;
+#X text 50 424 <1> In 'presets' number op 1 zetten en 'open_preset'
+klikken (er zijn 2 presets);
+#X text 52 462 <2> 'multi-clock' openen en op 'start' klikken;
+#X text 52 486 <3> computer toetsenbord gebruiken om toonhoogtes te
+spelen \, (dit is mogelijk dankzij het 'keyboard-azerty' object).;
+#X text 207 27 Een synthesizer (met oscillator in 'waves' en phaser
+en delay effect) die getriggerd wordt door een sequencer. 'Envelopes'
+geeft een amplitude envelope aan de oscillator. De toonhoogte van de
+synthesizer (de oscillator) wordt door je computer toetsenbord bepaald.
+Je kan het 'keyboard-azerty' object ook vervangen door 'notein' om
+de toonhoogtes op een midi-toetsenbord te spelen. De 'multi-clock'
+maakt dat de 'sequencer' en de delay in hetzelfde tempo zijn.;
+#X connect 0 0 1 0;
+#X connect 1 0 8 1;
+#X connect 1 0 8 0;
+#X connect 2 0 6 0;
+#X connect 3 0 6 1;
+#X connect 4 0 2 2;
+#X connect 6 0 0 0;
+#X connect 7 0 3 2;
+#X connect 7 1 1 5;

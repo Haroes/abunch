@@ -1,0 +1,1943 @@
+1 empty;
+2 empty;
+3 empty;
+4 empty;
+5 empty;
+6 empty;
+7 empty;
+8 empty;
+9 empty;
+10 empty;
+11 empty;
+12 empty;
+13 empty;
+14 empty;
+15 empty;
+16 empty;
+17 empty;
+18 soft-old-gtr 0 0 0 () norm 0 0 1-mmbrx1 293.665 () norm 0 0 1-mmbrx2
+0.949575 () norm 0 0 1-mmbrx3 0.858268 () norm 0 0 1-mmbrx4 0.433071
+() norm 0 0 1-mmbrx5 333.71 () norm 0 0 1-mmbrx6 0 () norm 0 0 1-mmbrx7
+1 () norm 0 0 1-mmbrx8 2.98425 () norm 0 0 1-mmbrx9 2.49606 () norm
+0 0 1-mmbrx10 4 () norm 0 0 1-mmbrx11 4 () norm 0 0 1-mmbrx12 30.2362
+() norm 0 0 1-mmbrx13 0 () norm 0 0 1-mmbrx14 12 () norm 0 0 1-mmbrx15
+1 () norm 0 0 1-mmbrx16 4 () norm 0 0 1-mmbrx17 0.25 () norm 0 0 1-mmbrx18
+92.9744 () norm 0 0 1-mmbrx19 3 () norm 0 0 1-mmbrx20 0.0787402 ()
+norm 0 0 1-mmbrx21 0.0833333 () norm 0 0 1-mmbrx22 -0.55 () norm 0
+0 1-mmbrx23 0 () norm 0 0 1-mmbrx24 2 () norm 0 0 1-mmbrx25 1 () norm
+0 0 1-mmbrx26 48 () norm 0 0 1-mmbrx27 1 () norm 0 0 1-mmbrx28 1 ()
+norm 0 0 1-mmbrx29 24 () norm 0 0 1-mmbrx30 3 () norm 0 0 1-mmbrx31
+0.133333 () norm 0 0 1-mmbrx32 1 () norm 0 0 1-mmbrx33 0 () norm 0
+0 1-mmbrx34 1 () norm 0 0 1-mmbrx35 300 () norm 0 0 1-mmbrx36 1 ()
+norm 0 0 1-mmbrx37 0 () norm 0 0 1-mmbrx38 1 () norm 0 0 1-mmbrx39
+0 () norm 0 0 1-mmbrx40 0.0551181 () norm 0 0 1-mmbrx41 300 () norm
+0 0 1-mmbrx42 0.03 () norm 0 0 1-mmbrx43 0 () norm 0 0 1-mmbrx44 0
+() norm 0 0 1-mmbrx45 0 () norm 0 0 1-mmbrx46 0.6 () norm 0 0 1-mmbrx47
+0.0625 () norm 0 0 1-mmbrx48 0 () norm 0 0 1-mmbrx49 1 () norm 0 0
+1-mmbrx50 20 () norm 0 0 1-mmbrx51 87 () norm 0 0 1-mmbrx52 0.25 ()
+norm 0 0 1-mmbrx53 1 () norm 0 0 1-mmbrx54 0.3 () norm 0 0 1-mmbrx55
+0.4 () norm 0 0 1-mmbrx56 4 () norm 0 0 1-mmbrx57 80 () norm 0 0 1-mmbrx58
+0 () norm 0 0 1-mmbrx59 1.03 () norm 0 0 1-mmbrx60 4000 () norm 0 0
+1-mmbrx61 0 () norm 0 0 1-mmbrx62 0 () norm 0 0 1-mmbrx63 0 () norm
+0 0 1-mmbrx64 2.3 () norm 0 0 1-mmbrx65 0 () norm 0 0 1-mmbrx66 1 ()
+norm 0 0 1-mmbrx67 0 () norm 0 0 1-mmbrx68 0 () norm 0 0 1-mmbrx69
+120 () norm 0 0 1-mmbrx70 0.12 () norm 0 0 1-mmbrx71 0 () norm 0 0
+1-mmbrx72 0 () norm 0 0 1-mmbrx73 -0.35 () norm 0 0 1-mmbrx74 0 ()
+norm 0 0 1-mmbrx75 1 () norm 0 0 1-mmbrx76 120 () norm 0 0 1-mmbrx77
+1 () norm 0 0 1-mmbrx78 120 () norm 0 0 1-mmbrx79 1 () norm 0 0 1-mmbrx80
+0 () norm 0 0 1-mmbrx81 0 () norm 0 0 1-mmbrx82 0 () norm 0 0 1-mmbrx83
+0 () norm 0 0 1-mmbrx84 0 () norm 0 0 1-mmbrx85 1 () norm 0 0 1-mmbrx86
+0.0916667 () norm 0 0 1-mmbrx87 0.25 () norm 0 0 1-mmbrx88 0.8 () norm
+0 0 1-mmbrx89 0.333333 () norm 0 0 1-mmbrx90 -0.433333 () norm 0 0
+1-mmbrx91 1 () norm 0 0 1-mmbrx92 4 () norm 0 0 1-mmbrx93 1 () norm
+0 0 1-mmbrx94 0.267717 () norm 0 0 1-mmbrx95 1 () norm 0 0 1-mmbrx96
+50 () norm 0 0 1-mmbrx97 0 () norm 0 0 1-mmbrx98 -0.533333 () norm
+0 0 1-mmbrx99 0.166667 () norm 0 0 1-mmbrx100 -0.833333 () norm 0 0
+1-mmbrx101 0 () norm 0 0 1-mmbrx102 1 () norm 0 0 1-mmbrx103 127 ()
+norm 0 0 1-mmbrx104 12283.5 () norm 0 0 1-mmbrx105 5000 () norm 0 0
+1-mmbrx106 500 () norm 0 0 1-mmbrx107 1 () norm 0 0 1-mmbrx108 0 ()
+norm 0 0 1-mmbrx109 123 () norm 0 0 1-mmbrx110 24 () norm 0 0 1-mmbrx111
+0 () norm 0 0 1-mmbrx112 100 () norm 0 0 1-mmbrx113 100 () norm 0 0
+1-mmbrx114 0 () norm 0 0 1-mmbrx115 0 () norm 0 0 1-mmbrx116 0 () norm
+0 0 1-mmbrx117 0 () norm 0 0 1-mmbrx118 0 () norm 0 0 1-mmbrx119 24
+() norm 0 0 1-mmbrx120 123 () norm 0 0 1-mmbrx121 0.25 () norm 0 0
+1-mmbrx122 0 () norm 0 0 1-mmbrx123 1 () norm 0 0 1-mmbrx124 4 () norm
+0 0 1-mmbrx125 0 () norm 0 0 1-mmbrx126 0 () norm 0 0 1-mmbrx127 80
+() norm 0 0 1-mmbrx128 0 () norm 0 0 1-mmbrx129 0.8 () norm 0 0 1-mmbrx130
+0 () norm 0 0 1-mmbrx131 1 () norm 0 0 1-mmbrx132 1 () norm 0 0 1-mmbrx133
+130 () norm 0 0 1-mmbrx134 0 () norm 0 0 1-mmbrx135 1 () norm 0 0 1-mmbrx136
+0 () norm 0 0 1-mmbrx137 1 () norm 0 0 1-mmbrx138 0.755906 () norm
+0 0 1-mmbrx139 0.64 () norm 0 0 1-mmbrx140 0.76 () norm 0 0 1-mmbrx141
+0.76 () norm 0 0 1-mmbrx142 20 () norm 0 0 1-mmbrx143 0 () norm 0 0
+1-mmbrx144 5 () norm 0 0 1-mmbrx145 1 () norm 0 0 1-mmbrx146 0 () norm
+0 0 1-mmbrx147 0 () norm 0 0 1-mmbrx148 1 () norm 0 0 1-mmbrx149 1
+() norm 0 0 1-mmbrx150 0 () norm 0 0 1-mmbrx151 0.4 () norm 0 0 1-mmbrx152
+0 () norm 0 0 1-mmbrx153 0 () norm 0 0 1-mmbrx154 0 () norm 0 0 1-mmbrx155
+0 () norm 0 0 1-mmbrx156 0 () norm 0 0 1-mmbrx157 0 () norm 0 0 1-mmbrx158
+0 () norm 0 0 1-mmbrx159 0 () norm 0 0 1-mmbrx160 22000 () norm 0 0
+1-mmbrx161 1 () norm 0 0 1-mmbrx162 0 () norm 0 0 1-mmbrx163 1 () norm
+0 0 1-mmbrx164 130 () norm 0 0 1-mmbrx165 0 () norm 0 0 1-mmbrx166
+0 () norm 0 0 1-mmbrx167 1 () norm 0 0 1-mmbrx168 1 () norm 0 0 1-mmbrx169
+0 () norm 0 0 1-mmbrx170 0 () norm 0 0 1-mmbrx171 1 () norm 0 0 1-mmbrx172
+0 () norm 0 0 1-mmbrx173 0 () norm 0 0 1-mmbrx174 11 () norm 0 0 1-mmbrx175
+1 () norm 0 0 1-mmbrx176 1 () norm 0 0 1-mmbrx177 50 () norm 0 0 1-mmbrx178
+2 () norm 0 0 1-mmbrx179 0 () norm 0 0 1-mmbrx180 0 () norm 0 0 1-mmbrx181
+0 () norm 0 0 1-mmbrx182 0 () norm 0 0 1-mmbrx183 0 () norm 0 0 1-mmbrx184
+0 () norm 0 0 1-mmbrx185 0 () norm 0 0 1-mmbrx186 0 () norm 0 0 1-mmbrx187
+0 () norm 0 0 1-mmbrx188 0 () norm 0 0 1-mmbrx189 0 () norm 0 0 1-mmbrx190
+0 () norm 0 0 1-mmbrx191 0 () norm 0 0 1-mmbrx192 0 () norm 0 0 1-mmbrx193
+0 () norm 0 0 1-mmbrx194 100 () norm 0 0 1-mmbrx195 0 () norm 0 0 1-mmbrx196
+0 () norm 0 0 1-mmbrx197 0 () norm 0 0 1-mmbrx198 0 () norm 0 0 1-mmbrx199
+0 () norm 0 0 1-mmbrx200 0 () norm 0 0 1-mmbrx201 0 () norm 0 0 1-mmbrx202
+0 () norm 0 0 1-mmbrx203 0 () norm 0 0 1-mmbrx204 0 () norm 0 0 1-mmbrx205
+1 () norm 0 0 1-mmbrx206 73.3428 () norm 0 0 1-mmbrx207 0.944882 ()
+norm 0 0 1-mmbrx208 0 () norm 0 0 1-mmbrx209 0 () norm 0 0 1-mmbrx210
+-1 () norm 0 0 1-mmbrx211 0 () norm 0 0 1-mmbrx212 0 () norm 0 0 1-mmbrx213
+9 () norm 0 0 1-mmbrx214 3 () norm 0 0 1-mmbrx215 0 () norm 0 0 1-mmbrx216
+0 () norm 0 0 1-mmbrx217 0 () norm 0 0 1-mmbrx218 0 () norm 0 0 1-mmbrx219
+0 () norm 0 0 1-mmbrx220 0 () norm 0 0 1-mmbrx221 0 () norm 0 0 1-mmbrx222
+0 () norm 0 0 1-mmbrx223 0 () norm 0 0 1-mmbrx224 0 () norm 0 0 1-mmbrx225
+0 () norm 0 0 1-mmbrx226 0 () norm 0 0 1-mmbrx227 0 () norm 0 0 1-mmbrx228
+0 () norm 0 0 1-mmbrx229 0 () norm 0 0 1-mmbrx230 0 () norm 0 0 1-mmbrx231
+0 () norm 0 0 1-mmbrx232 0 () norm 0 0 1-mmbrx233 0 () norm 0 0 1-mmbrx234
+0 () norm 0 0 1-mmbrx235 0 () norm 0 0 1-mmbrx236 0 () norm 0 0 1-mmbrx237
+0 () norm 0 0 1-mmbrx238 0 () norm 0 0 1-mmbrx239 0 () norm 0 0 1-mmbrx240
+0 () norm 0 0 1-mmbrx241 0 () norm 0 0 1-mmbrx242 1 () norm 0 0 1-mmbrx243
+1 () norm 0 0 1-mmbrx244 0 () norm 0 0 1-mmbrx245 1 () arr 0 0 1-mmbray1
+() arr 0 0 1-mmbray2 () norm 0 0 1-revrx1 97.6378 () norm 0 0 1-revrx2
+83.4646 () norm 0 0 1-revrx3 5000 () norm 0 0 1-revrx4 69 () norm 0
+0 1-revrx5 1;
+19 soft-noizy-gtr 0 0 0 () norm 0 0 1-mmbrx1 293.665 () norm 0 0 1-mmbrx2
+0.949575 () norm 0 0 1-mmbrx3 0.858268 () norm 0 0 1-mmbrx4 0 () norm
+0 0 1-mmbrx5 333.71 () norm 0 0 1-mmbrx6 0 () norm 0 0 1-mmbrx7 1 ()
+norm 0 0 1-mmbrx8 2.98425 () norm 0 0 1-mmbrx9 2.49606 () norm 0 0
+1-mmbrx10 4 () norm 0 0 1-mmbrx11 -19 () norm 0 0 1-mmbrx12 18.1417
+() norm 0 0 1-mmbrx13 0 () norm 0 0 1-mmbrx14 12 () norm 0 0 1-mmbrx15
+1 () norm 0 0 1-mmbrx16 4 () norm 0 0 1-mmbrx17 1.70134 () norm 0 0
+1-mmbrx18 16.376 () norm 0 0 1-mmbrx19 3 () norm 0 0 1-mmbrx20 0.0787402
+() norm 0 0 1-mmbrx21 0.187333 () norm 0 0 1-mmbrx22 -0.2075 () norm
+0 0 1-mmbrx23 0 () norm 0 0 1-mmbrx24 6 () norm 0 0 1-mmbrx25 1 ()
+norm 0 0 1-mmbrx26 0 () norm 0 0 1-mmbrx27 1 () norm 0 0 1-mmbrx28
+2 () norm 0 0 1-mmbrx29 -16 () norm 0 0 1-mmbrx30 0 () norm 0 0 1-mmbrx31
+0.1 () norm 0 0 1-mmbrx32 1 () norm 0 0 1-mmbrx33 0 () norm 0 0 1-mmbrx34
+1 () norm 0 0 1-mmbrx35 300 () norm 0 0 1-mmbrx36 0.516667 () norm
+0 0 1-mmbrx37 0 () norm 0 0 1-mmbrx38 1 () norm 0 0 1-mmbrx39 0 ()
+norm 0 0 1-mmbrx40 0.0275591 () norm 0 0 1-mmbrx41 200 () norm 0 0
+1-mmbrx42 0.03 () norm 0 0 1-mmbrx43 0 () norm 0 0 1-mmbrx44 0 () norm
+0 0 1-mmbrx45 -0.216667 () norm 0 0 1-mmbrx46 0.6 () norm 0 0 1-mmbrx47
+0.05 () norm 0 0 1-mmbrx48 0 () norm 0 0 1-mmbrx49 1 () norm 0 0 1-mmbrx50
+25 () norm 0 0 1-mmbrx51 82 () norm 0 0 1-mmbrx52 0.25 () norm 0 0
+1-mmbrx53 0 () norm 0 0 1-mmbrx54 0.3 () norm 0 0 1-mmbrx55 0.4 ()
+norm 0 0 1-mmbrx56 4 () norm 0 0 1-mmbrx57 80 () norm 0 0 1-mmbrx58
+0 () norm 0 0 1-mmbrx59 1.03 () norm 0 0 1-mmbrx60 4000 () norm 0 0
+1-mmbrx61 0 () norm 0 0 1-mmbrx62 0 () norm 0 0 1-mmbrx63 0 () norm
+0 0 1-mmbrx64 2.3 () norm 0 0 1-mmbrx65 0 () norm 0 0 1-mmbrx66 1 ()
+norm 0 0 1-mmbrx67 0 () norm 0 0 1-mmbrx68 0 () norm 0 0 1-mmbrx69
+120 () norm 0 0 1-mmbrx70 0.12 () norm 0 0 1-mmbrx71 0 () norm 0 0
+1-mmbrx72 0 () norm 0 0 1-mmbrx73 -0.0166667 () norm 0 0 1-mmbrx74
+0 () norm 0 0 1-mmbrx75 1 () norm 0 0 1-mmbrx76 120 () norm 0 0 1-mmbrx77
+1 () norm 0 0 1-mmbrx78 120 () norm 0 0 1-mmbrx79 1 () norm 0 0 1-mmbrx80
+0 () norm 0 0 1-mmbrx81 0 () norm 0 0 1-mmbrx82 0 () norm 0 0 1-mmbrx83
+-0.03 () norm 0 0 1-mmbrx84 -0.166667 () norm 0 0 1-mmbrx85 0.533333
+() norm 0 0 1-mmbrx86 0.433333 () norm 0 0 1-mmbrx87 0.25 () norm 0
+0 1-mmbrx88 0.8 () norm 0 0 1-mmbrx89 0 () norm 0 0 1-mmbrx90 -0.316667
+() norm 0 0 1-mmbrx91 1 () norm 0 0 1-mmbrx92 2 () norm 0 0 1-mmbrx93
+1 () norm 0 0 1-mmbrx94 0.755906 () norm 0 0 1-mmbrx95 1 () norm 0
+0 1-mmbrx96 50 () norm 0 0 1-mmbrx97 0.0333333 () norm 0 0 1-mmbrx98
+-0.366667 () norm 0 0 1-mmbrx99 -0.183333 () norm 0 0 1-mmbrx100 0.1
+() norm 0 0 1-mmbrx101 0 () norm 0 0 1-mmbrx102 1 () norm 0 0 1-mmbrx103
+127 () norm 0 0 1-mmbrx104 14173.2 () norm 0 0 1-mmbrx105 8000 () norm
+0 0 1-mmbrx106 650 () norm 0 0 1-mmbrx107 1 () norm 0 0 1-mmbrx108
+0.158333 () norm 0 0 1-mmbrx109 123 () norm 0 0 1-mmbrx110 24 () norm
+0 0 1-mmbrx111 0 () norm 0 0 1-mmbrx112 100 () norm 0 0 1-mmbrx113
+100 () norm 0 0 1-mmbrx114 0 () norm 0 0 1-mmbrx115 0 () norm 0 0 1-mmbrx116
+0 () norm 0 0 1-mmbrx117 0 () norm 0 0 1-mmbrx118 0 () norm 0 0 1-mmbrx119
+24 () norm 0 0 1-mmbrx120 123 () norm 0 0 1-mmbrx121 0.25 () norm 0
+0 1-mmbrx122 0 () norm 0 0 1-mmbrx123 1 () norm 0 0 1-mmbrx124 4 ()
+norm 0 0 1-mmbrx125 0.002 () norm 0 0 1-mmbrx126 0 () norm 0 0 1-mmbrx127
+80 () norm 0 0 1-mmbrx128 0 () norm 0 0 1-mmbrx129 1 () norm 0 0 1-mmbrx130
+0.05 () norm 0 0 1-mmbrx131 1 () norm 0 0 1-mmbrx132 1 () norm 0 0
+1-mmbrx133 130 () norm 0 0 1-mmbrx134 0 () norm 0 0 1-mmbrx135 1 ()
+norm 0 0 1-mmbrx136 0 () norm 0 0 1-mmbrx137 1 () norm 0 0 1-mmbrx138
+0.551181 () norm 0 0 1-mmbrx139 0.29 () norm 0 0 1-mmbrx140 0.72 ()
+norm 0 0 1-mmbrx141 0.76 () norm 0 0 1-mmbrx142 33 () norm 0 0 1-mmbrx143
+0 () norm 0 0 1-mmbrx144 18 () norm 0 0 1-mmbrx145 1 () norm 0 0 1-mmbrx146
+0.05 () norm 0 0 1-mmbrx147 0 () norm 0 0 1-mmbrx148 0 () norm 0 0
+1-mmbrx149 18 () norm 0 0 1-mmbrx150 -0.05 () norm 0 0 1-mmbrx151 0.25
+() norm 0 0 1-mmbrx152 0 () norm 0 0 1-mmbrx153 1 () norm 0 0 1-mmbrx154
+0 () norm 0 0 1-mmbrx155 -0.266667 () norm 0 0 1-mmbrx156 10 () norm
+0 0 1-mmbrx157 0 () norm 0 0 1-mmbrx158 5 () norm 0 0 1-mmbrx159 2
+() norm 0 0 1-mmbrx160 6299.21 () norm 0 0 1-mmbrx161 1 () norm 0 0
+1-mmbrx162 0 () norm 0 0 1-mmbrx163 1 () norm 0 0 1-mmbrx164 130 ()
+norm 0 0 1-mmbrx165 0 () norm 0 0 1-mmbrx166 0 () norm 0 0 1-mmbrx167
+1 () norm 0 0 1-mmbrx168 1 () norm 0 0 1-mmbrx169 0 () norm 0 0 1-mmbrx170
+0 () norm 0 0 1-mmbrx171 0.6 () norm 0 0 1-mmbrx172 0 () norm 0 0 1-mmbrx173
+1 () norm 0 0 1-mmbrx174 5 () norm 0 0 1-mmbrx175 1 () norm 0 0 1-mmbrx176
+1 () norm 0 0 1-mmbrx177 50 () norm 0 0 1-mmbrx178 2 () norm 0 0 1-mmbrx179
+0 () norm 0 0 1-mmbrx180 0 () norm 0 0 1-mmbrx181 0 () norm 0 0 1-mmbrx182
+0 () norm 0 0 1-mmbrx183 0 () norm 0 0 1-mmbrx184 0 () norm 0 0 1-mmbrx185
+0 () norm 0 0 1-mmbrx186 0 () norm 0 0 1-mmbrx187 0 () norm 0 0 1-mmbrx188
+0 () norm 0 0 1-mmbrx189 0 () norm 0 0 1-mmbrx190 0 () norm 0 0 1-mmbrx191
+0 () norm 0 0 1-mmbrx192 0 () norm 0 0 1-mmbrx193 0 () norm 0 0 1-mmbrx194
+100 () norm 0 0 1-mmbrx195 0 () norm 0 0 1-mmbrx196 0 () norm 0 0 1-mmbrx197
+0 () norm 0 0 1-mmbrx198 0 () norm 0 0 1-mmbrx199 0 () norm 0 0 1-mmbrx200
+0 () norm 0 0 1-mmbrx201 0 () norm 0 0 1-mmbrx202 0 () norm 0 0 1-mmbrx203
+0 () norm 0 0 1-mmbrx204 0 () norm 0 0 1-mmbrx205 1 () norm 0 0 1-mmbrx206
+73.3428 () norm 0 0 1-mmbrx207 0.944882 () norm 0 0 1-mmbrx208 0 ()
+norm 0 0 1-mmbrx209 0 () norm 0 0 1-mmbrx210 -1 () norm 0 0 1-mmbrx211
+0 () norm 0 0 1-mmbrx212 0 () norm 0 0 1-mmbrx213 9 () norm 0 0 1-mmbrx214
+3 () norm 0 0 1-mmbrx215 0 () norm 0 0 1-mmbrx216 0 () norm 0 0 1-mmbrx217
+0 () norm 0 0 1-mmbrx218 0 () norm 0 0 1-mmbrx219 0 () norm 0 0 1-mmbrx220
+0 () norm 0 0 1-mmbrx221 0 () norm 0 0 1-mmbrx222 0 () norm 0 0 1-mmbrx223
+0 () norm 0 0 1-mmbrx224 0 () norm 0 0 1-mmbrx225 0 () norm 0 0 1-mmbrx226
+0 () norm 0 0 1-mmbrx227 0 () norm 0 0 1-mmbrx228 0 () norm 0 0 1-mmbrx229
+0 () norm 0 0 1-mmbrx230 0 () norm 0 0 1-mmbrx231 0 () norm 0 0 1-mmbrx232
+0 () norm 0 0 1-mmbrx233 0 () norm 0 0 1-mmbrx234 0 () norm 0 0 1-mmbrx235
+0 () norm 0 0 1-mmbrx236 0 () norm 0 0 1-mmbrx237 0 () norm 0 0 1-mmbrx238
+0 () norm 0 0 1-mmbrx239 0 () norm 0 0 1-mmbrx240 0 () norm 0 0 1-mmbrx241
+0 () norm 0 0 1-mmbrx242 1 () norm 0 0 1-mmbrx243 0 () norm 0 0 1-mmbrx244
+0 () norm 0 0 1-mmbrx245 1 () arr 0 0 1-mmbray1 () arr 0 0 1-mmbray2
+() norm 0 0 1-revrx1 97.6378 () norm 0 0 1-revrx2 83.4646 () norm 0
+0 1-revrx3 5000 () norm 0 0 1-revrx4 69 () norm 0 0 1-revrx5 1;
+20 soft-noizy-2 0 0 0 () norm 0 0 1-mmbrx1 293.665 () norm 0 0 1-mmbrx2
+0.949575 () norm 0 0 1-mmbrx3 0.858268 () norm 0 0 1-mmbrx4 0 () norm
+0 0 1-mmbrx5 333.71 () norm 0 0 1-mmbrx6 0 () norm 0 0 1-mmbrx7 1 ()
+norm 0 0 1-mmbrx8 2.98425 () norm 0 0 1-mmbrx9 2.49606 () norm 0 0
+1-mmbrx10 4 () norm 0 0 1-mmbrx11 4 () norm 0 0 1-mmbrx12 30.2362 ()
+norm 0 0 1-mmbrx13 0 () norm 0 0 1-mmbrx14 12 () norm 0 0 1-mmbrx15
+1 () norm 0 0 1-mmbrx16 4 () norm 0 0 1-mmbrx17 28.4705 () norm 0 0
+1-mmbrx18 24.439 () norm 0 0 1-mmbrx19 3 () norm 0 0 1-mmbrx20 0.0787402
+() norm 0 0 1-mmbrx21 0.187333 () norm 0 0 1-mmbrx22 -0.55 () norm
+0 0 1-mmbrx23 0 () norm 0 0 1-mmbrx24 6 () norm 0 0 1-mmbrx25 1 ()
+norm 0 0 1-mmbrx26 0 () norm 0 0 1-mmbrx27 1 () norm 0 0 1-mmbrx28
+1 () norm 0 0 1-mmbrx29 24 () norm 0 0 1-mmbrx30 0 () norm 0 0 1-mmbrx31
+0.1 () norm 0 0 1-mmbrx32 1 () norm 0 0 1-mmbrx33 0 () norm 0 0 1-mmbrx34
+1 () norm 0 0 1-mmbrx35 300 () norm 0 0 1-mmbrx36 1 () norm 0 0 1-mmbrx37
+0 () norm 0 0 1-mmbrx38 1 () norm 0 0 1-mmbrx39 0 () norm 0 0 1-mmbrx40
+0.0614173 () norm 0 0 1-mmbrx41 200 () norm 0 0 1-mmbrx42 0.03 () norm
+0 0 1-mmbrx43 0 () norm 0 0 1-mmbrx44 0 () norm 0 0 1-mmbrx45 0 ()
+norm 0 0 1-mmbrx46 0.6 () norm 0 0 1-mmbrx47 0.05 () norm 0 0 1-mmbrx48
+0 () norm 0 0 1-mmbrx49 1 () norm 0 0 1-mmbrx50 14 () norm 0 0 1-mmbrx51
+82 () norm 0 0 1-mmbrx52 0.25 () norm 0 0 1-mmbrx53 0 () norm 0 0 1-mmbrx54
+0.3 () norm 0 0 1-mmbrx55 0.4 () norm 0 0 1-mmbrx56 4 () norm 0 0 1-mmbrx57
+80 () norm 0 0 1-mmbrx58 0 () norm 0 0 1-mmbrx59 1.03 () norm 0 0 1-mmbrx60
+4000 () norm 0 0 1-mmbrx61 0 () norm 0 0 1-mmbrx62 0 () norm 0 0 1-mmbrx63
+0 () norm 0 0 1-mmbrx64 2.3 () norm 0 0 1-mmbrx65 0 () norm 0 0 1-mmbrx66
+1 () norm 0 0 1-mmbrx67 0 () norm 0 0 1-mmbrx68 0 () norm 0 0 1-mmbrx69
+120 () norm 0 0 1-mmbrx70 0.12 () norm 0 0 1-mmbrx71 0 () norm 0 0
+1-mmbrx72 0 () norm 0 0 1-mmbrx73 -0.0166667 () norm 0 0 1-mmbrx74
+0 () norm 0 0 1-mmbrx75 1 () norm 0 0 1-mmbrx76 120 () norm 0 0 1-mmbrx77
+1 () norm 0 0 1-mmbrx78 120 () norm 0 0 1-mmbrx79 1 () norm 0 0 1-mmbrx80
+0 () norm 0 0 1-mmbrx81 0 () norm 0 0 1-mmbrx82 0 () norm 0 0 1-mmbrx83
+0 () norm 0 0 1-mmbrx84 0 () norm 0 0 1-mmbrx85 0.158333 () norm 0
+0 1-mmbrx86 0.433333 () norm 0 0 1-mmbrx87 0.25 () norm 0 0 1-mmbrx88
+0.8 () norm 0 0 1-mmbrx89 0 () norm 0 0 1-mmbrx90 -0.183333 () norm
+0 0 1-mmbrx91 1 () norm 0 0 1-mmbrx92 4 () norm 0 0 1-mmbrx93 1 ()
+norm 0 0 1-mmbrx94 0.377953 () norm 0 0 1-mmbrx95 1 () norm 0 0 1-mmbrx96
+50 () norm 0 0 1-mmbrx97 -0.05 () norm 0 0 1-mmbrx98 -0.466667 () norm
+0 0 1-mmbrx99 0 () norm 0 0 1-mmbrx100 -0.0333333 () norm 0 0 1-mmbrx101
+0 () norm 0 0 1-mmbrx102 1 () norm 0 0 1-mmbrx103 127 () norm 0 0 1-mmbrx104
+20000 () norm 0 0 1-mmbrx105 20000 () norm 0 0 1-mmbrx106 200 () norm
+0 0 1-mmbrx107 1 () norm 0 0 1-mmbrx108 0 () norm 0 0 1-mmbrx109 123
+() norm 0 0 1-mmbrx110 24 () norm 0 0 1-mmbrx111 0 () norm 0 0 1-mmbrx112
+100 () norm 0 0 1-mmbrx113 100 () norm 0 0 1-mmbrx114 0 () norm 0 0
+1-mmbrx115 0 () norm 0 0 1-mmbrx116 0 () norm 0 0 1-mmbrx117 0 () norm
+0 0 1-mmbrx118 0 () norm 0 0 1-mmbrx119 24 () norm 0 0 1-mmbrx120 123
+() norm 0 0 1-mmbrx121 0.25 () norm 0 0 1-mmbrx122 0 () norm 0 0 1-mmbrx123
+1 () norm 0 0 1-mmbrx124 4 () norm 0 0 1-mmbrx125 0.0015 () norm 0
+0 1-mmbrx126 0 () norm 0 0 1-mmbrx127 80 () norm 0 0 1-mmbrx128 0 ()
+norm 0 0 1-mmbrx129 1 () norm 0 0 1-mmbrx130 0 () norm 0 0 1-mmbrx131
+1 () norm 0 0 1-mmbrx132 1 () norm 0 0 1-mmbrx133 130 () norm 0 0 1-mmbrx134
+0 () norm 0 0 1-mmbrx135 1 () norm 0 0 1-mmbrx136 0 () norm 0 0 1-mmbrx137
+1 () norm 0 0 1-mmbrx138 0.5 () norm 0 0 1-mmbrx139 0.69 () norm 0
+0 1-mmbrx140 0.77 () norm 0 0 1-mmbrx141 0.76 () norm 0 0 1-mmbrx142
+20 () norm 0 0 1-mmbrx143 0 () norm 0 0 1-mmbrx144 0 () norm 0 0 1-mmbrx145
+1 () norm 0 0 1-mmbrx146 0 () norm 0 0 1-mmbrx147 0 () norm 0 0 1-mmbrx148
+0 () norm 0 0 1-mmbrx149 1 () norm 0 0 1-mmbrx150 0 () norm 0 0 1-mmbrx151
+0.4 () norm 0 0 1-mmbrx152 0 () norm 0 0 1-mmbrx153 0 () norm 0 0 1-mmbrx154
+0 () norm 0 0 1-mmbrx155 0 () norm 0 0 1-mmbrx156 0 () norm 0 0 1-mmbrx157
+0 () norm 0 0 1-mmbrx158 0 () norm 0 0 1-mmbrx159 0 () norm 0 0 1-mmbrx160
+22000 () norm 0 0 1-mmbrx161 1 () norm 0 0 1-mmbrx162 0 () norm 0 0
+1-mmbrx163 1 () norm 0 0 1-mmbrx164 130 () norm 0 0 1-mmbrx165 0 ()
+norm 0 0 1-mmbrx166 0 () norm 0 0 1-mmbrx167 1 () norm 0 0 1-mmbrx168
+1 () norm 0 0 1-mmbrx169 0 () norm 0 0 1-mmbrx170 0 () norm 0 0 1-mmbrx171
+1 () norm 0 0 1-mmbrx172 0 () norm 0 0 1-mmbrx173 0 () norm 0 0 1-mmbrx174
+11 () norm 0 0 1-mmbrx175 1 () norm 0 0 1-mmbrx176 1 () norm 0 0 1-mmbrx177
+50 () norm 0 0 1-mmbrx178 2 () norm 0 0 1-mmbrx179 0 () norm 0 0 1-mmbrx180
+0 () norm 0 0 1-mmbrx181 0 () norm 0 0 1-mmbrx182 0 () norm 0 0 1-mmbrx183
+0 () norm 0 0 1-mmbrx184 0 () norm 0 0 1-mmbrx185 0 () norm 0 0 1-mmbrx186
+0 () norm 0 0 1-mmbrx187 0 () norm 0 0 1-mmbrx188 0 () norm 0 0 1-mmbrx189
+0 () norm 0 0 1-mmbrx190 0 () norm 0 0 1-mmbrx191 0 () norm 0 0 1-mmbrx192
+0 () norm 0 0 1-mmbrx193 0 () norm 0 0 1-mmbrx194 100 () norm 0 0 1-mmbrx195
+0 () norm 0 0 1-mmbrx196 0 () norm 0 0 1-mmbrx197 0 () norm 0 0 1-mmbrx198
+0 () norm 0 0 1-mmbrx199 0 () norm 0 0 1-mmbrx200 0 () norm 0 0 1-mmbrx201
+0 () norm 0 0 1-mmbrx202 0 () norm 0 0 1-mmbrx203 0 () norm 0 0 1-mmbrx204
+0 () norm 0 0 1-mmbrx205 0 () norm 0 0 1-mmbrx206 160 () norm 0 0 1-mmbrx207
+1 () norm 0 0 1-mmbrx208 0 () norm 0 0 1-mmbrx209 0 () norm 0 0 1-mmbrx210
+-1 () norm 0 0 1-mmbrx211 0 () norm 0 0 1-mmbrx212 0 () norm 0 0 1-mmbrx213
+9 () norm 0 0 1-mmbrx214 3 () norm 0 0 1-mmbrx215 0 () norm 0 0 1-mmbrx216
+0 () norm 0 0 1-mmbrx217 0 () norm 0 0 1-mmbrx218 0 () norm 0 0 1-mmbrx219
+0 () norm 0 0 1-mmbrx220 0 () norm 0 0 1-mmbrx221 0 () norm 0 0 1-mmbrx222
+0 () norm 0 0 1-mmbrx223 0 () norm 0 0 1-mmbrx224 0 () norm 0 0 1-mmbrx225
+0 () norm 0 0 1-mmbrx226 0 () norm 0 0 1-mmbrx227 0 () norm 0 0 1-mmbrx228
+0 () norm 0 0 1-mmbrx229 0 () norm 0 0 1-mmbrx230 0 () norm 0 0 1-mmbrx231
+0 () norm 0 0 1-mmbrx232 0 () norm 0 0 1-mmbrx233 0 () norm 0 0 1-mmbrx234
+0 () norm 0 0 1-mmbrx235 0 () norm 0 0 1-mmbrx236 0 () norm 0 0 1-mmbrx237
+0 () norm 0 0 1-mmbrx238 0 () norm 0 0 1-mmbrx239 0 () norm 0 0 1-mmbrx240
+0 () norm 0 0 1-mmbrx241 0 () norm 0 0 1-mmbrx242 1 () norm 0 0 1-mmbrx243
+1 () norm 0 0 1-mmbrx244 0 () norm 0 0 1-mmbrx245 1 () arr 0 0 1-mmbray1
+() arr 0 0 1-mmbray2 () norm 0 0 1-revrx1 97.6378 () norm 0 0 1-revrx2
+83.4646 () norm 0 0 1-revrx3 5000 () norm 0 0 1-revrx4 69 () norm 0
+0 1-revrx5 1;
+21 gtr-pno-1 0 0 0 () norm 0 0 1-mmbrx1 130.813 () norm 0 0 1-mmbrx2
+0.961466 () norm 0 0 1-mmbrx3 0.905512 () norm 0 0 1-mmbrx4 0.645161
+() norm 0 0 1-mmbrx5 261.626 () norm 0 0 1-mmbrx6 0.125984 () norm
+0 0 1-mmbrx7 1 () norm 0 0 1-mmbrx8 2.19685 () norm 0 0 1-mmbrx9 2.64567
+() norm 0 0 1-mmbrx10 3 () norm 0 0 1-mmbrx11 0 () norm 0 0 1-mmbrx12
+0 () norm 0 0 1-mmbrx13 0 () norm 0 0 1-mmbrx14 12 () norm 0 0 1-mmbrx15
+1 () norm 0 0 1-mmbrx16 -24 () norm 0 0 1-mmbrx17 40.565 () norm 0
+0 1-mmbrx18 129.258 () norm 0 0 1-mmbrx19 8 () norm 0 0 1-mmbrx20 0.551181
+() norm 0 0 1-mmbrx21 0.159 () norm 0 0 1-mmbrx22 0 () norm 0 0 1-mmbrx23
+0 () norm 0 0 1-mmbrx24 2 () norm 0 0 1-mmbrx25 0.7 () norm 0 0 1-mmbrx26
+3 () norm 0 0 1-mmbrx27 1 () norm 0 0 1-mmbrx28 2 () norm 0 0 1-mmbrx29
+-24 () norm 0 0 1-mmbrx30 0 () norm 0 0 1-mmbrx31 0 () norm 0 0 1-mmbrx32
+1 () norm 0 0 1-mmbrx33 0 () norm 0 0 1-mmbrx34 1 () norm 0 0 1-mmbrx35
+390 () norm 0 0 1-mmbrx36 0 () norm 0 0 1-mmbrx37 -0.12 () norm 0 0
+1-mmbrx38 1 () norm 0 0 1-mmbrx39 0 () norm 0 0 1-mmbrx40 0.0188976
+() norm 0 0 1-mmbrx41 572 () norm 0 0 1-mmbrx42 12 () norm 0 0 1-mmbrx43
+0 () norm 0 0 1-mmbrx44 0 () norm 0 0 1-mmbrx45 -0.266667 () norm 0
+0 1-mmbrx46 0.7 () norm 0 0 1-mmbrx47 0.0791667 () norm 0 0 1-mmbrx48
+0 () norm 0 0 1-mmbrx49 1 () norm 0 0 1-mmbrx50 7 () norm 0 0 1-mmbrx51
+65 () norm 0 0 1-mmbrx52 4 () norm 0 0 1-mmbrx53 1 () norm 0 0 1-mmbrx54
+0 () norm 0 0 1-mmbrx55 0.1 () norm 0 0 1-mmbrx56 0.5 () norm 0 0 1-mmbrx57
+120 () norm 0 0 1-mmbrx58 1 () norm 0 0 1-mmbrx59 2 () norm 0 0 1-mmbrx60
+800 () norm 0 0 1-mmbrx61 0 () norm 0 0 1-mmbrx62 0 () norm 0 0 1-mmbrx63
+0 () norm 0 0 1-mmbrx64 2 () norm 0 0 1-mmbrx65 0 () norm 0 0 1-mmbrx66
+2 () norm 0 0 1-mmbrx67 0 () norm 0 0 1-mmbrx68 0 () norm 0 0 1-mmbrx69
+120 () norm 0 0 1-mmbrx70 0.3 () norm 0 0 1-mmbrx71 0 () norm 0 0 1-mmbrx72
+0.05 () norm 0 0 1-mmbrx73 0 () norm 0 0 1-mmbrx74 0 () norm 0 0 1-mmbrx75
+0 () norm 0 0 1-mmbrx76 120 () norm 0 0 1-mmbrx77 0.9 () norm 0 0 1-mmbrx78
+400 () norm 0 0 1-mmbrx79 1 () norm 0 0 1-mmbrx80 0 () norm 0 0 1-mmbrx81
+0 () norm 0 0 1-mmbrx82 1 () norm 0 0 1-mmbrx83 0 () norm 0 0 1-mmbrx84
+0 () norm 0 0 1-mmbrx85 0.125 () norm 0 0 1-mmbrx86 0.075 () norm 0
+0 1-mmbrx87 0 () norm 0 0 1-mmbrx88 0.5 () norm 0 0 1-mmbrx89 0.216667
+() norm 0 0 1-mmbrx90 0 () norm 0 0 1-mmbrx91 1 () norm 0 0 1-mmbrx92
+0 () norm 0 0 1-mmbrx93 0.985 () norm 0 0 1-mmbrx94 5.5 () norm 0 0
+1-mmbrx95 1 () norm 0 0 1-mmbrx96 127 () norm 0 0 1-mmbrx97 0 () norm
+0 0 1-mmbrx98 0 () norm 0 0 1-mmbrx99 0 () norm 0 0 1-mmbrx100 0 ()
+norm 0 0 1-mmbrx101 0 () norm 0 0 1-mmbrx102 1 () norm 0 0 1-mmbrx103
+127 () norm 0 0 1-mmbrx104 9606.3 () norm 0 0 1-mmbrx105 12000 () norm
+0 0 1-mmbrx106 1000 () norm 0 0 1-mmbrx107 0.5 () norm 0 0 1-mmbrx108
+0 () norm 0 0 1-mmbrx109 123 () norm 0 0 1-mmbrx110 24 () norm 0 0
+1-mmbrx111 0 () norm 0 0 1-mmbrx112 100 () norm 0 0 1-mmbrx113 100
+() norm 0 0 1-mmbrx114 0 () norm 0 0 1-mmbrx115 0 () norm 0 0 1-mmbrx116
+0 () norm 0 0 1-mmbrx117 0 () norm 0 0 1-mmbrx118 0 () norm 0 0 1-mmbrx119
+24 () norm 0 0 1-mmbrx120 123 () norm 0 0 1-mmbrx121 0.25 () norm 0
+0 1-mmbrx122 1 () norm 0 0 1-mmbrx123 1 () norm 0 0 1-mmbrx124 4 ()
+norm 0 0 1-mmbrx125 0 () norm 0 0 1-mmbrx126 0 () norm 0 0 1-mmbrx127
+80 () norm 0 0 1-mmbrx128 0 () norm 0 0 1-mmbrx129 1 () norm 0 0 1-mmbrx130
+0 () norm 0 0 1-mmbrx131 1 () norm 0 0 1-mmbrx132 1 () norm 0 0 1-mmbrx133
+130 () norm 0 0 1-mmbrx134 0 () norm 0 0 1-mmbrx135 1 () norm 0 0 1-mmbrx136
+0 () norm 0 0 1-mmbrx137 1 () norm 0 0 1-mmbrx138 1 () norm 0 0 1-mmbrx139
+0 () norm 0 0 1-mmbrx140 0.76 () norm 0 0 1-mmbrx141 0.76 () norm 0
+0 1-mmbrx142 20 () norm 0 0 1-mmbrx143 2 () norm 0 0 1-mmbrx144 0 ()
+norm 0 0 1-mmbrx145 0 () norm 0 0 1-mmbrx146 0 () norm 0 0 1-mmbrx147
+0 () norm 0 0 1-mmbrx148 0 () norm 0 0 1-mmbrx149 1 () norm 0 0 1-mmbrx150
+0 () norm 0 0 1-mmbrx151 0.4 () norm 0 0 1-mmbrx152 0 () norm 0 0 1-mmbrx153
+0 () norm 0 0 1-mmbrx154 0 () norm 0 0 1-mmbrx155 0 () norm 0 0 1-mmbrx156
+0 () norm 0 0 1-mmbrx157 0 () norm 0 0 1-mmbrx158 0 () norm 0 0 1-mmbrx159
+0 () norm 0 0 1-mmbrx160 22000 () norm 0 0 1-mmbrx161 1 () norm 0 0
+1-mmbrx162 0 () norm 0 0 1-mmbrx163 1 () norm 0 0 1-mmbrx164 130 ()
+norm 0 0 1-mmbrx165 0 () norm 0 0 1-mmbrx166 0 () norm 0 0 1-mmbrx167
+1 () norm 0 0 1-mmbrx168 1 () norm 0 0 1-mmbrx169 0 () norm 0 0 1-mmbrx170
+0 () norm 0 0 1-mmbrx171 1 () norm 0 0 1-mmbrx172 0 () norm 0 0 1-mmbrx173
+0 () norm 0 0 1-mmbrx174 11 () norm 0 0 1-mmbrx175 1 () norm 0 0 1-mmbrx176
+1 () norm 0 0 1-mmbrx177 50 () norm 0 0 1-mmbrx178 2 () norm 0 0 1-mmbrx179
+0 () norm 0 0 1-mmbrx180 0 () norm 0 0 1-mmbrx181 0 () norm 0 0 1-mmbrx182
+0 () norm 0 0 1-mmbrx183 0 () norm 0 0 1-mmbrx184 0 () norm 0 0 1-mmbrx185
+0 () norm 0 0 1-mmbrx186 0 () norm 0 0 1-mmbrx187 0 () norm 0 0 1-mmbrx188
+0 () norm 0 0 1-mmbrx189 0 () norm 0 0 1-mmbrx190 0 () norm 0 0 1-mmbrx191
+0 () norm 0 0 1-mmbrx192 0 () norm 0 0 1-mmbrx193 0 () norm 0 0 1-mmbrx194
+100 () norm 0 0 1-mmbrx195 0 () norm 0 0 1-mmbrx196 0 () norm 0 0 1-mmbrx197
+0 () norm 0 0 1-mmbrx198 0 () norm 0 0 1-mmbrx199 0 () norm 0 0 1-mmbrx200
+0 () norm 0 0 1-mmbrx201 0 () norm 0 0 1-mmbrx202 0 () norm 0 0 1-mmbrx203
+0 () norm 0 0 1-mmbrx204 0 () norm 0 0 1-mmbrx205 0 () norm 0 0 1-mmbrx206
+47.4929 () norm 0 0 1-mmbrx207 1.13386 () norm 0 0 1-mmbrx208 0 ()
+norm 0 0 1-mmbrx209 0 () norm 0 0 1-mmbrx210 -1 () norm 0 0 1-mmbrx211
+0 () norm 0 0 1-mmbrx212 0 () norm 0 0 1-mmbrx213 9 () norm 0 0 1-mmbrx214
+3 () norm 0 0 1-mmbrx215 0 () norm 0 0 1-mmbrx216 0 () norm 0 0 1-mmbrx217
+0 () norm 0 0 1-mmbrx218 0 () norm 0 0 1-mmbrx219 0 () norm 0 0 1-mmbrx220
+0 () norm 0 0 1-mmbrx221 0 () norm 0 0 1-mmbrx222 0 () norm 0 0 1-mmbrx223
+0 () norm 0 0 1-mmbrx224 0 () norm 0 0 1-mmbrx225 0 () norm 0 0 1-mmbrx226
+0 () norm 0 0 1-mmbrx227 0 () norm 0 0 1-mmbrx228 0 () norm 0 0 1-mmbrx229
+0 () norm 0 0 1-mmbrx230 0 () norm 0 0 1-mmbrx231 0 () norm 0 0 1-mmbrx232
+0 () norm 0 0 1-mmbrx233 0 () norm 0 0 1-mmbrx234 0 () norm 0 0 1-mmbrx235
+0 () norm 0 0 1-mmbrx236 0 () norm 0 0 1-mmbrx237 0 () norm 0 0 1-mmbrx238
+0 () norm 0 0 1-mmbrx239 0 () norm 0 0 1-mmbrx240 0 () norm 0 0 1-mmbrx241
+0 () norm 0 0 1-mmbrx242 1 () norm 0 0 1-mmbrx243 1 () norm 0 0 1-mmbrx244
+0 () norm 0 0 1-mmbrx245 1 () arr 0 0 1-mmbray1 () arr 0 0 1-mmbray2
+() norm 0 0 1-revrx1 100 () norm 0 0 1-revrx2 83.2677 () norm 0 0 1-revrx3
+5000 () norm 0 0 1-revrx4 96 () norm 0 0 1-revrx5 1;
+22 plain-gtr1 0 0 0 () norm 0 0 1-mmbrx1 293.665 () norm 0 0 1-mmbrx2
+0.924265 () norm 0 0 1-mmbrx3 0.76378 () norm 0 0 1-mmbrx4 0.385827
+() norm 0 0 1-mmbrx5 333.71 () norm 0 0 1-mmbrx6 0.0210298 () norm
+0 0 1-mmbrx7 1 () norm 0 0 1-mmbrx8 2.5998 () norm 0 0 1-mmbrx9 3 ()
+norm 0 0 1-mmbrx10 4 () norm 0 0 1-mmbrx11 0 () norm 0 0 1-mmbrx12
+8.06299 () norm 0 0 1-mmbrx13 0 () norm 0 0 1-mmbrx14 12 () norm 0
+0 1-mmbrx15 1 () norm 0 0 1-mmbrx16 4 () norm 0 0 1-mmbrx17 16.376
+() norm 0 0 1-mmbrx18 2.30606 () norm 0 0 1-mmbrx19 1 () norm 0 0 1-mmbrx20
+-3.70079 () norm 0 0 1-mmbrx21 0.187333 () norm 0 0 1-mmbrx22 -0.0833333
+() norm 0 0 1-mmbrx23 0 () norm 0 0 1-mmbrx24 2 () norm 0 0 1-mmbrx25
+1 () norm 0 0 1-mmbrx26 2 () norm 0 0 1-mmbrx27 1 () norm 0 0 1-mmbrx28
+2 () norm 0 0 1-mmbrx29 -12 () norm 0 0 1-mmbrx30 0 () norm 0 0 1-mmbrx31
+0.683333 () norm 0 0 1-mmbrx32 1.15 () norm 0 0 1-mmbrx33 0 () norm
+0 0 1-mmbrx34 1 () norm 0 0 1-mmbrx35 60 () norm 0 0 1-mmbrx36 0.666667
+() norm 0 0 1-mmbrx37 0 () norm 0 0 1-mmbrx38 1 () norm 0 0 1-mmbrx39
+4 () norm 0 0 1-mmbrx40 0.0724409 () norm 0 0 1-mmbrx41 40 () norm
+0 0 1-mmbrx42 12 () norm 0 0 1-mmbrx43 0 () norm 0 0 1-mmbrx44 0 ()
+norm 0 0 1-mmbrx45 -0.316667 () norm 0 0 1-mmbrx46 0.83 () norm 0 0
+1-mmbrx47 0.0570833 () norm 0 0 1-mmbrx48 0 () norm 0 0 1-mmbrx49 1
+() norm 0 0 1-mmbrx50 15 () norm 0 0 1-mmbrx51 103 () norm 0 0 1-mmbrx52
+2 () norm 0 0 1-mmbrx53 0 () norm 0 0 1-mmbrx54 0.52 () norm 0 0 1-mmbrx55
+2 () norm 0 0 1-mmbrx56 1.004 () norm 0 0 1-mmbrx57 70 () norm 0 0
+1-mmbrx58 0 () norm 0 0 1-mmbrx59 1.002 () norm 0 0 1-mmbrx60 4000
+() norm 0 0 1-mmbrx61 0 () norm 0 0 1-mmbrx62 0 () norm 0 0 1-mmbrx63
+0 () norm 0 0 1-mmbrx64 0.88 () norm 0 0 1-mmbrx65 10 () norm 0 0 1-mmbrx66
+2 () norm 0 0 1-mmbrx67 0.0496063 () norm 0 0 1-mmbrx68 0 () norm 0
+0 1-mmbrx69 30 () norm 0 0 1-mmbrx70 0.35 () norm 0 0 1-mmbrx71 300
+() norm 0 0 1-mmbrx72 0.15 () norm 0 0 1-mmbrx73 -0.383333 () norm
+0 0 1-mmbrx74 0 () norm 0 0 1-mmbrx75 0.6 () norm 0 0 1-mmbrx76 120
+() norm 0 0 1-mmbrx77 1 () norm 0 0 1-mmbrx78 120 () norm 0 0 1-mmbrx79
+1 () norm 0 0 1-mmbrx80 0 () norm 0 0 1-mmbrx81 0 () norm 0 0 1-mmbrx82
+0 () norm 0 0 1-mmbrx83 0 () norm 0 0 1-mmbrx84 0 () norm 0 0 1-mmbrx85
+0 () norm 0 0 1-mmbrx86 0.583333 () norm 0 0 1-mmbrx87 0 () norm 0
+0 1-mmbrx88 0.5 () norm 0 0 1-mmbrx89 0 () norm 0 0 1-mmbrx90 -0.433333
+() norm 0 0 1-mmbrx91 1 () norm 0 0 1-mmbrx92 8 () norm 0 0 1-mmbrx93
+0.999 () norm 0 0 1-mmbrx94 2 () norm 0 0 1-mmbrx95 1 () norm 0 0 1-mmbrx96
+127 () norm 0 0 1-mmbrx97 -0.116667 () norm 0 0 1-mmbrx98 -0.133333
+() norm 0 0 1-mmbrx99 0 () norm 0 0 1-mmbrx100 0.0015 () norm 0 0 1-mmbrx101
+0 () norm 0 0 1-mmbrx102 1 () norm 0 0 1-mmbrx103 127 () norm 0 0 1-mmbrx104
+11023.6 () norm 0 0 1-mmbrx105 12000 () norm 0 0 1-mmbrx106 260 ()
+norm 0 0 1-mmbrx107 1 () norm 0 0 1-mmbrx108 0 () norm 0 0 1-mmbrx109
+123 () norm 0 0 1-mmbrx110 24 () norm 0 0 1-mmbrx111 0.05 () norm 0
+0 1-mmbrx112 30 () norm 0 0 1-mmbrx113 100 () norm 0 0 1-mmbrx114 0
+() norm 0 0 1-mmbrx115 0 () norm 0 0 1-mmbrx116 0 () norm 0 0 1-mmbrx117
+-0.05 () norm 0 0 1-mmbrx118 0 () norm 0 0 1-mmbrx119 24 () norm 0
+0 1-mmbrx120 123 () norm 0 0 1-mmbrx121 0.25 () norm 0 0 1-mmbrx122
+0 () norm 0 0 1-mmbrx123 0 () norm 0 0 1-mmbrx124 4 () norm 0 0 1-mmbrx125
+0 () norm 0 0 1-mmbrx126 0 () norm 0 0 1-mmbrx127 80 () norm 0 0 1-mmbrx128
+0 () norm 0 0 1-mmbrx129 1 () norm 0 0 1-mmbrx130 -0.0005 () norm 0
+0 1-mmbrx131 1 () norm 0 0 1-mmbrx132 1 () norm 0 0 1-mmbrx133 130
+() norm 0 0 1-mmbrx134 0 () norm 0 0 1-mmbrx135 1 () norm 0 0 1-mmbrx136
+0 () norm 0 0 1-mmbrx137 1 () norm 0 0 1-mmbrx138 0.645669 () norm
+0 0 1-mmbrx139 0.99 () norm 0 0 1-mmbrx140 0.78 () norm 0 0 1-mmbrx141
+0.73 () norm 0 0 1-mmbrx142 41 () norm 0 0 1-mmbrx143 0 () norm 0 0
+1-mmbrx144 5 () norm 0 0 1-mmbrx145 1 () norm 0 0 1-mmbrx146 -0.0005
+() norm 0 0 1-mmbrx147 0 () norm 0 0 1-mmbrx148 1 () norm 0 0 1-mmbrx149
+18 () norm 0 0 1-mmbrx150 -0.05 () norm 0 0 1-mmbrx151 0.25 () norm
+0 0 1-mmbrx152 0 () norm 0 0 1-mmbrx153 1 () norm 0 0 1-mmbrx154 0
+() norm 0 0 1-mmbrx155 0.0166667 () norm 0 0 1-mmbrx156 0 () norm 0
+0 1-mmbrx157 0.8 () norm 0 0 1-mmbrx158 5 () norm 0 0 1-mmbrx159 0
+() norm 0 0 1-mmbrx160 10236.2 () norm 0 0 1-mmbrx161 0.89 () norm
+0 0 1-mmbrx162 0 () norm 0 0 1-mmbrx163 1 () norm 0 0 1-mmbrx164 130
+() norm 0 0 1-mmbrx165 0 () norm 0 0 1-mmbrx166 0 () norm 0 0 1-mmbrx167
+2 () norm 0 0 1-mmbrx168 2 () norm 0 0 1-mmbrx169 0 () norm 0 0 1-mmbrx170
+0 () norm 0 0 1-mmbrx171 0.6 () norm 0 0 1-mmbrx172 0 () norm 0 0 1-mmbrx173
+1 () norm 0 0 1-mmbrx174 -6 () norm 0 0 1-mmbrx175 1 () norm 0 0 1-mmbrx176
+1 () norm 0 0 1-mmbrx177 50 () norm 0 0 1-mmbrx178 2 () norm 0 0 1-mmbrx179
+0 () norm 0 0 1-mmbrx180 0 () norm 0 0 1-mmbrx181 0 () norm 0 0 1-mmbrx182
+0 () norm 0 0 1-mmbrx183 0 () norm 0 0 1-mmbrx184 0 () norm 0 0 1-mmbrx185
+0 () norm 0 0 1-mmbrx186 0 () norm 0 0 1-mmbrx187 0 () norm 0 0 1-mmbrx188
+0 () norm 0 0 1-mmbrx189 0 () norm 0 0 1-mmbrx190 0 () norm 0 0 1-mmbrx191
+0 () norm 0 0 1-mmbrx192 0 () norm 0 0 1-mmbrx193 0 () norm 0 0 1-mmbrx194
+100 () norm 0 0 1-mmbrx195 0 () norm 0 0 1-mmbrx196 0 () norm 0 0 1-mmbrx197
+0 () norm 0 0 1-mmbrx198 0 () norm 0 0 1-mmbrx199 0 () norm 0 0 1-mmbrx200
+0 () norm 0 0 1-mmbrx201 0 () norm 0 0 1-mmbrx202 0 () norm 0 0 1-mmbrx203
+0 () norm 0 0 1-mmbrx204 0 () norm 0 0 1-mmbrx205 0 () norm 0 0 1-mmbrx206
+160 () norm 0 0 1-mmbrx207 1 () norm 0 0 1-mmbrx208 0 () norm 0 0 1-mmbrx209
+0 () norm 0 0 1-mmbrx210 2 () norm 0 0 1-mmbrx211 0 () norm 0 0 1-mmbrx212
+0 () norm 0 0 1-mmbrx213 9 () norm 0 0 1-mmbrx214 1 () norm 0 0 1-mmbrx215
+0 () norm 0 0 1-mmbrx216 0 () norm 0 0 1-mmbrx217 0 () norm 0 0 1-mmbrx218
+0 () norm 0 0 1-mmbrx219 0 () norm 0 0 1-mmbrx220 0 () norm 0 0 1-mmbrx221
+0 () norm 0 0 1-mmbrx222 0 () norm 0 0 1-mmbrx223 0 () norm 0 0 1-mmbrx224
+0 () norm 0 0 1-mmbrx225 0 () norm 0 0 1-mmbrx226 0 () norm 0 0 1-mmbrx227
+0 () norm 0 0 1-mmbrx228 0 () norm 0 0 1-mmbrx229 0 () norm 0 0 1-mmbrx230
+0 () norm 0 0 1-mmbrx231 0 () norm 0 0 1-mmbrx232 0 () norm 0 0 1-mmbrx233
+0 () norm 0 0 1-mmbrx234 0 () norm 0 0 1-mmbrx235 0 () norm 0 0 1-mmbrx236
+0 () norm 0 0 1-mmbrx237 0 () norm 0 0 1-mmbrx238 0 () norm 0 0 1-mmbrx239
+0 () norm 0 0 1-mmbrx240 0 () norm 0 0 1-mmbrx241 0 () norm 0 0 1-mmbrx242
+1 () norm 0 0 1-mmbrx243 0 () norm 0 0 1-mmbrx244 0 () norm 0 0 1-mmbrx245
+1 () arr 0 0 1-mmbray1 () arr 0 0 1-mmbray2 () norm 0 0 1-revrx1 93.7008
+() norm 0 0 1-revrx2 82.874 () norm 0 0 1-revrx3 4052.36 () norm 0
+0 1-revrx4 52 () norm 0 0 1-revrx5 1;
+23 gtr-pno-2 0 0 0 () norm 0 0 1-mmbrx1 130.813 () norm 0 0 1-mmbrx2
+0.961466 () norm 0 0 1-mmbrx3 0.905512 () norm 0 0 1-mmbrx4 0.645161
+() norm 0 0 1-mmbrx5 261.626 () norm 0 0 1-mmbrx6 0.125984 () norm
+0 0 1-mmbrx7 1 () norm 0 0 1-mmbrx8 2.19685 () norm 0 0 1-mmbrx9 2.64567
+() norm 0 0 1-mmbrx10 3 () norm 0 0 1-mmbrx11 0 () norm 0 0 1-mmbrx12
+0 () norm 0 0 1-mmbrx13 0 () norm 0 0 1-mmbrx14 12 () norm 0 0 1-mmbrx15
+1 () norm 0 0 1-mmbrx16 -24 () norm 0 0 1-mmbrx17 40.565 () norm 0
+0 1-mmbrx18 129.258 () norm 0 0 1-mmbrx19 8 () norm 0 0 1-mmbrx20 0.551181
+() norm 0 0 1-mmbrx21 0.159 () norm 0 0 1-mmbrx22 0 () norm 0 0 1-mmbrx23
+0 () norm 0 0 1-mmbrx24 40 () norm 0 0 1-mmbrx25 0.7 () norm 0 0 1-mmbrx26
+3 () norm 0 0 1-mmbrx27 1 () norm 0 0 1-mmbrx28 2 () norm 0 0 1-mmbrx29
+-24 () norm 0 0 1-mmbrx30 0 () norm 0 0 1-mmbrx31 0 () norm 0 0 1-mmbrx32
+1 () norm 0 0 1-mmbrx33 0 () norm 0 0 1-mmbrx34 1 () norm 0 0 1-mmbrx35
+390 () norm 0 0 1-mmbrx36 0 () norm 0 0 1-mmbrx37 -0.12 () norm 0 0
+1-mmbrx38 1 () norm 0 0 1-mmbrx39 0 () norm 0 0 1-mmbrx40 0.0188976
+() norm 0 0 1-mmbrx41 572 () norm 0 0 1-mmbrx42 12 () norm 0 0 1-mmbrx43
+0 () norm 0 0 1-mmbrx44 0 () norm 0 0 1-mmbrx45 -0.266667 () norm 0
+0 1-mmbrx46 0.7 () norm 0 0 1-mmbrx47 0.0791667 () norm 0 0 1-mmbrx48
+0 () norm 0 0 1-mmbrx49 1 () norm 0 0 1-mmbrx50 7 () norm 0 0 1-mmbrx51
+65 () norm 0 0 1-mmbrx52 4 () norm 0 0 1-mmbrx53 1 () norm 0 0 1-mmbrx54
+0 () norm 0 0 1-mmbrx55 0.1 () norm 0 0 1-mmbrx56 0.5 () norm 0 0 1-mmbrx57
+120 () norm 0 0 1-mmbrx58 1 () norm 0 0 1-mmbrx59 2 () norm 0 0 1-mmbrx60
+800 () norm 0 0 1-mmbrx61 0 () norm 0 0 1-mmbrx62 0 () norm 0 0 1-mmbrx63
+0 () norm 0 0 1-mmbrx64 2 () norm 0 0 1-mmbrx65 0 () norm 0 0 1-mmbrx66
+2 () norm 0 0 1-mmbrx67 0 () norm 0 0 1-mmbrx68 0 () norm 0 0 1-mmbrx69
+120 () norm 0 0 1-mmbrx70 0.3 () norm 0 0 1-mmbrx71 0 () norm 0 0 1-mmbrx72
+0.05 () norm 0 0 1-mmbrx73 0 () norm 0 0 1-mmbrx74 0 () norm 0 0 1-mmbrx75
+0 () norm 0 0 1-mmbrx76 120 () norm 0 0 1-mmbrx77 0.9 () norm 0 0 1-mmbrx78
+400 () norm 0 0 1-mmbrx79 1 () norm 0 0 1-mmbrx80 0 () norm 0 0 1-mmbrx81
+0 () norm 0 0 1-mmbrx82 0 () norm 0 0 1-mmbrx83 0 () norm 0 0 1-mmbrx84
+0 () norm 0 0 1-mmbrx85 0.075 () norm 0 0 1-mmbrx86 0.075 () norm 0
+0 1-mmbrx87 0 () norm 0 0 1-mmbrx88 0.5 () norm 0 0 1-mmbrx89 0.216667
+() norm 0 0 1-mmbrx90 0 () norm 0 0 1-mmbrx91 1 () norm 0 0 1-mmbrx92
+0 () norm 0 0 1-mmbrx93 0.985 () norm 0 0 1-mmbrx94 5.5 () norm 0 0
+1-mmbrx95 1 () norm 0 0 1-mmbrx96 127 () norm 0 0 1-mmbrx97 0 () norm
+0 0 1-mmbrx98 0 () norm 0 0 1-mmbrx99 0 () norm 0 0 1-mmbrx100 0 ()
+norm 0 0 1-mmbrx101 0 () norm 0 0 1-mmbrx102 1 () norm 0 0 1-mmbrx103
+127 () norm 0 0 1-mmbrx104 9606.3 () norm 0 0 1-mmbrx105 12000 () norm
+0 0 1-mmbrx106 1000 () norm 0 0 1-mmbrx107 0.5 () norm 0 0 1-mmbrx108
+0 () norm 0 0 1-mmbrx109 123 () norm 0 0 1-mmbrx110 24 () norm 0 0
+1-mmbrx111 0 () norm 0 0 1-mmbrx112 100 () norm 0 0 1-mmbrx113 100
+() norm 0 0 1-mmbrx114 0 () norm 0 0 1-mmbrx115 0 () norm 0 0 1-mmbrx116
+0 () norm 0 0 1-mmbrx117 0 () norm 0 0 1-mmbrx118 0 () norm 0 0 1-mmbrx119
+24 () norm 0 0 1-mmbrx120 123 () norm 0 0 1-mmbrx121 0.25 () norm 0
+0 1-mmbrx122 1 () norm 0 0 1-mmbrx123 1 () norm 0 0 1-mmbrx124 8 ()
+norm 0 0 1-mmbrx125 0 () norm 0 0 1-mmbrx126 0 () norm 0 0 1-mmbrx127
+80 () norm 0 0 1-mmbrx128 0 () norm 0 0 1-mmbrx129 0.9 () norm 0 0
+1-mmbrx130 0 () norm 0 0 1-mmbrx131 1 () norm 0 0 1-mmbrx132 1 () norm
+0 0 1-mmbrx133 130 () norm 0 0 1-mmbrx134 0 () norm 0 0 1-mmbrx135
+1 () norm 0 0 1-mmbrx136 0 () norm 0 0 1-mmbrx137 1 () norm 0 0 1-mmbrx138
+0.425197 () norm 0 0 1-mmbrx139 0.75 () norm 0 0 1-mmbrx140 0.78 ()
+norm 0 0 1-mmbrx141 0.76 () norm 0 0 1-mmbrx142 20 () norm 0 0 1-mmbrx143
+0.005 () norm 0 0 1-mmbrx144 4 () norm 0 0 1-mmbrx145 1 () norm 0 0
+1-mmbrx146 0 () norm 0 0 1-mmbrx147 0 () norm 0 0 1-mmbrx148 1 () norm
+0 0 1-mmbrx149 13 () norm 0 0 1-mmbrx150 0 () norm 0 0 1-mmbrx151 0.4
+() norm 0 0 1-mmbrx152 0 () norm 0 0 1-mmbrx153 1 () norm 0 0 1-mmbrx154
+0 () norm 0 0 1-mmbrx155 0 () norm 0 0 1-mmbrx156 0 () norm 0 0 1-mmbrx157
+0 () norm 0 0 1-mmbrx158 0 () norm 0 0 1-mmbrx159 0 () norm 0 0 1-mmbrx160
+22000 () norm 0 0 1-mmbrx161 1 () norm 0 0 1-mmbrx162 0 () norm 0 0
+1-mmbrx163 1 () norm 0 0 1-mmbrx164 130 () norm 0 0 1-mmbrx165 0 ()
+norm 0 0 1-mmbrx166 0 () norm 0 0 1-mmbrx167 1 () norm 0 0 1-mmbrx168
+1 () norm 0 0 1-mmbrx169 0 () norm 0 0 1-mmbrx170 0 () norm 0 0 1-mmbrx171
+1 () norm 0 0 1-mmbrx172 0 () norm 0 0 1-mmbrx173 0 () norm 0 0 1-mmbrx174
+11 () norm 0 0 1-mmbrx175 1 () norm 0 0 1-mmbrx176 1 () norm 0 0 1-mmbrx177
+50 () norm 0 0 1-mmbrx178 2 () norm 0 0 1-mmbrx179 0 () norm 0 0 1-mmbrx180
+0 () norm 0 0 1-mmbrx181 0 () norm 0 0 1-mmbrx182 0 () norm 0 0 1-mmbrx183
+0 () norm 0 0 1-mmbrx184 0 () norm 0 0 1-mmbrx185 0 () norm 0 0 1-mmbrx186
+0 () norm 0 0 1-mmbrx187 0 () norm 0 0 1-mmbrx188 0 () norm 0 0 1-mmbrx189
+0 () norm 0 0 1-mmbrx190 0 () norm 0 0 1-mmbrx191 0 () norm 0 0 1-mmbrx192
+0 () norm 0 0 1-mmbrx193 0 () norm 0 0 1-mmbrx194 100 () norm 0 0 1-mmbrx195
+0 () norm 0 0 1-mmbrx196 0 () norm 0 0 1-mmbrx197 0 () norm 0 0 1-mmbrx198
+0 () norm 0 0 1-mmbrx199 0 () norm 0 0 1-mmbrx200 0 () norm 0 0 1-mmbrx201
+0 () norm 0 0 1-mmbrx202 0 () norm 0 0 1-mmbrx203 0 () norm 0 0 1-mmbrx204
+0 () norm 0 0 1-mmbrx205 0 () norm 0 0 1-mmbrx206 160 () norm 0 0 1-mmbrx207
+1 () norm 0 0 1-mmbrx208 0 () norm 0 0 1-mmbrx209 0 () norm 0 0 1-mmbrx210
+-1 () norm 0 0 1-mmbrx211 0 () norm 0 0 1-mmbrx212 0 () norm 0 0 1-mmbrx213
+9 () norm 0 0 1-mmbrx214 3 () norm 0 0 1-mmbrx215 0 () norm 0 0 1-mmbrx216
+0 () norm 0 0 1-mmbrx217 0 () norm 0 0 1-mmbrx218 0 () norm 0 0 1-mmbrx219
+0 () norm 0 0 1-mmbrx220 0 () norm 0 0 1-mmbrx221 0 () norm 0 0 1-mmbrx222
+0 () norm 0 0 1-mmbrx223 0 () norm 0 0 1-mmbrx224 0 () norm 0 0 1-mmbrx225
+0 () norm 0 0 1-mmbrx226 0 () norm 0 0 1-mmbrx227 0 () norm 0 0 1-mmbrx228
+0 () norm 0 0 1-mmbrx229 0 () norm 0 0 1-mmbrx230 0 () norm 0 0 1-mmbrx231
+0 () norm 0 0 1-mmbrx232 0 () norm 0 0 1-mmbrx233 0 () norm 0 0 1-mmbrx234
+0 () norm 0 0 1-mmbrx235 0 () norm 0 0 1-mmbrx236 0 () norm 0 0 1-mmbrx237
+0 () norm 0 0 1-mmbrx238 0 () norm 0 0 1-mmbrx239 0 () norm 0 0 1-mmbrx240
+0 () norm 0 0 1-mmbrx241 0 () norm 0 0 1-mmbrx242 1 () norm 0 0 1-mmbrx243
+1 () norm 0 0 1-mmbrx244 0 () norm 0 0 1-mmbrx245 1 () arr 0 0 1-mmbray1
+() arr 0 0 1-mmbray2 () norm 0 0 1-revrx1 96.8504 () norm 0 0 1-revrx2
+83.2677 () norm 0 0 1-revrx3 5000 () norm 0 0 1-revrx4 76 () norm 0
+0 1-revrx5 1;
+24 steel-string 0 0 0 () norm 0 0 1-mmbrx1 290.838 () norm 0 0 1-mmbrx2
+0.952222 () norm 0 0 1-mmbrx3 0.952756 () norm 0 0 1-mmbrx4 -0.889764
+() norm 0 0 1-mmbrx5 0 () norm 0 0 1-mmbrx6 0 () norm 0 0 1-mmbrx7
+1 () norm 0 0 1-mmbrx8 1 () norm 0 0 1-mmbrx9 3 () norm 0 0 1-mmbrx10
+4 () norm 0 0 1-mmbrx11 0 () norm 0 0 1-mmbrx12 0 () norm 0 0 1-mmbrx13
+0 () norm 0 0 1-mmbrx14 0 () norm 0 0 1-mmbrx15 0 () norm 0 0 1-mmbrx16
+0 () norm 0 0 1-mmbrx17 5 () norm 0 0 1-mmbrx18 8.31299 () norm 0 0
+1-mmbrx19 1 () norm 0 0 1-mmbrx20 0 () norm 0 0 1-mmbrx21 0.1 () norm
+0 0 1-mmbrx22 0 () norm 0 0 1-mmbrx23 0 () norm 0 0 1-mmbrx24 1 ()
+norm 0 0 1-mmbrx25 0.5 () norm 0 0 1-mmbrx26 58 () norm 0 0 1-mmbrx27
+1 () norm 0 0 1-mmbrx28 2 () norm 0 0 1-mmbrx29 -9 () norm 0 0 1-mmbrx30
+0 () norm 0 0 1-mmbrx31 -0.133333 () norm 0 0 1-mmbrx32 1 () norm 0
+0 1-mmbrx33 0 () norm 0 0 1-mmbrx34 1 () norm 0 0 1-mmbrx35 300 ()
+norm 0 0 1-mmbrx36 0 () norm 0 0 1-mmbrx37 0 () norm 0 0 1-mmbrx38
+1 () norm 0 0 1-mmbrx39 0 () norm 0 0 1-mmbrx40 0.011811 () norm 0
+0 1-mmbrx41 50 () norm 0 0 1-mmbrx42 0 () norm 0 0 1-mmbrx43 0 () norm
+0 0 1-mmbrx44 0 () norm 0 0 1-mmbrx45 0 () norm 0 0 1-mmbrx46 1 ()
+norm 0 0 1-mmbrx47 1.20833 () norm 0 0 1-mmbrx48 0 () norm 0 0 1-mmbrx49
+1 () norm 0 0 1-mmbrx50 6 () norm 0 0 1-mmbrx51 62 () norm 0 0 1-mmbrx52
+0.5 () norm 0 0 1-mmbrx53 1 () norm 0 0 1-mmbrx54 0.3 () norm 0 0 1-mmbrx55
+0.74 () norm 0 0 1-mmbrx56 3 () norm 0 0 1-mmbrx57 21 () norm 0 0 1-mmbrx58
+0 () norm 0 0 1-mmbrx59 6 () norm 0 0 1-mmbrx60 4000 () norm 0 0 1-mmbrx61
+0 () norm 0 0 1-mmbrx62 0 () norm 0 0 1-mmbrx63 0 () norm 0 0 1-mmbrx64
+2 () norm 0 0 1-mmbrx65 0 () norm 0 0 1-mmbrx66 1 () norm 0 0 1-mmbrx67
+0 () norm 0 0 1-mmbrx68 0 () norm 0 0 1-mmbrx69 120 () norm 0 0 1-mmbrx70
+0.3 () norm 0 0 1-mmbrx71 0 () norm 0 0 1-mmbrx72 0 () norm 0 0 1-mmbrx73
+0 () norm 0 0 1-mmbrx74 0 () norm 0 0 1-mmbrx75 1 () norm 0 0 1-mmbrx76
+120 () norm 0 0 1-mmbrx77 1 () norm 0 0 1-mmbrx78 120 () norm 0 0 1-mmbrx79
+1 () norm 0 0 1-mmbrx80 0 () norm 0 0 1-mmbrx81 0 () norm 0 0 1-mmbrx82
+0 () norm 0 0 1-mmbrx83 0 () norm 0 0 1-mmbrx84 0 () norm 0 0 1-mmbrx85
+0 () norm 0 0 1-mmbrx86 0.425 () norm 0 0 1-mmbrx87 0 () norm 0 0 1-mmbrx88
+0.69 () norm 0 0 1-mmbrx89 0.116667 () norm 0 0 1-mmbrx90 -0.116667
+() norm 0 0 1-mmbrx91 1 () norm 0 0 1-mmbrx92 2 () norm 0 0 1-mmbrx93
+1 () norm 0 0 1-mmbrx94 13.5 () norm 0 0 1-mmbrx95 1 () norm 0 0 1-mmbrx96
+127 () norm 0 0 1-mmbrx97 0 () norm 0 0 1-mmbrx98 0 () norm 0 0 1-mmbrx99
+0 () norm 0 0 1-mmbrx100 0 () norm 0 0 1-mmbrx101 0 () norm 0 0 1-mmbrx102
+1 () norm 0 0 1-mmbrx103 127 () norm 0 0 1-mmbrx104 18267.7 () norm
+0 0 1-mmbrx105 15000 () norm 0 0 1-mmbrx106 1500 () norm 0 0 1-mmbrx107
+0.5 () norm 0 0 1-mmbrx108 0 () norm 0 0 1-mmbrx109 123 () norm 0 0
+1-mmbrx110 24 () norm 0 0 1-mmbrx111 0 () norm 0 0 1-mmbrx112 5 ()
+norm 0 0 1-mmbrx113 83 () norm 0 0 1-mmbrx114 0.03 () norm 0 0 1-mmbrx115
+-0.133333 () norm 0 0 1-mmbrx116 0 () norm 0 0 1-mmbrx117 0 () norm
+0 0 1-mmbrx118 -0.0105 () norm 0 0 1-mmbrx119 24 () norm 0 0 1-mmbrx120
+123 () norm 0 0 1-mmbrx121 0.25 () norm 0 0 1-mmbrx122 0 () norm 0
+0 1-mmbrx123 1 () norm 0 0 1-mmbrx124 4 () norm 0 0 1-mmbrx125 0 ()
+norm 0 0 1-mmbrx126 0 () norm 0 0 1-mmbrx127 80 () norm 0 0 1-mmbrx128
+0 () norm 0 0 1-mmbrx129 0.8 () norm 0 0 1-mmbrx130 0 () norm 0 0 1-mmbrx131
+1 () norm 0 0 1-mmbrx132 1 () norm 0 0 1-mmbrx133 130 () norm 0 0 1-mmbrx134
+0 () norm 0 0 1-mmbrx135 1 () norm 0 0 1-mmbrx136 0 () norm 0 0 1-mmbrx137
+0.75 () norm 0 0 1-mmbrx138 0.5 () norm 0 0 1-mmbrx139 1.07 () norm
+0 0 1-mmbrx140 0.8 () norm 0 0 1-mmbrx141 0.76 () norm 0 0 1-mmbrx142
+44 () norm 0 0 1-mmbrx143 1 () norm 0 0 1-mmbrx144 3 () norm 0 0 1-mmbrx145
+1 () norm 0 0 1-mmbrx146 0 () norm 0 0 1-mmbrx147 0 () norm 0 0 1-mmbrx148
+1 () norm 0 0 1-mmbrx149 6 () norm 0 0 1-mmbrx150 0 () norm 0 0 1-mmbrx151
+0.4 () norm 0 0 1-mmbrx152 0 () norm 0 0 1-mmbrx153 2 () norm 0 0 1-mmbrx154
+0 () norm 0 0 1-mmbrx155 0 () norm 0 0 1-mmbrx156 0 () norm 0 0 1-mmbrx157
+0.45 () norm 0 0 1-mmbrx158 5 () norm 0 0 1-mmbrx159 0 () norm 0 0
+1-mmbrx160 22000 () norm 0 0 1-mmbrx161 0.74 () norm 0 0 1-mmbrx162
+0 () norm 0 0 1-mmbrx163 1 () norm 0 0 1-mmbrx164 130 () norm 0 0 1-mmbrx165
+0 () norm 0 0 1-mmbrx166 0 () norm 0 0 1-mmbrx167 2 () norm 0 0 1-mmbrx168
+2 () norm 0 0 1-mmbrx169 0 () norm 0 0 1-mmbrx170 0 () norm 0 0 1-mmbrx171
+0.6 () norm 0 0 1-mmbrx172 0 () norm 0 0 1-mmbrx173 0 () norm 0 0 1-mmbrx174
+11 () norm 0 0 1-mmbrx175 1 () norm 0 0 1-mmbrx176 1 () norm 0 0 1-mmbrx177
+50 () norm 0 0 1-mmbrx178 2 () norm 0 0 1-mmbrx179 0 () norm 0 0 1-mmbrx180
+0 () norm 0 0 1-mmbrx181 0 () norm 0 0 1-mmbrx182 0 () norm 0 0 1-mmbrx183
+0 () norm 0 0 1-mmbrx184 0 () norm 0 0 1-mmbrx185 0 () norm 0 0 1-mmbrx186
+0 () norm 0 0 1-mmbrx187 0 () norm 0 0 1-mmbrx188 0 () norm 0 0 1-mmbrx189
+0 () norm 0 0 1-mmbrx190 0 () norm 0 0 1-mmbrx191 0 () norm 0 0 1-mmbrx192
+0 () norm 0 0 1-mmbrx193 0 () norm 0 0 1-mmbrx194 100 () norm 0 0 1-mmbrx195
+0 () norm 0 0 1-mmbrx196 0 () norm 0 0 1-mmbrx197 0 () norm 0 0 1-mmbrx198
+0 () norm 0 0 1-mmbrx199 0 () norm 0 0 1-mmbrx200 0 () norm 0 0 1-mmbrx201
+0 () norm 0 0 1-mmbrx202 0 () norm 0 0 1-mmbrx203 0 () norm 0 0 1-mmbrx204
+0 () norm 0 0 1-mmbrx205 0 () norm 0 0 1-mmbrx206 160 () norm 0 0 1-mmbrx207
+1 () norm 0 0 1-mmbrx208 0 () norm 0 0 1-mmbrx209 0 () norm 0 0 1-mmbrx210
+-1 () norm 0 0 1-mmbrx211 0 () norm 0 0 1-mmbrx212 0 () norm 0 0 1-mmbrx213
+9 () norm 0 0 1-mmbrx214 3 () norm 0 0 1-mmbrx215 0 () norm 0 0 1-mmbrx216
+0 () norm 0 0 1-mmbrx217 0 () norm 0 0 1-mmbrx218 0 () norm 0 0 1-mmbrx219
+0 () norm 0 0 1-mmbrx220 0 () norm 0 0 1-mmbrx221 0 () norm 0 0 1-mmbrx222
+0 () norm 0 0 1-mmbrx223 0 () norm 0 0 1-mmbrx224 0 () norm 0 0 1-mmbrx225
+0 () norm 0 0 1-mmbrx226 0 () norm 0 0 1-mmbrx227 0 () norm 0 0 1-mmbrx228
+0 () norm 0 0 1-mmbrx229 0 () norm 0 0 1-mmbrx230 0 () norm 0 0 1-mmbrx231
+0 () norm 0 0 1-mmbrx232 0 () norm 0 0 1-mmbrx233 0 () norm 0 0 1-mmbrx234
+0 () norm 0 0 1-mmbrx235 0 () norm 0 0 1-mmbrx236 0 () norm 0 0 1-mmbrx237
+0 () norm 0 0 1-mmbrx238 0 () norm 0 0 1-mmbrx239 0 () norm 0 0 1-mmbrx240
+0 () norm 0 0 1-mmbrx241 0 () norm 0 0 1-mmbrx242 1 () norm 0 0 1-mmbrx243
+1 () norm 0 0 1-mmbrx244 0 () norm 0 0 1-mmbrx245 1 () arr 0 0 1-mmbray1
+() arr 0 0 1-mmbray2 () norm 0 0 1-revrx1 0 () norm 0 0 1-revrx2 80
+() norm 0 0 1-revrx3 5000 () norm 0 0 1-revrx4 0 () norm 0 0 1-revrx5
+1;
+25 gitty 0 0 0 () norm 0 0 1-mmbrx1 293.665 () norm 0 0 1-mmbrx2 0.949575
+() norm 0 0 1-mmbrx3 0.858268 () norm 0 0 1-mmbrx4 0 () norm 0 0 1-mmbrx5
+333.71 () norm 0 0 1-mmbrx6 0 () norm 0 0 1-mmbrx7 1 () norm 0 0 1-mmbrx8
+2.98425 () norm 0 0 1-mmbrx9 2.49606 () norm 0 0 1-mmbrx10 4 () norm
+0 0 1-mmbrx11 0 () norm 0 0 1-mmbrx12 30.2362 () norm 0 0 1-mmbrx13
+0 () norm 0 0 1-mmbrx14 12 () norm 0 0 1-mmbrx15 1 () norm 0 0 1-mmbrx16
+4 () norm 0 0 1-mmbrx17 28.4705 () norm 0 0 1-mmbrx18 24.439 () norm
+0 0 1-mmbrx19 1 () norm 0 0 1-mmbrx20 0.0787402 () norm 0 0 1-mmbrx21
+0.187333 () norm 0 0 1-mmbrx22 -0.55 () norm 0 0 1-mmbrx23 0 () norm
+0 0 1-mmbrx24 20 () norm 0 0 1-mmbrx25 1 () norm 0 0 1-mmbrx26 0 ()
+norm 0 0 1-mmbrx27 1 () norm 0 0 1-mmbrx28 2 () norm 0 0 1-mmbrx29
+-2 () norm 0 0 1-mmbrx30 0 () norm 0 0 1-mmbrx31 0.1 () norm 0 0 1-mmbrx32
+1 () norm 0 0 1-mmbrx33 0 () norm 0 0 1-mmbrx34 1 () norm 0 0 1-mmbrx35
+300 () norm 0 0 1-mmbrx36 1 () norm 0 0 1-mmbrx37 0 () norm 0 0 1-mmbrx38
+1 () norm 0 0 1-mmbrx39 0 () norm 0 0 1-mmbrx40 0.0314961 () norm 0
+0 1-mmbrx41 188 () norm 0 0 1-mmbrx42 0 () norm 0 0 1-mmbrx43 0 ()
+norm 0 0 1-mmbrx44 0 () norm 0 0 1-mmbrx45 0 () norm 0 0 1-mmbrx46
+0.3 () norm 0 0 1-mmbrx47 1.25 () norm 0 0 1-mmbrx48 0 () norm 0 0
+1-mmbrx49 1 () norm 0 0 1-mmbrx50 14 () norm 0 0 1-mmbrx51 82 () norm
+0 0 1-mmbrx52 0.42 () norm 0 0 1-mmbrx53 0 () norm 0 0 1-mmbrx54 0.3
+() norm 0 0 1-mmbrx55 0.4 () norm 0 0 1-mmbrx56 4 () norm 0 0 1-mmbrx57
+80 () norm 0 0 1-mmbrx58 0 () norm 0 0 1-mmbrx59 1.03 () norm 0 0 1-mmbrx60
+4000 () norm 0 0 1-mmbrx61 0 () norm 0 0 1-mmbrx62 0 () norm 0 0 1-mmbrx63
+0 () norm 0 0 1-mmbrx64 2.3 () norm 0 0 1-mmbrx65 0 () norm 0 0 1-mmbrx66
+1 () norm 0 0 1-mmbrx67 0 () norm 0 0 1-mmbrx68 0 () norm 0 0 1-mmbrx69
+120 () norm 0 0 1-mmbrx70 0.12 () norm 0 0 1-mmbrx71 0 () norm 0 0
+1-mmbrx72 0 () norm 0 0 1-mmbrx73 -0.0166667 () norm 0 0 1-mmbrx74
+0 () norm 0 0 1-mmbrx75 1 () norm 0 0 1-mmbrx76 120 () norm 0 0 1-mmbrx77
+1 () norm 0 0 1-mmbrx78 120 () norm 0 0 1-mmbrx79 1 () norm 0 0 1-mmbrx80
+0 () norm 0 0 1-mmbrx81 0 () norm 0 0 1-mmbrx82 0 () norm 0 0 1-mmbrx83
+0 () norm 0 0 1-mmbrx84 -1.83333 () norm 0 0 1-mmbrx85 0.158333 ()
+norm 0 0 1-mmbrx86 0.433333 () norm 0 0 1-mmbrx87 0.25 () norm 0 0
+1-mmbrx88 0.8 () norm 0 0 1-mmbrx89 0 () norm 0 0 1-mmbrx90 -0.433333
+() norm 0 0 1-mmbrx91 1 () norm 0 0 1-mmbrx92 4 () norm 0 0 1-mmbrx93
+1 () norm 0 0 1-mmbrx94 0.377953 () norm 0 0 1-mmbrx95 1 () norm 0
+0 1-mmbrx96 50 () norm 0 0 1-mmbrx97 -0.05 () norm 0 0 1-mmbrx98 -2.41667
+() norm 0 0 1-mmbrx99 0 () norm 0 0 1-mmbrx100 -0.0333333 () norm 0
+0 1-mmbrx101 0 () norm 0 0 1-mmbrx102 1 () norm 0 0 1-mmbrx103 127
+() norm 0 0 1-mmbrx104 20000 () norm 0 0 1-mmbrx105 12000 () norm 0
+0 1-mmbrx106 200 () norm 0 0 1-mmbrx107 1 () norm 0 0 1-mmbrx108 0
+() norm 0 0 1-mmbrx109 123 () norm 0 0 1-mmbrx110 24 () norm 0 0 1-mmbrx111
+0 () norm 0 0 1-mmbrx112 100 () norm 0 0 1-mmbrx113 100 () norm 0 0
+1-mmbrx114 0 () norm 0 0 1-mmbrx115 0 () norm 0 0 1-mmbrx116 0 () norm
+0 0 1-mmbrx117 0 () norm 0 0 1-mmbrx118 0 () norm 0 0 1-mmbrx119 24
+() norm 0 0 1-mmbrx120 123 () norm 0 0 1-mmbrx121 0.25 () norm 0 0
+1-mmbrx122 0 () norm 0 0 1-mmbrx123 1 () norm 0 0 1-mmbrx124 8 () norm
+0 0 1-mmbrx125 0.0015 () norm 0 0 1-mmbrx126 0 () norm 0 0 1-mmbrx127
+80 () norm 0 0 1-mmbrx128 0 () norm 0 0 1-mmbrx129 1 () norm 0 0 1-mmbrx130
+0 () norm 0 0 1-mmbrx131 1 () norm 0 0 1-mmbrx132 1 () norm 0 0 1-mmbrx133
+130 () norm 0 0 1-mmbrx134 0 () norm 0 0 1-mmbrx135 1 () norm 0 0 1-mmbrx136
+0 () norm 0 0 1-mmbrx137 1 () norm 0 0 1-mmbrx138 0.5 () norm 0 0 1-mmbrx139
+0.88 () norm 0 0 1-mmbrx140 0.77 () norm 0 0 1-mmbrx141 0.76 () norm
+0 0 1-mmbrx142 20 () norm 0 0 1-mmbrx143 0 () norm 0 0 1-mmbrx144 0
+() norm 0 0 1-mmbrx145 1 () norm 0 0 1-mmbrx146 0 () norm 0 0 1-mmbrx147
+-0.116667 () norm 0 0 1-mmbrx148 0 () norm 0 0 1-mmbrx149 59 () norm
+0 0 1-mmbrx150 -0.05 () norm 0 0 1-mmbrx151 0.25 () norm 0 0 1-mmbrx152
+0 () norm 0 0 1-mmbrx153 1 () norm 0 0 1-mmbrx154 0 () norm 0 0 1-mmbrx155
+-0.166667 () norm 0 0 1-mmbrx156 0 () norm 0 0 1-mmbrx157 0.6 () norm
+0 0 1-mmbrx158 14 () norm 0 0 1-mmbrx159 2 () norm 0 0 1-mmbrx160 3740.16
+() norm 0 0 1-mmbrx161 1 () norm 0 0 1-mmbrx162 0 () norm 0 0 1-mmbrx163
+0 () norm 0 0 1-mmbrx164 130 () norm 0 0 1-mmbrx165 0 () norm 0 0 1-mmbrx166
+0 () norm 0 0 1-mmbrx167 1 () norm 0 0 1-mmbrx168 1 () norm 0 0 1-mmbrx169
+0 () norm 0 0 1-mmbrx170 0 () norm 0 0 1-mmbrx171 1 () norm 0 0 1-mmbrx172
+0 () norm 0 0 1-mmbrx173 1 () norm 0 0 1-mmbrx174 2 () norm 0 0 1-mmbrx175
+1 () norm 0 0 1-mmbrx176 1 () norm 0 0 1-mmbrx177 50 () norm 0 0 1-mmbrx178
+2 () norm 0 0 1-mmbrx179 0 () norm 0 0 1-mmbrx180 0 () norm 0 0 1-mmbrx181
+0 () norm 0 0 1-mmbrx182 0 () norm 0 0 1-mmbrx183 0 () norm 0 0 1-mmbrx184
+0 () norm 0 0 1-mmbrx185 0 () norm 0 0 1-mmbrx186 0 () norm 0 0 1-mmbrx187
+0 () norm 0 0 1-mmbrx188 0 () norm 0 0 1-mmbrx189 0 () norm 0 0 1-mmbrx190
+0 () norm 0 0 1-mmbrx191 0 () norm 0 0 1-mmbrx192 0 () norm 0 0 1-mmbrx193
+0 () norm 0 0 1-mmbrx194 100 () norm 0 0 1-mmbrx195 0 () norm 0 0 1-mmbrx196
+0 () norm 0 0 1-mmbrx197 0 () norm 0 0 1-mmbrx198 0 () norm 0 0 1-mmbrx199
+0 () norm 0 0 1-mmbrx200 0 () norm 0 0 1-mmbrx201 0 () norm 0 0 1-mmbrx202
+0 () norm 0 0 1-mmbrx203 0 () norm 0 0 1-mmbrx204 0 () norm 0 0 1-mmbrx205
+0 () norm 0 0 1-mmbrx206 160 () norm 0 0 1-mmbrx207 1 () norm 0 0 1-mmbrx208
+0 () norm 0 0 1-mmbrx209 0 () norm 0 0 1-mmbrx210 -1 () norm 0 0 1-mmbrx211
+0 () norm 0 0 1-mmbrx212 0 () norm 0 0 1-mmbrx213 9 () norm 0 0 1-mmbrx214
+3 () norm 0 0 1-mmbrx215 0 () norm 0 0 1-mmbrx216 0 () norm 0 0 1-mmbrx217
+0 () norm 0 0 1-mmbrx218 0 () norm 0 0 1-mmbrx219 0 () norm 0 0 1-mmbrx220
+0 () norm 0 0 1-mmbrx221 0 () norm 0 0 1-mmbrx222 0 () norm 0 0 1-mmbrx223
+0 () norm 0 0 1-mmbrx224 0 () norm 0 0 1-mmbrx225 0 () norm 0 0 1-mmbrx226
+0 () norm 0 0 1-mmbrx227 0 () norm 0 0 1-mmbrx228 0 () norm 0 0 1-mmbrx229
+0 () norm 0 0 1-mmbrx230 0 () norm 0 0 1-mmbrx231 0 () norm 0 0 1-mmbrx232
+0 () norm 0 0 1-mmbrx233 0 () norm 0 0 1-mmbrx234 0 () norm 0 0 1-mmbrx235
+0 () norm 0 0 1-mmbrx236 0 () norm 0 0 1-mmbrx237 0 () norm 0 0 1-mmbrx238
+0 () norm 0 0 1-mmbrx239 0 () norm 0 0 1-mmbrx240 0 () norm 0 0 1-mmbrx241
+0 () norm 0 0 1-mmbrx242 1 () norm 0 0 1-mmbrx243 0 () norm 0 0 1-mmbrx244
+0 () norm 0 0 1-mmbrx245 1 () arr 0 0 1-mmbray1 () arr 0 0 1-mmbray2
+() norm 0 0 1-revrx1 97.6378 () norm 0 0 1-revrx2 83.4646 () norm 0
+0 1-revrx3 5000 () norm 0 0 1-revrx4 69 () norm 0 0 1-revrx5 1;
+26 banjo-gtr 0 0 0 () norm 0 0 1-mmbrx1 250 () norm 0 0 1-mmbrx2 0.962516
+() norm 0 0 1-mmbrx3 0.866142 () norm 0 0 1-mmbrx4 0 () norm 0 0 1-mmbrx5
+250 () norm 0 0 1-mmbrx6 0 () norm 0 0 1-mmbrx7 1 () norm 0 0 1-mmbrx8
+2 () norm 0 0 1-mmbrx9 3 () norm 0 0 1-mmbrx10 3 () norm 0 0 1-mmbrx11
+0 () norm 0 0 1-mmbrx12 0 () norm 0 0 1-mmbrx13 0 () norm 0 0 1-mmbrx14
+0 () norm 0 0 1-mmbrx15 0 () norm 0 0 1-mmbrx16 0 () norm 0 0 1-mmbrx17
+1.09661 () norm 0 0 1-mmbrx18 16.376 () norm 0 0 1-mmbrx19 0 () norm
+0 0 1-mmbrx20 0 () norm 0 0 1-mmbrx21 0 () norm 0 0 1-mmbrx22 0 ()
+norm 0 0 1-mmbrx23 0 () norm 0 0 1-mmbrx24 4 () norm 0 0 1-mmbrx25
+1 () norm 0 0 1-mmbrx26 1 () norm 0 0 1-mmbrx27 1 () norm 0 0 1-mmbrx28
+2 () norm 0 0 1-mmbrx29 3 () norm 0 0 1-mmbrx30 29 () norm 0 0 1-mmbrx31
+0 () norm 0 0 1-mmbrx32 2 () norm 0 0 1-mmbrx33 0 () norm 0 0 1-mmbrx34
+1 () norm 0 0 1-mmbrx35 150 () norm 0 0 1-mmbrx36 -1 () norm 0 0 1-mmbrx37
+0 () norm 0 0 1-mmbrx38 1 () norm 0 0 1-mmbrx39 0 () norm 0 0 1-mmbrx40
+0.0590551 () norm 0 0 1-mmbrx41 336 () norm 0 0 1-mmbrx42 0 () norm
+0 0 1-mmbrx43 0 () norm 0 0 1-mmbrx44 0 () norm 0 0 1-mmbrx45 0 ()
+norm 0 0 1-mmbrx46 0.5 () norm 0 0 1-mmbrx47 0.25 () norm 0 0 1-mmbrx48
+0 () norm 0 0 1-mmbrx49 1 () norm 0 0 1-mmbrx50 100 () norm 0 0 1-mmbrx51
+102 () norm 0 0 1-mmbrx52 0.89 () norm 0 0 1-mmbrx53 0 () norm 0 0
+1-mmbrx54 0.3 () norm 0 0 1-mmbrx55 0.1 () norm 0 0 1-mmbrx56 2 ()
+norm 0 0 1-mmbrx57 120 () norm 0 0 1-mmbrx58 0 () norm 0 0 1-mmbrx59
+2 () norm 0 0 1-mmbrx60 4000 () norm 0 0 1-mmbrx61 0 () norm 0 0 1-mmbrx62
+0 () norm 0 0 1-mmbrx63 0 () norm 0 0 1-mmbrx64 2 () norm 0 0 1-mmbrx65
+0 () norm 0 0 1-mmbrx66 1 () norm 0 0 1-mmbrx67 0 () norm 0 0 1-mmbrx68
+0 () norm 0 0 1-mmbrx69 120 () norm 0 0 1-mmbrx70 0.3 () norm 0 0 1-mmbrx71
+0 () norm 0 0 1-mmbrx72 0 () norm 0 0 1-mmbrx73 0 () norm 0 0 1-mmbrx74
+0 () norm 0 0 1-mmbrx75 1 () norm 0 0 1-mmbrx76 120 () norm 0 0 1-mmbrx77
+1 () norm 0 0 1-mmbrx78 120 () norm 0 0 1-mmbrx79 1 () norm 0 0 1-mmbrx80
+0 () norm 0 0 1-mmbrx81 0 () norm 0 0 1-mmbrx82 0 () norm 0 0 1-mmbrx83
+0 () norm 0 0 1-mmbrx84 0 () norm 0 0 1-mmbrx85 0.525 () norm 0 0 1-mmbrx86
+0.075 () norm 0 0 1-mmbrx87 0 () norm 0 0 1-mmbrx88 0.5 () norm 0 0
+1-mmbrx89 0.366667 () norm 0 0 1-mmbrx90 0 () norm 0 0 1-mmbrx91 1
+() norm 0 0 1-mmbrx92 0 () norm 0 0 1-mmbrx93 1 () norm 0 0 1-mmbrx94
+3.5 () norm 0 0 1-mmbrx95 1 () norm 0 0 1-mmbrx96 60 () norm 0 0 1-mmbrx97
+0.05 () norm 0 0 1-mmbrx98 0 () norm 0 0 1-mmbrx99 0 () norm 0 0 1-mmbrx100
+0 () norm 0 0 1-mmbrx101 0 () norm 0 0 1-mmbrx102 1 () norm 0 0 1-mmbrx103
+127 () norm 0 0 1-mmbrx104 439.37 () norm 0 0 1-mmbrx105 14000 () norm
+0 0 1-mmbrx106 440 () norm 0 0 1-mmbrx107 0.81 () norm 0 0 1-mmbrx108
+0 () norm 0 0 1-mmbrx109 76 () norm 0 0 1-mmbrx110 36 () norm 0 0 1-mmbrx111
+0.04 () norm 0 0 1-mmbrx112 5 () norm 0 0 1-mmbrx113 20 () norm 0 0
+1-mmbrx114 0 () norm 0 0 1-mmbrx115 0 () norm 0 0 1-mmbrx116 0 () norm
+0 0 1-mmbrx117 -0.0861667 () norm 0 0 1-mmbrx118 0 () norm 0 0 1-mmbrx119
+24 () norm 0 0 1-mmbrx120 123 () norm 0 0 1-mmbrx121 0.25 () norm 0
+0 1-mmbrx122 0 () norm 0 0 1-mmbrx123 1 () norm 0 0 1-mmbrx124 9 ()
+norm 0 0 1-mmbrx125 0 () norm 0 0 1-mmbrx126 0 () norm 0 0 1-mmbrx127
+36 () norm 0 0 1-mmbrx128 0.44 () norm 0 0 1-mmbrx129 1 () norm 0 0
+1-mmbrx130 0 () norm 0 0 1-mmbrx131 1 () norm 0 0 1-mmbrx132 1 () norm
+0 0 1-mmbrx133 130 () norm 0 0 1-mmbrx134 0 () norm 0 0 1-mmbrx135
+1 () norm 0 0 1-mmbrx136 0 () norm 0 0 1-mmbrx137 1 () norm 0 0 1-mmbrx138
+0.637795 () norm 0 0 1-mmbrx139 1.02 () norm 0 0 1-mmbrx140 0.76 ()
+norm 0 0 1-mmbrx141 0.76 () norm 0 0 1-mmbrx142 42 () norm 0 0 1-mmbrx143
+2 () norm 0 0 1-mmbrx144 15 () norm 0 0 1-mmbrx145 1 () norm 0 0 1-mmbrx146
+0 () norm 0 0 1-mmbrx147 0 () norm 0 0 1-mmbrx148 0 () norm 0 0 1-mmbrx149
+43 () norm 0 0 1-mmbrx150 0 () norm 0 0 1-mmbrx151 0.4 () norm 0 0
+1-mmbrx152 0 () norm 0 0 1-mmbrx153 1 () norm 0 0 1-mmbrx154 0 () norm
+0 0 1-mmbrx155 0 () norm 0 0 1-mmbrx156 0 () norm 0 0 1-mmbrx157 0.8
+() norm 0 0 1-mmbrx158 10 () norm 0 0 1-mmbrx159 5 () norm 0 0 1-mmbrx160
+22000 () norm 0 0 1-mmbrx161 1 () norm 0 0 1-mmbrx162 0 () norm 0 0
+1-mmbrx163 1 () norm 0 0 1-mmbrx164 130 () norm 0 0 1-mmbrx165 0 ()
+norm 0 0 1-mmbrx166 0 () norm 0 0 1-mmbrx167 1 () norm 0 0 1-mmbrx168
+1 () norm 0 0 1-mmbrx169 0 () norm 0 0 1-mmbrx170 0 () norm 0 0 1-mmbrx171
+1 () norm 0 0 1-mmbrx172 0 () norm 0 0 1-mmbrx173 0 () norm 0 0 1-mmbrx174
+11 () norm 0 0 1-mmbrx175 1 () norm 0 0 1-mmbrx176 1 () norm 0 0 1-mmbrx177
+50 () norm 0 0 1-mmbrx178 2 () norm 0 0 1-mmbrx179 0 () norm 0 0 1-mmbrx180
+0 () norm 0 0 1-mmbrx181 0 () norm 0 0 1-mmbrx182 0 () norm 0 0 1-mmbrx183
+0 () norm 0 0 1-mmbrx184 0 () norm 0 0 1-mmbrx185 0 () norm 0 0 1-mmbrx186
+0 () norm 0 0 1-mmbrx187 0 () norm 0 0 1-mmbrx188 0 () norm 0 0 1-mmbrx189
+0 () norm 0 0 1-mmbrx190 0 () norm 0 0 1-mmbrx191 0 () norm 0 0 1-mmbrx192
+0 () norm 0 0 1-mmbrx193 0 () norm 0 0 1-mmbrx194 100 () norm 0 0 1-mmbrx195
+0 () norm 0 0 1-mmbrx196 0 () norm 0 0 1-mmbrx197 0 () norm 0 0 1-mmbrx198
+0 () norm 0 0 1-mmbrx199 0 () norm 0 0 1-mmbrx200 0 () norm 0 0 1-mmbrx201
+0 () norm 0 0 1-mmbrx202 0 () norm 0 0 1-mmbrx203 0 () norm 0 0 1-mmbrx204
+0 () norm 0 0 1-mmbrx205 0 () norm 0 0 1-mmbrx206 160 () norm 0 0 1-mmbrx207
+1 () norm 0 0 1-mmbrx208 0 () norm 0 0 1-mmbrx209 0 () norm 0 0 1-mmbrx210
+-1 () norm 0 0 1-mmbrx211 0 () norm 0 0 1-mmbrx212 0 () norm 0 0 1-mmbrx213
+9 () norm 0 0 1-mmbrx214 3 () norm 0 0 1-mmbrx215 0 () norm 0 0 1-mmbrx216
+0 () norm 0 0 1-mmbrx217 0 () norm 0 0 1-mmbrx218 0 () norm 0 0 1-mmbrx219
+0 () norm 0 0 1-mmbrx220 0 () norm 0 0 1-mmbrx221 0 () norm 0 0 1-mmbrx222
+0 () norm 0 0 1-mmbrx223 0 () norm 0 0 1-mmbrx224 0 () norm 0 0 1-mmbrx225
+0 () norm 0 0 1-mmbrx226 0 () norm 0 0 1-mmbrx227 0 () norm 0 0 1-mmbrx228
+0 () norm 0 0 1-mmbrx229 0 () norm 0 0 1-mmbrx230 0 () norm 0 0 1-mmbrx231
+0 () norm 0 0 1-mmbrx232 0 () norm 0 0 1-mmbrx233 0 () norm 0 0 1-mmbrx234
+0 () norm 0 0 1-mmbrx235 0 () norm 0 0 1-mmbrx236 0 () norm 0 0 1-mmbrx237
+0 () norm 0 0 1-mmbrx238 0 () norm 0 0 1-mmbrx239 0 () norm 0 0 1-mmbrx240
+0 () norm 0 0 1-mmbrx241 0 () norm 0 0 1-mmbrx242 1 () norm 0 0 1-mmbrx243
+1 () norm 0 0 1-mmbrx244 0 () norm 0 0 1-mmbrx245 1 () arr 0 0 1-mmbray1
+() arr 0 0 1-mmbray2 () norm 0 0 1-revrx1 0 () norm 0 0 1-revrx2 80
+() norm 0 0 1-revrx3 5000 () norm 0 0 1-revrx4 0 () norm 0 0 1-revrx5
+1;
+27 trickl-gtr 0 0 0 () norm 0 0 1-mmbrx1 293.665 () norm 0 0 1-mmbrx2
+0.949575 () norm 0 0 1-mmbrx3 0.858268 () norm 0 0 1-mmbrx4 0 () norm
+0 0 1-mmbrx5 333.71 () norm 0 0 1-mmbrx6 0 () norm 0 0 1-mmbrx7 1 ()
+norm 0 0 1-mmbrx8 2.98425 () norm 0 0 1-mmbrx9 2.49606 () norm 0 0
+1-mmbrx10 4 () norm 0 0 1-mmbrx11 -19 () norm 0 0 1-mmbrx12 18.1417
+() norm 0 0 1-mmbrx13 0 () norm 0 0 1-mmbrx14 12 () norm 0 0 1-mmbrx15
+1 () norm 0 0 1-mmbrx16 4 () norm 0 0 1-mmbrx17 1.70134 () norm 0 0
+1-mmbrx18 16.376 () norm 0 0 1-mmbrx19 3 () norm 0 0 1-mmbrx20 0.0787402
+() norm 0 0 1-mmbrx21 0.187333 () norm 0 0 1-mmbrx22 -0.2075 () norm
+0 0 1-mmbrx23 0 () norm 0 0 1-mmbrx24 6 () norm 0 0 1-mmbrx25 1 ()
+norm 0 0 1-mmbrx26 27 () norm 0 0 1-mmbrx27 1 () norm 0 0 1-mmbrx28
+2 () norm 0 0 1-mmbrx29 -16 () norm 0 0 1-mmbrx30 31 () norm 0 0 1-mmbrx31
+0.1 () norm 0 0 1-mmbrx32 4 () norm 0 0 1-mmbrx33 0 () norm 0 0 1-mmbrx34
+1 () norm 0 0 1-mmbrx35 300 () norm 0 0 1-mmbrx36 0.516667 () norm
+0 0 1-mmbrx37 0 () norm 0 0 1-mmbrx38 1 () norm 0 0 1-mmbrx39 0 ()
+norm 0 0 1-mmbrx40 0.0393701 () norm 0 0 1-mmbrx41 120 () norm 0 0
+1-mmbrx42 0 () norm 0 0 1-mmbrx43 0 () norm 0 0 1-mmbrx44 0 () norm
+0 0 1-mmbrx45 -0.216667 () norm 0 0 1-mmbrx46 0.6 () norm 0 0 1-mmbrx47
+0.05 () norm 0 0 1-mmbrx48 0 () norm 0 0 1-mmbrx49 1 () norm 0 0 1-mmbrx50
+25 () norm 0 0 1-mmbrx51 72 () norm 0 0 1-mmbrx52 0.25 () norm 0 0
+1-mmbrx53 0 () norm 0 0 1-mmbrx54 0.3 () norm 0 0 1-mmbrx55 0.4 ()
+norm 0 0 1-mmbrx56 4 () norm 0 0 1-mmbrx57 80 () norm 0 0 1-mmbrx58
+0 () norm 0 0 1-mmbrx59 1.03 () norm 0 0 1-mmbrx60 4000 () norm 0 0
+1-mmbrx61 0 () norm 0 0 1-mmbrx62 0 () norm 0 0 1-mmbrx63 0 () norm
+0 0 1-mmbrx64 2.3 () norm 0 0 1-mmbrx65 0 () norm 0 0 1-mmbrx66 1 ()
+norm 0 0 1-mmbrx67 0 () norm 0 0 1-mmbrx68 0 () norm 0 0 1-mmbrx69
+120 () norm 0 0 1-mmbrx70 0.12 () norm 0 0 1-mmbrx71 0 () norm 0 0
+1-mmbrx72 0 () norm 0 0 1-mmbrx73 -0.0166667 () norm 0 0 1-mmbrx74
+0 () norm 0 0 1-mmbrx75 1 () norm 0 0 1-mmbrx76 120 () norm 0 0 1-mmbrx77
+1 () norm 0 0 1-mmbrx78 120 () norm 0 0 1-mmbrx79 1 () norm 0 0 1-mmbrx80
+0 () norm 0 0 1-mmbrx81 0 () norm 0 0 1-mmbrx82 0 () norm 0 0 1-mmbrx83
+-0.03 () norm 0 0 1-mmbrx84 -0.166667 () norm 0 0 1-mmbrx85 0 () norm
+0 0 1-mmbrx86 0.175 () norm 0 0 1-mmbrx87 0.25 () norm 0 0 1-mmbrx88
+0.8 () norm 0 0 1-mmbrx89 0 () norm 0 0 1-mmbrx90 -0.316667 () norm
+0 0 1-mmbrx91 1 () norm 0 0 1-mmbrx92 2 () norm 0 0 1-mmbrx93 1 ()
+norm 0 0 1-mmbrx94 0.755906 () norm 0 0 1-mmbrx95 1 () norm 0 0 1-mmbrx96
+50 () norm 0 0 1-mmbrx97 0.0333333 () norm 0 0 1-mmbrx98 -0.366667
+() norm 0 0 1-mmbrx99 -0.183333 () norm 0 0 1-mmbrx100 0.1 () norm
+0 0 1-mmbrx101 0 () norm 0 0 1-mmbrx102 1 () norm 0 0 1-mmbrx103 127
+() norm 0 0 1-mmbrx104 14173.2 () norm 0 0 1-mmbrx105 8000 () norm
+0 0 1-mmbrx106 650 () norm 0 0 1-mmbrx107 1 () norm 0 0 1-mmbrx108
+0.158333 () norm 0 0 1-mmbrx109 123 () norm 0 0 1-mmbrx110 24 () norm
+0 0 1-mmbrx111 0 () norm 0 0 1-mmbrx112 100 () norm 0 0 1-mmbrx113
+100 () norm 0 0 1-mmbrx114 0 () norm 0 0 1-mmbrx115 0 () norm 0 0 1-mmbrx116
+0 () norm 0 0 1-mmbrx117 0 () norm 0 0 1-mmbrx118 0 () norm 0 0 1-mmbrx119
+24 () norm 0 0 1-mmbrx120 123 () norm 0 0 1-mmbrx121 0.25 () norm 0
+0 1-mmbrx122 0 () norm 0 0 1-mmbrx123 1 () norm 0 0 1-mmbrx124 4 ()
+norm 0 0 1-mmbrx125 0.002 () norm 0 0 1-mmbrx126 0 () norm 0 0 1-mmbrx127
+80 () norm 0 0 1-mmbrx128 0 () norm 0 0 1-mmbrx129 1 () norm 0 0 1-mmbrx130
+0.05 () norm 0 0 1-mmbrx131 1 () norm 0 0 1-mmbrx132 1 () norm 0 0
+1-mmbrx133 130 () norm 0 0 1-mmbrx134 0 () norm 0 0 1-mmbrx135 1 ()
+norm 0 0 1-mmbrx136 0 () norm 0 0 1-mmbrx137 1 () norm 0 0 1-mmbrx138
+0.551181 () norm 0 0 1-mmbrx139 0.46 () norm 0 0 1-mmbrx140 0.72 ()
+norm 0 0 1-mmbrx141 0.76 () norm 0 0 1-mmbrx142 20 () norm 0 0 1-mmbrx143
+0 () norm 0 0 1-mmbrx144 18 () norm 0 0 1-mmbrx145 1 () norm 0 0 1-mmbrx146
+0.05 () norm 0 0 1-mmbrx147 0 () norm 0 0 1-mmbrx148 0 () norm 0 0
+1-mmbrx149 18 () norm 0 0 1-mmbrx150 -0.05 () norm 0 0 1-mmbrx151 0.4
+() norm 0 0 1-mmbrx152 0 () norm 0 0 1-mmbrx153 1 () norm 0 0 1-mmbrx154
+0 () norm 0 0 1-mmbrx155 -0.266667 () norm 0 0 1-mmbrx156 10 () norm
+0 0 1-mmbrx157 0 () norm 0 0 1-mmbrx158 5 () norm 0 0 1-mmbrx159 2
+() norm 0 0 1-mmbrx160 4527.56 () norm 0 0 1-mmbrx161 1 () norm 0 0
+1-mmbrx162 0 () norm 0 0 1-mmbrx163 1 () norm 0 0 1-mmbrx164 130 ()
+norm 0 0 1-mmbrx165 0 () norm 0 0 1-mmbrx166 0 () norm 0 0 1-mmbrx167
+1 () norm 0 0 1-mmbrx168 1 () norm 0 0 1-mmbrx169 0 () norm 0 0 1-mmbrx170
+0.7 () norm 0 0 1-mmbrx171 1 () norm 0 0 1-mmbrx172 0 () norm 0 0 1-mmbrx173
+0 () norm 0 0 1-mmbrx174 11 () norm 0 0 1-mmbrx175 1 () norm 0 0 1-mmbrx176
+1 () norm 0 0 1-mmbrx177 50 () norm 0 0 1-mmbrx178 2 () norm 0 0 1-mmbrx179
+0 () norm 0 0 1-mmbrx180 0 () norm 0 0 1-mmbrx181 0 () norm 0 0 1-mmbrx182
+0 () norm 0 0 1-mmbrx183 0 () norm 0 0 1-mmbrx184 0 () norm 0 0 1-mmbrx185
+0 () norm 0 0 1-mmbrx186 0 () norm 0 0 1-mmbrx187 0 () norm 0 0 1-mmbrx188
+0 () norm 0 0 1-mmbrx189 0 () norm 0 0 1-mmbrx190 0 () norm 0 0 1-mmbrx191
+0 () norm 0 0 1-mmbrx192 0 () norm 0 0 1-mmbrx193 0 () norm 0 0 1-mmbrx194
+100 () norm 0 0 1-mmbrx195 0 () norm 0 0 1-mmbrx196 0 () norm 0 0 1-mmbrx197
+0 () norm 0 0 1-mmbrx198 0 () norm 0 0 1-mmbrx199 0 () norm 0 0 1-mmbrx200
+0 () norm 0 0 1-mmbrx201 0 () norm 0 0 1-mmbrx202 0 () norm 0 0 1-mmbrx203
+0 () norm 0 0 1-mmbrx204 0 () norm 0 0 1-mmbrx205 0 () norm 0 0 1-mmbrx206
+160 () norm 0 0 1-mmbrx207 1 () norm 0 0 1-mmbrx208 0 () norm 0 0 1-mmbrx209
+0 () norm 0 0 1-mmbrx210 -1 () norm 0 0 1-mmbrx211 0 () norm 0 0 1-mmbrx212
+0 () norm 0 0 1-mmbrx213 9 () norm 0 0 1-mmbrx214 3 () norm 0 0 1-mmbrx215
+0 () norm 0 0 1-mmbrx216 0 () norm 0 0 1-mmbrx217 0 () norm 0 0 1-mmbrx218
+0 () norm 0 0 1-mmbrx219 0 () norm 0 0 1-mmbrx220 0 () norm 0 0 1-mmbrx221
+0 () norm 0 0 1-mmbrx222 0 () norm 0 0 1-mmbrx223 0 () norm 0 0 1-mmbrx224
+0 () norm 0 0 1-mmbrx225 0 () norm 0 0 1-mmbrx226 0 () norm 0 0 1-mmbrx227
+0 () norm 0 0 1-mmbrx228 0 () norm 0 0 1-mmbrx229 0 () norm 0 0 1-mmbrx230
+0 () norm 0 0 1-mmbrx231 0 () norm 0 0 1-mmbrx232 0 () norm 0 0 1-mmbrx233
+0 () norm 0 0 1-mmbrx234 0 () norm 0 0 1-mmbrx235 0 () norm 0 0 1-mmbrx236
+0 () norm 0 0 1-mmbrx237 0 () norm 0 0 1-mmbrx238 0 () norm 0 0 1-mmbrx239
+0 () norm 0 0 1-mmbrx240 0 () norm 0 0 1-mmbrx241 0 () norm 0 0 1-mmbrx242
+1 () norm 0 0 1-mmbrx243 1 () norm 0 0 1-mmbrx244 0 () norm 0 0 1-mmbrx245
+1 () arr 0 0 1-mmbray1 () arr 0 0 1-mmbray2 () norm 0 0 1-revrx1 97.6378
+() norm 0 0 1-revrx2 83.4646 () norm 0 0 1-revrx3 5000 () norm 0 0
+1-revrx4 69 () norm 0 0 1-revrx5 1;
+28 soft-noizy-3 0 0 0 () norm 0 0 1-mmbrx1 293.665 () norm 0 0 1-mmbrx2
+0.917511 () norm 0 0 1-mmbrx3 1.212 () norm 0 0 1-mmbrx4 0 () norm
+0 0 1-mmbrx5 333.71 () norm 0 0 1-mmbrx6 0 () norm 0 0 1-mmbrx7 1 ()
+norm 0 0 1-mmbrx8 2.98425 () norm 0 0 1-mmbrx9 2.49606 () norm 0 0
+1-mmbrx10 4 () norm 0 0 1-mmbrx11 -19 () norm 0 0 1-mmbrx12 18.1417
+() norm 0 0 1-mmbrx13 0 () norm 0 0 1-mmbrx14 12 () norm 0 0 1-mmbrx15
+1 () norm 0 0 1-mmbrx16 4 () norm 0 0 1-mmbrx17 2.26575 () norm 0 0
+1-mmbrx18 16.376 () norm 0 0 1-mmbrx19 3 () norm 0 0 1-mmbrx20 0.0787402
+() norm 0 0 1-mmbrx21 0.187333 () norm 0 0 1-mmbrx22 -0.2075 () norm
+0 0 1-mmbrx23 0 () norm 0 0 1-mmbrx24 6 () norm 0 0 1-mmbrx25 1 ()
+norm 0 0 1-mmbrx26 0 () norm 0 0 1-mmbrx27 1 () norm 0 0 1-mmbrx28
+2 () norm 0 0 1-mmbrx29 -16 () norm 0 0 1-mmbrx30 0 () norm 0 0 1-mmbrx31
+0.1 () norm 0 0 1-mmbrx32 1 () norm 0 0 1-mmbrx33 0 () norm 0 0 1-mmbrx34
+1 () norm 0 0 1-mmbrx35 300 () norm 0 0 1-mmbrx36 0.25 () norm 0 0
+1-mmbrx37 0 () norm 0 0 1-mmbrx38 1 () norm 0 0 1-mmbrx39 0 () norm
+0 0 1-mmbrx40 0.0275591 () norm 0 0 1-mmbrx41 200 () norm 0 0 1-mmbrx42
+0.03 () norm 0 0 1-mmbrx43 0 () norm 0 0 1-mmbrx44 0 () norm 0 0 1-mmbrx45
+-0.05 () norm 0 0 1-mmbrx46 0.6 () norm 0 0 1-mmbrx47 0.0325 () norm
+0 0 1-mmbrx48 0 () norm 0 0 1-mmbrx49 1 () norm 0 0 1-mmbrx50 20 ()
+norm 0 0 1-mmbrx51 78 () norm 0 0 1-mmbrx52 0.25 () norm 0 0 1-mmbrx53
+0 () norm 0 0 1-mmbrx54 0.3 () norm 0 0 1-mmbrx55 0.4 () norm 0 0 1-mmbrx56
+4 () norm 0 0 1-mmbrx57 80 () norm 0 0 1-mmbrx58 0 () norm 0 0 1-mmbrx59
+1.03 () norm 0 0 1-mmbrx60 4000 () norm 0 0 1-mmbrx61 0 () norm 0 0
+1-mmbrx62 0 () norm 0 0 1-mmbrx63 0 () norm 0 0 1-mmbrx64 2.3 () norm
+0 0 1-mmbrx65 0 () norm 0 0 1-mmbrx66 1 () norm 0 0 1-mmbrx67 0 ()
+norm 0 0 1-mmbrx68 0 () norm 0 0 1-mmbrx69 120 () norm 0 0 1-mmbrx70
+0.12 () norm 0 0 1-mmbrx71 0 () norm 0 0 1-mmbrx72 0 () norm 0 0 1-mmbrx73
+-0.0166667 () norm 0 0 1-mmbrx74 0 () norm 0 0 1-mmbrx75 1 () norm
+0 0 1-mmbrx76 120 () norm 0 0 1-mmbrx77 1 () norm 0 0 1-mmbrx78 120
+() norm 0 0 1-mmbrx79 1 () norm 0 0 1-mmbrx80 0 () norm 0 0 1-mmbrx81
+0 () norm 0 0 1-mmbrx82 0 () norm 0 0 1-mmbrx83 -0.03 () norm 0 0 1-mmbrx84
+-0.166667 () norm 0 0 1-mmbrx85 0 () norm 0 0 1-mmbrx86 0.333333 ()
+norm 0 0 1-mmbrx87 0.25 () norm 0 0 1-mmbrx88 0.8 () norm 0 0 1-mmbrx89
+0 () norm 0 0 1-mmbrx90 -0.316667 () norm 0 0 1-mmbrx91 1 () norm 0
+0 1-mmbrx92 1.2 () norm 0 0 1-mmbrx93 1 () norm 0 0 1-mmbrx94 0.95
+() norm 0 0 1-mmbrx95 1 () norm 0 0 1-mmbrx96 50 () norm 0 0 1-mmbrx97
+0.0333333 () norm 0 0 1-mmbrx98 -0.366667 () norm 0 0 1-mmbrx99 -0.183333
+() norm 0 0 1-mmbrx100 -0.0166667 () norm 0 0 1-mmbrx101 0 () norm
+0 0 1-mmbrx102 1 () norm 0 0 1-mmbrx103 127 () norm 0 0 1-mmbrx104
+14173.2 () norm 0 0 1-mmbrx105 10000 () norm 0 0 1-mmbrx106 450 ()
+norm 0 0 1-mmbrx107 1 () norm 0 0 1-mmbrx108 0.158333 () norm 0 0 1-mmbrx109
+123 () norm 0 0 1-mmbrx110 24 () norm 0 0 1-mmbrx111 0 () norm 0 0
+1-mmbrx112 100 () norm 0 0 1-mmbrx113 100 () norm 0 0 1-mmbrx114 0
+() norm 0 0 1-mmbrx115 0 () norm 0 0 1-mmbrx116 0 () norm 0 0 1-mmbrx117
+0 () norm 0 0 1-mmbrx118 0 () norm 0 0 1-mmbrx119 24 () norm 0 0 1-mmbrx120
+123 () norm 0 0 1-mmbrx121 0.25 () norm 0 0 1-mmbrx122 0 () norm 0
+0 1-mmbrx123 1 () norm 0 0 1-mmbrx124 6 () norm 0 0 1-mmbrx125 0.002
+() norm 0 0 1-mmbrx126 0 () norm 0 0 1-mmbrx127 80 () norm 0 0 1-mmbrx128
+0 () norm 0 0 1-mmbrx129 1 () norm 0 0 1-mmbrx130 0.05 () norm 0 0
+1-mmbrx131 1 () norm 0 0 1-mmbrx132 1 () norm 0 0 1-mmbrx133 130 ()
+norm 0 0 1-mmbrx134 0 () norm 0 0 1-mmbrx135 1 () norm 0 0 1-mmbrx136
+0 () norm 0 0 1-mmbrx137 1 () norm 0 0 1-mmbrx138 0.472441 () norm
+0 0 1-mmbrx139 0.71 () norm 0 0 1-mmbrx140 0.72 () norm 0 0 1-mmbrx141
+0.76 () norm 0 0 1-mmbrx142 33 () norm 0 0 1-mmbrx143 0 () norm 0 0
+1-mmbrx144 18 () norm 0 0 1-mmbrx145 1 () norm 0 0 1-mmbrx146 0.05
+() norm 0 0 1-mmbrx147 0 () norm 0 0 1-mmbrx148 0 () norm 0 0 1-mmbrx149
+18 () norm 0 0 1-mmbrx150 -0.00333333 () norm 0 0 1-mmbrx151 0.25 ()
+norm 0 0 1-mmbrx152 0 () norm 0 0 1-mmbrx153 1 () norm 0 0 1-mmbrx154
+0 () norm 0 0 1-mmbrx155 -0.266667 () norm 0 0 1-mmbrx156 10 () norm
+0 0 1-mmbrx157 0 () norm 0 0 1-mmbrx158 5 () norm 0 0 1-mmbrx159 2
+() norm 0 0 1-mmbrx160 1574.8 () norm 0 0 1-mmbrx161 1 () norm 0 0
+1-mmbrx162 0 () norm 0 0 1-mmbrx163 1 () norm 0 0 1-mmbrx164 130 ()
+norm 0 0 1-mmbrx165 0 () norm 0 0 1-mmbrx166 0 () norm 0 0 1-mmbrx167
+2 () norm 0 0 1-mmbrx168 2 () norm 0 0 1-mmbrx169 0 () norm 0 0 1-mmbrx170
+0 () norm 0 0 1-mmbrx171 0.6 () norm 0 0 1-mmbrx172 0 () norm 0 0 1-mmbrx173
+1 () norm 0 0 1-mmbrx174 5 () norm 0 0 1-mmbrx175 1 () norm 0 0 1-mmbrx176
+1 () norm 0 0 1-mmbrx177 50 () norm 0 0 1-mmbrx178 2 () norm 0 0 1-mmbrx179
+0 () norm 0 0 1-mmbrx180 0 () norm 0 0 1-mmbrx181 0 () norm 0 0 1-mmbrx182
+0 () norm 0 0 1-mmbrx183 0 () norm 0 0 1-mmbrx184 0 () norm 0 0 1-mmbrx185
+0 () norm 0 0 1-mmbrx186 0 () norm 0 0 1-mmbrx187 0 () norm 0 0 1-mmbrx188
+0 () norm 0 0 1-mmbrx189 0 () norm 0 0 1-mmbrx190 0 () norm 0 0 1-mmbrx191
+0 () norm 0 0 1-mmbrx192 0 () norm 0 0 1-mmbrx193 0 () norm 0 0 1-mmbrx194
+100 () norm 0 0 1-mmbrx195 0 () norm 0 0 1-mmbrx196 0 () norm 0 0 1-mmbrx197
+0 () norm 0 0 1-mmbrx198 0 () norm 0 0 1-mmbrx199 0 () norm 0 0 1-mmbrx200
+0 () norm 0 0 1-mmbrx201 0 () norm 0 0 1-mmbrx202 0 () norm 0 0 1-mmbrx203
+0 () norm 0 0 1-mmbrx204 0 () norm 0 0 1-mmbrx205 0 () norm 0 0 1-mmbrx206
+160 () norm 0 0 1-mmbrx207 1 () norm 0 0 1-mmbrx208 0 () norm 0 0 1-mmbrx209
+0 () norm 0 0 1-mmbrx210 -1 () norm 0 0 1-mmbrx211 0 () norm 0 0 1-mmbrx212
+0 () norm 0 0 1-mmbrx213 9 () norm 0 0 1-mmbrx214 3 () norm 0 0 1-mmbrx215
+0 () norm 0 0 1-mmbrx216 0 () norm 0 0 1-mmbrx217 0 () norm 0 0 1-mmbrx218
+0 () norm 0 0 1-mmbrx219 0 () norm 0 0 1-mmbrx220 0 () norm 0 0 1-mmbrx221
+0 () norm 0 0 1-mmbrx222 0 () norm 0 0 1-mmbrx223 0 () norm 0 0 1-mmbrx224
+0 () norm 0 0 1-mmbrx225 0 () norm 0 0 1-mmbrx226 0 () norm 0 0 1-mmbrx227
+0 () norm 0 0 1-mmbrx228 0 () norm 0 0 1-mmbrx229 0 () norm 0 0 1-mmbrx230
+0 () norm 0 0 1-mmbrx231 0 () norm 0 0 1-mmbrx232 0 () norm 0 0 1-mmbrx233
+0 () norm 0 0 1-mmbrx234 0 () norm 0 0 1-mmbrx235 0 () norm 0 0 1-mmbrx236
+0 () norm 0 0 1-mmbrx237 0 () norm 0 0 1-mmbrx238 0 () norm 0 0 1-mmbrx239
+0 () norm 0 0 1-mmbrx240 0 () norm 0 0 1-mmbrx241 0 () norm 0 0 1-mmbrx242
+1 () norm 0 0 1-mmbrx243 1 () norm 0 0 1-mmbrx244 0 () norm 0 0 1-mmbrx245
+1 () arr 0 0 1-mmbray1 () arr 0 0 1-mmbray2 () norm 0 0 1-revrx1 97.6378
+() norm 0 0 1-revrx2 82.874 () norm 0 0 1-revrx3 2757.48 () norm 0
+0 1-revrx4 20 () norm 0 0 1-revrx5 1;
+29 symguitar 0 0 0 () norm 0 0 1-mmbrx1 290.838 () norm 0 0 1-mmbrx2
+0.962516 () norm 0 0 1-mmbrx3 1.356 () norm 0 0 1-mmbrx4 0.275591 ()
+norm 0 0 1-mmbrx5 0 () norm 0 0 1-mmbrx6 0 () norm 0 0 1-mmbrx7 1 ()
+norm 0 0 1-mmbrx8 1 () norm 0 0 1-mmbrx9 3 () norm 0 0 1-mmbrx10 4
+() norm 0 0 1-mmbrx11 0 () norm 0 0 1-mmbrx12 0 () norm 0 0 1-mmbrx13
+0 () norm 0 0 1-mmbrx14 0 () norm 0 0 1-mmbrx15 0 () norm 0 0 1-mmbrx16
+0 () norm 0 0 1-mmbrx17 5 () norm 0 0 1-mmbrx18 8.03079 () norm 0 0
+1-mmbrx19 1 () norm 0 0 1-mmbrx20 0 () norm 0 0 1-mmbrx21 0.1 () norm
+0 0 1-mmbrx22 0 () norm 0 0 1-mmbrx23 0 () norm 0 0 1-mmbrx24 2 ()
+norm 0 0 1-mmbrx25 0.55 () norm 0 0 1-mmbrx26 9 () norm 0 0 1-mmbrx27
+1 () norm 0 0 1-mmbrx28 2 () norm 0 0 1-mmbrx29 -12 () norm 0 0 1-mmbrx30
+33 () norm 0 0 1-mmbrx31 -0.133333 () norm 0 0 1-mmbrx32 1 () norm
+0 0 1-mmbrx33 0 () norm 0 0 1-mmbrx34 1 () norm 0 0 1-mmbrx35 300 ()
+norm 0 0 1-mmbrx36 0 () norm 0 0 1-mmbrx37 0 () norm 0 0 1-mmbrx38
+1 () norm 0 0 1-mmbrx39 0 () norm 0 0 1-mmbrx40 0.00606299 () norm
+0 0 1-mmbrx41 500 () norm 0 0 1-mmbrx42 12 () norm 0 0 1-mmbrx43 0
+() norm 0 0 1-mmbrx44 0 () norm 0 0 1-mmbrx45 0 () norm 0 0 1-mmbrx46
+1 () norm 0 0 1-mmbrx47 0.916667 () norm 0 0 1-mmbrx48 0 () norm 0
+0 1-mmbrx49 1 () norm 0 0 1-mmbrx50 12 () norm 0 0 1-mmbrx51 68 ()
+norm 0 0 1-mmbrx52 0.5 () norm 0 0 1-mmbrx53 1 () norm 0 0 1-mmbrx54
+0.3 () norm 0 0 1-mmbrx55 0.1 () norm 0 0 1-mmbrx56 2 () norm 0 0 1-mmbrx57
+63 () norm 0 0 1-mmbrx58 0 () norm 0 0 1-mmbrx59 4 () norm 0 0 1-mmbrx60
+4000 () norm 0 0 1-mmbrx61 0 () norm 0 0 1-mmbrx62 0 () norm 0 0 1-mmbrx63
+0 () norm 0 0 1-mmbrx64 2 () norm 0 0 1-mmbrx65 0 () norm 0 0 1-mmbrx66
+1 () norm 0 0 1-mmbrx67 0 () norm 0 0 1-mmbrx68 0 () norm 0 0 1-mmbrx69
+120 () norm 0 0 1-mmbrx70 0.3 () norm 0 0 1-mmbrx71 0 () norm 0 0 1-mmbrx72
+0 () norm 0 0 1-mmbrx73 0 () norm 0 0 1-mmbrx74 0 () norm 0 0 1-mmbrx75
+1 () norm 0 0 1-mmbrx76 120 () norm 0 0 1-mmbrx77 1 () norm 0 0 1-mmbrx78
+120 () norm 0 0 1-mmbrx79 1 () norm 0 0 1-mmbrx80 0 () norm 0 0 1-mmbrx81
+0 () norm 0 0 1-mmbrx82 0 () norm 0 0 1-mmbrx83 0 () norm 0 0 1-mmbrx84
+-1.5 () norm 0 0 1-mmbrx85 0 () norm 0 0 1-mmbrx86 0.0416667 () norm
+0 0 1-mmbrx87 0 () norm 0 0 1-mmbrx88 1 () norm 0 0 1-mmbrx89 0.783333
+() norm 0 0 1-mmbrx90 -0.25 () norm 0 0 1-mmbrx91 1 () norm 0 0 1-mmbrx92
+2 () norm 0 0 1-mmbrx93 1 () norm 0 0 1-mmbrx94 15 () norm 0 0 1-mmbrx95
+1 () norm 0 0 1-mmbrx96 127 () norm 0 0 1-mmbrx97 -0.0333333 () norm
+0 0 1-mmbrx98 -0.383333 () norm 0 0 1-mmbrx99 -0.25 () norm 0 0 1-mmbrx100
+0 () norm 0 0 1-mmbrx101 0 () norm 0 0 1-mmbrx102 1 () norm 0 0 1-mmbrx103
+127 () norm 0 0 1-mmbrx104 18267.7 () norm 0 0 1-mmbrx105 16000 ()
+norm 0 0 1-mmbrx106 1500 () norm 0 0 1-mmbrx107 0.5 () norm 0 0 1-mmbrx108
+0 () norm 0 0 1-mmbrx109 123 () norm 0 0 1-mmbrx110 24 () norm 0 0
+1-mmbrx111 0 () norm 0 0 1-mmbrx112 100 () norm 0 0 1-mmbrx113 100
+() norm 0 0 1-mmbrx114 0 () norm 0 0 1-mmbrx115 0 () norm 0 0 1-mmbrx116
+0 () norm 0 0 1-mmbrx117 0 () norm 0 0 1-mmbrx118 0 () norm 0 0 1-mmbrx119
+24 () norm 0 0 1-mmbrx120 123 () norm 0 0 1-mmbrx121 0.25 () norm 0
+0 1-mmbrx122 0 () norm 0 0 1-mmbrx123 1 () norm 0 0 1-mmbrx124 6 ()
+norm 0 0 1-mmbrx125 0 () norm 0 0 1-mmbrx126 0 () norm 0 0 1-mmbrx127
+80 () norm 0 0 1-mmbrx128 0 () norm 0 0 1-mmbrx129 1 () norm 0 0 1-mmbrx130
+0 () norm 0 0 1-mmbrx131 1 () norm 0 0 1-mmbrx132 1 () norm 0 0 1-mmbrx133
+130 () norm 0 0 1-mmbrx134 0 () norm 0 0 1-mmbrx135 1 () norm 0 0 1-mmbrx136
+0 () norm 0 0 1-mmbrx137 0.85 () norm 0 0 1-mmbrx138 0.692913 () norm
+0 0 1-mmbrx139 0.99 () norm 0 0 1-mmbrx140 0.8 () norm 0 0 1-mmbrx141
+0.76 () norm 0 0 1-mmbrx142 20 () norm 0 0 1-mmbrx143 8 () norm 0 0
+1-mmbrx144 10 () norm 0 0 1-mmbrx145 1 () norm 0 0 1-mmbrx146 0 ()
+norm 0 0 1-mmbrx147 0 () norm 0 0 1-mmbrx148 0 () norm 0 0 1-mmbrx149
+1 () norm 0 0 1-mmbrx150 0 () norm 0 0 1-mmbrx151 0.4 () norm 0 0 1-mmbrx152
+0 () norm 0 0 1-mmbrx153 2 () norm 0 0 1-mmbrx154 0 () norm 0 0 1-mmbrx155
+0 () norm 0 0 1-mmbrx156 10 () norm 0 0 1-mmbrx157 0.2 () norm 0 0
+1-mmbrx158 50 () norm 0 0 1-mmbrx159 0 () norm 0 0 1-mmbrx160 9645.67
+() norm 0 0 1-mmbrx161 0.52 () norm 0 0 1-mmbrx162 0 () norm 0 0 1-mmbrx163
+1 () norm 0 0 1-mmbrx164 110 () norm 0 0 1-mmbrx165 0 () norm 0 0 1-mmbrx166
+0 () norm 0 0 1-mmbrx167 2 () norm 0 0 1-mmbrx168 2 () norm 0 0 1-mmbrx169
+0 () norm 0 0 1-mmbrx170 0 () norm 0 0 1-mmbrx171 0.6 () norm 0 0 1-mmbrx172
+0 () norm 0 0 1-mmbrx173 1 () norm 0 0 1-mmbrx174 2 () norm 0 0 1-mmbrx175
+1 () norm 0 0 1-mmbrx176 1 () norm 0 0 1-mmbrx177 50 () norm 0 0 1-mmbrx178
+2 () norm 0 0 1-mmbrx179 0 () norm 0 0 1-mmbrx180 0 () norm 0 0 1-mmbrx181
+0 () norm 0 0 1-mmbrx182 0 () norm 0 0 1-mmbrx183 0 () norm 0 0 1-mmbrx184
+0 () norm 0 0 1-mmbrx185 0 () norm 0 0 1-mmbrx186 0 () norm 0 0 1-mmbrx187
+0 () norm 0 0 1-mmbrx188 0 () norm 0 0 1-mmbrx189 0 () norm 0 0 1-mmbrx190
+0 () norm 0 0 1-mmbrx191 0 () norm 0 0 1-mmbrx192 0 () norm 0 0 1-mmbrx193
+0 () norm 0 0 1-mmbrx194 100 () norm 0 0 1-mmbrx195 0 () norm 0 0 1-mmbrx196
+0 () norm 0 0 1-mmbrx197 0 () norm 0 0 1-mmbrx198 0 () norm 0 0 1-mmbrx199
+0 () norm 0 0 1-mmbrx200 0 () norm 0 0 1-mmbrx201 0 () norm 0 0 1-mmbrx202
+0 () norm 0 0 1-mmbrx203 0 () norm 0 0 1-mmbrx204 0 () norm 0 0 1-mmbrx205
+0 () norm 0 0 1-mmbrx206 160 () norm 0 0 1-mmbrx207 1 () norm 0 0 1-mmbrx208
+0 () norm 0 0 1-mmbrx209 0 () norm 0 0 1-mmbrx210 -1 () norm 0 0 1-mmbrx211
+0 () norm 0 0 1-mmbrx212 0 () norm 0 0 1-mmbrx213 9 () norm 0 0 1-mmbrx214
+3 () norm 0 0 1-mmbrx215 0 () norm 0 0 1-mmbrx216 0 () norm 0 0 1-mmbrx217
+0 () norm 0 0 1-mmbrx218 0 () norm 0 0 1-mmbrx219 0 () norm 0 0 1-mmbrx220
+0 () norm 0 0 1-mmbrx221 0 () norm 0 0 1-mmbrx222 0 () norm 0 0 1-mmbrx223
+0 () norm 0 0 1-mmbrx224 0 () norm 0 0 1-mmbrx225 0 () norm 0 0 1-mmbrx226
+0 () norm 0 0 1-mmbrx227 0 () norm 0 0 1-mmbrx228 0 () norm 0 0 1-mmbrx229
+0 () norm 0 0 1-mmbrx230 0 () norm 0 0 1-mmbrx231 0 () norm 0 0 1-mmbrx232
+0 () norm 0 0 1-mmbrx233 0 () norm 0 0 1-mmbrx234 0 () norm 0 0 1-mmbrx235
+0 () norm 0 0 1-mmbrx236 0 () norm 0 0 1-mmbrx237 0 () norm 0 0 1-mmbrx238
+0 () norm 0 0 1-mmbrx239 0 () norm 0 0 1-mmbrx240 0 () norm 0 0 1-mmbrx241
+0 () norm 0 0 1-mmbrx242 1 () norm 0 0 1-mmbrx243 1 () norm 0 0 1-mmbrx244
+0 () norm 0 0 1-mmbrx245 1 () arr 0 0 1-mmbray1 () arr 0 0 1-mmbray2
+() norm 0 0 1-revrx1 98.4252 () norm 0 0 1-revrx2 77.5591 () norm 0
+0 1-revrx3 1227.17 () norm 0 0 1-revrx4 39 () norm 0 0 1-revrx5 1;
+30 birgy 0 0 0 () norm 0 0 1-mmbrx1 130.813 () norm 0 0 1-mmbrx2 0.97474
+() norm 0 0 1-mmbrx3 0.78 () norm 0 0 1-mmbrx4 0.416667 () norm 0 0
+1-mmbrx5 261.626 () norm 0 0 1-mmbrx6 0.370079 () norm 0 0 1-mmbrx7
+1 () norm 0 0 1-mmbrx8 1.89764 () norm 0 0 1-mmbrx9 3 () norm 0 0 1-mmbrx10
+4 () norm 0 0 1-mmbrx11 0 () norm 0 0 1-mmbrx12 32.2677 () norm 0 0
+1-mmbrx13 1 () norm 0 0 1-mmbrx14 12 () norm 0 0 1-mmbrx15 1 () norm
+0 0 1-mmbrx16 1 () norm 0 0 1-mmbrx17 20.4075 () norm 0 0 1-mmbrx18
+6.94228 () norm 0 0 1-mmbrx19 -19 () norm 0 0 1-mmbrx20 0.551181 ()
+norm 0 0 1-mmbrx21 0.1565 () norm 0 0 1-mmbrx22 -0.133333 () norm 0
+0 1-mmbrx23 0 () norm 0 0 1-mmbrx24 1.73 () norm 0 0 1-mmbrx25 1 ()
+norm 0 0 1-mmbrx26 63 () norm 0 0 1-mmbrx27 1 () norm 0 0 1-mmbrx28
+2 () norm 0 0 1-mmbrx29 -17 () norm 0 0 1-mmbrx30 0 () norm 0 0 1-mmbrx31
+-0.116667 () norm 0 0 1-mmbrx32 1 () norm 0 0 1-mmbrx33 0 () norm 0
+0 1-mmbrx34 1 () norm 0 0 1-mmbrx35 300 () norm 0 0 1-mmbrx36 -0.766667
+() norm 0 0 1-mmbrx37 -0.12 () norm 0 0 1-mmbrx38 0 () norm 0 0 1-mmbrx39
+1 () norm 0 0 1-mmbrx40 0.208661 () norm 0 0 1-mmbrx41 190 () norm
+0 0 1-mmbrx42 24 () norm 0 0 1-mmbrx43 0 () norm 0 0 1-mmbrx44 0 ()
+norm 0 0 1-mmbrx45 -0.266667 () norm 0 0 1-mmbrx46 0.62 () norm 0 0
+1-mmbrx47 0.125 () norm 0 0 1-mmbrx48 0 () norm 0 0 1-mmbrx49 1 ()
+norm 0 0 1-mmbrx50 10 () norm 0 0 1-mmbrx51 120 () norm 0 0 1-mmbrx52
+0.12 () norm 0 0 1-mmbrx53 0 () norm 0 0 1-mmbrx54 0 () norm 0 0 1-mmbrx55
+0.08 () norm 0 0 1-mmbrx56 0.5 () norm 0 0 1-mmbrx57 35 () norm 0 0
+1-mmbrx58 0 () norm 0 0 1-mmbrx59 1 () norm 0 0 1-mmbrx60 4000 () norm
+0 0 1-mmbrx61 0 () norm 0 0 1-mmbrx62 0 () norm 0 0 1-mmbrx63 0 ()
+norm 0 0 1-mmbrx64 2 () norm 0 0 1-mmbrx65 0 () norm 0 0 1-mmbrx66
+2 () norm 0 0 1-mmbrx67 0 () norm 0 0 1-mmbrx68 0 () norm 0 0 1-mmbrx69
+120 () norm 0 0 1-mmbrx70 0.3 () norm 0 0 1-mmbrx71 0 () norm 0 0 1-mmbrx72
+0.05 () norm 0 0 1-mmbrx73 0 () norm 0 0 1-mmbrx74 0 () norm 0 0 1-mmbrx75
+0 () norm 0 0 1-mmbrx76 120 () norm 0 0 1-mmbrx77 0.9 () norm 0 0 1-mmbrx78
+400 () norm 0 0 1-mmbrx79 1 () norm 0 0 1-mmbrx80 0 () norm 0 0 1-mmbrx81
+0 () norm 0 0 1-mmbrx82 0 () norm 0 0 1-mmbrx83 0 () norm 0 0 1-mmbrx84
+0 () norm 0 0 1-mmbrx85 0 () norm 0 0 1-mmbrx86 0.958333 () norm 0
+0 1-mmbrx87 0 () norm 0 0 1-mmbrx88 0.5 () norm 0 0 1-mmbrx89 0 ()
+norm 0 0 1-mmbrx90 0 () norm 0 0 1-mmbrx91 1 () norm 0 0 1-mmbrx92
+0 () norm 0 0 1-mmbrx93 1 () norm 0 0 1-mmbrx94 3.5 () norm 0 0 1-mmbrx95
+1 () norm 0 0 1-mmbrx96 80 () norm 0 0 1-mmbrx97 -0.283333 () norm
+0 0 1-mmbrx98 0.0101667 () norm 0 0 1-mmbrx99 0 () norm 0 0 1-mmbrx100
+0 () norm 0 0 1-mmbrx101 0 () norm 0 0 1-mmbrx102 1 () norm 0 0 1-mmbrx103
+127 () norm 0 0 1-mmbrx104 14960.6 () norm 0 0 1-mmbrx105 15000 ()
+norm 0 0 1-mmbrx106 125 () norm 0 0 1-mmbrx107 4 () norm 0 0 1-mmbrx108
+0 () norm 0 0 1-mmbrx109 123 () norm 0 0 1-mmbrx110 24 () norm 0 0
+1-mmbrx111 0.6 () norm 0 0 1-mmbrx112 100 () norm 0 0 1-mmbrx113 100
+() norm 0 0 1-mmbrx114 0.12 () norm 0 0 1-mmbrx115 0 () norm 0 0 1-mmbrx116
+-0.183333 () norm 0 0 1-mmbrx117 -0.6 () norm 0 0 1-mmbrx118 0 () norm
+0 0 1-mmbrx119 24 () norm 0 0 1-mmbrx120 123 () norm 0 0 1-mmbrx121
+0.25 () norm 0 0 1-mmbrx122 1 () norm 0 0 1-mmbrx123 1 () norm 0 0
+1-mmbrx124 18 () norm 0 0 1-mmbrx125 0 () norm 0 0 1-mmbrx126 0 ()
+norm 0 0 1-mmbrx127 84 () norm 0 0 1-mmbrx128 0.59 () norm 0 0 1-mmbrx129
+1 () norm 0 0 1-mmbrx130 0 () norm 0 0 1-mmbrx131 7 () norm 0 0 1-mmbrx132
+1 () norm 0 0 1-mmbrx133 130 () norm 0 0 1-mmbrx134 9 () norm 0 0 1-mmbrx135
+307 () norm 0 0 1-mmbrx136 0 () norm 0 0 1-mmbrx137 0.75 () norm 0
+0 1-mmbrx138 1 () norm 0 0 1-mmbrx139 0.57 () norm 0 0 1-mmbrx140 0.76
+() norm 0 0 1-mmbrx141 0.76 () norm 0 0 1-mmbrx142 20 () norm 0 0 1-mmbrx143
+2 () norm 0 0 1-mmbrx144 5 () norm 0 0 1-mmbrx145 1 () norm 0 0 1-mmbrx146
+0 () norm 0 0 1-mmbrx147 0 () norm 0 0 1-mmbrx148 0 () norm 0 0 1-mmbrx149
+1 () norm 0 0 1-mmbrx150 0 () norm 0 0 1-mmbrx151 0.4 () norm 0 0 1-mmbrx152
+0 () norm 0 0 1-mmbrx153 0 () norm 0 0 1-mmbrx154 0 () norm 0 0 1-mmbrx155
+0 () norm 0 0 1-mmbrx156 0 () norm 0 0 1-mmbrx157 0 () norm 0 0 1-mmbrx158
+10 () norm 0 0 1-mmbrx159 0 () norm 0 0 1-mmbrx160 8661.42 () norm
+0 0 1-mmbrx161 1 () norm 0 0 1-mmbrx162 0 () norm 0 0 1-mmbrx163 1
+() norm 0 0 1-mmbrx164 130 () norm 0 0 1-mmbrx165 0 () norm 0 0 1-mmbrx166
+0 () norm 0 0 1-mmbrx167 1 () norm 0 0 1-mmbrx168 1 () norm 0 0 1-mmbrx169
+0 () norm 0 0 1-mmbrx170 0 () norm 0 0 1-mmbrx171 1 () norm 0 0 1-mmbrx172
+0 () norm 0 0 1-mmbrx173 1 () norm 0 0 1-mmbrx174 11 () norm 0 0 1-mmbrx175
+1 () norm 0 0 1-mmbrx176 1 () norm 0 0 1-mmbrx177 50 () norm 0 0 1-mmbrx178
+2 () norm 0 0 1-mmbrx179 0 () norm 0 0 1-mmbrx180 0 () norm 0 0 1-mmbrx181
+0 () norm 0 0 1-mmbrx182 0 () norm 0 0 1-mmbrx183 0 () norm 0 0 1-mmbrx184
+0 () norm 0 0 1-mmbrx185 0 () norm 0 0 1-mmbrx186 0 () norm 0 0 1-mmbrx187
+0 () norm 0 0 1-mmbrx188 0 () norm 0 0 1-mmbrx189 0 () norm 0 0 1-mmbrx190
+0 () norm 0 0 1-mmbrx191 0 () norm 0 0 1-mmbrx192 0 () norm 0 0 1-mmbrx193
+0 () norm 0 0 1-mmbrx194 100 () norm 0 0 1-mmbrx195 0 () norm 0 0 1-mmbrx196
+0 () norm 0 0 1-mmbrx197 0 () norm 0 0 1-mmbrx198 0 () norm 0 0 1-mmbrx199
+0 () norm 0 0 1-mmbrx200 0 () norm 0 0 1-mmbrx201 0 () norm 0 0 1-mmbrx202
+0 () norm 0 0 1-mmbrx203 0 () norm 0 0 1-mmbrx204 0 () norm 0 0 1-mmbrx205
+0 () norm 0 0 1-mmbrx206 73.3428 () norm 0 0 1-mmbrx207 0.944882 ()
+norm 0 0 1-mmbrx208 0 () norm 0 0 1-mmbrx209 0 () norm 0 0 1-mmbrx210
+0 () norm 0 0 1-mmbrx211 0 () norm 0 0 1-mmbrx212 0 () norm 0 0 1-mmbrx213
+11 () norm 0 0 1-mmbrx214 2 () norm 0 0 1-mmbrx215 0 () norm 0 0 1-mmbrx216
+0 () norm 0 0 1-mmbrx217 0 () norm 0 0 1-mmbrx218 0 () norm 0 0 1-mmbrx219
+0 () norm 0 0 1-mmbrx220 0 () norm 0 0 1-mmbrx221 0 () norm 0 0 1-mmbrx222
+0 () norm 0 0 1-mmbrx223 0 () norm 0 0 1-mmbrx224 0 () norm 0 0 1-mmbrx225
+0 () norm 0 0 1-mmbrx226 0 () norm 0 0 1-mmbrx227 0 () norm 0 0 1-mmbrx228
+0 () norm 0 0 1-mmbrx229 0 () norm 0 0 1-mmbrx230 0 () norm 0 0 1-mmbrx231
+0 () norm 0 0 1-mmbrx232 0 () norm 0 0 1-mmbrx233 0 () norm 0 0 1-mmbrx234
+0 () norm 0 0 1-mmbrx235 0 () norm 0 0 1-mmbrx236 0 () norm 0 0 1-mmbrx237
+0 () norm 0 0 1-mmbrx238 0 () norm 0 0 1-mmbrx239 0 () norm 0 0 1-mmbrx240
+0 () norm 0 0 1-mmbrx241 0 () norm 0 0 1-mmbrx242 1 () norm 0 0 1-mmbrx243
+0 () norm 0 0 1-mmbrx244 0 () norm 0 0 1-mmbrx245 1 () arr 0 0 1-mmbray1
+() arr 0 0 1-mmbray2 () norm 0 0 1-revrx1 92.9134 () norm 0 0 1-revrx2
+78.937 () norm 0 0 1-revrx3 5000 () norm 0 0 1-revrx4 60 () norm 0
+0 1-revrx5 1;
+31 birgy-2 0 0 0 () norm 0 0 1-mmbrx1 130.813 () norm 0 0 1-mmbrx2
+0.97474 () norm 0 0 1-mmbrx3 0.78 () norm 0 0 1-mmbrx4 0.416667 ()
+norm 0 0 1-mmbrx5 261.626 () norm 0 0 1-mmbrx6 0.370079 () norm 0 0
+1-mmbrx7 1 () norm 0 0 1-mmbrx8 1.89764 () norm 0 0 1-mmbrx9 3 () norm
+0 0 1-mmbrx10 4 () norm 0 0 1-mmbrx11 0 () norm 0 0 1-mmbrx12 32.2677
+() norm 0 0 1-mmbrx13 1 () norm 0 0 1-mmbrx14 12 () norm 0 0 1-mmbrx15
+1 () norm 0 0 1-mmbrx16 1 () norm 0 0 1-mmbrx17 20.4075 () norm 0 0
+1-mmbrx18 6.94228 () norm 0 0 1-mmbrx19 1 () norm 0 0 1-mmbrx20 0.551181
+() norm 0 0 1-mmbrx21 0.1565 () norm 0 0 1-mmbrx22 -0.133333 () norm
+0 0 1-mmbrx23 0 () norm 0 0 1-mmbrx24 1.73 () norm 0 0 1-mmbrx25 1
+() norm 0 0 1-mmbrx26 60 () norm 0 0 1-mmbrx27 1 () norm 0 0 1-mmbrx28
+2 () norm 0 0 1-mmbrx29 -17 () norm 0 0 1-mmbrx30 0 () norm 0 0 1-mmbrx31
+-0.116667 () norm 0 0 1-mmbrx32 1 () norm 0 0 1-mmbrx33 0 () norm 0
+0 1-mmbrx34 1 () norm 0 0 1-mmbrx35 300 () norm 0 0 1-mmbrx36 -0.766667
+() norm 0 0 1-mmbrx37 -0.12 () norm 0 0 1-mmbrx38 0 () norm 0 0 1-mmbrx39
+1 () norm 0 0 1-mmbrx40 0.208661 () norm 0 0 1-mmbrx41 190 () norm
+0 0 1-mmbrx42 24 () norm 0 0 1-mmbrx43 0 () norm 0 0 1-mmbrx44 0 ()
+norm 0 0 1-mmbrx45 -0.266667 () norm 0 0 1-mmbrx46 0.62 () norm 0 0
+1-mmbrx47 0.125 () norm 0 0 1-mmbrx48 0 () norm 0 0 1-mmbrx49 1 ()
+norm 0 0 1-mmbrx50 10 () norm 0 0 1-mmbrx51 120 () norm 0 0 1-mmbrx52
+0.12 () norm 0 0 1-mmbrx53 0 () norm 0 0 1-mmbrx54 0 () norm 0 0 1-mmbrx55
+0.08 () norm 0 0 1-mmbrx56 0.5 () norm 0 0 1-mmbrx57 35 () norm 0 0
+1-mmbrx58 0 () norm 0 0 1-mmbrx59 1 () norm 0 0 1-mmbrx60 4000 () norm
+0 0 1-mmbrx61 0 () norm 0 0 1-mmbrx62 0 () norm 0 0 1-mmbrx63 0 ()
+norm 0 0 1-mmbrx64 2 () norm 0 0 1-mmbrx65 0 () norm 0 0 1-mmbrx66
+2 () norm 0 0 1-mmbrx67 0 () norm 0 0 1-mmbrx68 0 () norm 0 0 1-mmbrx69
+120 () norm 0 0 1-mmbrx70 0.3 () norm 0 0 1-mmbrx71 0 () norm 0 0 1-mmbrx72
+0.05 () norm 0 0 1-mmbrx73 0 () norm 0 0 1-mmbrx74 0 () norm 0 0 1-mmbrx75
+0 () norm 0 0 1-mmbrx76 120 () norm 0 0 1-mmbrx77 0.9 () norm 0 0 1-mmbrx78
+400 () norm 0 0 1-mmbrx79 1 () norm 0 0 1-mmbrx80 0 () norm 0 0 1-mmbrx81
+0 () norm 0 0 1-mmbrx82 0 () norm 0 0 1-mmbrx83 0 () norm 0 0 1-mmbrx84
+0 () norm 0 0 1-mmbrx85 0 () norm 0 0 1-mmbrx86 0.958333 () norm 0
+0 1-mmbrx87 0 () norm 0 0 1-mmbrx88 0.5 () norm 0 0 1-mmbrx89 0 ()
+norm 0 0 1-mmbrx90 0 () norm 0 0 1-mmbrx91 1 () norm 0 0 1-mmbrx92
+0 () norm 0 0 1-mmbrx93 1 () norm 0 0 1-mmbrx94 3.5 () norm 0 0 1-mmbrx95
+1 () norm 0 0 1-mmbrx96 80 () norm 0 0 1-mmbrx97 -0.283333 () norm
+0 0 1-mmbrx98 0.0101667 () norm 0 0 1-mmbrx99 0 () norm 0 0 1-mmbrx100
+0 () norm 0 0 1-mmbrx101 0 () norm 0 0 1-mmbrx102 1 () norm 0 0 1-mmbrx103
+127 () norm 0 0 1-mmbrx104 14960.6 () norm 0 0 1-mmbrx105 15000 ()
+norm 0 0 1-mmbrx106 200 () norm 0 0 1-mmbrx107 4 () norm 0 0 1-mmbrx108
+0 () norm 0 0 1-mmbrx109 123 () norm 0 0 1-mmbrx110 24 () norm 0 0
+1-mmbrx111 0.6 () norm 0 0 1-mmbrx112 100 () norm 0 0 1-mmbrx113 100
+() norm 0 0 1-mmbrx114 0.12 () norm 0 0 1-mmbrx115 0 () norm 0 0 1-mmbrx116
+-0.183333 () norm 0 0 1-mmbrx117 -0.6 () norm 0 0 1-mmbrx118 0 () norm
+0 0 1-mmbrx119 24 () norm 0 0 1-mmbrx120 123 () norm 0 0 1-mmbrx121
+0.25 () norm 0 0 1-mmbrx122 1 () norm 0 0 1-mmbrx123 1 () norm 0 0
+1-mmbrx124 18 () norm 0 0 1-mmbrx125 0 () norm 0 0 1-mmbrx126 0 ()
+norm 0 0 1-mmbrx127 84 () norm 0 0 1-mmbrx128 0.59 () norm 0 0 1-mmbrx129
+1 () norm 0 0 1-mmbrx130 0 () norm 0 0 1-mmbrx131 7 () norm 0 0 1-mmbrx132
+1 () norm 0 0 1-mmbrx133 130 () norm 0 0 1-mmbrx134 9 () norm 0 0 1-mmbrx135
+307 () norm 0 0 1-mmbrx136 0 () norm 0 0 1-mmbrx137 0.75 () norm 0
+0 1-mmbrx138 1 () norm 0 0 1-mmbrx139 0.57 () norm 0 0 1-mmbrx140 0.76
+() norm 0 0 1-mmbrx141 0.76 () norm 0 0 1-mmbrx142 20 () norm 0 0 1-mmbrx143
+2 () norm 0 0 1-mmbrx144 5 () norm 0 0 1-mmbrx145 1 () norm 0 0 1-mmbrx146
+0 () norm 0 0 1-mmbrx147 0 () norm 0 0 1-mmbrx148 0 () norm 0 0 1-mmbrx149
+1 () norm 0 0 1-mmbrx150 0 () norm 0 0 1-mmbrx151 0.4 () norm 0 0 1-mmbrx152
+0 () norm 0 0 1-mmbrx153 0 () norm 0 0 1-mmbrx154 0 () norm 0 0 1-mmbrx155
+0 () norm 0 0 1-mmbrx156 0 () norm 0 0 1-mmbrx157 0 () norm 0 0 1-mmbrx158
+10 () norm 0 0 1-mmbrx159 0 () norm 0 0 1-mmbrx160 8661.42 () norm
+0 0 1-mmbrx161 1 () norm 0 0 1-mmbrx162 0 () norm 0 0 1-mmbrx163 1
+() norm 0 0 1-mmbrx164 130 () norm 0 0 1-mmbrx165 0 () norm 0 0 1-mmbrx166
+0 () norm 0 0 1-mmbrx167 1 () norm 0 0 1-mmbrx168 1 () norm 0 0 1-mmbrx169
+0 () norm 0 0 1-mmbrx170 0 () norm 0 0 1-mmbrx171 1 () norm 0 0 1-mmbrx172
+0 () norm 0 0 1-mmbrx173 1 () norm 0 0 1-mmbrx174 11 () norm 0 0 1-mmbrx175
+1 () norm 0 0 1-mmbrx176 1 () norm 0 0 1-mmbrx177 50 () norm 0 0 1-mmbrx178
+2 () norm 0 0 1-mmbrx179 0 () norm 0 0 1-mmbrx180 0 () norm 0 0 1-mmbrx181
+0 () norm 0 0 1-mmbrx182 0 () norm 0 0 1-mmbrx183 0 () norm 0 0 1-mmbrx184
+0 () norm 0 0 1-mmbrx185 0 () norm 0 0 1-mmbrx186 0 () norm 0 0 1-mmbrx187
+0 () norm 0 0 1-mmbrx188 0 () norm 0 0 1-mmbrx189 0 () norm 0 0 1-mmbrx190
+0 () norm 0 0 1-mmbrx191 0 () norm 0 0 1-mmbrx192 0 () norm 0 0 1-mmbrx193
+0 () norm 0 0 1-mmbrx194 100 () norm 0 0 1-mmbrx195 0 () norm 0 0 1-mmbrx196
+0 () norm 0 0 1-mmbrx197 0 () norm 0 0 1-mmbrx198 0 () norm 0 0 1-mmbrx199
+0 () norm 0 0 1-mmbrx200 0 () norm 0 0 1-mmbrx201 0 () norm 0 0 1-mmbrx202
+0 () norm 0 0 1-mmbrx203 0 () norm 0 0 1-mmbrx204 0 () norm 0 0 1-mmbrx205
+0 () norm 0 0 1-mmbrx206 73.3428 () norm 0 0 1-mmbrx207 0.944882 ()
+norm 0 0 1-mmbrx208 0 () norm 0 0 1-mmbrx209 0 () norm 0 0 1-mmbrx210
+0 () norm 0 0 1-mmbrx211 0 () norm 0 0 1-mmbrx212 0 () norm 0 0 1-mmbrx213
+11 () norm 0 0 1-mmbrx214 2 () norm 0 0 1-mmbrx215 0 () norm 0 0 1-mmbrx216
+0 () norm 0 0 1-mmbrx217 0 () norm 0 0 1-mmbrx218 0 () norm 0 0 1-mmbrx219
+0 () norm 0 0 1-mmbrx220 0 () norm 0 0 1-mmbrx221 0 () norm 0 0 1-mmbrx222
+0 () norm 0 0 1-mmbrx223 0 () norm 0 0 1-mmbrx224 0 () norm 0 0 1-mmbrx225
+0 () norm 0 0 1-mmbrx226 0 () norm 0 0 1-mmbrx227 0 () norm 0 0 1-mmbrx228
+0 () norm 0 0 1-mmbrx229 0 () norm 0 0 1-mmbrx230 0 () norm 0 0 1-mmbrx231
+0 () norm 0 0 1-mmbrx232 0 () norm 0 0 1-mmbrx233 0 () norm 0 0 1-mmbrx234
+0 () norm 0 0 1-mmbrx235 0 () norm 0 0 1-mmbrx236 0 () norm 0 0 1-mmbrx237
+0 () norm 0 0 1-mmbrx238 0 () norm 0 0 1-mmbrx239 0 () norm 0 0 1-mmbrx240
+0 () norm 0 0 1-mmbrx241 0 () norm 0 0 1-mmbrx242 1 () norm 0 0 1-mmbrx243
+0 () norm 0 0 1-mmbrx244 0 () norm 0 0 1-mmbrx245 1 () arr 0 0 1-mmbray1
+() arr 0 0 1-mmbray2 () norm 0 0 1-revrx1 92.9134 () norm 0 0 1-revrx2
+78.937 () norm 0 0 1-revrx3 5000 () norm 0 0 1-revrx4 60 () norm 0
+0 1-revrx5 1;
+32 empty;
+33 empty;
+34 empty;
+35 empty;
+36 empty;
+37 empty;
+38 empty;
+39 empty;
+40 empty;
+41 empty;
+42 empty;
+43 empty;
+44 empty;
+45 empty;
+46 empty;
+47 empty;
+48 empty;
+49 empty;
+50 empty;
+51 empty;
+52 empty;
+53 empty;
+54 cheap-loud 0 0 0 () norm 0 0 1-mmbrx1 174.614 () norm 0 0 1-mmbrx2
+1 () norm 0 0 1-mmbrx3 0.845591 () norm 0 0 1-mmbrx4 -0.988819 () norm
+0 0 1-mmbrx5 174.614 () norm 0 0 1-mmbrx6 0.107522 () norm 0 0 1-mmbrx7
+1 () norm 0 0 1-mmbrx8 16.2 () norm 0 0 1-mmbrx9 18.1 () norm 0 0 1-mmbrx10
+4 () norm 0 0 1-mmbrx11 0 () norm 0 0 1-mmbrx12 0 () norm 0 0 1-mmbrx13
+2 () norm 0 0 1-mmbrx14 -10 () norm 0 0 1-mmbrx15 1 () norm 0 0 1-mmbrx16
+-4 () norm 0 0 1-mmbrx17 16.376 () norm 0 0 1-mmbrx18 56.6909 () norm
+0 0 1-mmbrx19 1 () norm 0 0 1-mmbrx20 -0.413228 () norm 0 0 1-mmbrx21
+0.003 () norm 0 0 1-mmbrx22 0 () norm 0 0 1-mmbrx23 0 () norm 0 0 1-mmbrx24
+2 () norm 0 0 1-mmbrx25 0.7 () norm 0 0 1-mmbrx26 21 () norm 0 0 1-mmbrx27
+0.267717 () norm 0 0 1-mmbrx28 2 () norm 0 0 1-mmbrx29 -12 () norm
+0 0 1-mmbrx30 0 () norm 0 0 1-mmbrx31 0 () norm 0 0 1-mmbrx32 1 ()
+norm 0 0 1-mmbrx33 -0.233333 () norm 0 0 1-mmbrx34 1 () norm 0 0 1-mmbrx35
+150 () norm 0 0 1-mmbrx36 1 () norm 0 0 1-mmbrx37 0 () norm 0 0 1-mmbrx38
+0 () norm 0 0 1-mmbrx39 0 () norm 0 0 1-mmbrx40 0 () norm 0 0 1-mmbrx41
+150 () norm 0 0 1-mmbrx42 0 () norm 0 0 1-mmbrx43 0 () norm 0 0 1-mmbrx44
+0 () norm 0 0 1-mmbrx45 0 () norm 0 0 1-mmbrx46 0.5 () norm 0 0 1-mmbrx47
+0 () norm 0 0 1-mmbrx48 0 () norm 0 0 1-mmbrx49 0 () norm 0 0 1-mmbrx50
+1 () norm 0 0 1-mmbrx51 127 () norm 0 0 1-mmbrx52 1 () norm 0 0 1-mmbrx53
+0 () norm 0 0 1-mmbrx54 0.3 () norm 0 0 1-mmbrx55 0.1 () norm 0 0 1-mmbrx56
+2 () norm 0 0 1-mmbrx57 120 () norm 0 0 1-mmbrx58 0 () norm 0 0 1-mmbrx59
+2 () norm 0 0 1-mmbrx60 4000 () norm 0 0 1-mmbrx61 0 () norm 0 0 1-mmbrx62
+0 () norm 0 0 1-mmbrx63 0 () norm 0 0 1-mmbrx64 2 () norm 0 0 1-mmbrx65
+0 () norm 0 0 1-mmbrx66 1 () norm 0 0 1-mmbrx67 0 () norm 0 0 1-mmbrx68
+0 () norm 0 0 1-mmbrx69 120 () norm 0 0 1-mmbrx70 0.3 () norm 0 0 1-mmbrx71
+0 () norm 0 0 1-mmbrx72 0 () norm 0 0 1-mmbrx73 0 () norm 0 0 1-mmbrx74
+0 () norm 0 0 1-mmbrx75 1 () norm 0 0 1-mmbrx76 120 () norm 0 0 1-mmbrx77
+1 () norm 0 0 1-mmbrx78 120 () norm 0 0 1-mmbrx79 1 () norm 0 0 1-mmbrx80
+0 () norm 0 0 1-mmbrx81 0 () norm 0 0 1-mmbrx82 0 () norm 0 0 1-mmbrx83
+0 () norm 0 0 1-mmbrx84 0 () norm 0 0 1-mmbrx85 0 () norm 0 0 1-mmbrx86
+1 () norm 0 0 1-mmbrx87 0 () norm 0 0 1-mmbrx88 0.5 () norm 0 0 1-mmbrx89
+0 () norm 0 0 1-mmbrx90 0 () norm 0 0 1-mmbrx91 1 () norm 0 0 1-mmbrx92
+0 () norm 0 0 1-mmbrx93 1 () norm 0 0 1-mmbrx94 4 () norm 0 0 1-mmbrx95
+1 () norm 0 0 1-mmbrx96 127 () norm 0 0 1-mmbrx97 0 () norm 0 0 1-mmbrx98
+0 () norm 0 0 1-mmbrx99 0 () norm 0 0 1-mmbrx100 0 () norm 0 0 1-mmbrx101
+0 () norm 0 0 1-mmbrx102 1 () norm 0 0 1-mmbrx103 127 () norm 0 0 1-mmbrx104
+9448.82 () norm 0 0 1-mmbrx105 6000 () norm 0 0 1-mmbrx106 0 () norm
+0 0 1-mmbrx107 1 () norm 0 0 1-mmbrx108 0 () norm 0 0 1-mmbrx109 123
+() norm 0 0 1-mmbrx110 24 () norm 0 0 1-mmbrx111 0 () norm 0 0 1-mmbrx112
+100 () norm 0 0 1-mmbrx113 100 () norm 0 0 1-mmbrx114 0 () norm 0 0
+1-mmbrx115 0 () norm 0 0 1-mmbrx116 0 () norm 0 0 1-mmbrx117 0 () norm
+0 0 1-mmbrx118 0 () norm 0 0 1-mmbrx119 24 () norm 0 0 1-mmbrx120 123
+() norm 0 0 1-mmbrx121 0.25 () norm 0 0 1-mmbrx122 1 () norm 0 0 1-mmbrx123
+0 () norm 0 0 1-mmbrx124 9 () norm 0 0 1-mmbrx125 0 () norm 0 0 1-mmbrx126
+0 () norm 0 0 1-mmbrx127 80 () norm 0 0 1-mmbrx128 0 () norm 0 0 1-mmbrx129
+1 () norm 0 0 1-mmbrx130 0 () norm 0 0 1-mmbrx131 1 () norm 0 0 1-mmbrx132
+1 () norm 0 0 1-mmbrx133 130 () norm 0 0 1-mmbrx134 0 () norm 0 0 1-mmbrx135
+1 () norm 0 0 1-mmbrx136 0 () norm 0 0 1-mmbrx137 1 () norm 0 0 1-mmbrx138
+0.897638 () norm 0 0 1-mmbrx139 0 () norm 0 0 1-mmbrx140 0.76 () norm
+0 0 1-mmbrx141 0.76 () norm 0 0 1-mmbrx142 20 () norm 0 0 1-mmbrx143
+2 () norm 0 0 1-mmbrx144 0 () norm 0 0 1-mmbrx145 0 () norm 0 0 1-mmbrx146
+0 () norm 0 0 1-mmbrx147 0 () norm 0 0 1-mmbrx148 0 () norm 0 0 1-mmbrx149
+1 () norm 0 0 1-mmbrx150 0 () norm 0 0 1-mmbrx151 0.4 () norm 0 0 1-mmbrx152
+0 () norm 0 0 1-mmbrx153 1 () norm 0 0 1-mmbrx154 0 () norm 0 0 1-mmbrx155
+0 () norm 0 0 1-mmbrx156 0 () norm 0 0 1-mmbrx157 0 () norm 0 0 1-mmbrx158
+0 () norm 0 0 1-mmbrx159 0 () norm 0 0 1-mmbrx160 8267.72 () norm 0
+0 1-mmbrx161 1 () norm 0 0 1-mmbrx162 0 () norm 0 0 1-mmbrx163 1 ()
+norm 0 0 1-mmbrx164 130 () norm 0 0 1-mmbrx165 0 () norm 0 0 1-mmbrx166
+0 () norm 0 0 1-mmbrx167 2 () norm 0 0 1-mmbrx168 2 () norm 0 0 1-mmbrx169
+0 () norm 0 0 1-mmbrx170 0 () norm 0 0 1-mmbrx171 1 () norm 0 0 1-mmbrx172
+0 () norm 0 0 1-mmbrx173 1 () norm 0 0 1-mmbrx174 6 () norm 0 0 1-mmbrx175
+1 () norm 0 0 1-mmbrx176 1 () norm 0 0 1-mmbrx177 50 () norm 0 0 1-mmbrx178
+2 () norm 0 0 1-mmbrx179 0 () norm 0 0 1-mmbrx180 0 () norm 0 0 1-mmbrx181
+0 () norm 0 0 1-mmbrx182 0 () norm 0 0 1-mmbrx183 0 () norm 0 0 1-mmbrx184
+0 () norm 0 0 1-mmbrx185 0 () norm 0 0 1-mmbrx186 0 () norm 0 0 1-mmbrx187
+0 () norm 0 0 1-mmbrx188 0 () norm 0 0 1-mmbrx189 0 () norm 0 0 1-mmbrx190
+0 () norm 0 0 1-mmbrx191 0 () norm 0 0 1-mmbrx192 0 () norm 0 0 1-mmbrx193
+0 () norm 0 0 1-mmbrx194 100 () norm 0 0 1-mmbrx195 0 () norm 0 0 1-mmbrx196
+0 () norm 0 0 1-mmbrx197 0 () norm 0 0 1-mmbrx198 0 () norm 0 0 1-mmbrx199
+0 () norm 0 0 1-mmbrx200 0 () norm 0 0 1-mmbrx201 0 () norm 0 0 1-mmbrx202
+0 () norm 0 0 1-mmbrx203 0 () norm 0 0 1-mmbrx204 0 () norm 0 0 1-mmbrx205
+1 () norm 0 0 1-mmbrx206 73.3428 () norm 0 0 1-mmbrx207 0.944882 ()
+norm 0 0 1-mmbrx208 0 () norm 0 0 1-mmbrx209 0 () norm 0 0 1-mmbrx210
+-1 () norm 0 0 1-mmbrx211 0 () norm 0 0 1-mmbrx212 0 () norm 0 0 1-mmbrx213
+9 () norm 0 0 1-mmbrx214 3 () norm 0 0 1-mmbrx215 0 () norm 0 0 1-mmbrx216
+0 () norm 0 0 1-mmbrx217 0 () norm 0 0 1-mmbrx218 0 () norm 0 0 1-mmbrx219
+0 () norm 0 0 1-mmbrx220 0 () norm 0 0 1-mmbrx221 0 () norm 0 0 1-mmbrx222
+0 () norm 0 0 1-mmbrx223 0 () norm 0 0 1-mmbrx224 0 () norm 0 0 1-mmbrx225
+0 () norm 0 0 1-mmbrx226 0 () norm 0 0 1-mmbrx227 0 () norm 0 0 1-mmbrx228
+0 () norm 0 0 1-mmbrx229 0 () norm 0 0 1-mmbrx230 0 () norm 0 0 1-mmbrx231
+0 () norm 0 0 1-mmbrx232 0 () norm 0 0 1-mmbrx233 0 () norm 0 0 1-mmbrx234
+0 () norm 0 0 1-mmbrx235 0 () norm 0 0 1-mmbrx236 0 () norm 0 0 1-mmbrx237
+0 () norm 0 0 1-mmbrx238 0 () norm 0 0 1-mmbrx239 0 () norm 0 0 1-mmbrx240
+0 () norm 0 0 1-mmbrx241 0 () norm 0 0 1-mmbrx242 1 () norm 0 0 1-mmbrx243
+1 () norm 0 0 1-mmbrx244 0 () norm 0 0 1-mmbrx245 1 () arr 0 0 1-mmbray1
+() arr 0 0 1-mmbray2 () norm 0 0 1-revrx1 100 () norm 0 0 1-revrx2
+81.8898 () norm 0 0 1-revrx3 5000 () norm 0 0 1-revrx4 0 () norm 0
+0 1-revrx5 1;
+55 dirty-gtr-1 0 0 0 () norm 0 0 1-mmbrx1 293.665 () norm 0 0 1-mmbrx2
+0.886856 () norm 0 0 1-mmbrx3 0.748031 () norm 0 0 1-mmbrx4 0.385827
+() norm 0 0 1-mmbrx5 333.71 () norm 0 0 1-mmbrx6 0.0210298 () norm
+0 0 1-mmbrx7 1 () norm 0 0 1-mmbrx8 12.9685 () norm 0 0 1-mmbrx9 8.0315
+() norm 0 0 1-mmbrx10 3 () norm 0 0 1-mmbrx11 -19 () norm 0 0 1-mmbrx12
+0 () norm 0 0 1-mmbrx13 1 () norm 0 0 1-mmbrx14 12 () norm 0 0 1-mmbrx15
+1 () norm 0 0 1-mmbrx16 37 () norm 0 0 1-mmbrx17 32.502 () norm 0 0
+1-mmbrx18 28.4705 () norm 0 0 1-mmbrx19 1 () norm 0 0 1-mmbrx20 -0.708661
+() norm 0 0 1-mmbrx21 0 () norm 0 0 1-mmbrx22 0 () norm 0 0 1-mmbrx23
+0 () norm 0 0 1-mmbrx24 2 () norm 0 0 1-mmbrx25 0.7 () norm 0 0 1-mmbrx26
+65 () norm 0 0 1-mmbrx27 0.0787402 () norm 0 0 1-mmbrx28 2 () norm
+0 0 1-mmbrx29 -12 () norm 0 0 1-mmbrx30 7 () norm 0 0 1-mmbrx31 0.616667
+() norm 0 0 1-mmbrx32 0.5 () norm 0 0 1-mmbrx33 0 () norm 0 0 1-mmbrx34
+1 () norm 0 0 1-mmbrx35 60 () norm 0 0 1-mmbrx36 -0.216667 () norm
+0 0 1-mmbrx37 0 () norm 0 0 1-mmbrx38 1 () norm 0 0 1-mmbrx39 0 ()
+norm 0 0 1-mmbrx40 0.0724409 () norm 0 0 1-mmbrx41 40 () norm 0 0 1-mmbrx42
+-12 () norm 0 0 1-mmbrx43 0 () norm 0 0 1-mmbrx44 0 () norm 0 0 1-mmbrx45
+-0.316667 () norm 0 0 1-mmbrx46 0.83 () norm 0 0 1-mmbrx47 0.000125
+() norm 0 0 1-mmbrx48 0 () norm 0 0 1-mmbrx49 1 () norm 0 0 1-mmbrx50
+200 () norm 0 0 1-mmbrx51 85 () norm 0 0 1-mmbrx52 0.45 () norm 0 0
+1-mmbrx53 1 () norm 0 0 1-mmbrx54 0.52 () norm 0 0 1-mmbrx55 2 () norm
+0 0 1-mmbrx56 0.5 () norm 0 0 1-mmbrx57 70 () norm 0 0 1-mmbrx58 0
+() norm 0 0 1-mmbrx59 1.002 () norm 0 0 1-mmbrx60 4000 () norm 0 0
+1-mmbrx61 0 () norm 0 0 1-mmbrx62 0 () norm 0 0 1-mmbrx63 0 () norm
+0 0 1-mmbrx64 1.7 () norm 0 0 1-mmbrx65 12 () norm 0 0 1-mmbrx66 2
+() norm 0 0 1-mmbrx67 0.0496063 () norm 0 0 1-mmbrx68 0 () norm 0 0
+1-mmbrx69 30 () norm 0 0 1-mmbrx70 0.35 () norm 0 0 1-mmbrx71 300 ()
+norm 0 0 1-mmbrx72 0.15 () norm 0 0 1-mmbrx73 -0.383333 () norm 0 0
+1-mmbrx74 0 () norm 0 0 1-mmbrx75 0.6 () norm 0 0 1-mmbrx76 10 () norm
+0 0 1-mmbrx77 1 () norm 0 0 1-mmbrx78 120 () norm 0 0 1-mmbrx79 1 ()
+norm 0 0 1-mmbrx80 0 () norm 0 0 1-mmbrx81 0 () norm 0 0 1-mmbrx82
+0 () norm 0 0 1-mmbrx83 0 () norm 0 0 1-mmbrx84 0 () norm 0 0 1-mmbrx85
+0.075 () norm 0 0 1-mmbrx86 0.808333 () norm 0 0 1-mmbrx87 0 () norm
+0 0 1-mmbrx88 0.5 () norm 0 0 1-mmbrx89 0.05 () norm 0 0 1-mmbrx90
+0 () norm 0 0 1-mmbrx91 1 () norm 0 0 1-mmbrx92 4 () norm 0 0 1-mmbrx93
+0.999 () norm 0 0 1-mmbrx94 12 () norm 0 0 1-mmbrx95 1 () norm 0 0
+1-mmbrx96 127 () norm 0 0 1-mmbrx97 0.166667 () norm 0 0 1-mmbrx98
+0 () norm 0 0 1-mmbrx99 0 () norm 0 0 1-mmbrx100 0 () norm 0 0 1-mmbrx101
+0 () norm 0 0 1-mmbrx102 1 () norm 0 0 1-mmbrx103 127 () norm 0 0 1-mmbrx104
+1417.32 () norm 0 0 1-mmbrx105 4000 () norm 0 0 1-mmbrx106 400 () norm
+0 0 1-mmbrx107 1 () norm 0 0 1-mmbrx108 0.316667 () norm 0 0 1-mmbrx109
+123 () norm 0 0 1-mmbrx110 24 () norm 0 0 1-mmbrx111 0.275 () norm
+0 0 1-mmbrx112 30 () norm 0 0 1-mmbrx113 100 () norm 0 0 1-mmbrx114
+0.14 () norm 0 0 1-mmbrx115 0 () norm 0 0 1-mmbrx116 0 () norm 0 0
+1-mmbrx117 -0.116667 () norm 0 0 1-mmbrx118 -0.0666667 () norm 0 0
+1-mmbrx119 24 () norm 0 0 1-mmbrx120 123 () norm 0 0 1-mmbrx121 0.25
+() norm 0 0 1-mmbrx122 0 () norm 0 0 1-mmbrx123 0 () norm 0 0 1-mmbrx124
+9 () norm 0 0 1-mmbrx125 0 () norm 0 0 1-mmbrx126 1 () norm 0 0 1-mmbrx127
+75 () norm 0 0 1-mmbrx128 0.14 () norm 0 0 1-mmbrx129 0.9 () norm 0
+0 1-mmbrx130 -0.166667 () norm 0 0 1-mmbrx131 11 () norm 0 0 1-mmbrx132
+1 () norm 0 0 1-mmbrx133 91 () norm 0 0 1-mmbrx134 4 () norm 0 0 1-mmbrx135
+11 () norm 0 0 1-mmbrx136 2 () norm 0 0 1-mmbrx137 0.8 () norm 0 0
+1-mmbrx138 0.5 () norm 0 0 1-mmbrx139 0.75 () norm 0 0 1-mmbrx140 0.76
+() norm 0 0 1-mmbrx141 0.76 () norm 0 0 1-mmbrx142 20 () norm 0 0 1-mmbrx143
+2 () norm 0 0 1-mmbrx144 0 () norm 0 0 1-mmbrx145 0 () norm 0 0 1-mmbrx146
+-0.166667 () norm 0 0 1-mmbrx147 0 () norm 0 0 1-mmbrx148 0 () norm
+0 0 1-mmbrx149 1 () norm 0 0 1-mmbrx150 0 () norm 0 0 1-mmbrx151 0.4
+() norm 0 0 1-mmbrx152 0 () norm 0 0 1-mmbrx153 2 () norm 0 0 1-mmbrx154
+0 () norm 0 0 1-mmbrx155 0 () norm 0 0 1-mmbrx156 0 () norm 0 0 1-mmbrx157
+0 () norm 0 0 1-mmbrx158 0 () norm 0 0 1-mmbrx159 0 () norm 0 0 1-mmbrx160
+7283.46 () norm 0 0 1-mmbrx161 1 () norm 0 0 1-mmbrx162 0 () norm 0
+0 1-mmbrx163 1 () norm 0 0 1-mmbrx164 130 () norm 0 0 1-mmbrx165 0
+() norm 0 0 1-mmbrx166 0 () norm 0 0 1-mmbrx167 1 () norm 0 0 1-mmbrx168
+1 () norm 0 0 1-mmbrx169 0 () norm 0 0 1-mmbrx170 0 () norm 0 0 1-mmbrx171
+1 () norm 0 0 1-mmbrx172 0 () norm 0 0 1-mmbrx173 1 () norm 0 0 1-mmbrx174
+-17 () norm 0 0 1-mmbrx175 1 () norm 0 0 1-mmbrx176 1 () norm 0 0 1-mmbrx177
+50 () norm 0 0 1-mmbrx178 2 () norm 0 0 1-mmbrx179 0 () norm 0 0 1-mmbrx180
+0 () norm 0 0 1-mmbrx181 0 () norm 0 0 1-mmbrx182 0 () norm 0 0 1-mmbrx183
+0 () norm 0 0 1-mmbrx184 0 () norm 0 0 1-mmbrx185 0 () norm 0 0 1-mmbrx186
+0 () norm 0 0 1-mmbrx187 0 () norm 0 0 1-mmbrx188 0 () norm 0 0 1-mmbrx189
+0 () norm 0 0 1-mmbrx190 0 () norm 0 0 1-mmbrx191 0 () norm 0 0 1-mmbrx192
+0 () norm 0 0 1-mmbrx193 0 () norm 0 0 1-mmbrx194 100 () norm 0 0 1-mmbrx195
+0 () norm 0 0 1-mmbrx196 0 () norm 0 0 1-mmbrx197 0 () norm 0 0 1-mmbrx198
+0 () norm 0 0 1-mmbrx199 0 () norm 0 0 1-mmbrx200 0 () norm 0 0 1-mmbrx201
+0 () norm 0 0 1-mmbrx202 0 () norm 0 0 1-mmbrx203 0 () norm 0 0 1-mmbrx204
+0 () norm 0 0 1-mmbrx205 0 () norm 0 0 1-mmbrx206 160 () norm 0 0 1-mmbrx207
+1 () norm 0 0 1-mmbrx208 0 () norm 0 0 1-mmbrx209 0 () norm 0 0 1-mmbrx210
+-1 () norm 0 0 1-mmbrx211 0 () norm 0 0 1-mmbrx212 0 () norm 0 0 1-mmbrx213
+9 () norm 0 0 1-mmbrx214 3 () norm 0 0 1-mmbrx215 0 () norm 0 0 1-mmbrx216
+0 () norm 0 0 1-mmbrx217 0 () norm 0 0 1-mmbrx218 0 () norm 0 0 1-mmbrx219
+0 () norm 0 0 1-mmbrx220 0 () norm 0 0 1-mmbrx221 0 () norm 0 0 1-mmbrx222
+0 () norm 0 0 1-mmbrx223 0 () norm 0 0 1-mmbrx224 0 () norm 0 0 1-mmbrx225
+0 () norm 0 0 1-mmbrx226 0 () norm 0 0 1-mmbrx227 0 () norm 0 0 1-mmbrx228
+0 () norm 0 0 1-mmbrx229 0 () norm 0 0 1-mmbrx230 0 () norm 0 0 1-mmbrx231
+0 () norm 0 0 1-mmbrx232 0 () norm 0 0 1-mmbrx233 0 () norm 0 0 1-mmbrx234
+0 () norm 0 0 1-mmbrx235 0 () norm 0 0 1-mmbrx236 0 () norm 0 0 1-mmbrx237
+0 () norm 0 0 1-mmbrx238 0 () norm 0 0 1-mmbrx239 0 () norm 0 0 1-mmbrx240
+0 () norm 0 0 1-mmbrx241 0 () norm 0 0 1-mmbrx242 1 () norm 0 0 1-mmbrx243
+0 () norm 0 0 1-mmbrx244 0 () norm 0 0 1-mmbrx245 1 () arr 0 0 1-mmbray1
+() arr 0 0 1-mmbray2 () norm 0 0 1-revrx1 82.6772 () norm 0 0 1-revrx2
+79.5276 () norm 0 0 1-revrx3 4052.36 () norm 0 0 1-revrx4 30 () norm
+0 0 1-revrx5 1;
+56 dirty-gtr-2 0 0 0 () norm 0 0 1-mmbrx1 293.665 () norm 0 0 1-mmbrx2
+0.886856 () norm 0 0 1-mmbrx3 0.748031 () norm 0 0 1-mmbrx4 0.385827
+() norm 0 0 1-mmbrx5 333.71 () norm 0 0 1-mmbrx6 0.0210298 () norm
+0 0 1-mmbrx7 1 () norm 0 0 1-mmbrx8 12.9685 () norm 0 0 1-mmbrx9 8.0315
+() norm 0 0 1-mmbrx10 3 () norm 0 0 1-mmbrx11 0 () norm 0 0 1-mmbrx12
+0 () norm 0 0 1-mmbrx13 1 () norm 0 0 1-mmbrx14 12 () norm 0 0 1-mmbrx15
+1 () norm 0 0 1-mmbrx16 37 () norm 0 0 1-mmbrx17 32.502 () norm 0 0
+1-mmbrx18 28.4705 () norm 0 0 1-mmbrx19 1 () norm 0 0 1-mmbrx20 -0.708661
+() norm 0 0 1-mmbrx21 0 () norm 0 0 1-mmbrx22 0 () norm 0 0 1-mmbrx23
+0 () norm 0 0 1-mmbrx24 2 () norm 0 0 1-mmbrx25 0.7 () norm 0 0 1-mmbrx26
+65 () norm 0 0 1-mmbrx27 0.0787402 () norm 0 0 1-mmbrx28 2 () norm
+0 0 1-mmbrx29 -12 () norm 0 0 1-mmbrx30 7 () norm 0 0 1-mmbrx31 0.616667
+() norm 0 0 1-mmbrx32 0.5 () norm 0 0 1-mmbrx33 0 () norm 0 0 1-mmbrx34
+1 () norm 0 0 1-mmbrx35 60 () norm 0 0 1-mmbrx36 -0.216667 () norm
+0 0 1-mmbrx37 0 () norm 0 0 1-mmbrx38 1 () norm 0 0 1-mmbrx39 0 ()
+norm 0 0 1-mmbrx40 0.0724409 () norm 0 0 1-mmbrx41 40 () norm 0 0 1-mmbrx42
+0 () norm 0 0 1-mmbrx43 0 () norm 0 0 1-mmbrx44 0 () norm 0 0 1-mmbrx45
+-0.316667 () norm 0 0 1-mmbrx46 0.83 () norm 0 0 1-mmbrx47 0.000125
+() norm 0 0 1-mmbrx48 0 () norm 0 0 1-mmbrx49 1 () norm 0 0 1-mmbrx50
+200 () norm 0 0 1-mmbrx51 85 () norm 0 0 1-mmbrx52 0.45 () norm 0 0
+1-mmbrx53 1 () norm 0 0 1-mmbrx54 0.52 () norm 0 0 1-mmbrx55 2 () norm
+0 0 1-mmbrx56 0.5 () norm 0 0 1-mmbrx57 70 () norm 0 0 1-mmbrx58 0
+() norm 0 0 1-mmbrx59 1.002 () norm 0 0 1-mmbrx60 4000 () norm 0 0
+1-mmbrx61 0 () norm 0 0 1-mmbrx62 0 () norm 0 0 1-mmbrx63 0 () norm
+0 0 1-mmbrx64 1.7 () norm 0 0 1-mmbrx65 12 () norm 0 0 1-mmbrx66 2
+() norm 0 0 1-mmbrx67 0.0496063 () norm 0 0 1-mmbrx68 0 () norm 0 0
+1-mmbrx69 30 () norm 0 0 1-mmbrx70 0.35 () norm 0 0 1-mmbrx71 300 ()
+norm 0 0 1-mmbrx72 0.15 () norm 0 0 1-mmbrx73 -0.383333 () norm 0 0
+1-mmbrx74 0 () norm 0 0 1-mmbrx75 0.6 () norm 0 0 1-mmbrx76 10 () norm
+0 0 1-mmbrx77 1 () norm 0 0 1-mmbrx78 120 () norm 0 0 1-mmbrx79 1 ()
+norm 0 0 1-mmbrx80 0 () norm 0 0 1-mmbrx81 0 () norm 0 0 1-mmbrx82
+0 () norm 0 0 1-mmbrx83 0 () norm 0 0 1-mmbrx84 0 () norm 0 0 1-mmbrx85
+0.075 () norm 0 0 1-mmbrx86 0.808333 () norm 0 0 1-mmbrx87 0 () norm
+0 0 1-mmbrx88 0.5 () norm 0 0 1-mmbrx89 0.05 () norm 0 0 1-mmbrx90
+0 () norm 0 0 1-mmbrx91 1 () norm 0 0 1-mmbrx92 4 () norm 0 0 1-mmbrx93
+0.999 () norm 0 0 1-mmbrx94 12 () norm 0 0 1-mmbrx95 1 () norm 0 0
+1-mmbrx96 127 () norm 0 0 1-mmbrx97 0.166667 () norm 0 0 1-mmbrx98
+0 () norm 0 0 1-mmbrx99 0 () norm 0 0 1-mmbrx100 0 () norm 0 0 1-mmbrx101
+0 () norm 0 0 1-mmbrx102 1 () norm 0 0 1-mmbrx103 127 () norm 0 0 1-mmbrx104
+1417.32 () norm 0 0 1-mmbrx105 4000 () norm 0 0 1-mmbrx106 400 () norm
+0 0 1-mmbrx107 1 () norm 0 0 1-mmbrx108 0.316667 () norm 0 0 1-mmbrx109
+123 () norm 0 0 1-mmbrx110 24 () norm 0 0 1-mmbrx111 0.275 () norm
+0 0 1-mmbrx112 30 () norm 0 0 1-mmbrx113 100 () norm 0 0 1-mmbrx114
+0.14 () norm 0 0 1-mmbrx115 0 () norm 0 0 1-mmbrx116 0 () norm 0 0
+1-mmbrx117 -0.116667 () norm 0 0 1-mmbrx118 -0.0666667 () norm 0 0
+1-mmbrx119 24 () norm 0 0 1-mmbrx120 123 () norm 0 0 1-mmbrx121 0.25
+() norm 0 0 1-mmbrx122 0 () norm 0 0 1-mmbrx123 0 () norm 0 0 1-mmbrx124
+9 () norm 0 0 1-mmbrx125 0 () norm 0 0 1-mmbrx126 1 () norm 0 0 1-mmbrx127
+75 () norm 0 0 1-mmbrx128 0.14 () norm 0 0 1-mmbrx129 0.9 () norm 0
+0 1-mmbrx130 -0.166667 () norm 0 0 1-mmbrx131 11 () norm 0 0 1-mmbrx132
+1 () norm 0 0 1-mmbrx133 91 () norm 0 0 1-mmbrx134 4 () norm 0 0 1-mmbrx135
+11 () norm 0 0 1-mmbrx136 2 () norm 0 0 1-mmbrx137 0.8 () norm 0 0
+1-mmbrx138 0.80315 () norm 0 0 1-mmbrx139 0.51 () norm 0 0 1-mmbrx140
+0.79 () norm 0 0 1-mmbrx141 0.8 () norm 0 0 1-mmbrx142 20 () norm 0
+0 1-mmbrx143 0 () norm 0 0 1-mmbrx144 22 () norm 0 0 1-mmbrx145 1 ()
+norm 0 0 1-mmbrx146 -0.166667 () norm 0 0 1-mmbrx147 0 () norm 0 0
+1-mmbrx148 1 () norm 0 0 1-mmbrx149 65 () norm 0 0 1-mmbrx150 0 ()
+norm 0 0 1-mmbrx151 0.4 () norm 0 0 1-mmbrx152 0 () norm 0 0 1-mmbrx153
+1 () norm 0 0 1-mmbrx154 0 () norm 0 0 1-mmbrx155 0.166667 () norm
+0 0 1-mmbrx156 5 () norm 0 0 1-mmbrx157 0 () norm 0 0 1-mmbrx158 5
+() norm 0 0 1-mmbrx159 2 () norm 0 0 1-mmbrx160 8267.72 () norm 0 0
+1-mmbrx161 1 () norm 0 0 1-mmbrx162 0 () norm 0 0 1-mmbrx163 1 () norm
+0 0 1-mmbrx164 130 () norm 0 0 1-mmbrx165 0 () norm 0 0 1-mmbrx166
+0 () norm 0 0 1-mmbrx167 2 () norm 0 0 1-mmbrx168 2 () norm 0 0 1-mmbrx169
+0 () norm 0 0 1-mmbrx170 0 () norm 0 0 1-mmbrx171 0.6 () norm 0 0 1-mmbrx172
+0 () norm 0 0 1-mmbrx173 0 () norm 0 0 1-mmbrx174 11 () norm 0 0 1-mmbrx175
+1 () norm 0 0 1-mmbrx176 1 () norm 0 0 1-mmbrx177 50 () norm 0 0 1-mmbrx178
+2 () norm 0 0 1-mmbrx179 0 () norm 0 0 1-mmbrx180 0 () norm 0 0 1-mmbrx181
+0 () norm 0 0 1-mmbrx182 0 () norm 0 0 1-mmbrx183 0 () norm 0 0 1-mmbrx184
+0 () norm 0 0 1-mmbrx185 0 () norm 0 0 1-mmbrx186 0 () norm 0 0 1-mmbrx187
+0 () norm 0 0 1-mmbrx188 0 () norm 0 0 1-mmbrx189 0 () norm 0 0 1-mmbrx190
+0 () norm 0 0 1-mmbrx191 0 () norm 0 0 1-mmbrx192 0 () norm 0 0 1-mmbrx193
+0 () norm 0 0 1-mmbrx194 100 () norm 0 0 1-mmbrx195 0 () norm 0 0 1-mmbrx196
+0 () norm 0 0 1-mmbrx197 0 () norm 0 0 1-mmbrx198 0 () norm 0 0 1-mmbrx199
+0 () norm 0 0 1-mmbrx200 0 () norm 0 0 1-mmbrx201 0 () norm 0 0 1-mmbrx202
+0 () norm 0 0 1-mmbrx203 0 () norm 0 0 1-mmbrx204 0 () norm 0 0 1-mmbrx205
+1 () norm 0 0 1-mmbrx206 73.3428 () norm 0 0 1-mmbrx207 0.944882 ()
+norm 0 0 1-mmbrx208 0 () norm 0 0 1-mmbrx209 0 () norm 0 0 1-mmbrx210
+-1 () norm 0 0 1-mmbrx211 0 () norm 0 0 1-mmbrx212 0 () norm 0 0 1-mmbrx213
+9 () norm 0 0 1-mmbrx214 3 () norm 0 0 1-mmbrx215 0 () norm 0 0 1-mmbrx216
+0 () norm 0 0 1-mmbrx217 0 () norm 0 0 1-mmbrx218 0 () norm 0 0 1-mmbrx219
+0 () norm 0 0 1-mmbrx220 0 () norm 0 0 1-mmbrx221 0 () norm 0 0 1-mmbrx222
+0 () norm 0 0 1-mmbrx223 0 () norm 0 0 1-mmbrx224 0 () norm 0 0 1-mmbrx225
+0 () norm 0 0 1-mmbrx226 0 () norm 0 0 1-mmbrx227 0 () norm 0 0 1-mmbrx228
+0 () norm 0 0 1-mmbrx229 0 () norm 0 0 1-mmbrx230 0 () norm 0 0 1-mmbrx231
+0 () norm 0 0 1-mmbrx232 0 () norm 0 0 1-mmbrx233 0 () norm 0 0 1-mmbrx234
+0 () norm 0 0 1-mmbrx235 0 () norm 0 0 1-mmbrx236 0 () norm 0 0 1-mmbrx237
+0 () norm 0 0 1-mmbrx238 0 () norm 0 0 1-mmbrx239 0 () norm 0 0 1-mmbrx240
+0 () norm 0 0 1-mmbrx241 0 () norm 0 0 1-mmbrx242 1 () norm 0 0 1-mmbrx243
+1 () norm 0 0 1-mmbrx244 0 () norm 0 0 1-mmbrx245 1 () arr 0 0 1-mmbray1
+() arr 0 0 1-mmbray2 () norm 0 0 1-revrx1 82.6772 () norm 0 0 1-revrx2
+79.5276 () norm 0 0 1-revrx3 4052.36 () norm 0 0 1-revrx4 30 () norm
+0 0 1-revrx5 1;
+57 plektr-gtr 0 0 0 () norm 0 0 1-mmbrx1 164.016 () norm 0 0 1-mmbrx2
+0.94173 () norm 0 0 1-mmbrx3 0.708661 () norm 0 0 1-mmbrx4 0.92126
+() norm 0 0 1-mmbrx5 0 () norm 0 0 1-mmbrx6 0.629921 () norm 0 0 1-mmbrx7
+1 () norm 0 0 1-mmbrx8 3.3937 () norm 0 0 1-mmbrx9 14.9134 () norm
+0 0 1-mmbrx10 4 () norm 0 0 1-mmbrx11 0 () norm 0 0 1-mmbrx12 0 ()
+norm 0 0 1-mmbrx13 3 () norm 0 0 1-mmbrx14 16 () norm 0 0 1-mmbrx15
+1 () norm 0 0 1-mmbrx16 -9 () norm 0 0 1-mmbrx17 24.439 () norm 0 0
+1-mmbrx18 16.376 () norm 0 0 1-mmbrx19 1 () norm 0 0 1-mmbrx20 0 ()
+norm 0 0 1-mmbrx21 0 () norm 0 0 1-mmbrx22 0 () norm 0 0 1-mmbrx23
+0 () norm 0 0 1-mmbrx24 1 () norm 0 0 1-mmbrx25 0.35 () norm 0 0 1-mmbrx26
+1 () norm 0 0 1-mmbrx27 1 () norm 0 0 1-mmbrx28 2 () norm 0 0 1-mmbrx29
+8 () norm 0 0 1-mmbrx30 7 () norm 0 0 1-mmbrx31 0 () norm 0 0 1-mmbrx32
+2 () norm 0 0 1-mmbrx33 0 () norm 0 0 1-mmbrx34 1 () norm 0 0 1-mmbrx35
+200 () norm 0 0 1-mmbrx36 1 () norm 0 0 1-mmbrx37 0 () norm 0 0 1-mmbrx38
+1 () norm 0 0 1-mmbrx39 0 () norm 0 0 1-mmbrx40 0.019685 () norm 0
+0 1-mmbrx41 300 () norm 0 0 1-mmbrx42 0 () norm 0 0 1-mmbrx43 0 ()
+norm 0 0 1-mmbrx44 0 () norm 0 0 1-mmbrx45 0 () norm 0 0 1-mmbrx46
+0.62 () norm 0 0 1-mmbrx47 0.0291667 () norm 0 0 1-mmbrx48 0.000233333
+() norm 0 0 1-mmbrx49 0 () norm 0 0 1-mmbrx50 19 () norm 0 0 1-mmbrx51
+106 () norm 0 0 1-mmbrx52 0.9 () norm 0 0 1-mmbrx53 0 () norm 0 0 1-mmbrx54
+0.58 () norm 0 0 1-mmbrx55 0.1 () norm 0 0 1-mmbrx56 3 () norm 0 0
+1-mmbrx57 120 () norm 0 0 1-mmbrx58 0 () norm 0 0 1-mmbrx59 5 () norm
+0 0 1-mmbrx60 4000 () norm 0 0 1-mmbrx61 0 () norm 0 0 1-mmbrx62 0
+() norm 0 0 1-mmbrx63 1 () norm 0 0 1-mmbrx64 2.21 () norm 0 0 1-mmbrx65
+0 () norm 0 0 1-mmbrx66 2 () norm 0 0 1-mmbrx67 0 () norm 0 0 1-mmbrx68
+0 () norm 0 0 1-mmbrx69 120 () norm 0 0 1-mmbrx70 0.025 () norm 0 0
+1-mmbrx71 300 () norm 0 0 1-mmbrx72 0 () norm 0 0 1-mmbrx73 0 () norm
+0 0 1-mmbrx74 0 () norm 0 0 1-mmbrx75 1 () norm 0 0 1-mmbrx76 120 ()
+norm 0 0 1-mmbrx77 1 () norm 0 0 1-mmbrx78 120 () norm 0 0 1-mmbrx79
+1 () norm 0 0 1-mmbrx80 0 () norm 0 0 1-mmbrx81 0 () norm 0 0 1-mmbrx82
+0 () norm 0 0 1-mmbrx83 -0.116667 () norm 0 0 1-mmbrx84 0 () norm 0
+0 1-mmbrx85 0 () norm 0 0 1-mmbrx86 0.333333 () norm 0 0 1-mmbrx87
+0 () norm 0 0 1-mmbrx88 0.96 () norm 0 0 1-mmbrx89 0.333333 () norm
+0 0 1-mmbrx90 0 () norm 0 0 1-mmbrx91 1 () norm 0 0 1-mmbrx92 24 ()
+norm 0 0 1-mmbrx93 1 () norm 0 0 1-mmbrx94 22 () norm 0 0 1-mmbrx95
+1 () norm 0 0 1-mmbrx96 40 () norm 0 0 1-mmbrx97 -0.25 () norm 0 0
+1-mmbrx98 0 () norm 0 0 1-mmbrx99 0 () norm 0 0 1-mmbrx100 -0.216667
+() norm 0 0 1-mmbrx101 0 () norm 0 0 1-mmbrx102 1 () norm 0 0 1-mmbrx103
+127 () norm 0 0 1-mmbrx104 9606.3 () norm 0 0 1-mmbrx105 9000 () norm
+0 0 1-mmbrx106 400 () norm 0 0 1-mmbrx107 0.8 () norm 0 0 1-mmbrx108
+0.366667 () norm 0 0 1-mmbrx109 123 () norm 0 0 1-mmbrx110 24 () norm
+0 0 1-mmbrx111 0.07 () norm 0 0 1-mmbrx112 100 () norm 0 0 1-mmbrx113
+100 () norm 0 0 1-mmbrx114 0 () norm 0 0 1-mmbrx115 0 () norm 0 0 1-mmbrx116
+0 () norm 0 0 1-mmbrx117 -0.116667 () norm 0 0 1-mmbrx118 0 () norm
+0 0 1-mmbrx119 24 () norm 0 0 1-mmbrx120 123 () norm 0 0 1-mmbrx121
+0.25 () norm 0 0 1-mmbrx122 0 () norm 0 0 1-mmbrx123 1 () norm 0 0
+1-mmbrx124 27 () norm 0 0 1-mmbrx125 0 () norm 0 0 1-mmbrx126 0 ()
+norm 0 0 1-mmbrx127 80 () norm 0 0 1-mmbrx128 0 () norm 0 0 1-mmbrx129
+0.5 () norm 0 0 1-mmbrx130 0 () norm 0 0 1-mmbrx131 11 () norm 0 0
+1-mmbrx132 2 () norm 0 0 1-mmbrx133 124 () norm 0 0 1-mmbrx134 0 ()
+norm 0 0 1-mmbrx135 1 () norm 0 0 1-mmbrx136 0 () norm 0 0 1-mmbrx137
+1 () norm 0 0 1-mmbrx138 0.472441 () norm 0 0 1-mmbrx139 0.91 () norm
+0 0 1-mmbrx140 0.81 () norm 0 0 1-mmbrx141 0.79 () norm 0 0 1-mmbrx142
+50 () norm 0 0 1-mmbrx143 0.03 () norm 0 0 1-mmbrx144 5 () norm 0 0
+1-mmbrx145 1 () norm 0 0 1-mmbrx146 0 () norm 0 0 1-mmbrx147 0 () norm
+0 0 1-mmbrx148 1 () norm 0 0 1-mmbrx149 1 () norm 0 0 1-mmbrx150 0
+() norm 0 0 1-mmbrx151 0.1 () norm 0 0 1-mmbrx152 0 () norm 0 0 1-mmbrx153
+1 () norm 0 0 1-mmbrx154 0 () norm 0 0 1-mmbrx155 0 () norm 0 0 1-mmbrx156
+19 () norm 0 0 1-mmbrx157 0 () norm 0 0 1-mmbrx158 7 () norm 0 0 1-mmbrx159
+0 () norm 0 0 1-mmbrx160 22000 () norm 0 0 1-mmbrx161 1.21 () norm
+0 0 1-mmbrx162 0 () norm 0 0 1-mmbrx163 1 () norm 0 0 1-mmbrx164 92
+() norm 0 0 1-mmbrx165 0 () norm 0 0 1-mmbrx166 0 () norm 0 0 1-mmbrx167
+1 () norm 0 0 1-mmbrx168 1 () norm 0 0 1-mmbrx169 0 () norm 0 0 1-mmbrx170
+0 () norm 0 0 1-mmbrx171 1 () norm 0 0 1-mmbrx172 0 () norm 0 0 1-mmbrx173
+1 () norm 0 0 1-mmbrx174 -10 () norm 0 0 1-mmbrx175 1 () norm 0 0 1-mmbrx176
+1 () norm 0 0 1-mmbrx177 50 () norm 0 0 1-mmbrx178 2 () norm 0 0 1-mmbrx179
+0 () norm 0 0 1-mmbrx180 0 () norm 0 0 1-mmbrx181 0 () norm 0 0 1-mmbrx182
+0 () norm 0 0 1-mmbrx183 0 () norm 0 0 1-mmbrx184 0 () norm 0 0 1-mmbrx185
+0 () norm 0 0 1-mmbrx186 0 () norm 0 0 1-mmbrx187 0 () norm 0 0 1-mmbrx188
+0 () norm 0 0 1-mmbrx189 0 () norm 0 0 1-mmbrx190 0 () norm 0 0 1-mmbrx191
+0 () norm 0 0 1-mmbrx192 0 () norm 0 0 1-mmbrx193 0 () norm 0 0 1-mmbrx194
+100 () norm 0 0 1-mmbrx195 0 () norm 0 0 1-mmbrx196 0 () norm 0 0 1-mmbrx197
+0 () norm 0 0 1-mmbrx198 0 () norm 0 0 1-mmbrx199 0 () norm 0 0 1-mmbrx200
+0 () norm 0 0 1-mmbrx201 0 () norm 0 0 1-mmbrx202 0 () norm 0 0 1-mmbrx203
+0 () norm 0 0 1-mmbrx204 0 () norm 0 0 1-mmbrx205 0 () norm 0 0 1-mmbrx206
+160 () norm 0 0 1-mmbrx207 1 () norm 0 0 1-mmbrx208 0 () norm 0 0 1-mmbrx209
+0 () norm 0 0 1-mmbrx210 -1 () norm 0 0 1-mmbrx211 0 () norm 0 0 1-mmbrx212
+0 () norm 0 0 1-mmbrx213 9 () norm 0 0 1-mmbrx214 3 () norm 0 0 1-mmbrx215
+0 () norm 0 0 1-mmbrx216 0 () norm 0 0 1-mmbrx217 0 () norm 0 0 1-mmbrx218
+0 () norm 0 0 1-mmbrx219 0 () norm 0 0 1-mmbrx220 0 () norm 0 0 1-mmbrx221
+0 () norm 0 0 1-mmbrx222 0 () norm 0 0 1-mmbrx223 0 () norm 0 0 1-mmbrx224
+0 () norm 0 0 1-mmbrx225 0 () norm 0 0 1-mmbrx226 0 () norm 0 0 1-mmbrx227
+0 () norm 0 0 1-mmbrx228 0 () norm 0 0 1-mmbrx229 0 () norm 0 0 1-mmbrx230
+0 () norm 0 0 1-mmbrx231 0 () norm 0 0 1-mmbrx232 0 () norm 0 0 1-mmbrx233
+0 () norm 0 0 1-mmbrx234 0 () norm 0 0 1-mmbrx235 0 () norm 0 0 1-mmbrx236
+0 () norm 0 0 1-mmbrx237 0 () norm 0 0 1-mmbrx238 0 () norm 0 0 1-mmbrx239
+0 () norm 0 0 1-mmbrx240 0 () norm 0 0 1-mmbrx241 0 () norm 0 0 1-mmbrx242
+1 () norm 0 0 1-mmbrx243 1 () norm 0 0 1-mmbrx244 0 () norm 0 0 1-mmbrx245
+1 () arr 0 0 1-mmbray1 () arr 0 0 1-mmbray2 () norm 0 0 1-revrx1 92.9134
+() norm 0 0 1-revrx2 81.6929 () norm 0 0 1-revrx3 5000 () norm 0 0
+1-revrx4 44 () norm 0 0 1-revrx5 1;
+58 el-gtr-try 0 0 0 () norm 0 0 1-mmbrx1 195.998 () norm 0 0 1-mmbrx2
+0.97308 () norm 0 0 1-mmbrx3 0.677165 () norm 0 0 1-mmbrx4 0.0362205
+() norm 0 0 1-mmbrx5 195.998 () norm 0 0 1-mmbrx6 0.0222053 () norm
+0 0 1-mmbrx7 1 () norm 0 0 1-mmbrx8 5.48819 () norm 0 0 1-mmbrx9 14.0157
+() norm 0 0 1-mmbrx10 3 () norm 0 0 1-mmbrx11 0 () norm 0 0 1-mmbrx12
+44.3465 () norm 0 0 1-mmbrx13 1 () norm 0 0 1-mmbrx14 0 () norm 0 0
+1-mmbrx15 1 () norm 0 0 1-mmbrx16 -7 () norm 0 0 1-mmbrx17 36.5335
+() norm 0 0 1-mmbrx18 44.5965 () norm 0 0 1-mmbrx19 8 () norm 0 0 1-mmbrx20
+0 () norm 0 0 1-mmbrx21 0.166667 () norm 0 0 1-mmbrx22 -0.683333 ()
+norm 0 0 1-mmbrx23 -0.0666667 () norm 0 0 1-mmbrx24 1.48 () norm 0
+0 1-mmbrx25 1.26 () norm 0 0 1-mmbrx26 3 () norm 0 0 1-mmbrx27 0.897638
+() norm 0 0 1-mmbrx28 0 () norm 0 0 1-mmbrx29 21 () norm 0 0 1-mmbrx30
+5 () norm 0 0 1-mmbrx31 0 () norm 0 0 1-mmbrx32 1 () norm 0 0 1-mmbrx33
+0 () norm 0 0 1-mmbrx34 1 () norm 0 0 1-mmbrx35 390 () norm 0 0 1-mmbrx36
+-0.316667 () norm 0 0 1-mmbrx37 0 () norm 0 0 1-mmbrx38 0 () norm 0
+0 1-mmbrx39 0 () norm 0 0 1-mmbrx40 0.0188976 () norm 0 0 1-mmbrx41
+572 () norm 0 0 1-mmbrx42 5 () norm 0 0 1-mmbrx43 0 () norm 0 0 1-mmbrx44
+0 () norm 0 0 1-mmbrx45 -0.266667 () norm 0 0 1-mmbrx46 0.5 () norm
+0 0 1-mmbrx47 0.0875 () norm 0 0 1-mmbrx48 0 () norm 0 0 1-mmbrx49
+1 () norm 0 0 1-mmbrx50 25 () norm 0 0 1-mmbrx51 90 () norm 0 0 1-mmbrx52
+0.86 () norm 0 0 1-mmbrx53 0 () norm 0 0 1-mmbrx54 0.3 () norm 0 0
+1-mmbrx55 0.1 () norm 0 0 1-mmbrx56 2 () norm 0 0 1-mmbrx57 120 ()
+norm 0 0 1-mmbrx58 0 () norm 0 0 1-mmbrx59 2 () norm 0 0 1-mmbrx60
+4000 () norm 0 0 1-mmbrx61 0 () norm 0 0 1-mmbrx62 0 () norm 0 0 1-mmbrx63
+0 () norm 0 0 1-mmbrx64 2 () norm 0 0 1-mmbrx65 1 () norm 0 0 1-mmbrx66
+2 () norm 0 0 1-mmbrx67 0 () norm 0 0 1-mmbrx68 0 () norm 0 0 1-mmbrx69
+20 () norm 0 0 1-mmbrx70 0.1 () norm 0 0 1-mmbrx71 300 () norm 0 0
+1-mmbrx72 0.05 () norm 0 0 1-mmbrx73 0 () norm 0 0 1-mmbrx74 0 () norm
+0 0 1-mmbrx75 1 () norm 0 0 1-mmbrx76 120 () norm 0 0 1-mmbrx77 1 ()
+norm 0 0 1-mmbrx78 120 () norm 0 0 1-mmbrx79 1 () norm 0 0 1-mmbrx80
+0 () norm 0 0 1-mmbrx81 0 () norm 0 0 1-mmbrx82 0 () norm 0 0 1-mmbrx83
+0 () norm 0 0 1-mmbrx84 -0.833333 () norm 0 0 1-mmbrx85 0.183333 ()
+norm 0 0 1-mmbrx86 0.983333 () norm 0 0 1-mmbrx87 0 () norm 0 0 1-mmbrx88
+0.5 () norm 0 0 1-mmbrx89 0 () norm 0 0 1-mmbrx90 0 () norm 0 0 1-mmbrx91
+0.998031 () norm 0 0 1-mmbrx92 0 () norm 0 0 1-mmbrx93 0.999 () norm
+0 0 1-mmbrx94 0.01 () norm 0 0 1-mmbrx95 1 () norm 0 0 1-mmbrx96 127
+() norm 0 0 1-mmbrx97 -0.616667 () norm 0 0 1-mmbrx98 0 () norm 0 0
+1-mmbrx99 0 () norm 0 0 1-mmbrx100 -0.183333 () norm 0 0 1-mmbrx101
+0 () norm 0 0 1-mmbrx102 1 () norm 0 0 1-mmbrx103 127 () norm 0 0 1-mmbrx104
+20000 () norm 0 0 1-mmbrx105 20000 () norm 0 0 1-mmbrx106 180 () norm
+0 0 1-mmbrx107 0.65 () norm 0 0 1-mmbrx108 0 () norm 0 0 1-mmbrx109
+123 () norm 0 0 1-mmbrx110 24 () norm 0 0 1-mmbrx111 0.02 () norm 0
+0 1-mmbrx112 40 () norm 0 0 1-mmbrx113 100 () norm 0 0 1-mmbrx114 0.002
+() norm 0 0 1-mmbrx115 0 () norm 0 0 1-mmbrx116 0 () norm 0 0 1-mmbrx117
+-0.0833333 () norm 0 0 1-mmbrx118 0 () norm 0 0 1-mmbrx119 24 () norm
+0 0 1-mmbrx120 123 () norm 0 0 1-mmbrx121 0.25 () norm 0 0 1-mmbrx122
+1 () norm 0 0 1-mmbrx123 0 () norm 0 0 1-mmbrx124 19 () norm 0 0 1-mmbrx125
+0 () norm 0 0 1-mmbrx126 0 () norm 0 0 1-mmbrx127 80 () norm 0 0 1-mmbrx128
+0 () norm 0 0 1-mmbrx129 0.7 () norm 0 0 1-mmbrx130 -0.15 () norm 0
+0 1-mmbrx131 2 () norm 0 0 1-mmbrx132 1 () norm 0 0 1-mmbrx133 130
+() norm 0 0 1-mmbrx134 0 () norm 0 0 1-mmbrx135 1 () norm 0 0 1-mmbrx136
+0 () norm 0 0 1-mmbrx137 1 () norm 0 0 1-mmbrx138 0.5 () norm 0 0 1-mmbrx139
+0 () norm 0 0 1-mmbrx140 0.81 () norm 0 0 1-mmbrx141 0.76 () norm 0
+0 1-mmbrx142 20 () norm 0 0 1-mmbrx143 0 () norm 0 0 1-mmbrx144 0 ()
+norm 0 0 1-mmbrx145 0 () norm 0 0 1-mmbrx146 -0.15 () norm 0 0 1-mmbrx147
+0 () norm 0 0 1-mmbrx148 0 () norm 0 0 1-mmbrx149 1 () norm 0 0 1-mmbrx150
+0 () norm 0 0 1-mmbrx151 0.4 () norm 0 0 1-mmbrx152 0 () norm 0 0 1-mmbrx153
+1 () norm 0 0 1-mmbrx154 0 () norm 0 0 1-mmbrx155 0 () norm 0 0 1-mmbrx156
+0 () norm 0 0 1-mmbrx157 0 () norm 0 0 1-mmbrx158 0 () norm 0 0 1-mmbrx159
+0 () norm 0 0 1-mmbrx160 22000 () norm 0 0 1-mmbrx161 1 () norm 0 0
+1-mmbrx162 0 () norm 0 0 1-mmbrx163 1 () norm 0 0 1-mmbrx164 130 ()
+norm 0 0 1-mmbrx165 0 () norm 0 0 1-mmbrx166 0 () norm 0 0 1-mmbrx167
+1 () norm 0 0 1-mmbrx168 1 () norm 0 0 1-mmbrx169 0 () norm 0 0 1-mmbrx170
+0 () norm 0 0 1-mmbrx171 1 () norm 0 0 1-mmbrx172 0 () norm 0 0 1-mmbrx173
+0 () norm 0 0 1-mmbrx174 11 () norm 0 0 1-mmbrx175 1 () norm 0 0 1-mmbrx176
+1 () norm 0 0 1-mmbrx177 50 () norm 0 0 1-mmbrx178 2 () norm 0 0 1-mmbrx179
+0 () norm 0 0 1-mmbrx180 0 () norm 0 0 1-mmbrx181 0 () norm 0 0 1-mmbrx182
+0 () norm 0 0 1-mmbrx183 0 () norm 0 0 1-mmbrx184 0 () norm 0 0 1-mmbrx185
+0 () norm 0 0 1-mmbrx186 0 () norm 0 0 1-mmbrx187 0 () norm 0 0 1-mmbrx188
+0 () norm 0 0 1-mmbrx189 0 () norm 0 0 1-mmbrx190 0 () norm 0 0 1-mmbrx191
+0 () norm 0 0 1-mmbrx192 0 () norm 0 0 1-mmbrx193 0 () norm 0 0 1-mmbrx194
+100 () norm 0 0 1-mmbrx195 0 () norm 0 0 1-mmbrx196 0 () norm 0 0 1-mmbrx197
+0 () norm 0 0 1-mmbrx198 0 () norm 0 0 1-mmbrx199 0 () norm 0 0 1-mmbrx200
+0 () norm 0 0 1-mmbrx201 0 () norm 0 0 1-mmbrx202 0 () norm 0 0 1-mmbrx203
+0 () norm 0 0 1-mmbrx204 0 () norm 0 0 1-mmbrx205 0 () norm 0 0 1-mmbrx206
+160 () norm 0 0 1-mmbrx207 1 () norm 0 0 1-mmbrx208 0 () norm 0 0 1-mmbrx209
+0 () norm 0 0 1-mmbrx210 -1 () norm 0 0 1-mmbrx211 0 () norm 0 0 1-mmbrx212
+0 () norm 0 0 1-mmbrx213 9 () norm 0 0 1-mmbrx214 3 () norm 0 0 1-mmbrx215
+0 () norm 0 0 1-mmbrx216 0 () norm 0 0 1-mmbrx217 0 () norm 0 0 1-mmbrx218
+0 () norm 0 0 1-mmbrx219 0 () norm 0 0 1-mmbrx220 0 () norm 0 0 1-mmbrx221
+0 () norm 0 0 1-mmbrx222 0 () norm 0 0 1-mmbrx223 0 () norm 0 0 1-mmbrx224
+0 () norm 0 0 1-mmbrx225 0 () norm 0 0 1-mmbrx226 0 () norm 0 0 1-mmbrx227
+0 () norm 0 0 1-mmbrx228 0 () norm 0 0 1-mmbrx229 0 () norm 0 0 1-mmbrx230
+0 () norm 0 0 1-mmbrx231 0 () norm 0 0 1-mmbrx232 0 () norm 0 0 1-mmbrx233
+0 () norm 0 0 1-mmbrx234 0 () norm 0 0 1-mmbrx235 0 () norm 0 0 1-mmbrx236
+0 () norm 0 0 1-mmbrx237 0 () norm 0 0 1-mmbrx238 0 () norm 0 0 1-mmbrx239
+0 () norm 0 0 1-mmbrx240 0 () norm 0 0 1-mmbrx241 0 () norm 0 0 1-mmbrx242
+1 () norm 0 0 1-mmbrx243 1 () norm 0 0 1-mmbrx244 0 () norm 0 0 1-mmbrx245
+1 () arr 0 0 1-mmbray1 () arr 0 0 1-mmbray2 () norm 0 0 1-revrx1 94.4882
+() norm 0 0 1-revrx2 81.6929 () norm 0 0 1-revrx3 5000 () norm 0 0
+1-revrx4 44 () norm 0 0 1-revrx5 1;
+59 el-gtr-plain 0 0 0 () norm 0 0 1-mmbrx1 293.665 () norm 0 0 1-mmbrx2
+0.949575 () norm 0 0 1-mmbrx3 0.792 () norm 0 0 1-mmbrx4 0.433071 ()
+norm 0 0 1-mmbrx5 333.71 () norm 0 0 1-mmbrx6 0 () norm 0 0 1-mmbrx7
+1 () norm 0 0 1-mmbrx8 2.98425 () norm 0 0 1-mmbrx9 3 () norm 0 0 1-mmbrx10
+4 () norm 0 0 1-mmbrx11 0 () norm 0 0 1-mmbrx12 20.1575 () norm 0 0
+1-mmbrx13 1 () norm 0 0 1-mmbrx14 12 () norm 0 0 1-mmbrx15 1 () norm
+0 0 1-mmbrx16 -1 () norm 0 0 1-mmbrx17 12.3445 () norm 0 0 1-mmbrx18
+48.628 () norm 0 0 1-mmbrx19 3 () norm 0 0 1-mmbrx20 0.0787402 () norm
+0 0 1-mmbrx21 0.0833333 () norm 0 0 1-mmbrx22 -0.211667 () norm 0 0
+1-mmbrx23 0.166667 () norm 0 0 1-mmbrx24 4 () norm 0 0 1-mmbrx25 1
+() norm 0 0 1-mmbrx26 73 () norm 0 0 1-mmbrx27 1 () norm 0 0 1-mmbrx28
+2 () norm 0 0 1-mmbrx29 0 () norm 0 0 1-mmbrx30 0 () norm 0 0 1-mmbrx31
+0.116667 () norm 0 0 1-mmbrx32 1 () norm 0 0 1-mmbrx33 0 () norm 0
+0 1-mmbrx34 1 () norm 0 0 1-mmbrx35 281 () norm 0 0 1-mmbrx36 0.516667
+() norm 0 0 1-mmbrx37 0.02 () norm 0 0 1-mmbrx38 1 () norm 0 0 1-mmbrx39
+0 () norm 0 0 1-mmbrx40 0.0629921 () norm 0 0 1-mmbrx41 200 () norm
+0 0 1-mmbrx42 0 () norm 0 0 1-mmbrx43 0 () norm 0 0 1-mmbrx44 0 ()
+norm 0 0 1-mmbrx45 0 () norm 0 0 1-mmbrx46 0.7 () norm 0 0 1-mmbrx47
+0.125 () norm 0 0 1-mmbrx48 0 () norm 0 0 1-mmbrx49 1 () norm 0 0 1-mmbrx50
+5 () norm 0 0 1-mmbrx51 65 () norm 0 0 1-mmbrx52 0.5 () norm 0 0 1-mmbrx53
+0 () norm 0 0 1-mmbrx54 0.3 () norm 0 0 1-mmbrx55 0.4 () norm 0 0 1-mmbrx56
+4 () norm 0 0 1-mmbrx57 80 () norm 0 0 1-mmbrx58 0 () norm 0 0 1-mmbrx59
+1.03 () norm 0 0 1-mmbrx60 4000 () norm 0 0 1-mmbrx61 0 () norm 0 0
+1-mmbrx62 0 () norm 0 0 1-mmbrx63 0 () norm 0 0 1-mmbrx64 2.3 () norm
+0 0 1-mmbrx65 0 () norm 0 0 1-mmbrx66 1 () norm 0 0 1-mmbrx67 0 ()
+norm 0 0 1-mmbrx68 0 () norm 0 0 1-mmbrx69 120 () norm 0 0 1-mmbrx70
+0.12 () norm 0 0 1-mmbrx71 0 () norm 0 0 1-mmbrx72 0 () norm 0 0 1-mmbrx73
+-0.35 () norm 0 0 1-mmbrx74 0 () norm 0 0 1-mmbrx75 1 () norm 0 0 1-mmbrx76
+120 () norm 0 0 1-mmbrx77 1 () norm 0 0 1-mmbrx78 120 () norm 0 0 1-mmbrx79
+1 () norm 0 0 1-mmbrx80 0 () norm 0 0 1-mmbrx81 0 () norm 0 0 1-mmbrx82
+0 () norm 0 0 1-mmbrx83 0 () norm 0 0 1-mmbrx84 0 () norm 0 0 1-mmbrx85
+0.133333 () norm 0 0 1-mmbrx86 0.225 () norm 0 0 1-mmbrx87 0.25 ()
+norm 0 0 1-mmbrx88 0.8 () norm 0 0 1-mmbrx89 0.333333 () norm 0 0 1-mmbrx90
+0.183333 () norm 0 0 1-mmbrx91 1 () norm 0 0 1-mmbrx92 2 () norm 0
+0 1-mmbrx93 1 () norm 0 0 1-mmbrx94 0.5 () norm 0 0 1-mmbrx95 1 ()
+norm 0 0 1-mmbrx96 50 () norm 0 0 1-mmbrx97 0 () norm 0 0 1-mmbrx98
+-0.633333 () norm 0 0 1-mmbrx99 0 () norm 0 0 1-mmbrx100 -0.366667
+() norm 0 0 1-mmbrx101 0 () norm 0 0 1-mmbrx102 1 () norm 0 0 1-mmbrx103
+127 () norm 0 0 1-mmbrx104 12283.5 () norm 0 0 1-mmbrx105 12000 ()
+norm 0 0 1-mmbrx106 500 () norm 0 0 1-mmbrx107 0.9 () norm 0 0 1-mmbrx108
+0 () norm 0 0 1-mmbrx109 123 () norm 0 0 1-mmbrx110 24 () norm 0 0
+1-mmbrx111 0 () norm 0 0 1-mmbrx112 100 () norm 0 0 1-mmbrx113 100
+() norm 0 0 1-mmbrx114 0 () norm 0 0 1-mmbrx115 0 () norm 0 0 1-mmbrx116
+0 () norm 0 0 1-mmbrx117 0 () norm 0 0 1-mmbrx118 0 () norm 0 0 1-mmbrx119
+24 () norm 0 0 1-mmbrx120 123 () norm 0 0 1-mmbrx121 0.25 () norm 0
+0 1-mmbrx122 1 () norm 0 0 1-mmbrx123 0 () norm 0 0 1-mmbrx124 4 ()
+norm 0 0 1-mmbrx125 0 () norm 0 0 1-mmbrx126 0 () norm 0 0 1-mmbrx127
+80 () norm 0 0 1-mmbrx128 0 () norm 0 0 1-mmbrx129 0.8 () norm 0 0
+1-mmbrx130 -0.05 () norm 0 0 1-mmbrx131 5 () norm 0 0 1-mmbrx132 1
+() norm 0 0 1-mmbrx133 130 () norm 0 0 1-mmbrx134 8 () norm 0 0 1-mmbrx135
+1 () norm 0 0 1-mmbrx136 0 () norm 0 0 1-mmbrx137 1 () norm 0 0 1-mmbrx138
+0.80315 () norm 0 0 1-mmbrx139 0.51 () norm 0 0 1-mmbrx140 0.79 ()
+norm 0 0 1-mmbrx141 0.8 () norm 0 0 1-mmbrx142 26 () norm 0 0 1-mmbrx143
+0 () norm 0 0 1-mmbrx144 22 () norm 0 0 1-mmbrx145 1 () norm 0 0 1-mmbrx146
+-0.05 () norm 0 0 1-mmbrx147 0 () norm 0 0 1-mmbrx148 1 () norm 0 0
+1-mmbrx149 65 () norm 0 0 1-mmbrx150 0 () norm 0 0 1-mmbrx151 0.4 ()
+norm 0 0 1-mmbrx152 0 () norm 0 0 1-mmbrx153 1 () norm 0 0 1-mmbrx154
+0 () norm 0 0 1-mmbrx155 0.166667 () norm 0 0 1-mmbrx156 5 () norm
+0 0 1-mmbrx157 0 () norm 0 0 1-mmbrx158 5 () norm 0 0 1-mmbrx159 2
+() norm 0 0 1-mmbrx160 8267.72 () norm 0 0 1-mmbrx161 1 () norm 0 0
+1-mmbrx162 0 () norm 0 0 1-mmbrx163 1 () norm 0 0 1-mmbrx164 130 ()
+norm 0 0 1-mmbrx165 0 () norm 0 0 1-mmbrx166 0 () norm 0 0 1-mmbrx167
+2 () norm 0 0 1-mmbrx168 2 () norm 0 0 1-mmbrx169 0 () norm 0 0 1-mmbrx170
+0 () norm 0 0 1-mmbrx171 0.6 () norm 0 0 1-mmbrx172 0 () norm 0 0 1-mmbrx173
+1 () norm 0 0 1-mmbrx174 11 () norm 0 0 1-mmbrx175 1 () norm 0 0 1-mmbrx176
+1 () norm 0 0 1-mmbrx177 50 () norm 0 0 1-mmbrx178 2 () norm 0 0 1-mmbrx179
+0 () norm 0 0 1-mmbrx180 0 () norm 0 0 1-mmbrx181 0 () norm 0 0 1-mmbrx182
+0 () norm 0 0 1-mmbrx183 0 () norm 0 0 1-mmbrx184 0 () norm 0 0 1-mmbrx185
+0 () norm 0 0 1-mmbrx186 0 () norm 0 0 1-mmbrx187 0 () norm 0 0 1-mmbrx188
+0 () norm 0 0 1-mmbrx189 0 () norm 0 0 1-mmbrx190 0 () norm 0 0 1-mmbrx191
+0 () norm 0 0 1-mmbrx192 0 () norm 0 0 1-mmbrx193 0 () norm 0 0 1-mmbrx194
+100 () norm 0 0 1-mmbrx195 0 () norm 0 0 1-mmbrx196 0 () norm 0 0 1-mmbrx197
+0 () norm 0 0 1-mmbrx198 0 () norm 0 0 1-mmbrx199 0 () norm 0 0 1-mmbrx200
+0 () norm 0 0 1-mmbrx201 0 () norm 0 0 1-mmbrx202 0 () norm 0 0 1-mmbrx203
+0 () norm 0 0 1-mmbrx204 0 () norm 0 0 1-mmbrx205 0 () norm 0 0 1-mmbrx206
+160 () norm 0 0 1-mmbrx207 1 () norm 0 0 1-mmbrx208 0 () norm 0 0 1-mmbrx209
+0 () norm 0 0 1-mmbrx210 4 () norm 0 0 1-mmbrx211 0 () norm 0 0 1-mmbrx212
+0 () norm 0 0 1-mmbrx213 9 () norm 0 0 1-mmbrx214 21 () norm 0 0 1-mmbrx215
+0 () norm 0 0 1-mmbrx216 0 () norm 0 0 1-mmbrx217 0 () norm 0 0 1-mmbrx218
+0 () norm 0 0 1-mmbrx219 0 () norm 0 0 1-mmbrx220 0 () norm 0 0 1-mmbrx221
+0 () norm 0 0 1-mmbrx222 0 () norm 0 0 1-mmbrx223 0 () norm 0 0 1-mmbrx224
+0 () norm 0 0 1-mmbrx225 0 () norm 0 0 1-mmbrx226 0 () norm 0 0 1-mmbrx227
+0 () norm 0 0 1-mmbrx228 0 () norm 0 0 1-mmbrx229 0 () norm 0 0 1-mmbrx230
+0 () norm 0 0 1-mmbrx231 0 () norm 0 0 1-mmbrx232 0 () norm 0 0 1-mmbrx233
+0 () norm 0 0 1-mmbrx234 0 () norm 0 0 1-mmbrx235 0 () norm 0 0 1-mmbrx236
+0 () norm 0 0 1-mmbrx237 0 () norm 0 0 1-mmbrx238 0 () norm 0 0 1-mmbrx239
+0 () norm 0 0 1-mmbrx240 0 () norm 0 0 1-mmbrx241 0 () norm 0 0 1-mmbrx242
+1 () norm 0 0 1-mmbrx243 0 () norm 0 0 1-mmbrx244 0 () norm 0 0 1-mmbrx245
+1 () arr 0 0 1-mmbray1 () arr 0 0 1-mmbray2 () norm 0 0 1-revrx1 97.6378
+() norm 0 0 1-revrx2 83.4646 () norm 0 0 1-revrx3 2051.18 () norm 0
+0 1-revrx4 31 () norm 0 0 1-revrx5 1;
+60 breakoff-gtr 0 0 0 () norm 0 0 1-mmbrx1 164.016 () norm 0 0 1-mmbrx2
+0.962516 () norm 0 0 1-mmbrx3 0.84252 () norm 0 0 1-mmbrx4 0.11811
+() norm 0 0 1-mmbrx5 0 () norm 0 0 1-mmbrx6 0.204724 () norm 0 0 1-mmbrx7
+1 () norm 0 0 1-mmbrx8 2.3433 () norm 0 0 1-mmbrx9 3 () norm 0 0 1-mmbrx10
+3 () norm 0 0 1-mmbrx11 0 () norm 0 0 1-mmbrx12 0 () norm 0 0 1-mmbrx13
+3 () norm 0 0 1-mmbrx14 -11 () norm 0 0 1-mmbrx15 0 () norm 0 0 1-mmbrx16
+10 () norm 0 0 1-mmbrx17 8.31299 () norm 0 0 1-mmbrx18 16.376 () norm
+0 0 1-mmbrx19 0 () norm 0 0 1-mmbrx20 0 () norm 0 0 1-mmbrx21 0 ()
+norm 0 0 1-mmbrx22 0 () norm 0 0 1-mmbrx23 0 () norm 0 0 1-mmbrx24
+3 () norm 0 0 1-mmbrx25 0.25 () norm 0 0 1-mmbrx26 73 () norm 0 0 1-mmbrx27
+1 () norm 0 0 1-mmbrx28 2 () norm 0 0 1-mmbrx29 -12 () norm 0 0 1-mmbrx30
+0 () norm 0 0 1-mmbrx31 0 () norm 0 0 1-mmbrx32 1 () norm 0 0 1-mmbrx33
+0 () norm 0 0 1-mmbrx34 1 () norm 0 0 1-mmbrx35 150 () norm 0 0 1-mmbrx36
+1 () norm 0 0 1-mmbrx37 0 () norm 0 0 1-mmbrx38 1 () norm 0 0 1-mmbrx39
+0 () norm 0 0 1-mmbrx40 0.0677165 () norm 0 0 1-mmbrx41 400 () norm
+0 0 1-mmbrx42 0 () norm 0 0 1-mmbrx43 0 () norm 0 0 1-mmbrx44 0 ()
+norm 0 0 1-mmbrx45 0 () norm 0 0 1-mmbrx46 0.75 () norm 0 0 1-mmbrx47
+0.108333 () norm 0 0 1-mmbrx48 0 () norm 0 0 1-mmbrx49 1 () norm 0
+0 1-mmbrx50 12 () norm 0 0 1-mmbrx51 127 () norm 0 0 1-mmbrx52 0.9
+() norm 0 0 1-mmbrx53 0 () norm 0 0 1-mmbrx54 0.3 () norm 0 0 1-mmbrx55
+0.1 () norm 0 0 1-mmbrx56 2 () norm 0 0 1-mmbrx57 120 () norm 0 0 1-mmbrx58
+0 () norm 0 0 1-mmbrx59 2 () norm 0 0 1-mmbrx60 4000 () norm 0 0 1-mmbrx61
+0 () norm 0 0 1-mmbrx62 0 () norm 0 0 1-mmbrx63 0 () norm 0 0 1-mmbrx64
+2 () norm 0 0 1-mmbrx65 0 () norm 0 0 1-mmbrx66 1 () norm 0 0 1-mmbrx67
+0 () norm 0 0 1-mmbrx68 0 () norm 0 0 1-mmbrx69 120 () norm 0 0 1-mmbrx70
+0.3 () norm 0 0 1-mmbrx71 0 () norm 0 0 1-mmbrx72 0 () norm 0 0 1-mmbrx73
+0 () norm 0 0 1-mmbrx74 0 () norm 0 0 1-mmbrx75 1 () norm 0 0 1-mmbrx76
+120 () norm 0 0 1-mmbrx77 1 () norm 0 0 1-mmbrx78 120 () norm 0 0 1-mmbrx79
+1 () norm 0 0 1-mmbrx80 0 () norm 0 0 1-mmbrx81 0 () norm 0 0 1-mmbrx82
+0 () norm 0 0 1-mmbrx83 0 () norm 0 0 1-mmbrx84 0.0416667 () norm 0
+0 1-mmbrx85 0 () norm 0 0 1-mmbrx86 0.366667 () norm 0 0 1-mmbrx87
+0 () norm 0 0 1-mmbrx88 0.5 () norm 0 0 1-mmbrx89 -0.166667 () norm
+0 0 1-mmbrx90 -0.45 () norm 0 0 1-mmbrx91 1 () norm 0 0 1-mmbrx92 0
+() norm 0 0 1-mmbrx93 1 () norm 0 0 1-mmbrx94 6 () norm 0 0 1-mmbrx95
+1 () norm 0 0 1-mmbrx96 50 () norm 0 0 1-mmbrx97 0 () norm 0 0 1-mmbrx98
+-0.166667 () norm 0 0 1-mmbrx99 0 () norm 0 0 1-mmbrx100 0.116667 ()
+norm 0 0 1-mmbrx101 0 () norm 0 0 1-mmbrx102 1 () norm 0 0 1-mmbrx103
+127 () norm 0 0 1-mmbrx104 8661.42 () norm 0 0 1-mmbrx105 4000 () norm
+0 0 1-mmbrx106 400 () norm 0 0 1-mmbrx107 1.31 () norm 0 0 1-mmbrx108
+0 () norm 0 0 1-mmbrx109 123 () norm 0 0 1-mmbrx110 24 () norm 0 0
+1-mmbrx111 0.1 () norm 0 0 1-mmbrx112 100 () norm 0 0 1-mmbrx113 700
+() norm 0 0 1-mmbrx114 0 () norm 0 0 1-mmbrx115 -1 () norm 0 0 1-mmbrx116
+0 () norm 0 0 1-mmbrx117 -0.116667 () norm 0 0 1-mmbrx118 0 () norm
+0 0 1-mmbrx119 24 () norm 0 0 1-mmbrx120 123 () norm 0 0 1-mmbrx121
+0.25 () norm 0 0 1-mmbrx122 1 () norm 0 0 1-mmbrx123 1 () norm 0 0
+1-mmbrx124 9 () norm 0 0 1-mmbrx125 0 () norm 0 0 1-mmbrx126 1 () norm
+0 0 1-mmbrx127 80 () norm 0 0 1-mmbrx128 0.28 () norm 0 0 1-mmbrx129
+4 () norm 0 0 1-mmbrx130 0 () norm 0 0 1-mmbrx131 7 () norm 0 0 1-mmbrx132
+1 () norm 0 0 1-mmbrx133 130 () norm 0 0 1-mmbrx134 0 () norm 0 0 1-mmbrx135
+10 () norm 0 0 1-mmbrx136 0 () norm 0 0 1-mmbrx137 1 () norm 0 0 1-mmbrx138
+0.685039 () norm 0 0 1-mmbrx139 0.97 () norm 0 0 1-mmbrx140 0.76 ()
+norm 0 0 1-mmbrx141 0.78 () norm 0 0 1-mmbrx142 20 () norm 0 0 1-mmbrx143
+0.7 () norm 0 0 1-mmbrx144 12 () norm 0 0 1-mmbrx145 1 () norm 0 0
+1-mmbrx146 0 () norm 0 0 1-mmbrx147 0 () norm 0 0 1-mmbrx148 0 () norm
+0 0 1-mmbrx149 1 () norm 0 0 1-mmbrx150 0 () norm 0 0 1-mmbrx151 0.4
+() norm 0 0 1-mmbrx152 0 () norm 0 0 1-mmbrx153 1 () norm 0 0 1-mmbrx154
+0 () norm 0 0 1-mmbrx155 0 () norm 0 0 1-mmbrx156 15 () norm 0 0 1-mmbrx157
+0 () norm 0 0 1-mmbrx158 10 () norm 0 0 1-mmbrx159 0 () norm 0 0 1-mmbrx160
+6889.76 () norm 0 0 1-mmbrx161 1 () norm 0 0 1-mmbrx162 -0.316667 ()
+norm 0 0 1-mmbrx163 1 () norm 0 0 1-mmbrx164 130 () norm 0 0 1-mmbrx165
+0 () norm 0 0 1-mmbrx166 0 () norm 0 0 1-mmbrx167 1 () norm 0 0 1-mmbrx168
+1 () norm 0 0 1-mmbrx169 0 () norm 0 0 1-mmbrx170 0 () norm 0 0 1-mmbrx171
+1 () norm 0 0 1-mmbrx172 0 () norm 0 0 1-mmbrx173 0 () norm 0 0 1-mmbrx174
+11 () norm 0 0 1-mmbrx175 1 () norm 0 0 1-mmbrx176 1 () norm 0 0 1-mmbrx177
+50 () norm 0 0 1-mmbrx178 2 () norm 0 0 1-mmbrx179 0 () norm 0 0 1-mmbrx180
+0 () norm 0 0 1-mmbrx181 0 () norm 0 0 1-mmbrx182 0 () norm 0 0 1-mmbrx183
+0 () norm 0 0 1-mmbrx184 0 () norm 0 0 1-mmbrx185 0 () norm 0 0 1-mmbrx186
+0 () norm 0 0 1-mmbrx187 0 () norm 0 0 1-mmbrx188 0 () norm 0 0 1-mmbrx189
+0 () norm 0 0 1-mmbrx190 0 () norm 0 0 1-mmbrx191 0 () norm 0 0 1-mmbrx192
+0 () norm 0 0 1-mmbrx193 0 () norm 0 0 1-mmbrx194 100 () norm 0 0 1-mmbrx195
+0 () norm 0 0 1-mmbrx196 0 () norm 0 0 1-mmbrx197 0 () norm 0 0 1-mmbrx198
+0 () norm 0 0 1-mmbrx199 0 () norm 0 0 1-mmbrx200 0 () norm 0 0 1-mmbrx201
+0 () norm 0 0 1-mmbrx202 0 () norm 0 0 1-mmbrx203 0 () norm 0 0 1-mmbrx204
+0 () norm 0 0 1-mmbrx205 0 () norm 0 0 1-mmbrx206 160 () norm 0 0 1-mmbrx207
+1 () norm 0 0 1-mmbrx208 0 () norm 0 0 1-mmbrx209 0 () norm 0 0 1-mmbrx210
+-1 () norm 0 0 1-mmbrx211 0 () norm 0 0 1-mmbrx212 0 () norm 0 0 1-mmbrx213
+9 () norm 0 0 1-mmbrx214 3 () norm 0 0 1-mmbrx215 0 () norm 0 0 1-mmbrx216
+0 () norm 0 0 1-mmbrx217 0 () norm 0 0 1-mmbrx218 0 () norm 0 0 1-mmbrx219
+0 () norm 0 0 1-mmbrx220 0 () norm 0 0 1-mmbrx221 0 () norm 0 0 1-mmbrx222
+0 () norm 0 0 1-mmbrx223 0 () norm 0 0 1-mmbrx224 0 () norm 0 0 1-mmbrx225
+0 () norm 0 0 1-mmbrx226 0 () norm 0 0 1-mmbrx227 0 () norm 0 0 1-mmbrx228
+0 () norm 0 0 1-mmbrx229 0 () norm 0 0 1-mmbrx230 0 () norm 0 0 1-mmbrx231
+0 () norm 0 0 1-mmbrx232 0 () norm 0 0 1-mmbrx233 0 () norm 0 0 1-mmbrx234
+0 () norm 0 0 1-mmbrx235 0 () norm 0 0 1-mmbrx236 0 () norm 0 0 1-mmbrx237
+0 () norm 0 0 1-mmbrx238 0 () norm 0 0 1-mmbrx239 0 () norm 0 0 1-mmbrx240
+0 () norm 0 0 1-mmbrx241 0 () norm 0 0 1-mmbrx242 1 () norm 0 0 1-mmbrx243
+1 () norm 0 0 1-mmbrx244 0 () norm 0 0 1-mmbrx245 1 () arr 0 0 1-mmbray1
+() arr 0 0 1-mmbray2 () norm 0 0 1-revrx1 94.4882 () norm 0 0 1-revrx2
+80 () norm 0 0 1-revrx3 1344.88 () norm 0 0 1-revrx4 14 () norm 0 0
+1-revrx5 1;

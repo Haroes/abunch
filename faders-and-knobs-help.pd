@@ -1,0 +1,51 @@
+#N canvas 733 178 685 710 12;
+#X obj 49 102 cnv 15 400 30 empty empty panel 160 14 0 14 -233017 -66577
+0;
+#X obj 42 681 cnv 15 400 30 empty empty outlet 160 14 0 14 -233017
+-66577 0;
+#X text 87 716 (in- and outlets \, numbered from left to right);
+#X text 49 26 "faders-and-knobs" allows you to add extra faders or
+toggles to an Abunch file and save these extra faders in the abunch
+[presets] object.;
+#X symbolatom 58 172 10 0 0 0 - - -;
+#X symbolatom 58 262 10 0 0 0 - - -;
+#X text 58 151 faders =;
+#X text 65 241 toggles =;
+#X text 194 153 Faders 1 to 4 are sent to the outlets 1 to 4 You can
+give a name/label to the faders in the symbol box under each fader.
+Use the other faders with the send - receive system .;
+#X symbolatom 62 341 10 0 0 0 - - -;
+#X text 61 317 number boxes =;
+#X text 194 243 Toggles 5 and 6 are sent to the outlets 5 and 6 You
+can give a name/label to these toggles in the symbol box under each
+toggle. Use the other two other toggles with the send - receive system
+.;
+#X text 192 317 Number boxes 7 and 8 are sent to the outlets 7 and
+8 You can give a name/label to these boxes in the symbol box under
+each number box. Use the other two other number boxes with the send
+- receive system .;
+#X obj 61 422 bng 10 250 50 0 empty empty extra_options 17 7 0 8 -262144
+-1 -1;
+#X text 193 417 In the extra-options window you can adjust the range
+of each fader. Fill in the under and upper threshold of the range of
+the faders in the 'low' and 'top' number boxes AND click on 'go'.;
+#X obj 59 506 bng 15 250 50 0 empty empty print_names_of_sends 17 7
+0 10 -262144 -1 -1;
+#X obj 255 596 r 1-faksfa1;
+#X floatatom 255 620 5 0 0 0 - - -;
+#X text 229 505 Clicking this prints out all the send names of the
+faders \, toggles and number boxes. Use this to receive the values
+of the faders \, toggles and number boxes without outlet. For example
+to receive the values of fader z1 \, place this object in your patch:
+;
+#X text 367 604 ( receive from [faders-and-knobs 1] );
+#X text 43 760 Outlets 1 to 4 =;
+#X text 171 759 (event) output of the values from the faders 1 to 4
+;
+#X text 43 803 Outlets 5 and 6 =;
+#X text 171 802 (event) output of the values from the toggles 5 and
+6;
+#X text 44 842 Outlets 7 and 8 =;
+#X text 172 840 (event) output of the values from the number boxes
+7 and 8;
+#X connect 16 0 17 0;

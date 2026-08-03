@@ -1,0 +1,110 @@
+1 een-16den 0 0 0 () sym 0 0 1-grary1 /home/hans/Music/tunes/studium-pandemi/tune/E9-E-chord-tune-mel-1.wav
+() sym 0 0 1-grary2 kxpqwmk () norm 0 0 1-grarx1 1 () norm 0 0 1-grarx2
+100 () norm 0 0 1-grarx3 194.915 () norm 0 0 1-grarx4 0 () norm 0 0
+1-grarx5 49.0551 () norm 0 0 1-grarx6 0.030303 () norm 0 0 1-grarx7
+84.252 () norm 0 0 1-grarx8 0.040404 () norm 0 0 1-grarx9 69 () norm
+0 0 1-grarx10 0 () norm 0 0 1-grarx11 0.123838 () norm 0 0 1-grarx12
+0.2 () norm 0 0 1-grarx13 0 () norm 0 0 1-grarx14 0 () norm 0 0 1-grarx15
+2.20472 () norm 0 0 1-grarx16 69 () norm 0 0 1-grarx17 0 () norm 0
+0 1-grarx18 0 () sym 0 0 2-plfry1 /home/hans/Music/tunes/studium-pandemi/tune/loopje-strgtr-1.wav
+() sym 0 0 2-plfry2 kxpqwmk () sym 0 0 2-plfry3 kxpqwmk () norm 0 0
+2-plfrx1 0 () norm 0 0 2-plfrx2 0.6 () norm 0 0 2-plfrx3 65 () sym
+0 0 2-grary1 /home/hans/Music/tunes/studium-pandemi/tune/E-chord-tune-mel-1.wav
+() sym 0 0 2-grary2 kxpqwmk () norm 0 0 2-grarx1 1 () norm 0 0 2-grarx2
+100 () norm 0 0 2-grarx3 195.56 () norm 0 0 2-grarx4 0.29 () norm 0
+0 2-grarx5 52.9764 () norm 0 0 2-grarx6 0.0707071 () norm 0 0 2-grarx7
+18.1102 () norm 0 0 2-grarx8 0.0555556 () norm 0 0 2-grarx9 69 () norm
+0 0 2-grarx10 0 () norm 0 0 2-grarx11 0.0594949 () norm 0 0 2-grarx12
+0.2 () norm 0 0 2-grarx13 0 () norm 0 0 2-grarx14 0 () norm 0 0 2-grarx15
+2.77165 () norm 0 0 2-grarx16 69 () norm 0 0 2-grarx17 0 () norm 0
+0 2-grarx18 0 () norm 0 0 5-soutrx1 100 () norm 0 0 5-soutrx2 1 ()
+norm 0 0 5-soutrx3 100 () norm 0 0 5-soutrx4 1 () norm 0 0 5-soutrx5
+0;
+2 een-16den 0 0 0 () sym 0 0 1-grary1 /home/hans/Music/tunes/studium-pandemi/tune/E9-E-chord-tune-mel-1.wav
+() sym 0 0 1-grary2 kxpqwmk () norm 0 0 1-grarx1 1 () norm 0 0 1-grarx2
+100 () norm 0 0 1-grarx3 194.915 () norm 0 0 1-grarx4 0 () norm 0 0
+1-grarx5 49.0551 () norm 0 0 1-grarx6 0.030303 () norm 0 0 1-grarx7
+84.252 () norm 0 0 1-grarx8 0.040404 () norm 0 0 1-grarx9 69 () norm
+0 0 1-grarx10 0 () norm 0 0 1-grarx11 0.123838 () norm 0 0 1-grarx12
+0.2 () norm 0 0 1-grarx13 0 () norm 0 0 1-grarx14 0 () norm 0 0 1-grarx15
+2.20472 () norm 0 0 1-grarx16 69 () norm 0 0 1-grarx17 0 () norm 0
+0 1-grarx18 0 () sym 0 0 2-plfry1 /home/hans/Music/tunes/studium-pandemi/tune/loopje-strgtr-1.wav
+() sym 0 0 2-plfry2 kxpqwmk () sym 0 0 2-plfry3 kxpqwmk () norm 0 0
+2-plfrx1 0 () norm 0 0 2-plfrx2 0.6 () norm 0 0 2-plfrx3 65 () sym
+0 0 2-grary1 /home/hans/Music/tunes/studium-pandemi/tune/E-chord-tune-mel-1.wav
+() sym 0 0 2-grary2 kxpqwmk () norm 0 0 2-grarx1 1 () norm 0 0 2-grarx2
+100 () norm 0 0 2-grarx3 195.56 () norm 0 0 2-grarx4 0.29 () norm 0
+0 2-grarx5 52.9764 () norm 0 0 2-grarx6 0.0707071 () norm 0 0 2-grarx7
+13.3858 () norm 0 0 2-grarx8 0.0555556 () norm 0 0 2-grarx9 69 () norm
+0 0 2-grarx10 0 () norm 0 0 2-grarx11 0.0594949 () norm 0 0 2-grarx12
+0.2 () norm 0 0 2-grarx13 0 () norm 0 0 2-grarx14 0 () norm 0 0 2-grarx15
+2.77165 () norm 0 0 2-grarx16 69 () norm 0 0 2-grarx17 0 () norm 0
+0 2-grarx18 0 () norm 0 0 5-soutrx1 100 () norm 0 0 5-soutrx2 1 ()
+norm 0 0 5-soutrx3 100 () norm 0 0 5-soutrx4 1 () norm 0 0 5-soutrx5
+0;
+3 triolen1 0 0 0 () sym 0 0 1-grary1 /home/hans/Music/tunes/studium-pandemi/tune/E9-E-chord-tune-mel-1.wav
+() sym 0 0 1-grary2 kxpqwmk () norm 0 0 1-grarx1 1 () norm 0 0 1-grarx2
+100 () norm 0 0 1-grarx3 260.064 () norm 0 0 1-grarx4 2 () norm 0 0
+1-grarx5 49.0551 () norm 0 0 1-grarx6 0.030303 () norm 0 0 1-grarx7
+74.8031 () norm 0 0 1-grarx8 0.040404 () norm 0 0 1-grarx9 69 () norm
+0 0 1-grarx10 0 () norm 0 0 1-grarx11 0.123838 () norm 0 0 1-grarx12
+0.2 () norm 0 0 1-grarx13 0 () norm 0 0 1-grarx14 0 () norm 0 0 1-grarx15
+2.20472 () norm 0 0 1-grarx16 69 () norm 0 0 1-grarx17 0 () norm 0
+0 1-grarx18 0 () sym 0 0 2-plfry1 /home/hans/Music/tunes/studium-pandemi/tune/loopje-strgtr-1.wav
+() sym 0 0 2-plfry2 kxpqwmk () sym 0 0 2-plfry3 kxpqwmk () norm 0 0
+2-plfrx1 0 () norm 0 0 2-plfrx2 0.6 () norm 0 0 2-plfrx3 65 () sym
+0 0 2-grary1 /home/hans/Music/tunes/studium-pandemi/tune/E-chord-tune-mel-1.wav
+() sym 0 0 2-grary2 kxpqwmk () norm 0 0 2-grarx1 1 () norm 0 0 2-grarx2
+100 () norm 0 0 2-grarx3 260.225 () norm 0 0 2-grarx4 3 () norm 0 0
+2-grarx5 52.9764 () norm 0 0 2-grarx6 0.0707071 () norm 0 0 2-grarx7
+13.3858 () norm 0 0 2-grarx8 0.0555556 () norm 0 0 2-grarx9 69 () norm
+0 0 2-grarx10 0 () norm 0 0 2-grarx11 0.0594949 () norm 0 0 2-grarx12
+0.2 () norm 0 0 2-grarx13 0 () norm 0 0 2-grarx14 0 () norm 0 0 2-grarx15
+2.77165 () norm 0 0 2-grarx16 69 () norm 0 0 2-grarx17 0 () norm 0
+0 2-grarx18 0 () norm 0 0 5-soutrx1 100 () norm 0 0 5-soutrx2 1 ()
+norm 0 0 5-soutrx3 100 () norm 0 0 5-soutrx4 1 () norm 0 0 5-soutrx5
+0;
+4 triolen1 0 0 0 () sym 0 0 1-grary1 /home/hans/Music/tunes/studium-pandemi/tune/E9-E-chord-tune-mel-1.wav
+() sym 0 0 1-grary2 kxpqwmk () norm 0 0 1-grarx1 1 () norm 0 0 1-grarx2
+100 () norm 0 0 1-grarx3 260.064 () norm 0 0 1-grarx4 2 () norm 0 0
+1-grarx5 49.0551 () norm 0 0 1-grarx6 0.030303 () norm 0 0 1-grarx7
+81.8898 () norm 0 0 1-grarx8 0.040404 () norm 0 0 1-grarx9 69 () norm
+0 0 1-grarx10 0 () norm 0 0 1-grarx11 0.123838 () norm 0 0 1-grarx12
+0.2 () norm 0 0 1-grarx13 0 () norm 0 0 1-grarx14 0 () norm 0 0 1-grarx15
+2.20472 () norm 0 0 1-grarx16 69 () norm 0 0 1-grarx17 0 () norm 0
+0 1-grarx18 0 () sym 0 0 2-plfry1 /home/hans/Music/tunes/studium-pandemi/tune/loopje-strgtr-1.wav
+() sym 0 0 2-plfry2 kxpqwmk () sym 0 0 2-plfry3 kxpqwmk () norm 0 0
+2-plfrx1 0 () norm 0 0 2-plfrx2 0.6 () norm 0 0 2-plfrx3 65 () sym
+0 0 2-grary1 /home/hans/Music/tunes/studium-pandemi/tune/E-chord-tune-mel-1.wav
+() sym 0 0 2-grary2 kxpqwmk () norm 0 0 2-grarx1 1 () norm 0 0 2-grarx2
+100 () norm 0 0 2-grarx3 260.225 () norm 0 0 2-grarx4 3 () norm 0 0
+2-grarx5 52.9764 () norm 0 0 2-grarx6 0.0707071 () norm 0 0 2-grarx7
+18.1102 () norm 0 0 2-grarx8 0.0555556 () norm 0 0 2-grarx9 69 () norm
+0 0 2-grarx10 0 () norm 0 0 2-grarx11 0.0594949 () norm 0 0 2-grarx12
+0.2 () norm 0 0 2-grarx13 0 () norm 0 0 2-grarx14 0 () norm 0 0 2-grarx15
+2.77165 () norm 0 0 2-grarx16 69 () norm 0 0 2-grarx17 0 () norm 0
+0 2-grarx18 0 () norm 0 0 5-soutrx1 100 () norm 0 0 5-soutrx2 1 ()
+norm 0 0 5-soutrx3 100 () norm 0 0 5-soutrx4 1 () norm 0 0 5-soutrx5
+0;
+5 16den-8sten 0 0 0 () sym 0 0 1-grary1 /home/hans/Music/tunes/studium-pandemi/tune/E9-E-chord-tune-mel-1.wav
+() sym 0 0 1-grary2 kxpqwmk () norm 0 0 1-grarx1 0 () norm 0 0 1-grarx2
+100 () norm 0 0 1-grarx3 389.999 () norm 0 0 1-grarx4 0 () norm 0 0
+1-grarx5 49.0551 () norm 0 0 1-grarx6 0.030303 () norm 0 0 1-grarx7
+84.252 () norm 0 0 1-grarx8 0.040404 () norm 0 0 1-grarx9 69 () norm
+0 0 1-grarx10 0 () norm 0 0 1-grarx11 0.123838 () norm 0 0 1-grarx12
+0.2 () norm 0 0 1-grarx13 0 () norm 0 0 1-grarx14 0 () norm 0 0 1-grarx15
+2.20472 () norm 0 0 1-grarx16 69 () norm 0 0 1-grarx17 0 () norm 0
+0 1-grarx18 0 () sym 0 0 2-plfry1 /home/hans/Music/tunes/studium-pandemi/tune/loopje-strgtr-1.wav
+() sym 0 0 2-plfry2 kxpqwmk () sym 0 0 2-plfry3 kxpqwmk () norm 0 0
+2-plfrx1 0 () norm 0 0 2-plfrx2 0.6 () norm 0 0 2-plfrx3 65 () sym
+0 0 2-grary1 /home/hans/Music/tunes/studium-pandemi/tune/E-chord-tune-mel-1.wav
+() sym 0 0 2-grary2 kxpqwmk () norm 0 0 2-grarx1 0 () norm 0 0 2-grarx2
+100 () norm 0 0 2-grarx3 195.56 () norm 0 0 2-grarx4 3 () norm 0 0
+2-grarx5 52.9764 () norm 0 0 2-grarx6 0.0707071 () norm 0 0 2-grarx7
+58.2677 () norm 0 0 2-grarx8 0.207071 () norm 0 0 2-grarx9 69 () norm
+0 0 2-grarx10 0 () norm 0 0 2-grarx11 0.0594949 () norm 0 0 2-grarx12
+0.253071 () norm 0 0 2-grarx13 0 () norm 0 0 2-grarx14 0 () norm 0
+0 2-grarx15 2.77165 () norm 0 0 2-grarx16 69 () norm 0 0 2-grarx17
+0 () norm 0 0 2-grarx18 0 () norm 0 0 5-soutrx1 100 () norm 0 0 5-soutrx2
+1 () norm 0 0 5-soutrx3 100 () norm 0 0 5-soutrx4 1 () norm 0 0 5-soutrx5
+0;

@@ -1,0 +1,203 @@
+1 tutti1 0 0 0 () norm 0 0 2-panrx1 0.401575 () sym 0 0 4-plfry1 C:/Program Files/pd/patch/own/elgitaar-4tet/elgitaar-nagel-noot72-hoogstesnaar.wav
+() sym 0 0 4-plfry2 kxpqwmk () sym 0 0 4-plfry3 kxpqwmk () norm 0 0
+4-plfrx1 1 () norm 0 0 4-plfrx2 0.970079 () norm 0 0 4-plfrx3 0 ()
+norm 0 0 1-adxrx1 0 () sym 0 0 3-plfry1 C:/Program Files/pd/patch/own/elgitaar-4tet/elgitaar-nagel-glis-hoogstesnaar-mm68-1.wav
+() sym 0 0 3-plfry2 kxpqwmk () sym 0 0 3-plfry3 kxpqwmk () norm 0 0
+3-plfrx1 1 () norm 0 0 3-plfrx2 1 () norm 0 0 3-plfrx3 0 () sym 0 0
+2-plfry1 C:/Program Files/pd/patch/own/elgitaar-4tet/elgitaar-plectrum-metfilter-2.wav
+() sym 0 0 2-plfry2 kxpqwmk () sym 0 0 2-plfry3 kxpqwmk () norm 0 0
+2-plfrx1 1 () norm 0 0 2-plfrx2 1 () norm 0 0 2-plfrx3 0 () sym 0 0
+1-plfry1 C:/Program Files/pd/patch/own/elgitaar-4tet/elgitaar-trekken1.wav
+() sym 0 0 1-plfry2 kxpqwmk () sym 0 0 1-plfry3 kxpqwmk () norm 0 0
+1-plfrx1 1 () norm 0 0 1-plfrx2 0.962205 () norm 0 0 1-plfrx3 0 ()
+norm 0 0 1-bflrx1 0 () norm 0 0 1-bflrx2 50.7087 () norm 0 0 1-bflrx3
+0 () norm 0 0 1-bflrx4 0 () norm 0 0 1-bflrx5 0 () norm 0 0 1-bflrx6
+2.9997 () norm 0 0 1-bflrx7 0 () norm 0 0 1-bflrx8 0 () norm 0 0 1-bflrx9
+0 () norm 0 0 1-bflrx10 2.9997 () norm 0 0 1-bflrx11 0 () norm 0 0
+1-bflrx12 0 () norm 0 0 1-bflrx13 0 () norm 0 0 1-bflrx14 2.9997 ()
+norm 0 0 1-bflrx15 0 () norm 0 0 1-bflrx16 0 () norm 0 0 1-bflrx17
+0 () norm 0 0 1-bflrx18 2.9997 () norm 0 0 1-bflrx19 0 () norm 0 0
+1-bflrx20 0 () norm 0 0 1-bflrx21 0 () norm 0 0 1-bflrx22 2.9997 ()
+norm 0 0 1-bflrx23 0 () norm 0 0 1-bflrx24 0 () norm 0 0 1-bflrx25
+0 () norm 0 0 1-bflrx26 2.9997 () norm 0 0 1-bflrx27 0 () norm 0 0
+1-bflrx28 0 () norm 0 0 1-bflrx29 0 () norm 0 0 1-bflrx30 2.9997 ()
+norm 0 0 1-bflrx31 0 () norm 0 0 1-bflrx32 0 () norm 0 0 1-bflrx33
+0 () norm 0 0 1-bflrx34 2.9997 () norm 0 0 1-bflrx35 0 () norm 0 0
+1-soutrx1 100 () norm 0 0 1-soutrx2 1 () norm 0 0 1-soutrx3 100 ()
+norm 0 0 1-soutrx4 1 () norm 0 0 1-revrx1 0 () norm 0 0 1-revrx2 80
+() norm 0 0 1-revrx3 4999.98 () norm 0 0 1-revrx4 0;
+2 symbol 0 0 0 () norm 0 0 2-panrx1 0.440945 () sym 0 0 4-plfry1 C:/Program
+Files/pd/patch/own/elgitaar-4tet/elgitaar-nagel-glis-laagste3snaren-1.wav
+() sym 0 0 4-plfry2 kxpqwmk () sym 0 0 4-plfry3 kxpqwmk () norm 0 0
+4-plfrx1 1 () norm 0 0 4-plfrx2 0.340157 () norm 0 0 4-plfrx3 0 ()
+norm 0 0 1-adxrx1 0 () sym 0 0 3-plfry1 C:/Program Files/pd/patch/own/elgitaar-4tet/elgitaar-nagel-hoogstesnaar-2.wav
+() sym 0 0 3-plfry2 kxpqwmk () sym 0 0 3-plfry3 kxpqwmk () norm 0 0
+3-plfrx1 1 () norm 0 0 3-plfrx2 1 () norm 0 0 3-plfrx3 0 () sym 0 0
+2-plfry1 C:/Program Files/pd/patch/own/elgitaar-4tet/elgitaar-plectrum-metfilter-2.wav
+() sym 0 0 2-plfry2 kxpqwmk () sym 0 0 2-plfry3 kxpqwmk () norm 0 0
+2-plfrx1 1 () norm 0 0 2-plfrx2 1 () norm 0 0 2-plfrx3 0 () sym 0 0
+1-plfry1 C:/Program Files/pd/patch/own/elgitaar-4tet/elgitaar-trekken1.wav
+() sym 0 0 1-plfry2 kxpqwmk () sym 0 0 1-plfry3 kxpqwmk () norm 0 0
+1-plfrx1 1 () norm 0 0 1-plfrx2 0.962205 () norm 0 0 1-plfrx3 0 ()
+norm 0 0 1-bflrx1 0 () norm 0 0 1-bflrx2 50.7087 () norm 0 0 1-bflrx3
+0 () norm 0 0 1-bflrx4 0 () norm 0 0 1-bflrx5 0 () norm 0 0 1-bflrx6
+2.9997 () norm 0 0 1-bflrx7 0 () norm 0 0 1-bflrx8 0 () norm 0 0 1-bflrx9
+0 () norm 0 0 1-bflrx10 2.9997 () norm 0 0 1-bflrx11 0 () norm 0 0
+1-bflrx12 0 () norm 0 0 1-bflrx13 0 () norm 0 0 1-bflrx14 2.9997 ()
+norm 0 0 1-bflrx15 0 () norm 0 0 1-bflrx16 0 () norm 0 0 1-bflrx17
+0 () norm 0 0 1-bflrx18 2.9997 () norm 0 0 1-bflrx19 0 () norm 0 0
+1-bflrx20 0 () norm 0 0 1-bflrx21 0 () norm 0 0 1-bflrx22 2.9997 ()
+norm 0 0 1-bflrx23 0 () norm 0 0 1-bflrx24 0 () norm 0 0 1-bflrx25
+0 () norm 0 0 1-bflrx26 2.9997 () norm 0 0 1-bflrx27 0 () norm 0 0
+1-bflrx28 0 () norm 0 0 1-bflrx29 0 () norm 0 0 1-bflrx30 2.9997 ()
+norm 0 0 1-bflrx31 0 () norm 0 0 1-bflrx32 0 () norm 0 0 1-bflrx33
+0 () norm 0 0 1-bflrx34 2.9997 () norm 0 0 1-bflrx35 0 () norm 0 0
+1-soutrx1 100 () norm 0 0 1-soutrx2 1 () norm 0 0 1-soutrx3 100 ()
+norm 0 0 1-soutrx4 1 () norm 0 0 1-revrx1 0 () norm 0 0 1-revrx2 80
+() norm 0 0 1-revrx3 4999.98 () norm 0 0 1-revrx4 0;
+3 pok 0 0 0 () norm 0 0 2-panrx1 0.401575 () sym 0 0 4-plfry1 C:/Program
+Files/pd/patch/own/elgitaar-4tet/elgitaar-nagel-noot72-hoogstesnaar.wav
+() sym 0 0 4-plfry2 kxpqwmk () sym 0 0 4-plfry3 kxpqwmk () norm 0 0
+4-plfrx1 1 () norm 0 0 4-plfrx2 0.970079 () norm 0 0 4-plfrx3 0 ()
+norm 0 0 1-adxrx1 0 () sym 0 0 3-plfry1 C:/Program Files/pd/patch/own/elgitaar-4tet/elgitaar-nagel-hoogstesnaar-2.wav
+() sym 0 0 3-plfry2 kxpqwmk () sym 0 0 3-plfry3 kxpqwmk () norm 0 0
+3-plfrx1 1 () norm 0 0 3-plfrx2 1 () norm 0 0 3-plfrx3 0 () sym 0 0
+2-plfry1 C:/Program Files/pd/patch/own/elgitaar-4tet/elgitaar-plectrum-metfilter-2.wav
+() sym 0 0 2-plfry2 kxpqwmk () sym 0 0 2-plfry3 kxpqwmk () norm 0 0
+2-plfrx1 1 () norm 0 0 2-plfrx2 1 () norm 0 0 2-plfrx3 0 () sym 0 0
+1-plfry1 C:/Program Files/pd/patch/own/elgitaar-4tet/elgitaar-trekken1.wav
+() sym 0 0 1-plfry2 kxpqwmk () sym 0 0 1-plfry3 kxpqwmk () norm 0 0
+1-plfrx1 1 () norm 0 0 1-plfrx2 0.962205 () norm 0 0 1-plfrx3 0 ()
+norm 0 0 1-bflrx1 0 () norm 0 0 1-bflrx2 50.7087 () norm 0 0 1-bflrx3
+0 () norm 0 0 1-bflrx4 0 () norm 0 0 1-bflrx5 0 () norm 0 0 1-bflrx6
+2.9997 () norm 0 0 1-bflrx7 0 () norm 0 0 1-bflrx8 0 () norm 0 0 1-bflrx9
+0 () norm 0 0 1-bflrx10 2.9997 () norm 0 0 1-bflrx11 0 () norm 0 0
+1-bflrx12 0 () norm 0 0 1-bflrx13 0 () norm 0 0 1-bflrx14 2.9997 ()
+norm 0 0 1-bflrx15 0 () norm 0 0 1-bflrx16 0 () norm 0 0 1-bflrx17
+0 () norm 0 0 1-bflrx18 2.9997 () norm 0 0 1-bflrx19 29 () norm 0 0
+1-bflrx20 0.212598 () norm 0 0 1-bflrx21 0 () norm 0 0 1-bflrx22 2.9997
+() norm 0 0 1-bflrx23 15 () norm 0 0 1-bflrx24 0.212598 () norm 0 0
+1-bflrx25 0 () norm 0 0 1-bflrx26 2.9997 () norm 0 0 1-bflrx27 16 ()
+norm 0 0 1-bflrx28 0.275591 () norm 0 0 1-bflrx29 0 () norm 0 0 1-bflrx30
+2.9997 () norm 0 0 1-bflrx31 38 () norm 0 0 1-bflrx32 0.362205 () norm
+0 0 1-bflrx33 0 () norm 0 0 1-bflrx34 2.9997 () norm 0 0 1-bflrx35
+0.354331 () norm 0 0 1-soutrx1 100 () norm 0 0 1-soutrx2 1 () norm
+0 0 1-soutrx3 100 () norm 0 0 1-soutrx4 1 () norm 0 0 1-revrx1 100
+() norm 0 0 1-revrx2 95.748 () norm 0 0 1-revrx3 6765.73 () norm 0
+0 1-revrx4 16;
+4 bass 0 0 0 () norm 0 0 2-panrx1 0.401575 () sym 0 0 4-plfry1 C:/Program
+Files/pd/patch/own/elgitaar-4tet/elgitaar-nagel-noot72-hoogstesnaar.wav
+() sym 0 0 4-plfry2 kxpqwmk () sym 0 0 4-plfry3 kxpqwmk () norm 0 0
+4-plfrx1 1 () norm 0 0 4-plfrx2 0.970079 () norm 0 0 4-plfrx3 0 ()
+norm 0 0 1-adxrx1 0 () sym 0 0 3-plfry1 C:/Program Files/pd/patch/own/elgitaar-4tet/elgitaar-nagel-hoogstesnaar-2.wav
+() sym 0 0 3-plfry2 kxpqwmk () sym 0 0 3-plfry3 kxpqwmk () norm 0 0
+3-plfrx1 1 () norm 0 0 3-plfrx2 1 () norm 0 0 3-plfrx3 0 () sym 0 0
+2-plfry1 C:/Program Files/pd/patch/own/elgitaar-4tet/elgitaar-plectrum-metfilter-2.wav
+() sym 0 0 2-plfry2 kxpqwmk () sym 0 0 2-plfry3 kxpqwmk () norm 0 0
+2-plfrx1 1 () norm 0 0 2-plfrx2 1 () norm 0 0 2-plfrx3 0 () sym 0 0
+1-plfry1 C:/Program Files/pd/patch/own/elgitaar-4tet/elgitaar-trekken1.wav
+() sym 0 0 1-plfry2 kxpqwmk () sym 0 0 1-plfry3 kxpqwmk () norm 0 0
+1-plfrx1 1 () norm 0 0 1-plfrx2 0.962205 () norm 0 0 1-plfrx3 0 ()
+norm 0 0 1-bflrx1 0 () norm 0 0 1-bflrx2 50.7087 () norm 0 0 1-bflrx3
+0 () norm 0 0 1-bflrx4 0 () norm 0 0 1-bflrx5 0.787402 () norm 0 0
+1-bflrx6 2.9997 () norm 0 0 1-bflrx7 0 () norm 0 0 1-bflrx8 0 () norm
+0 0 1-bflrx9 0.787402 () norm 0 0 1-bflrx10 2.9997 () norm 0 0 1-bflrx11
+0 () norm 0 0 1-bflrx12 0 () norm 0 0 1-bflrx13 0.787402 () norm 0
+0 1-bflrx14 2.9997 () norm 0 0 1-bflrx15 0 () norm 0 0 1-bflrx16 0
+() norm 0 0 1-bflrx17 0.787402 () norm 0 0 1-bflrx18 2.9997 () norm
+0 0 1-bflrx19 50 () norm 0 0 1-bflrx20 0.338583 () norm 0 0 1-bflrx21
+0.787402 () norm 0 0 1-bflrx22 2.9997 () norm 0 0 1-bflrx23 56 () norm
+0 0 1-bflrx24 0.338583 () norm 0 0 1-bflrx25 0.787402 () norm 0 0 1-bflrx26
+2.9997 () norm 0 0 1-bflrx27 53 () norm 0 0 1-bflrx28 0.322835 () norm
+0 0 1-bflrx29 0.787402 () norm 0 0 1-bflrx30 2.9997 () norm 0 0 1-bflrx31
+50 () norm 0 0 1-bflrx32 0.362205 () norm 0 0 1-bflrx33 0.787402 ()
+norm 0 0 1-bflrx34 2.9997 () norm 0 0 1-bflrx35 0.622047 () norm 0
+0 1-soutrx1 100 () norm 0 0 1-soutrx2 1 () norm 0 0 1-soutrx3 100 ()
+norm 0 0 1-soutrx4 1 () norm 0 0 1-revrx1 0 () norm 0 0 1-revrx2 95.748
+() norm 0 0 1-revrx3 6765.73 () norm 0 0 1-revrx4 16;
+5 tutti2 0 0 0 () norm 0 0 2-panrx1 0.401575 () sym 0 0 4-plfry1 C:/Program
+Files/pd/patch/own/elgitaar-4tet/elgitaardofbas-laC-1.wav () sym 0
+0 4-plfry2 kxpqwmk () sym 0 0 4-plfry3 kxpqwmk () norm 0 0 4-plfrx1
+1 () norm 0 0 4-plfrx2 0.851969 () norm 0 0 4-plfrx3 0 () norm 0 0
+1-adxrx1 0 () sym 0 0 3-plfry1 C:/Program Files/pd/patch/own/elgitaar-4tet/elgitaar-nagel-traag-hoogE-1.wav
+() sym 0 0 3-plfry2 kxpqwmk () sym 0 0 3-plfry3 kxpqwmk () norm 0 0
+3-plfrx1 1 () norm 0 0 3-plfrx2 1 () norm 0 0 3-plfrx3 0 () sym 0 0
+2-plfry1 C:/Program Files/pd/patch/own/elgitaar-4tet/elgitaar-nagel-snel-Asnaar-1.wav
+() sym 0 0 2-plfry2 kxpqwmk () sym 0 0 2-plfry3 kxpqwmk () norm 0 0
+2-plfrx1 1 () norm 0 0 2-plfrx2 0.267717 () norm 0 0 2-plfrx3 0 ()
+sym 0 0 1-plfry1 C:/Program Files/pd/patch/own/elgitaar-4tet/elgitaar-pok-hoog-B-1.wav
+() sym 0 0 1-plfry2 kxpqwmk () sym 0 0 1-plfry3 kxpqwmk () norm 0 0
+1-plfrx1 1 () norm 0 0 1-plfrx2 0.962205 () norm 0 0 1-plfrx3 0 ()
+norm 0 0 1-bflrx1 0 () norm 0 0 1-bflrx2 50.7087 () norm 0 0 1-bflrx3
+0 () norm 0 0 1-bflrx4 0 () norm 0 0 1-bflrx5 0 () norm 0 0 1-bflrx6
+2.9997 () norm 0 0 1-bflrx7 0 () norm 0 0 1-bflrx8 0 () norm 0 0 1-bflrx9
+0 () norm 0 0 1-bflrx10 2.9997 () norm 0 0 1-bflrx11 0 () norm 0 0
+1-bflrx12 0 () norm 0 0 1-bflrx13 0 () norm 0 0 1-bflrx14 2.9997 ()
+norm 0 0 1-bflrx15 0 () norm 0 0 1-bflrx16 0 () norm 0 0 1-bflrx17
+0 () norm 0 0 1-bflrx18 2.9997 () norm 0 0 1-bflrx19 0 () norm 0 0
+1-bflrx20 0 () norm 0 0 1-bflrx21 0 () norm 0 0 1-bflrx22 2.9997 ()
+norm 0 0 1-bflrx23 0 () norm 0 0 1-bflrx24 0 () norm 0 0 1-bflrx25
+0 () norm 0 0 1-bflrx26 2.9997 () norm 0 0 1-bflrx27 0 () norm 0 0
+1-bflrx28 0 () norm 0 0 1-bflrx29 0 () norm 0 0 1-bflrx30 2.9997 ()
+norm 0 0 1-bflrx31 0 () norm 0 0 1-bflrx32 0 () norm 0 0 1-bflrx33
+0 () norm 0 0 1-bflrx34 2.9997 () norm 0 0 1-bflrx35 0 () norm 0 0
+1-soutrx1 100 () norm 0 0 1-soutrx2 1 () norm 0 0 1-soutrx3 100 ()
+norm 0 0 1-soutrx4 1 () norm 0 0 1-revrx1 0 () norm 0 0 1-revrx2 80
+() norm 0 0 1-revrx3 4999.98 () norm 0 0 1-revrx4 0;
+6 tutti3 0 0 0 () norm 0 0 2-panrx1 0.401575 () sym 0 0 4-plfry1 C:/Program
+Files/pd/patch/own/elgitaar-4tet/elgitaar-nagel-snel-Asnaar-1.wav ()
+sym 0 0 4-plfry2 kxpqwmk () sym 0 0 4-plfry3 kxpqwmk () norm 0 0 4-plfrx1
+1 () norm 0 0 4-plfrx2 0.212598 () norm 0 0 4-plfrx3 0 () norm 0 0
+1-adxrx1 0 () sym 0 0 3-plfry1 C:/Program Files/pd/patch/own/elgitaar-4tet/elgitaar-nagel-traag-hoogE-1.wav
+() sym 0 0 3-plfry2 kxpqwmk () sym 0 0 3-plfry3 kxpqwmk () norm 0 0
+3-plfrx1 1 () norm 0 0 3-plfrx2 1 () norm 0 0 3-plfrx3 0 () sym 0 0
+2-plfry1 C:/Program Files/pd/patch/own/elgitaar-4tet/elgitaar-nagel-hoogstesnaar-2.wav
+() sym 0 0 2-plfry2 kxpqwmk () sym 0 0 2-plfry3 kxpqwmk () norm 0 0
+2-plfrx1 1 () norm 0 0 2-plfrx2 0.913386 () norm 0 0 2-plfrx3 0 ()
+sym 0 0 1-plfry1 C:/Program Files/pd/patch/own/elgitaar-4tet/elgitaar-pok-hoog-B-1.wav
+() sym 0 0 1-plfry2 kxpqwmk () sym 0 0 1-plfry3 kxpqwmk () norm 0 0
+1-plfrx1 1 () norm 0 0 1-plfrx2 0.962205 () norm 0 0 1-plfrx3 0 ()
+norm 0 0 1-bflrx1 0 () norm 0 0 1-bflrx2 50.7087 () norm 0 0 1-bflrx3
+0 () norm 0 0 1-bflrx4 0 () norm 0 0 1-bflrx5 0 () norm 0 0 1-bflrx6
+2.9997 () norm 0 0 1-bflrx7 0 () norm 0 0 1-bflrx8 0 () norm 0 0 1-bflrx9
+0 () norm 0 0 1-bflrx10 2.9997 () norm 0 0 1-bflrx11 0 () norm 0 0
+1-bflrx12 0 () norm 0 0 1-bflrx13 0 () norm 0 0 1-bflrx14 2.9997 ()
+norm 0 0 1-bflrx15 0 () norm 0 0 1-bflrx16 0 () norm 0 0 1-bflrx17
+0 () norm 0 0 1-bflrx18 2.9997 () norm 0 0 1-bflrx19 0 () norm 0 0
+1-bflrx20 0 () norm 0 0 1-bflrx21 0 () norm 0 0 1-bflrx22 2.9997 ()
+norm 0 0 1-bflrx23 0 () norm 0 0 1-bflrx24 0 () norm 0 0 1-bflrx25
+0 () norm 0 0 1-bflrx26 2.9997 () norm 0 0 1-bflrx27 0 () norm 0 0
+1-bflrx28 0 () norm 0 0 1-bflrx29 0 () norm 0 0 1-bflrx30 2.9997 ()
+norm 0 0 1-bflrx31 0 () norm 0 0 1-bflrx32 0 () norm 0 0 1-bflrx33
+0 () norm 0 0 1-bflrx34 2.9997 () norm 0 0 1-bflrx35 0 () norm 0 0
+1-soutrx1 100 () norm 0 0 1-soutrx2 1 () norm 0 0 1-soutrx3 100 ()
+norm 0 0 1-soutrx4 1 () norm 0 0 1-revrx1 0 () norm 0 0 1-revrx2 80
+() norm 0 0 1-revrx3 4999.98 () norm 0 0 1-revrx4 0;
+7 tutti3 0 0 0 () norm 0 0 2-panrx1 0.401575 () sym 0 0 4-plfry1 C:/Program Files/pd/patch/own/elgitaar-4tet/elgitaar-nagel-glis-noot53.wav
+() sym 0 0 4-plfry2 kxpqwmk () sym 0 0 4-plfry3 kxpqwmk () norm 0 0
+4-plfrx1 1 () norm 0 0 4-plfrx2 0.466142 () norm 0 0 4-plfrx3 0 ()
+norm 0 0 1-adxrx1 0 () sym 0 0 3-plfry1 C:/Program Files/pd/patch/own/elgitaar-4tet/elgitaar-nagel-glis-noot58-mm120.wav
+() sym 0 0 3-plfry2 kxpqwmk () sym 0 0 3-plfry3 kxpqwmk () norm 0 0
+3-plfrx1 1 () norm 0 0 3-plfrx2 0.409449 () norm 0 0 3-plfrx3 0 ()
+sym 0 0 2-plfry1 C:/Program Files/pd/patch/own/elgitaar-4tet/elgitaardofbas-laC-1.wav
+() sym 0 0 2-plfry2 kxpqwmk () sym 0 0 2-plfry3 kxpqwmk () norm 0 0
+2-plfrx1 1 () norm 0 0 2-plfrx2 1 () norm 0 0 2-plfrx3 0 () sym 0 0
+1-plfry1 C:/Program Files/pd/patch/own/elgitaar-4tet/elgitaar-trekken1.wav
+() sym 0 0 1-plfry2 kxpqwmk () sym 0 0 1-plfry3 kxpqwmk () norm 0 0
+1-plfrx1 1 () norm 0 0 1-plfrx2 1 () norm 0 0 1-plfrx3 0 () norm 0
+0 1-bflrx1 0 () norm 0 0 1-bflrx2 50.7087 () norm 0 0 1-bflrx3 0 ()
+norm 0 0 1-bflrx4 0 () norm 0 0 1-bflrx5 0 () norm 0 0 1-bflrx6 2.9997
+() norm 0 0 1-bflrx7 0 () norm 0 0 1-bflrx8 0 () norm 0 0 1-bflrx9
+0 () norm 0 0 1-bflrx10 2.9997 () norm 0 0 1-bflrx11 0 () norm 0 0
+1-bflrx12 0 () norm 0 0 1-bflrx13 0 () norm 0 0 1-bflrx14 2.9997 ()
+norm 0 0 1-bflrx15 0 () norm 0 0 1-bflrx16 0 () norm 0 0 1-bflrx17
+0 () norm 0 0 1-bflrx18 2.9997 () norm 0 0 1-bflrx19 0 () norm 0 0
+1-bflrx20 0 () norm 0 0 1-bflrx21 0 () norm 0 0 1-bflrx22 2.9997 ()
+norm 0 0 1-bflrx23 0 () norm 0 0 1-bflrx24 0 () norm 0 0 1-bflrx25
+0 () norm 0 0 1-bflrx26 2.9997 () norm 0 0 1-bflrx27 0 () norm 0 0
+1-bflrx28 0 () norm 0 0 1-bflrx29 0 () norm 0 0 1-bflrx30 2.9997 ()
+norm 0 0 1-bflrx31 0 () norm 0 0 1-bflrx32 0 () norm 0 0 1-bflrx33
+0 () norm 0 0 1-bflrx34 2.9997 () norm 0 0 1-bflrx35 0 () norm 0 0
+1-soutrx1 100 () norm 0 0 1-soutrx2 1 () norm 0 0 1-soutrx3 100 ()
+norm 0 0 1-soutrx4 1 () norm 0 0 1-revrx1 0 () norm 0 0 1-revrx2 80
+() norm 0 0 1-revrx3 4999.98 () norm 0 0 1-revrx4 0;

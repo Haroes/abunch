@@ -1,0 +1,15 @@
+1 symbol 0 0 0 () norm 0 0 1-revrx1 92.9134 () norm 0 0 1-revrx2 93.9764
+() norm 0 0 1-revrx3 4999.98 () norm 0 0 1-revrx4 0 () norm 0 0 6-wavrx1
+0 () norm 0 0 6-wavrx2 0 () norm 0 0 6-wavrx3 106 () norm 0 0 6-wavrx4
+0.889764 () norm 0 0 6-wavrx5 0 () norm 0 0 5-wavrx1 0 () norm 0 0
+5-wavrx2 0 () norm 0 0 5-wavrx3 94 () norm 0 0 5-wavrx4 0.464567 ()
+norm 0 0 5-wavrx5 0 () norm 0 0 4-wavrx1 0 () norm 0 0 4-wavrx2 1 ()
+norm 0 0 4-wavrx3 82 () norm 0 0 4-wavrx4 0.433071 () norm 0 0 4-wavrx5
+0 () norm 0 0 3-wavrx1 0 () norm 0 0 3-wavrx2 1 () norm 0 0 3-wavrx3
+77 () norm 0 0 3-wavrx4 0.566929 () norm 0 0 3-wavrx5 0 () norm 0 0
+2-wavrx1 0 () norm 0 0 2-wavrx2 1 () norm 0 0 2-wavrx3 70 () norm 0
+0 2-wavrx4 0.496063 () norm 0 0 2-wavrx5 0 () sym 0 0 1-plfry1 C:/Documents and Settings/hansroels/My Documents/kompositie/kids/samples/vogels natuurpunt - joris verbeeck/zanglijster-natuurpunt.WAV
+() sym 0 0 1-plfry2 kxpqwmk () sym 0 0 1-plfry3 kxpqwmk () norm 0 0
+1-plfrx1 1 () norm 0 0 1-plfrx2 0.237795 () norm 0 0 1-plfrx3 0 ()
+norm 0 0 1-wavrx1 0 () norm 0 0 1-wavrx2 1 () norm 0 0 1-wavrx3 58
+() norm 0 0 1-wavrx4 0.622047 () norm 0 0 1-wavrx5 0;

@@ -1,0 +1,8 @@
+;
+prst 2 met velo-to-demping hoger en init-delay wat hoger (en nieuwe
+velotrack-to-initdelay op -0.65) en releaseT op 90ms (en nieuwe velo-to-release-T
+op +0.55). Deze twee nieuwe GUI-prmtrs zitten nog niet in presets (13dec23)
+;
+;
+;
+;

@@ -1,0 +1,45 @@
+#N canvas 459 -16 685 710 12;
+#X obj 52 706 cnv 15 400 30 empty empty !!!!! 160 14 0 14 -233017 -66577
+0;
+#X obj 36 411 cnv 15 400 30 empty empty inlet 160 14 0 14 -233017 -66577
+0;
+#X obj 49 102 cnv 15 400 30 empty empty panel 160 14 0 14 -233017 -66577
+0;
+#X text 81 446 (in- en uitgangen \, genummerd van links naar rechts)
+;
+#X text 33 151 schuiver 'pitch' =;
+#X text 194 153 Met deze schuiver verander je de cutoff frequentie
+van een (lowpass) filter. Alles onder deze toonhoogte wordt vervormd
+door de distortion.;
+#X text 39 212 schuiver 'drive' =;
+#X text 194 212 Met deze schuiver kan je de mate van vervorming/distortion
+aanpassen.;
+#X text 39 342 schuiver 'level';
+#X text 35 266 schuiver 'dry/wet';
+#X text 197 265 = Als deze schuiver bovenaan staat (=dry) hoor je enkel
+het onbewerkte geluid (aan de ingang van dit 'disto-filter' effect)
+zonder distorton. In de 'wet' positie (onderaan) hoor je enkel het
+vervormde geluid (zonder de oorspronkelijke input).;
+#X text 194 351 = Hiermee kun je de luidsterkte van het geluid dat
+naar de uitgang gaat aanpassen.;
+#X text 52 492 Inlet 1 =;
+#X text 51 532 Inlet 2 =;
+#X text 53 565 Inlet 3 =;
+#X text 53 600 Inlet 4 =;
+#X text 148 601 (event) ingang om de waarden van schuiver 'level' te
+controleren;
+#X text 152 493 (audio) ingang voor het geluid dat vervormd zal worden
+door dit disto-filter effect;
+#X text 148 534 (event) ingang om de schuiver 'pitch' te controleren
+;
+#X text 145 566 (event) ingang om de schuiver 'dry/wet' te controleren
+;
+#X text 54 653 Outlet 1 =;
+#X text 150 654 (audio) uitgang voor het bewerkte/vervormde geluid
+;
+#X text 50 752 This effect is based on the DAFx 2008 paper by Jussi
+Pekonen "Coefficient Modulated Allpass Filter as Distortion Effect"
+and on the Pd patch apdist~ by Frank Barknecht.;
+#X text 49 26 "Disto-filter" is een distortion effect gebaseerd op
+een filter. Je kan aangeven in welke frequentieband de vervorming moet
+gebeuren.;

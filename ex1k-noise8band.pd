@@ -1,0 +1,18 @@
+#N canvas 607 88 510 414 12;
+#X obj 23 82 waves 1;
+#X obj 23 133 8band-filter 1;
+#X obj 23 190 sound-out 1;
+#X obj 270 87 presets ex1k;
+#X text 16 13 Opnieuw een voorbeeld met ruis die gefilterd wordt maar
+deze keer met de uitgebreide filter '8band-filter' van abunch.;
+#X text 90 82 -> ruis;
+#X text 19 262 Open een preset (er zijn er 23) en probeer de schuivers
+uit in het '8band-filter' object.;
+#X text 21 301 (Als je in de 'extra_options' van 8band-filter de schakelaar
+'open_time_fader_in_presets' uit zet en vervolgens de 'time' schuiver
+in '8band-filter' hoog zet en een nieuwe preset opent krijgt je een
+geleidelijke overgang of een lange overgangstijd tussen de veranderde
+instellingen van de filter.);
+#X connect 0 0 1 0;
+#X connect 1 0 2 0;
+#X connect 1 0 2 1;

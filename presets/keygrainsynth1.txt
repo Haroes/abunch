@@ -1,0 +1,109 @@
+1 symbol 0 0 0 () sym 0 0 1-grsry1 pianob7.wav () sym 0 0 1-grsry2
+kxpqwmk () sym 0 0 1-grsry3 kxpqwmk () norm 0 0 1-grsrx1 150 () norm
+0 0 1-grsrx2 150 () norm 0 0 1-grsrx3 89.9846 () norm 0 0 1-grsrx4
+10.6061 () norm 0 0 1-grsrx5 149.994 () norm 0 0 1-grsrx6 0.121212
+() norm 0 0 1-grsrx7 15.0157 () norm 0 0 1-grsrx8 0.126263 () norm
+0 0 1-grsrx9 69 () norm 0 0 1-grsrx10 0 () norm 0 0 1-grsrx11 0.200011
+() norm 0 0 1-grsrx12 0.199981 () norm 0 0 1-grsrx13 95 () norm 0 0
+1-grsrx14 499 () norm 0 0 1-grsrx15 40.001 () norm 0 0 1-grsrx16 90
+() norm 0 0 1-grsrx17 1999 () norm 0 0 1-grsrx18 0 () norm 0 0 1-grsrx19
+0 () norm 0 0 1-grsrx20 0 () norm 0 0 1-grsrx21 0 () norm 0 0 1-grsrx22
+0 () norm 0 0 1-grsrx23 0 () norm 0 0 1-grsrx24 0 () norm 0 0 1-grsrx25
+0 () norm 0 0 1-grsrx26 0 () norm 0 0 1-grsrx27 0 () norm 0 0 1-grsrx28
+0 () norm 0 0 1-grsrx29 0 () norm 0 0 1-grsrx30 0 () norm 0 0 1-fm2rx1
+84 () norm 0 0 1-fm2rx2 10.5 () norm 0 0 1-fm2rx3 1 () norm 0 0 1-fm2rx4
+10.281 () norm 0 0 1-fm2rx5 80.6349 () norm 0 0 1-fm2rx6 304.762 ()
+norm 0 0 1-fm2rx7 11.1111 () norm 0 0 1-fm2rx8 20.1587 () norm 0 0
+1-fm2rx9 166.31 () norm 0 0 1-fm2rx10 1930.16;
+2 symbol 0 0 0 () sym 0 0 1-grsry1 pianob7.wav () sym 0 0 1-grsry2
+kxpqwmk () sym 0 0 1-grsry3 kxpqwmk () norm 0 0 1-grsrx1 150 () norm
+0 0 1-grsrx2 150 () norm 0 0 1-grsrx3 162.693 () norm 0 0 1-grsrx4
+5.65657 () norm 0 0 1-grsrx5 251.569 () norm 0 0 1-grsrx6 0.0808081
+() norm 0 0 1-grsrx7 15.7323 () norm 0 0 1-grsrx8 0.040404 () norm
+0 0 1-grsrx9 69 () norm 0 0 1-grsrx10 0.000984848 () norm 0 0 1-grsrx11
+0.31385 () norm 0 0 1-grsrx12 0.130532 () norm 0 0 1-grsrx13 95 ()
+norm 0 0 1-grsrx14 499 () norm 0 0 1-grsrx15 40.001 () norm 0 0 1-grsrx16
+90 () norm 0 0 1-grsrx17 1999 () norm 0 0 1-grsrx18 0 () norm 0 0 1-grsrx19
+0 () norm 0 0 1-grsrx20 0 () norm 0 0 1-grsrx21 0 () norm 0 0 1-grsrx22
+0 () norm 0 0 1-grsrx23 0 () norm 0 0 1-grsrx24 0 () norm 0 0 1-grsrx25
+0 () norm 0 0 1-grsrx26 0 () norm 0 0 1-grsrx27 0 () norm 0 0 1-grsrx28
+0 () norm 0 0 1-grsrx29 0 () norm 0 0 1-grsrx30 0;
+3 symbol 0 0 0 () sym 0 0 1-grsry1 pianob7.wav () sym 0 0 1-grsry2
+kxpqwmk () sym 0 0 1-grsry3 kxpqwmk () norm 0 0 1-grsrx1 445 () norm
+0 0 1-grsrx2 150 () norm 0 0 1-grsrx3 57.6697 () norm 0 0 1-grsrx4
+7.77778 () norm 0 0 1-grsrx5 50.4512 () norm 0 0 1-grsrx6 0.141414
+() norm 0 0 1-grsrx7 33.8425 () norm 0 0 1-grsrx8 0 () norm 0 0 1-grsrx9
+69 () norm 0 0 1-grsrx10 0.000984848 () norm 0 0 1-grsrx11 0.31385
+() norm 0 0 1-grsrx12 0.130532 () norm 0 0 1-grsrx13 95 () norm 0 0
+1-grsrx14 499 () norm 0 0 1-grsrx15 40.001 () norm 0 0 1-grsrx16 90
+() norm 0 0 1-grsrx17 1999 () norm 0 0 1-grsrx18 0.656566 () norm 0
+0 1-grsrx19 0 () norm 0 0 1-grsrx20 1 () norm 0 0 1-grsrx21 0 () norm
+0 0 1-grsrx22 0 () norm 0 0 1-grsrx23 0 () norm 0 0 1-grsrx24 0 ()
+norm 0 0 1-grsrx25 0 () norm 0 0 1-grsrx26 0 () norm 0 0 1-grsrx27
+0 () norm 0 0 1-grsrx28 0 () norm 0 0 1-grsrx29 0 () norm 0 0 1-grsrx30
+0;
+4 symbol 0 0 0 () sym 0 0 1-grsry1 STW-PIANO-f-Gkr6.wav () sym 0 0
+1-grsry2 kxpqwmk () sym 0 0 1-grsry3 kxpqwmk () norm 0 0 1-grsrx1 445
+() norm 0 0 1-grsrx2 150 () norm 0 0 1-grsrx3 57.6697 () norm 0 0 1-grsrx4
+0 () norm 0 0 1-grsrx5 50.4512 () norm 0 0 1-grsrx6 0 () norm 0 0 1-grsrx7
+5.2126 () norm 0 0 1-grsrx8 0 () norm 0 0 1-grsrx9 69 () norm 0 0 1-grsrx10
+0.00108586 () norm 0 0 1-grsrx11 0.31385 () norm 0 0 1-grsrx12 0.130532
+() norm 0 0 1-grsrx13 79.8 () norm 0 0 1-grsrx14 499 () norm 0 0 1-grsrx15
+40.001 () norm 0 0 1-grsrx16 90 () norm 0 0 1-grsrx17 1999 () norm
+0 0 1-grsrx18 0.656566 () norm 0 0 1-grsrx19 0 () norm 0 0 1-grsrx20
+1 () norm 0 0 1-grsrx21 0 () norm 0 0 1-grsrx22 0 () norm 0 0 1-grsrx23
+0 () norm 0 0 1-grsrx24 0 () norm 0 0 1-grsrx25 0 () norm 0 0 1-grsrx26
+0 () norm 0 0 1-grsrx27 0 () norm 0 0 1-grsrx28 0 () norm 0 0 1-grsrx29
+0 () norm 0 0 1-grsrx30 0;
+5 symbol 0 0 0 () sym 0 0 1-grsry1 STW-PIANO-f-A4.wav () sym 0 0 1-grsry2
+kxpqwmk () sym 0 0 1-grsry3 kxpqwmk () norm 0 0 1-grsrx1 445 () norm
+0 0 1-grsrx2 150 () norm 0 0 1-grsrx3 57.6697 () norm 0 0 1-grsrx4
+0 () norm 0 0 1-grsrx5 50.4512 () norm 0 0 1-grsrx6 0 () norm 0 0 1-grsrx7
+5.2126 () norm 0 0 1-grsrx8 0 () norm 0 0 1-grsrx9 69 () norm 0 0 1-grsrx10
+0.00108586 () norm 0 0 1-grsrx11 0.31385 () norm 0 0 1-grsrx12 0.130532
+() norm 0 0 1-grsrx13 57 () norm 0 0 1-grsrx14 499 () norm 0 0 1-grsrx15
+40.001 () norm 0 0 1-grsrx16 90 () norm 0 0 1-grsrx17 1999 () norm
+0 0 1-grsrx18 0.656566 () norm 0 0 1-grsrx19 0 () norm 0 0 1-grsrx20
+1 () norm 0 0 1-grsrx21 0 () norm 0 0 1-grsrx22 0 () norm 0 0 1-grsrx23
+0 () norm 0 0 1-grsrx24 0 () norm 0 0 1-grsrx25 0 () norm 0 0 1-grsrx26
+0 () norm 0 0 1-grsrx27 0 () norm 0 0 1-grsrx28 0 () norm 0 0 1-grsrx29
+0 () norm 0 0 1-grsrx30 0;
+6 symbol 0 0 0 () sym 0 0 1-grsry1 STW-PIANO-f-Gkr6.wav () sym 0 0
+1-grsry2 kxpqwmk () sym 0 0 1-grsry3 kxpqwmk () norm 0 0 1-grsrx1 150
+() norm 0 0 1-grsrx2 150 () norm 0 0 1-grsrx3 162.693 () norm 0 0 1-grsrx4
+5.65657 () norm 0 0 1-grsrx5 251.569 () norm 0 0 1-grsrx6 0.0808081
+() norm 0 0 1-grsrx7 15.7323 () norm 0 0 1-grsrx8 0.040404 () norm
+0 0 1-grsrx9 69 () norm 0 0 1-grsrx10 0.000984848 () norm 0 0 1-grsrx11
+0.31385 () norm 0 0 1-grsrx12 0.130532 () norm 0 0 1-grsrx13 79.8 ()
+norm 0 0 1-grsrx14 499 () norm 0 0 1-grsrx15 40.001 () norm 0 0 1-grsrx16
+90 () norm 0 0 1-grsrx17 1999 () norm 0 0 1-grsrx18 0 () norm 0 0 1-grsrx19
+0 () norm 0 0 1-grsrx20 0 () norm 0 0 1-grsrx21 0 () norm 0 0 1-grsrx22
+0 () norm 0 0 1-grsrx23 0 () norm 0 0 1-grsrx24 0 () norm 0 0 1-grsrx25
+0 () norm 0 0 1-grsrx26 0 () norm 0 0 1-grsrx27 0 () norm 0 0 1-grsrx28
+0 () norm 0 0 1-grsrx29 0 () norm 0 0 1-grsrx30 0;
+7 symbol 0 0 0 () sym 0 0 1-grsry1 STW-PIANO-f-A4.wav () sym 0 0 1-grsry2
+kxpqwmk () sym 0 0 1-grsry3 kxpqwmk () norm 0 0 1-grsrx1 150 () norm
+0 0 1-grsrx2 150 () norm 0 0 1-grsrx3 162.693 () norm 0 0 1-grsrx4
+5.65657 () norm 0 0 1-grsrx5 251.569 () norm 0 0 1-grsrx6 0.0808081
+() norm 0 0 1-grsrx7 15.7323 () norm 0 0 1-grsrx8 0.040404 () norm
+0 0 1-grsrx9 69 () norm 0 0 1-grsrx10 0.000984848 () norm 0 0 1-grsrx11
+0.31385 () norm 0 0 1-grsrx12 0.130532 () norm 0 0 1-grsrx13 57 ()
+norm 0 0 1-grsrx14 499 () norm 0 0 1-grsrx15 40.001 () norm 0 0 1-grsrx16
+90 () norm 0 0 1-grsrx17 1999 () norm 0 0 1-grsrx18 0 () norm 0 0 1-grsrx19
+0 () norm 0 0 1-grsrx20 0 () norm 0 0 1-grsrx21 0 () norm 0 0 1-grsrx22
+0 () norm 0 0 1-grsrx23 0 () norm 0 0 1-grsrx24 0 () norm 0 0 1-grsrx25
+0 () norm 0 0 1-grsrx26 0 () norm 0 0 1-grsrx27 0 () norm 0 0 1-grsrx28
+0 () norm 0 0 1-grsrx29 0 () norm 0 0 1-grsrx30 0;
+8 symbol 0 0 0 () sym 0 0 1-grsry1 bell_tree.wav () sym 0 0 1-grsry2
+kxpqwmk () sym 0 0 1-grsry3 kxpqwmk () norm 0 0 1-grsrx1 150 () norm
+0 0 1-grsrx2 150 () norm 0 0 1-grsrx3 162.693 () norm 0 0 1-grsrx4
+5.65657 () norm 0 0 1-grsrx5 251.569 () norm 0 0 1-grsrx6 0.0808081
+() norm 0 0 1-grsrx7 15.7323 () norm 0 0 1-grsrx8 0.040404 () norm
+0 0 1-grsrx9 69 () norm 0 0 1-grsrx10 0.000984848 () norm 0 0 1-grsrx11
+0.31385 () norm 0 0 1-grsrx12 0.130532 () norm 0 0 1-grsrx13 76 ()
+norm 0 0 1-grsrx14 499 () norm 0 0 1-grsrx15 40.001 () norm 0 0 1-grsrx16
+90 () norm 0 0 1-grsrx17 1999 () norm 0 0 1-grsrx18 0 () norm 0 0 1-grsrx19
+0 () norm 0 0 1-grsrx20 0 () norm 0 0 1-grsrx21 0 () norm 0 0 1-grsrx22
+0 () norm 0 0 1-grsrx23 0 () norm 0 0 1-grsrx24 0 () norm 0 0 1-grsrx25
+0 () norm 0 0 1-grsrx26 0 () norm 0 0 1-grsrx27 0 () norm 0 0 1-grsrx28
+0 () norm 0 0 1-grsrx29 0 () norm 0 0 1-grsrx30 0;

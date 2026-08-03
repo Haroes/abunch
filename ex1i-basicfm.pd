@@ -1,0 +1,9 @@
+#N canvas 641 206 513 228 12;
+#X obj 226 127 sound-out 1;
+#X text 129 10 Eenvoudige voorbeelden van FM-synthese;
+#X obj 224 62 simple-fm 1;
+#X obj 24 42 presets ex1i;
+#X text 27 167 Eerst 1 van de 3 presets openen \, 'simple-fm' openen
+en met de verschillende schuivers spelen.;
+#X connect 2 0 0 0;
+#X connect 2 0 0 1;

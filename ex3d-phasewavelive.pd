@@ -1,0 +1,35 @@
+#N canvas 234 26 691 538 12;
+#X obj 250 339 simple-delay 1;
+#X obj 116 254 waves 1;
+#X obj 195 255 sequencer 1;
+#X obj 151 198 keyboard-azerty 1;
+#X obj 354 295 simple-sampler 1;
+#X obj 357 198 clock 1;
+#X obj 33 29 presets ex3d;
+#X obj 354 254 timeline 1;
+#X text 51 430 <1> In 'presets' number op 1 zetten en 'open_preset'
+klikken (er is 1 preset);
+#X text 53 468 <2> 'clock 1' openen en op 'start' klikken;
+#X text 53 492 <3> computer toetsenbord gebruiken om toonhoogtes te
+spelen \, dit is mogelijk dankzij het keyboardsazerty object;
+#X obj 146 297 envelopes 1;
+#X obj 250 385 sound-out 1;
+#X text 208 17 Zoals in ex3b: een synthesizer (met oscillator in 'waves'
+en phaser en delay effect) die getriggerd wordt door een sequencer.
+Het object 'envelopes' geeft hier een envelope aan de klank geproduceerd
+door die synthesizer. De toonhoogte van de synthesizer (de oscillator)
+wordt door je computer toetsenbord bepaald.;
+#X text 206 116 Toegevoegd in ex3d: 'simple-sampler 1' speelt automatisch
+een sample af (toonhoogte gecontroleerd via 'timeline 1') \, clock
+1 zorgt er voor dat 'sequencer 1' en die 'timeline 1' in hetzelfde
+tempo spelen.;
+#X connect 0 0 12 1;
+#X connect 0 0 12 0;
+#X connect 1 0 11 0;
+#X connect 2 0 11 1;
+#X connect 3 0 1 2;
+#X connect 4 0 0 0;
+#X connect 5 0 2 2;
+#X connect 5 0 7 2;
+#X connect 7 0 4 0;
+#X connect 11 0 0 0;

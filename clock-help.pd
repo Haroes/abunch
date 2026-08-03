@@ -1,0 +1,34 @@
+#N canvas 424 37 633 568 12;
+#X obj 45 307 cnv 15 400 30 empty empty inlet_outlet 160 14 0 14 -233017
+-66577 0;
+#X obj 46 146 cnv 15 400 30 empty empty panel 160 14 0 14 -233017 -66577
+0;
+#X text 43 385 Inlet 1 =;
+#X text 46 185 schuiver 'tempo':;
+#X text 196 185 tempo voor de klok in 'bpm' (beats per minute \, zoals
+metronoom);
+#X text 130 385 ingang om de start van de klok aan te zetten (0 = uit
+\, positief getal = aan);
+#X text 134 525 Uitgangen 1 tot 6 zijn het kloksignaal \, uitgang 2
+is tweemaal zo traag als uitgang 1 (dus 1 tik in uitgang 2 per 2 tikken
+in uitgang 1) \, uitgang 3 is driemaal zo traag als uitgang 1 \, enz.
+Hiermee kun je vb sequencers aansturen in met elkaar verwante tempi.
+;
+#X text 44 498 Outlet 1 \, 2 \, 3 \, 4 \, 5 \, 6 =;
+#X text 56 340 (in- en uitgangen \, genummerd van links naar rechts)
+;
+#X obj 46 233 nbx 5 14 -1e+037 1e+037 0 0 empty empty bpm 57 7 0 10
+-86277 -260097 -86277 0 256;
+#X obj 44 271 nbx 6 14 -1e+037 1e+037 0 0 eet \$1-clorms ms 67 7 0
+10 -86277 -260097 -86277 0 256;
+#X text 141 231 : toont het tempo in 'beats per minute' (zoals een
+metronoom);
+#X text 139 268 : toont het tempo in milliseconden;
+#X text 125 437 ingang om de schuiver 'tempo' te controleren;
+#X text 38 437 Inlet 2 =;
+#X text 43 19 'Clock' is een klok die in een bepaald tempo de snelheid
+van het tempo (in milliseconden) uitstuurt. Je kan dit object verbinden
+met andere abunch objecten zoals 'sequencer' \, 'time-line' of 'multi-seq'
+om deze objecten met elkaar te synchroniseren.;
+#X text 44 101 (zie het voorbeeld ex2d-timelinesampler.pd in de abunch
+folder);

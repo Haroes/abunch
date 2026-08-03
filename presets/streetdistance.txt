@@ -1,0 +1,22 @@
+1 testje 0 0 0 () norm 0 0 1-parrrx1 30 () norm 0 0 1-parrrx2 1 ()
+norm 0 0 1-parrrx3 0 () norm 0 0 1-parrrx4 44 () norm 0 0 1-parrrx5
+1 () norm 0 0 1-parrrx6 0 () norm 0 0 1-parrrx7 127 () norm 0 0 1-parrrx8
+0.75 () arr 0 0 1-parrray1 0 0 0 0 0 0 0 0 0 0 0 127 127 127 127 84
+42 0 0 0 0 31 62 95 127 127 127 127 127 127 127 0 0 0 0 0 0 0 127 127
+0 0 0 0 () sym 0 0 1-dtzry1 kxpqwmk () sym 0 0 1-dtzry2 kxpqwmk ()
+sym 0 0 1-dtzry3 kxpqwmk () sym 0 0 1-dtzry4 kxpqwmk () sym 0 0 1-dtzry5
+kxpqwmk () sym 0 0 1-dtzry6 kxpqwmk () sym 0 0 1-dtzry7 kxpqwmk ()
+sym 0 0 1-dtzry8 kxpqwmk () sym 0 0 1-dtzry9 kxpqwmk () sym 0 0 1-dtzry10
+kxpqwmk () sym 0 0 1-dtzry11 kxpqwmk () sym 0 0 1-dtzry12 kxpqwmk ()
+sym 0 0 1-dtzry13 kxpqwmk () sym 0 0 1-dtzry14 kxpqwmk () sym 0 0 1-dtzry15
+kxpqwmk () sym 0 0 1-dtzry16 kxpqwmk () sym 0 0 1-dtzry17 kxpqwmk ()
+sym 0 0 1-dtzry18 kxpqwmk () sym 0 0 1-dtzry19 kxpqwmk () sym 0 0 1-dtzry20
+kxpqwmk () sym 0 0 1-dtzry21 kxpqwmk () sym 0 0 1-dtzry22 kxpqwmk ()
+sym 0 0 1-dtzry23 kxpqwmk () sym 0 0 1-dtzry24 kxpqwmk () sym 0 0 1-dtzry25
+kxpqwmk () sym 0 0 1-dtzry26 kxpqwmk () sym 0 0 1-dtzry27 kxpqwmk ()
+sym 0 0 1-dtzry28 kxpqwmk () sym 0 0 1-dtzry29 kxpqwmk () sym 0 0 1-dtzry30
+kxpqwmk () sym 0 0 1-dtzry31 kxpqwmk () sym 0 0 1-dtzry32 kxpqwmk ()
+norm 0 0 1-dtzrx1 0 () norm 0 0 1-dtzrx2 0 () arr 0 0 1-dtzray1 ()
+norm 0 0 1-pshrx1 -5 () norm 0 0 1-pshrx2 0 () norm 0 0 1-soutrx1 100
+() norm 0 0 1-soutrx2 1 () norm 0 0 1-soutrx3 82.6772 () norm 0 0 1-soutrx4
+1 () norm 0 0 1-soutrx5 1;

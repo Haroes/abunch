@@ -1,0 +1,46 @@
+1 symbol 0 0 0 () sym 0 0 1-grsry1 /home/hans/Music/krook-not-necessarily-music/STW PIANO f G#6(L).wav
+() sym 0 0 1-grsry2 kxpqwmk () sym 0 0 1-grsry3 kxpqwmk () norm 0 0
+1-grsrx1 160 () norm 0 0 1-grsrx2 288 () norm 0 0 1-grsrx3 66.3543
+() norm 0 0 1-grsrx4 10.6061 () norm 0 0 1-grsrx5 119.827 () norm 0
+0 1-grsrx6 0.212121 () norm 0 0 1-grsrx7 13.3858 () norm 0 0 1-grsrx8
+0.0959596 () norm 0 0 1-grsrx9 69 () norm 0 0 1-grsrx10 0.606061 ()
+norm 0 0 1-grsrx11 0.143636 () norm 0 0 1-grsrx12 0.5 () norm 0 0 1-grsrx13
+80 () norm 0 0 1-grsrx14 80.6465 () norm 0 0 1-grsrx15 14.0707 () norm
+0 0 1-grsrx16 100 () norm 0 0 1-grsrx17 1534.59 () norm 0 0 1-grsrx18
+-0.151515 () norm 0 0 1-grsrx19 0.010101 () norm 0 0 1-grsrx20 0.333333
+() norm 0 0 1-grsrx21 0 () norm 0 0 1-grsrx22 0 () norm 0 0 1-grsrx23
+0 () norm 0 0 1-grsrx24 0 () norm 0 0 1-grsrx25 1 () norm 0 0 1-grsrx26
+0 () norm 0 0 1-grsrx27 0 () norm 0 0 1-grsrx28 0 () norm 0 0 1-grsrx29
+0 () norm 0 0 1-grsrx30 0 () sym 0 0 2-grsry1  () sym 0 0 2-grsry2
+kxpqwmk () sym 0 0 2-grsry3 kxpqwmk () norm 0 0 2-grsrx1 150 () norm
+0 0 2-grsrx2 150 () norm 0 0 2-grsrx3 90 () norm 0 0 2-grsrx4 0 ()
+norm 0 0 2-grsrx5 150 () norm 0 0 2-grsrx6 0 () norm 0 0 2-grsrx7 40
+() norm 0 0 2-grsrx8 0 () norm 0 0 2-grsrx9 69 () norm 0 0 2-grsrx10
+0 () norm 0 0 2-grsrx11 0.2 () norm 0 0 2-grsrx12 0.2 () norm 0 0 2-grsrx13
+69 () norm 0 0 2-grsrx14 40 () norm 0 0 2-grsrx15 40 () norm 0 0 2-grsrx16
+90 () norm 0 0 2-grsrx17 150 () norm 0 0 2-grsrx18 0 () norm 0 0 2-grsrx19
+0 () norm 0 0 2-grsrx20 0 () norm 0 0 2-grsrx21 0 () norm 0 0 2-grsrx22
+0 () norm 0 0 2-grsrx23 0 () norm 0 0 2-grsrx24 0 () norm 0 0 2-grsrx25
+0 () norm 0 0 2-grsrx26 0 () norm 0 0 2-grsrx27 0 () norm 0 0 2-grsrx28
+0 () norm 0 0 2-grsrx29 0 () norm 0 0 2-grsrx30 0 () sym 0 0 1-fakry1
+kxpqwmk () sym 0 0 1-fakry2 kxpqwmk () sym 0 0 1-fakry3 kxpqwmk ()
+sym 0 0 1-fakry4 kxpqwmk () sym 0 0 1-fakry5 kxpqwmk () sym 0 0 1-fakry6
+kxpqwmk () sym 0 0 1-fakry7 kxpqwmk () sym 0 0 1-fakry8 kxpqwmk ()
+sym 0 0 1-fakry9 kxpqwmk () sym 0 0 1-fakry10 kxpqwmk () sym 0 0 1-fakry11
+kxpqwmk () sym 0 0 1-fakry12 kxpqwmk () norm 0 0 1-fakrx1 0 () norm
+0 0 1-fakrx2 0 () norm 0 0 1-fakrx3 0 () norm 0 0 1-fakrx4 0 () norm
+0 0 1-fakrx5 0 () norm 0 0 1-fakrx6 0 () norm 0 0 1-fakrx7 0 () norm
+0 0 1-fakrx8 0 () norm 0 0 1-fakrx9 0 () norm 0 0 1-fakrx10 0 () norm
+0 0 1-fakrx11 0 () norm 0 0 1-fakrx12 0 () norm 0 0 1-fakrx13 0 ()
+norm 0 0 1-fakrx14 0 () norm 0 0 1-fakrx15 0 () norm 0 0 1-fakrx16
+0 () norm 0 0 1-fakrx17 0.540945 () norm 0 0 1-fakrx18 50 () norm 0
+0 1-fakrx19 0.5 () norm 0 0 1-fakrx20 0 () norm 0 0 1-fakrx21 0 ()
+norm 0 0 1-fakrx22 0 () norm 0 0 1-fakrx23 0 () norm 0 0 1-fakrx24
+0 () norm 0 0 1-fakrx25 0 () norm 0 0 1-fakrx26 0 () norm 0 0 1-fakrx27
+0 () norm 0 0 1-fakrx28 0 () norm 0 0 1-fakrx29 80 () norm 0 0 1-fakrx30
+20 () norm 0 0 1-fakrx31 0 () norm 0 0 1-fakrx32 0 () norm 0 0 0-mnirx1
+0 () norm 0 0 0-mnirx2 127 () norm 0 0 0-mnirx3 72 () norm 0 0 0-mnirx4
+127 () norm 0 0 0-mnirx5 96 () norm 0 0 0-mnirx6 127 () norm 0 0 0-mnirx7
+0 () norm 0 0 0-mnirx8 0 () norm 0 0 0-mnirx9 0 () norm 0 0 1-soutrx1
+0 () norm 0 0 1-soutrx2 1 () norm 0 0 1-soutrx3 100 () norm 0 0 1-soutrx4
+1 () norm 0 0 1-soutrx5 0;

@@ -1,0 +1,15 @@
+1 symbol 0 0 0 () norm 0 0 2-soutrx1 100 () norm 0 0 2-soutrx2 1 ()
+norm 0 0 2-soutrx3 91.3386 () norm 0 0 2-soutrx4 0 () norm 0 0 2-soutrx5
+0 () norm 0 0 1-metrx1 60 () norm 0 0 1-metrx2 4 () norm 0 0 1-metrx3
+0 () norm 0 0 1-metrx4 0 () norm 0 0 1-fm2rx1 55 () norm 0 0 1-fm2rx2
+0 () norm 0 0 1-fm2rx3 0 () norm 0 0 1-fm2rx4 0 () norm 0 0 1-fm2rx5
+0 () norm 0 0 1-fm2rx6 0 () norm 0 0 1-fm2rx7 0 () norm 0 0 1-fm2rx8
+0 () norm 0 0 1-fm2rx9 0 () norm 0 0 1-fm2rx10 0 () norm 0 0 2-pshrx1
+-15.7 () norm 0 0 2-pshrx2 0 () sym 0 0 1-plfry1 kxpqwmk () sym 0 0
+1-plfry2 kxpqwmk () sym 0 0 1-plfry3 kxpqwmk () norm 0 0 1-plfrx1 0
+() norm 0 0 1-plfrx2 0.6 () norm 0 0 1-plfrx3 0 () norm 0 0 1-revrx1
+90.5512 () norm 0 0 1-revrx2 81.2992 () norm 0 0 1-revrx3 5000 () norm
+0 0 1-revrx4 49 () norm 0 0 1-revrx5 1 () norm 0 0 1-soutrx1 100 ()
+norm 0 0 1-soutrx2 1 () norm 0 0 1-soutrx3 100 () norm 0 0 1-soutrx4
+1 () norm 0 0 1-soutrx5 0 () norm 0 0 1-pshrx1 -3.7 () norm 0 0 1-pshrx2
+0;

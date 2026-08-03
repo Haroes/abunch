@@ -1,0 +1,54 @@
+#N canvas 88 9 650 681 12;
+#X obj 20 748 cnv 15 400 30 empty empty !!!!! 160 14 0 14 -233017 -66577
+0;
+#X obj 20 469 cnv 15 400 30 empty empty inlet 160 14 0 14 -233017 -66577
+0;
+#X obj 43 80 cnv 15 400 30 empty empty panel 160 14 0 14 -233017 -66577
+0;
+#X text 65 504 (in- en uitgangen \, genummerd van links naar rechts)
+;
+#X text 22 672 outlet 1 =;
+#X text 30 540 inlet 1 =;
+#X obj 31 133 nbx 5 14 -1e+037 1e+037 0 0 \$1-scaston \$1-scarton centre
+0 -8 0 10 -262144 -1 -1 0 256;
+#X obj 30 169 nbx 5 14 -1e+037 1e+037 0 0 aftssca affcarsca divide
+0 -8 0 10 -262144 -1 -1 0 256;
+#X text 115 671 (event) uitgang voor de aangepaste toonhoogte;
+#X text 22 696 outlet 2 =;
+#X text 115 695 (event) uitgang voor de luidsterkte (velocity);
+#X text 26 588 inlet 2 =;
+#X text 27 628 inlet 3 =;
+#X obj 24 411 nbx 5 14 -1e+037 1e+037 0 0 aftsscat affcarscab transpose_output
+0 -8 0 10 -262144 -1 -1 0 256;
+#X text 113 408 Met deze number box kun je alle aangepaste toonhoogtes
+(met 'centre' en 'divide') opnieuw transponeren.;
+#X text 111 541 (event) ingang voor de toonhoogte (pitch) die aangepast
+moet worden;
+#X text 111 589 (event) ingang om de number box 'centre' te controleren
+;
+#X text 110 629 (event) ingang om de number box 'divide' te controleren
+;
+#X text 47 13 'Scales-div' past de binnenkomende toonhoogte-waarden
+aan zodat je allerlei alternatieve onderverdelingen van een octaaf
+of een ander interval kan maken.;
+#X obj 29 212 nbx 5 14 -1e+037 1e+037 0 0 afsca affcaca basic_interval
+0 -8 0 10 -262144 -1 -1 0 256;
+#X text 120 120 De number box 'basic interval' verandert het basis
+interval (in halve tonen) dat verder verdeeld wordt. Met 'divide' kun
+je daarna aangeven in hoeveel delen dit basis interval verdeeld moet
+worden. De number box 'centre' legt het tooncentrum vast van waaruit
+de verdeling start.;
+#X text 123 211 Enkele voorbeelden: 'basic_interval' = 12 \, 'divide'
+= 24 en 'centre' = 60 geeft een onderverdeling van het octaaf in kwarttonen
+vertrekkende vanuit de centrale do \, 'basic_interval' = 7 \, 'divide'
+= 5 en 'centre' = 60 verdeelt de kwint in 5 gelijke delen vertrekkende
+vanuit de centrale do.;
+#X obj 60 344 nbx 3 14 -1e+037 1e+037 0 0 \$1-scdsin \$1-scdrin in
+3 -8 0 12 -86277 -257985 -1 0 256;
+#X obj 105 344 nbx 5 14 -1e+037 1e+037 0 0 \$1-scdsout \$1-scdrout
+out 3 -8 0 12 -86277 -257985 -1 0 256;
+#X obj 41 344 tgl 15 0 1-scdsw 1-sdrow show -32 7 0 12 -262144 -1 -1
+0 1;
+#X text 173 339 Als je de schakelaar 'show' aanzet (aangekruist) kan
+je de binnenkomende en uitgaaande (dus: aangepaste) toonhoogte zien.
+;

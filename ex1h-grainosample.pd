@@ -1,0 +1,12 @@
+#N canvas 482 137 478 339 12;
+#X obj 27 119 presets ex1h;
+#X obj 256 134 graino-sample 1;
+#X obj 254 180 sound-out 1;
+#X text 28 255 Open eerst 1 van de 3 presets \, open 'graino-sample'
+en probeer de verschillende schuivers uit.;
+#X text 23 21 Een voorbeeld van granulaire synthese met het 'graino-sampe'
+object in abunch.;
+#X text 22 63 (zie ook ex2j voor een ander voorbeeld van granulaire
+synthese);
+#X connect 1 0 2 0;
+#X connect 1 0 2 1;

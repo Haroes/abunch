@@ -1,0 +1,24 @@
+1 allzero 0 0 0 () norm 0 0 7-abcrx1 500 () norm 0 0 7-abcrx2 1 ()
+norm 0 0 7-abcrx3 1 () norm 0 0 7-abcrx4 1 () norm 0 0 7-abcrx5 500
+() norm 0 0 7-abcrx6 1 () norm 0 0 7-abcrx7 1 () norm 0 0 7-abcrx8
+10 () norm 0 0 7-abcrx9 10 () norm 0 0 7-abcrx10 3 () norm 0 0 7-abcrx11
+100 () norm 0 0 7-abcrx12 256 () norm 0 0 7-abcrx13 2 () norm 0 0 7-abcrx14
+127 () norm 0 0 7-abcrx15 2 () norm 0 0 7-abcrx16 114 () norm 0 0 1-abcrx1
+70 () norm 0 0 1-abcrx2 0.5 () norm 0 0 1-abcrx3 0 () norm 0 0 1-abcrx4
+-1 () norm 0 0 1-abcrx5 70 () norm 0 0 1-abcrx6 0.001 () norm 0 0 1-abcrx7
+0 () norm 0 0 1-abcrx8 1 () norm 0 0 1-abcrx9 1 () norm 0 0 1-abcrx10
+0 () norm 0 0 1-abcrx11 0 () norm 0 0 1-abcrx12 0 () norm 0 0 1-abcrx13
+0 () norm 0 0 1-abcrx14 0 () norm 0 0 1-abcrx15 0 () norm 0 0 1-abcrx16
+0;
+2 allhi 0 0 0 () norm 0 0 7-abcrx1 86.9412 () norm 0 0 7-abcrx2 0.97308
+() norm 0 0 7-abcrx3 0.244094 () norm 0 0 7-abcrx4 0.464567 () norm
+0 0 7-abcrx5 171.813 () norm 0 0 7-abcrx6 0.761886 () norm 0 0 7-abcrx7
+1 () norm 0 0 7-abcrx8 2 () norm 0 0 7-abcrx9 3 () norm 0 0 7-abcrx10
+0 () norm 0 0 7-abcrx11 0 () norm 0 0 7-abcrx12 0 () norm 0 0 7-abcrx13
+0 () norm 0 0 7-abcrx14 0 () norm 0 0 7-abcrx15 0 () norm 0 0 7-abcrx16
+0 () norm 0 0 1-abcrx1 415.23 () norm 0 0 1-abcrx2 0.97308 () norm
+0 0 1-abcrx3 1 () norm 0 0 1-abcrx4 0.700787 () norm 0 0 1-abcrx5 421.709
+() norm 0 0 1-abcrx6 1 () norm 0 0 1-abcrx7 1 () norm 0 0 1-abcrx8
+10 () norm 0 0 1-abcrx9 10 () norm 0 0 1-abcrx10 3 () norm 0 0 1-abcrx11
+84 () norm 0 0 1-abcrx12 256 () norm 0 0 1-abcrx13 2 () norm 0 0 1-abcrx14
+127 () norm 0 0 1-abcrx15 2 () norm 0 0 1-abcrx16 109;

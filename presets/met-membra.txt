@@ -1,0 +1,29 @@
+1 grain-live 0 0 0 () sym 0 0 3-plfry1 /home/hans/Music/abunch/loopje-strgtr-1.wav
+() sym 0 0 3-plfry2 kxpqwmk () sym 0 0 3-plfry3 kxpqwmk () norm 0 0
+3-plfrx1 1 () norm 0 0 3-plfrx2 1 () norm 0 0 3-plfrx3 65 () norm 0
+0 5-grlrx1 1 () norm 0 0 5-grlrx2 100 () norm 0 0 5-grlrx3 113.6 ()
+norm 0 0 5-grlrx4 0 () norm 0 0 5-grlrx5 280.409 () norm 0 0 5-grlrx6
+0.373737 () norm 0 0 5-grlrx7 488.213 () norm 0 0 5-grlrx8 0.030303
+() norm 0 0 5-grlrx9 69 () norm 0 0 5-grlrx10 0.00164141 () norm 0
+0 5-grlrx11 0.40101 () norm 0 0 5-grlrx12 0.2 () norm 0 0 5-grlrx13
+0 () norm 0 0 5-grlrx14 0 () norm 0 0 5-grlrx15 2.98425 () norm 0 0
+5-grlrx16 69 () norm 0 0 5-grlrx17 0 () norm 0 0 1-scarx1 0 () norm
+0 0 1-scarx2 0 () norm 0 0 1-scarx3 0 () norm 0 0 53-soutrx1 100 ()
+norm 0 0 53-soutrx2 1 () norm 0 0 53-soutrx3 100 () norm 0 0 53-soutrx4
+1 () norm 0 0 53-soutrx5 0 () norm 0 0 1-osorx1 0 () norm 0 0 1-osorx2
+10 () norm 0 0 1-osorx3 0 () norm 0 0 1-osorx4 0 () norm 0 0 1-osorx5
+10 () norm 0 0 6-soutrx1 100 () norm 0 0 6-soutrx2 1 () norm 0 0 6-soutrx3
+100 () norm 0 0 6-soutrx4 1 () norm 0 0 6-soutrx5 0;
+2 beter 0 0 0 () sym 0 0 3-plfry1 /home/hans/Music/abunch/loopje-strgtr-1.wav
+() sym 0 0 3-plfry2 kxpqwmk () sym 0 0 3-plfry3 kxpqwmk () norm 0 0
+3-plfrx1 1 () norm 0 0 3-plfrx2 1 () norm 0 0 3-plfrx3 65 () norm 0
+0 5-grlrx1 1 () norm 0 0 5-grlrx2 86.9048 () norm 0 0 5-grlrx3 130.008
+() norm 0 0 5-grlrx4 0 () norm 0 0 5-grlrx5 280.409 () norm 0 0 5-grlrx6
+0.373737 () norm 0 0 5-grlrx7 488.213 () norm 0 0 5-grlrx8 0.030303
+() norm 0 0 5-grlrx9 69 () norm 0 0 5-grlrx10 0.00164141 () norm 0
+0 5-grlrx11 0.40101 () norm 0 0 5-grlrx12 0.2 () norm 0 0 5-grlrx13
+0 () norm 0 0 5-grlrx14 0 () norm 0 0 5-grlrx15 2.98425 () norm 0 0
+5-grlrx16 69 () norm 0 0 5-grlrx17 0 () norm 0 0 1-scarx1 0 () norm
+0 0 1-scarx2 0 () norm 0 0 1-scarx3 0 () norm 0 0 6-soutrx1 100 ()
+norm 0 0 6-soutrx2 1 () norm 0 0 6-soutrx3 100 () norm 0 0 6-soutrx4
+1 () norm 0 0 6-soutrx5 0;

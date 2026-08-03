@@ -1,0 +1,84 @@
+1 symbol 0 0 0 () norm 0 0 2-revrx1 0 () norm 0 0 2-revrx2 92.7165
+() norm 0 0 2-revrx3 5000 () norm 0 0 2-revrx4 107 () norm 0 0 2-revrx5
+1 () norm 0 0 2-soutrx1 85 () norm 0 0 2-soutrx2 1 () norm 0 0 2-soutrx3
+100 () norm 0 0 2-soutrx4 0 () norm 0 0 2-soutrx5 0 () norm 0 0 3-soutrx1
+90.0001 () norm 0 0 3-soutrx2 1 () norm 0 0 3-soutrx3 100 () norm 0
+0 3-soutrx4 0 () norm 0 0 3-soutrx5 0 () norm 0 0 4-soutrx1 89.284
+() norm 0 0 4-soutrx2 1 () norm 0 0 4-soutrx3 100 () norm 0 0 4-soutrx4
+0 () norm 0 0 4-soutrx5 0 () norm 0 0 1-soutrx1 86.4286 () norm 0 0
+1-soutrx2 1 () norm 0 0 1-soutrx3 100 () norm 0 0 1-soutrx4 0 () norm
+0 0 1-soutrx5 0 () norm 0 0 4-pshrx1 -40.94 () norm 0 0 4-pshrx2 0
+() norm 0 0 3-pshrx1 -30.28 () norm 0 0 3-pshrx2 0 () norm 0 0 2-pshrx1
+-16.7 () norm 0 0 2-pshrx2 0 () norm 0 0 1-revrx1 98.4252 () norm 0
+0 1-revrx2 83.7402 () norm 0 0 1-revrx3 3581.5 () norm 0 0 1-revrx4
+112 () norm 0 0 1-revrx5 1 () norm 0 0 1-pshrx1 -6 () norm 0 0 1-pshrx2
+0 () norm 0 0 5-soutrx1 100 () norm 0 0 5-soutrx2 1 () norm 0 0 5-soutrx3
+100 () norm 0 0 5-soutrx4 1 () norm 0 0 5-soutrx5 0 () norm 0 0 5-parrrx1
+150 () norm 0 0 5-parrrx2 0 () norm 0 0 5-parrrx3 1 () norm 0 0 5-parrrx4
+35 () norm 0 0 5-parrrx5 1 () norm 0 0 5-parrrx6 0 () norm 0 0 5-parrrx7
+127 () arr 0 0 5-parrray1 72 70 73 70 69 76 74 78 72 79 76 73 78 79
+82 81 73 72 76 79 81 82 78 81 79 81 82 78 82 77 78 76 69 72 73 () norm
+0 0 4-parrrx1 150 () norm 0 0 4-parrrx2 0 () norm 0 0 4-parrrx3 1 ()
+norm 0 0 4-parrrx4 34 () norm 0 0 4-parrrx5 1 () norm 0 0 4-parrrx6
+0 () norm 0 0 4-parrrx7 127 () arr 0 0 4-parrray1 69 70 69 72 67 73
+72 70 72 74 69 76 72 67 65 76 65 70 69 65 70 67 72 74 76 73 76 70 73
+69 72 65 69 67 () norm 0 0 3-parrrx1 150 () norm 0 0 3-parrrx2 0 ()
+norm 0 0 3-parrrx3 1 () norm 0 0 3-parrrx4 34 () norm 0 0 3-parrrx5
+1 () norm 0 0 3-parrrx6 0 () norm 0 0 3-parrrx7 127 () arr 0 0 3-parrray1
+63 64 66 67 69 70 63 67 66 64 69 72 73 69 72 67 66 63 61 63 64 61 69
+66 64 61 63 70 67 66 64 69 61 64 () norm 0 0 2-parrrx1 150 () norm
+0 0 2-parrrx2 0 () norm 0 0 2-parrrx3 1 () norm 0 0 2-parrrx4 32 ()
+norm 0 0 2-parrrx5 1 () norm 0 0 2-parrrx6 0 () norm 0 0 2-parrrx7
+127 () arr 0 0 2-parrray1 55 58 56 60 61 60 63 60 58 56 55 56 55 58
+63 64 56 55 56 60 58 60 56 60 61 55 61 63 61 60 55 61 () sym 0 0 1-plfry1
+() sym 0 0 1-plfry2 kxpqwmk () sym 0 0 1-plfry3 kxpqwmk () norm 0 0
+1-plfrx1 0 () norm 0 0 1-plfrx2 0.6 () norm 0 0 1-plfrx3 0 () norm
+0 0 1-parrrx1 150.021 () norm 0 0 1-parrrx2 0 () norm 0 0 1-parrrx3
+1 () norm 0 0 1-parrrx4 26 () norm 0 0 1-parrrx5 1 () norm 0 0 1-parrrx6
+0 () norm 0 0 1-parrrx7 127 () arr 0 0 1-parrray1 55 56 55 53 55 51
+56 55 53 51 58 51 53 55 53 61 60 53 61 63 58 55 56 53 51 53 () norm
+0 0 1-delrx1 6.45669 () norm 0 0 1-delrx2 0 () norm 0 0 1-delrx3 0
+() norm 0 0 1-delrx4 1 () norm 0 0 1-delrx5 0 () norm 0 0 1-delrx6
+1;
+2 symbol 0 0 0 () norm 0 0 2-revrx1 0 () norm 0 0 2-revrx2 92.7165
+() norm 0 0 2-revrx3 5000 () norm 0 0 2-revrx4 107 () norm 0 0 2-revrx5
+1 () norm 0 0 2-soutrx1 84.2857 () norm 0 0 2-soutrx2 1 () norm 0 0
+2-soutrx3 100 () norm 0 0 2-soutrx4 0 () norm 0 0 2-soutrx5 1 () norm
+0 0 3-soutrx1 90.7144 () norm 0 0 3-soutrx2 1 () norm 0 0 3-soutrx3
+100 () norm 0 0 3-soutrx4 0 () norm 0 0 3-soutrx5 1 () norm 0 0 4-soutrx1
+87.1412 () norm 0 0 4-soutrx2 1 () norm 0 0 4-soutrx3 100 () norm 0
+0 4-soutrx4 0 () norm 0 0 4-soutrx5 1 () norm 0 0 1-soutrx1 83.5715
+() norm 0 0 1-soutrx2 1 () norm 0 0 1-soutrx3 100 () norm 0 0 1-soutrx4
+0 () norm 0 0 1-soutrx5 1 () norm 0 0 4-pshrx1 -49.84 () norm 0 0 4-pshrx2
+0 () norm 0 0 3-pshrx1 -39.18 () norm 0 0 3-pshrx2 0 () norm 0 0 2-pshrx1
+-25.6 () norm 0 0 2-pshrx2 0 () norm 0 0 1-revrx1 98.4252 () norm 0
+0 1-revrx2 83.7402 () norm 0 0 1-revrx3 3581.5 () norm 0 0 1-revrx4
+112 () norm 0 0 1-revrx5 1 () norm 0 0 1-pshrx1 -14.9 () norm 0 0 1-pshrx2
+0 () norm 0 0 5-soutrx1 100 () norm 0 0 5-soutrx2 1 () norm 0 0 5-soutrx3
+100 () norm 0 0 5-soutrx4 1 () norm 0 0 5-soutrx5 0 () norm 0 0 5-parrrx1
+150 () norm 0 0 5-parrrx2 0 () norm 0 0 5-parrrx3 1 () norm 0 0 5-parrrx4
+35 () norm 0 0 5-parrrx5 1 () norm 0 0 5-parrrx6 0 () norm 0 0 5-parrrx7
+127 () arr 0 0 5-parrray1 72 70 73 70 69 76 74 78 72 79 76 73 78 79
+82 81 73 72 76 79 81 82 78 81 79 81 82 78 82 77 78 76 69 72 73 () norm
+0 0 4-parrrx1 150 () norm 0 0 4-parrrx2 0 () norm 0 0 4-parrrx3 1 ()
+norm 0 0 4-parrrx4 34 () norm 0 0 4-parrrx5 1 () norm 0 0 4-parrrx6
+0 () norm 0 0 4-parrrx7 127 () arr 0 0 4-parrray1 69 70 69 72 67 73
+72 70 72 74 69 76 72 67 65 76 65 70 69 65 70 67 72 74 76 73 76 70 73
+69 72 65 69 67 () norm 0 0 3-parrrx1 150 () norm 0 0 3-parrrx2 0 ()
+norm 0 0 3-parrrx3 1 () norm 0 0 3-parrrx4 34 () norm 0 0 3-parrrx5
+1 () norm 0 0 3-parrrx6 0 () norm 0 0 3-parrrx7 127 () arr 0 0 3-parrray1
+63 64 66 67 69 70 63 67 66 64 69 72 73 69 72 67 66 63 61 63 64 61 69
+66 64 61 63 70 67 66 64 69 61 64 () norm 0 0 2-parrrx1 150 () norm
+0 0 2-parrrx2 0 () norm 0 0 2-parrrx3 1 () norm 0 0 2-parrrx4 32 ()
+norm 0 0 2-parrrx5 1 () norm 0 0 2-parrrx6 0 () norm 0 0 2-parrrx7
+127 () arr 0 0 2-parrray1 55 58 56 60 61 60 63 60 58 56 55 56 55 58
+63 64 56 55 56 60 58 60 56 60 61 55 61 63 61 60 55 61 () sym 0 0 1-plfry1
+ () sym 0 0 1-plfry2 kxpqwmk () sym 0 0 1-plfry3 kxpqwmk () norm 0
+0 1-plfrx1 0 () norm 0 0 1-plfrx2 0.6 () norm 0 0 1-plfrx3 0 () norm
+0 0 1-parrrx1 150.021 () norm 0 0 1-parrrx2 0 () norm 0 0 1-parrrx3
+1 () norm 0 0 1-parrrx4 26 () norm 0 0 1-parrrx5 1 () norm 0 0 1-parrrx6
+0 () norm 0 0 1-parrrx7 127 () arr 0 0 1-parrray1 55 56 55 53 55 51
+56 55 53 51 58 51 53 55 53 61 60 53 61 63 58 55 56 53 51 53 () norm
+0 0 1-delrx1 6.45669 () norm 0 0 1-delrx2 0 () norm 0 0 1-delrx3 0
+() norm 0 0 1-delrx4 1 () norm 0 0 1-delrx5 0 () norm 0 0 1-delrx6
+1;

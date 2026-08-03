@@ -1,0 +1,29 @@
+1 wa&lk 0 0 0 () norm 0 0 70-delrx1 14.1732 () norm 0 0 70-delrx2 0
+() norm 0 0 70-delrx3 0 () norm 0 0 70-delrx4 0.137008 () norm 0 0
+70-delrx5 0 () norm 0 0 70-delrx6 1 () norm 0 0 71-revrx1 79.5276 ()
+norm 0 0 71-revrx2 80 () norm 0 0 71-revrx3 5000 () norm 0 0 71-revrx4
+0 () norm 0 0 71-revrx5 1 () sym 0 0 70-samry1 /home/hans/Music/tunes/rona-archives/hans-archives/walking/walking-snow-longloop.wav
+() sym 0 0 70-samry2 kxpqwmk () sym 0 0 70-samry3 kxpqwmk () norm 0
+0 70-samrx1 -0.4 () norm 0 0 70-samrx2 0 () norm 0 0 70-samrx3 1 ()
+norm 0 0 70-samrx4 24 () norm 0 0 70-samrx5 0 () norm 0 0 70-samrx6
+0 () norm 0 0 70-samrx7 0 () norm 0 0 70-samrx8 0 () norm 0 0 70-soutrx1
+100 () norm 0 0 70-soutrx2 1 () norm 0 0 70-soutrx3 100 () norm 0 0
+70-soutrx4 1 () norm 0 0 70-soutrx5 0 () norm 0 0 70-panrx1 0.370079
+;
+2 kiezel-walk 0 0 0 () sym 0 0 72-plfry1 kxpqwmk () sym 0 0 72-plfry2
+kxpqwmk () sym 0 0 72-plfry3 kxpqwmk () norm 0 0 72-plfrx1 0 () norm
+0 0 72-plfrx2 0.6 () norm 0 0 72-plfrx3 0 () sym 0 0 70-plfry1 kxpqwmk
+() sym 0 0 70-plfry2 kxpqwmk () sym 0 0 70-plfry3 kxpqwmk () norm 0
+0 70-plfrx1 0 () norm 0 0 70-plfrx2 0.6 () norm 0 0 70-plfrx3 0 ()
+norm 0 0 70-delrx1 14.1732 () norm 0 0 70-delrx2 0 () norm 0 0 70-delrx3
+0 () norm 0 0 70-delrx4 0.11811 () norm 0 0 70-delrx5 0 () norm 0 0
+70-delrx6 1 () norm 0 0 71-revrx1 79.5276 () norm 0 0 71-revrx2 80
+() norm 0 0 71-revrx3 5000 () norm 0 0 71-revrx4 0 () norm 0 0 71-revrx5
+1 () sym 0 0 70-samry1 /home/hans/Music/tunes/rona-archives/hans-archives/walking/walking-kiezels.wav
+() sym 0 0 70-samry2 kxpqwmk () sym 0 0 70-samry3 kxpqwmk () norm 0
+0 70-samrx1 0.2 () norm 0 0 70-samrx2 0 () norm 0 0 70-samrx3 1 ()
+norm 0 0 70-samrx4 24 () norm 0 0 70-samrx5 0 () norm 0 0 70-samrx6
+0 () norm 0 0 70-samrx7 0 () norm 0 0 70-samrx8 0 () norm 0 0 70-soutrx1
+100 () norm 0 0 70-soutrx2 1 () norm 0 0 70-soutrx3 100 () norm 0 0
+70-soutrx4 1 () norm 0 0 70-soutrx5 0 () norm 0 0 70-panrx1 0.393701
+;

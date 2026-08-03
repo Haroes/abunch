@@ -1,0 +1,18 @@
+1 soft 0 0 0 () norm 0 0 1-soutrx1 100 () norm 0 0 1-soutrx2 0 () norm
+0 0 1-soutrx3 100 () norm 0 0 1-soutrx4 1 () sym 0 0 1-grory1 C:/Program Files/pd/patch/own/les/xenakis-concretph/glasssparse.aiff
+() sym 0 0 1-grory2 kxpqwmk () norm 0 0 1-grorx1 1 () norm 0 0 1-grorx2
+100 () norm 0 0 1-grorx3 17.4485 () norm 0 0 1-grorx4 10 () norm 0
+0 1-grorx5 259.784 () norm 0 0 1-grorx6 0.010101 () norm 0 0 1-grorx7
+16.5354 () norm 0 0 1-grorx8 0.0757576 () norm 0 0 1-grorx9 26.0472
+() norm 0 0 1-grorx10 0 () norm 0 0 1-grorx11 0.219809 () norm 0 0
+1-grorx12 0.315729 () norm 0 0 1-grorx13 0 () norm 0 0 1-grorx14 0
+() norm 0 0 1-grorx15 1;
+2 soft 0 0 0 () norm 0 0 1-soutrx1 100 () norm 0 0 1-soutrx2 0 () norm
+0 0 1-soutrx3 100 () norm 0 0 1-soutrx4 1 () sym 0 0 1-grory1 C:/Program Files/pd/patch/own/les/xenakis-concretph/verrecasse.aiff
+() sym 0 0 1-grory2 kxpqwmk () norm 0 0 1-grorx1 1 () norm 0 0 1-grorx2
+100 () norm 0 0 1-grorx3 85.9839 () norm 0 0 1-grorx4 10 () norm 0
+0 1-grorx5 216.65 () norm 0 0 1-grorx6 0.0151515 () norm 0 0 1-grorx7
+14.1732 () norm 0 0 1-grorx8 0.0707071 () norm 0 0 1-grorx9 26.0472
+() norm 0 0 1-grorx10 0 () norm 0 0 1-grorx11 0.219809 () norm 0 0
+1-grorx12 0.315729 () norm 0 0 1-grorx13 0 () norm 0 0 1-grorx14 0
+() norm 0 0 1-grorx15 1;

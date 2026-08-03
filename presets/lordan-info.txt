@@ -1,0 +1,4 @@
+prst 3 : enkel panning en reverb anders dan in prst 2 & in straight-FB staaty prm real-end op 42 18 (waardoor de harde FB bij lange aangehouden toon wat afneemt), passen ook wel voor real-end: 34 en 24 (Ik heb array van real-end wat aangepast oude nummering voor 42 was 18 toen ik aan deze patch, dit stuk lordan begon);
+;
+;
+;

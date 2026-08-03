@@ -1,0 +1,43 @@
+#N canvas 458 157 757 673 12;
+#X obj 47 876 cnv 15 400 30 empty empty !!!!! 160 14 0 14 -233017 -66577
+0;
+#X obj 45 450 cnv 15 400 30 empty empty inlet 160 14 0 14 -233017 -66577
+0;
+#X obj 48 103 cnv 15 400 30 empty empty panel 160 14 0 14 -233017 -66577
+0;
+#X text 90 485 (genummerd van links naar rechts);
+#X text 44 520 Inlet 1 =;
+#X text 41 568 Inlet 2 =;
+#X text 51 38 'simple-distortion' is een effect dat het binnenkomende
+geluid drastisch vervormt.;
+#X text 49 202 schuiver 'under limit':;
+#X text 46 253 schuiver 'upper limit':;
+#X text 49 314 schuiver 'fine upper':;
+#X text 45 159 schuiver 'input gain':;
+#X text 234 160 luidsterkte van het geluid dat binnenkomt regelen;
+#X text 247 254 samen met 'under limit' bepaalt dit resp. de boven-
+en ondergrens van de luidsterktes die vervormd worden;
+#X text 243 202 samen met 'upper limit' bepaalt dit resp. de onder-
+en bovengrens van de luidsterktes die vervormd worden;
+#X text 242 316 fijne regeling voor de bovengrens (deze waarde wordt
+opgeteld bij die van 'upper limit');
+#X text 225 365 luidsterkte voor het geluid dat na de vervorming uitgestuurd
+wordt naar de uitgang;
+#X text 130 520 (audio) ingang voor het geluid dat vervormd wordt;
+#X text 42 627 Inlet 3 =;
+#X text 44 678 Inlet 4 =;
+#X text 48 740 Inlet 5 =;
+#X text 47 365 schuiver 'out level':;
+#X text 53 912 Het gewenste distortion-effect bereik je vooral door
+de 'input gain' \, 'under limit' en 'upper limit' goed op elkaar af
+te stellen.;
+#X text 49 801 Outlet 1 =;
+#X text 137 800 (audio) uitgang voor het geluid dat vervormd werd;
+#X text 129 674 (event) ingang om de bovengrens voor de distortie (schuiver
+'upper limit') te controleren;
+#X text 131 628 (event) ingang om de ondergrens voor de distortie (schuiver
+'under limit') te controleren;
+#X text 125 570 (event) ingang om de luidsterkte van de input (schuiver
+'input gain' te controleren);
+#X text 130 739 (event) ingang om de luidsterkte van het uitgaande
+geluid (schuiver 'out level') te controleren;

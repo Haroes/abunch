@@ -1,0 +1,2 @@
+1 aeio 0 0 0 () sym 0 0 so-sltry1 /home/hans/Music/ownpd/midiset/aeio-settings.txt;
+2 bono 0 0 0 () sym 0 0 so-sltry1 /home/hans/Music/ownpd/midiset/bono-settings.txt;

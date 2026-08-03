@@ -1,0 +1,2 @@
+1 2anders 0 0 0 () norm 0 0 1-nvarx1 5 () norm 0 0 1-nvarx2 2;
+2 4dui5hon 0 0 0 () norm 0 0 1-nvarx1 5 () norm 0 0 1-nvarx2 2;

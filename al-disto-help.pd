@@ -1,0 +1,15 @@
+#N canvas 781 79 685 789 16;
+#X obj 16 502 cnv 15 400 30 empty empty !!!!! 160 14 0 14 #e0e0e0 #404040 0;
+#X obj 26 273 cnv 15 400 30 empty empty inlet 160 14 0 14 #e0e0e0 #404040 0;
+#X obj 49 101 cnv 15 400 30 empty empty panel 160 14 0 14 #e0e0e0 #404040 0;
+#X text 71 308 (in- en uitgangen \, genummerd van links naar rechts);
+#X text 3 446 outlet 1 =;
+#X text 6 344 inlet 1 =;
+#X text 5 395 inlet 2 =;
+#X text 19 141 schuiver 'gain' =;
+#X text 113 172 hiermee bepaal je hoeveel het geluid verluidt \; bij hoge waarden wordt dit verluiden ook vervormen (afhankelijk van welk geluid binnenkomt);
+#X text 104 344 (audio) het geluid dat hier binnenkomt kan verluid en vervormd worden;
+#X text 103 394 (event) ingang om de waarde van de schuiver 'gain' te bepalen;
+#X text 105 447 (audio) uitgang voor het geluid dat verluid/vervormd is;
+#X text 26 8 Gain en distortion effect om binnenkomend geluid te verluiden en te vervormen. (kleine aanpassing van alindx1~ van Tristan Chambers);
+#X text 19 554 Dit algoritme maakt de luidsterktes ts 0 en 1 (en 0 en -1) meer exponentieel \, dus de zachte luidsterktes gaan luider klinken. Gain = 0.0001 verandert bijna niets aan de luidsterkte van input~ (gain 0 is wel output~ 0 !!!). Stel input~ heeft als amplitude 0.1 dan wordt dit aan de output~ \; 0.124 met gain 0.05 (en input amp 0.8 wordt output 0.8379) \; 0.1505 met gain 0.1 \; 0.2096 met gain 0.2 \; 0.3961 met gain 0.5 (en input amp 0.8 wordt output 0.9883) \; 0.5935 met gain 0.9 \; 0.6133 met gain 0.95 (en input amp 0.8 wordt output 0.9996) \;, f 64;

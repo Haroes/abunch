@@ -1,0 +1,148 @@
+#N canvas 332 153 584 300 10;
+#N canvas 650 59 517 400 tellen1 0;
+#X obj 130 246 cnv 15 40 30 empty empty empty 20 12 0 14 -260097 -66577
+0;
+#X obj 15 335 cnv 15 40 30 empty empty empty 20 12 0 14 -260097 -66577
+0;
+#X obj 153 47 cnv 15 40 30 empty empty empty 20 12 0 14 -260097 -66577
+0;
+#X obj 20 82 cnv 15 40 30 empty empty empty 20 12 0 14 -260097 -66577
+0;
+#X obj 132 124 + 1;
+#X obj 70 125 float;
+#X floatatom 134 254 5 0 0 0 - - -;
+#X obj 70 90 bang;
+#X obj 170 56 bng 15 250 50 0 empty empty empty 17 7 0 10 -262144 -1
+-1;
+#X obj 120 25 inlet reset;
+#X obj 120 47 bang;
+#X obj 68 26 inlet;
+#X obj 26 88 bng 15 250 50 0 empty empty empty 17 7 0 10 -262144 -1
+-1;
+#X obj 82 273 outlet;
+#X obj 82 192 mod 3;
+#X text 136 193 -> modulo (rest) van de deling \; dit veranderen in
+vb 5 als je van 0 tot 4 wil tellen;
+#X text 191 57 reset (terug vanaf 0 beginnen tellen);
+#X obj 139 89 -1;
+#X text 61 337 = deze objecten in kleur zijn niet noodzakelijk voor
+deze patch \, ze staan er enkel ter illustratie;
+#X connect 4 0 5 1;
+#X connect 4 0 14 0;
+#X connect 5 0 4 0;
+#X connect 7 0 5 0;
+#X connect 8 0 17 0;
+#X connect 9 0 10 0;
+#X connect 10 0 17 0;
+#X connect 11 0 7 0;
+#X connect 12 0 5 0;
+#X connect 14 0 6 0;
+#X connect 14 0 13 0;
+#X connect 17 0 5 1;
+#X restore 14 64 pd tellen1;
+#X text 110 55 standaard: elke getal/signaal dat binnenkomt doet de
+teller met 1 omhooggaan \; in dit voorbeeld tellen we van 0 tot 2 \,
+als we aan 3 komen \, beginnen we opnieuw met 0;
+#N canvas 523 30 517 598 tellen2 0;
+#X obj 162 156 cnv 15 40 30 empty empty empty 20 12 0 14 -260097 -66577
+0;
+#X text 61 537 = deze objecten in kleur zijn niet noodzakelijk voor
+deze patch \, ze staan er enkel ter illustratie;
+#X obj 18 192 cnv 15 40 30 empty empty empty 20 12 0 14 -260097 -66577
+0;
+#X obj 15 535 cnv 15 40 30 empty empty empty 20 12 0 14 -260097 -66577
+0;
+#X obj 132 234 + 1;
+#X obj 70 235 float;
+#X obj 70 200 bang;
+#X obj 170 166 bng 15 250 50 0 empty empty empty 17 7 0 10 -262144
+-1 -1;
+#X obj 120 131 inlet reset;
+#X obj 120 157 bang;
+#X obj 70 175 inlet;
+#X obj 26 198 bng 15 250 50 0 empty empty empty 17 7 0 10 -262144 -1
+-1;
+#X obj 100 491 outlet;
+#X msg 112 204 -1;
+#X obj 82 302 mod 3;
+#X text 136 303 -> modulo (rest) van de deling \; dit veranderen in
+vb 5 als je van 0 tot 4 wil tellen;
+#X obj 31 15 notein;
+#X obj 33 44 stripnote;
+#X text 102 15 tellen vanuit de toetsen op een MIDI toetsenbord;
+#X text 109 41 note-off waarde weglaten;
+#X text 128 355 stel dat je niet telkens van 0 tot 2 wil tellen maar
+wel bijvoorbeeld altijd 3 \, dan 5 en tenslotte 12 (vb voor presets)
+\, dan kan je dat zo doen:;
+#X obj 84 412 select 0 1 2;
+#X obj 73 444 3;
+#X obj 107 444 5;
+#X obj 138 444 12;
+#X connect 4 0 5 1;
+#X connect 4 0 14 0;
+#X connect 5 0 4 0;
+#X connect 6 0 5 0;
+#X connect 7 0 13 0;
+#X connect 8 0 9 0;
+#X connect 9 0 13 0;
+#X connect 10 0 6 0;
+#X connect 11 0 5 0;
+#X connect 13 0 5 1;
+#X connect 14 0 21 0;
+#X connect 16 0 17 0;
+#X connect 16 1 17 1;
+#X connect 17 0 6 0;
+#X connect 21 0 22 0;
+#X connect 21 1 23 0;
+#X connect 21 2 24 0;
+#X connect 22 0 12 0;
+#X connect 23 0 12 0;
+#X connect 24 0 12 0;
+#X restore 13 133 pd tellen2;
+#X text 108 132 enkele 'variaties' op deze standaard telmethode;
+#N canvas 737 56 450 492 tellen3 0;
+#X obj 132 453 tgl 15 0 empty empty empty 17 7 0 10 -262144 -1 -1 0
+1;
+#X obj 155 453 tgl 15 0 empty empty empty 17 7 0 10 -262144 -1 -1 0
+1;
+#X obj 183 453 tgl 15 0 empty empty empty 17 7 0 10 -262144 -1 -1 0
+1;
+#X text 85 133 Fragment:;
+#X obj 95 74 ctlin 64;
+#X obj 95 196 select 1;
+#X obj 95 225 f 0;
+#X obj 127 229 + 1;
+#X floatatom 63 292 5 0 0 0 - - -;
+#X obj 134 326 +;
+#X obj 169 249 t b f;
+#X obj 137 349 mod 3;
+#X obj 136 375 select 0 1 2;
+#X obj 135 409 bng 15 250 50 0 empty empty empty 17 7 0 10 -262144
+-1 -1;
+#X obj 167 411 bng 15 250 50 0 empty empty empty 17 7 0 10 -262144
+-1 -1;
+#X obj 196 412 bng 15 250 50 0 empty empty empty 17 7 0 10 -262144
+-1 -1;
+#X obj 95 101 > 0;
+#X connect 4 0 16 0;
+#X connect 5 0 6 0;
+#X connect 5 1 10 0;
+#X connect 6 0 7 0;
+#X connect 7 0 6 1;
+#X connect 7 0 8 0;
+#X connect 7 0 9 0;
+#X connect 9 0 11 0;
+#X connect 10 0 9 0;
+#X connect 10 1 9 1;
+#X connect 11 0 12 0;
+#X connect 12 0 13 0;
+#X connect 12 1 14 0;
+#X connect 12 2 15 0;
+#X connect 13 0 0 0;
+#X connect 14 0 1 0;
+#X connect 15 0 2 0;
+#X connect 16 0 5 0;
+#X restore 19 179 pd tellen3;
+#X text 109 175 met een MIDI pedaal een eerste object aan- en uitzetten
+\, daarna een tweede aan en uit \, vervolgens een derde en daarna terug
+het eerste \, enz.;

@@ -1,0 +1,12 @@
+mmbsxfadeapf 0 mmbsburminthres 0 0;
+mmbsxfadeapf 0 mmbsburminthres 0 1;
+mmbsxfadeapf 0 mmbsburminthres 0 2;
+mmbsxfadeapf 0.49 mmbsburminthres 10 3;
+mmbsxfadeapf 0 mmbsburminthres 0 4;
+mmbsxfadeapf 0 mmbsburminthres 0 5;
+mmbsxfadeapf 0 mmbsburminthres 0 6;
+mmbsxfadeapf 0 mmbsburminthres 0 7;
+mmbsxfadeapf 0 mmbsburminthres 0 8;
+mmbsxfadeapf -0.5 mmbsburminthres -4 9;
+mmbsxfadeapf 0 mmbsburminthres 0 10;
+mmbsxfadeapf 0 mmbsburminthres 0 11;

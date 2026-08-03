@@ -1,0 +1,16 @@
+1 el-gitaar 0 0 0 () norm 0 0 1-delrx1 110 () norm 0 0 1-delrx2 0.362205
+() norm 0 0 1-delrx3 0 () norm 0 0 1-delrx4 1 () norm 0 0 1-delrx5
+0 () norm 0 0 1-delrx6 1 () norm 0 0 1-soutrx1 100 () norm 0 0 1-soutrx2
+1 () norm 0 0 1-soutrx3 100 () norm 0 0 1-soutrx4 1 () norm 0 0 1-soutrx5
+0 () sym 0 0 32-plfry1 /home/hans/Music/tunes/los-tunes/Beabass/beabass-loopjeA-tempok.wav
+() sym 0 0 32-plfry2 kxpqwmk () sym 0 0 32-plfry3 kxpqwmk () norm 0
+0 32-plfrx1 1 () norm 0 0 32-plfrx2 0.565657 () norm 0 0 32-plfrx3
+65;
+2 snel-loopje 0 0 0 () norm 0 0 1-delrx1 217.165 () norm 0 0 1-delrx2
+0.362205 () norm 0 0 1-delrx3 0 () norm 0 0 1-delrx4 1 () norm 0 0
+1-delrx5 0 () norm 0 0 1-delrx6 1 () norm 0 0 1-soutrx1 100 () norm
+0 0 1-soutrx2 1 () norm 0 0 1-soutrx3 100 () norm 0 0 1-soutrx4 1 ()
+norm 0 0 1-soutrx5 0 () sym 0 0 32-plfry1 /home/hans/Music/tunes/los-tunes/Beabass/beabass-loopjeA-tempok.wav
+() sym 0 0 32-plfry2 kxpqwmk () sym 0 0 32-plfry3 kxpqwmk () norm 0
+0 32-plfrx1 1 () norm 0 0 32-plfrx2 0.565657 () norm 0 0 32-plfrx3
+65;

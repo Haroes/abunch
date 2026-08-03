@@ -1,0 +1,200 @@
+18 soft-old-gtr, check: kan beter, niet echt gitaar, beter bij 'wood'
+of 'piano';
+19 soft-noizy-gtr, OKOK;
+20 soft-noizy-2 check-OK maar lijkt goed op 19, beter 19 nemen denk
+ik;
+21 gtr-pno-1 klinkt nog beter met strength-APF op 50 (en dan 'amp of
+noise-impulse bypassing APF' zachter bv. op 0.02;
+22 plain-gtr1 afgeleid van 70, OKOK;
+23 gtr-pno-2 PT OK;
+24 steel-string de stemming voor lage noten vanaf ca 48 is nog wat
+twijfelachtig OKOK ?;
+25 gitty OKOK;
+26 banjo-gtr;
+27 trickle-gtr klinkt ook goed met wave 33 (zeker laag register) FL
+;
+;
+54 cheap-loud;
+55 dirty-gtr-1 OKOK;
+56 dirty-gtr-2 OKOK;
+57 plektr-gtr OKOK ev. xtra-impulse aan zetten;
+58 el-gtr-try poging tot el gitaar, bas lukt maar hoger w soort orgel
+, APF-gain hoger zetten klinkt ook goed;
+59 el-gtr-plain OKOK;
+60 breakoff-gtr FL meest el-gtr-achtig in laag register, hoog klinkt
+als ander instrument;
+61 dirty-gtr-3 OKOK meer staccato, neil young-achtig;
+65 gtr-in-a-box FL lo-fi sound, fader nFrequency aanpassen (bv. aan
+toonaard) is wel leuk, pitch_input = 1 geeft iets juistere pitch;
+66 FL;
+70 ritm-attack-gtr ritmische begeleiding gitaar, door 'demping' veel
+lager te zetten bv. 0.67 krijg je gedempte ritmische gitaar begeleiding
+;
+;
+105 wood-basic;
+106 xylo-glass;
+107 wood-mute OKOK;
+108 pokpok;
+;
+154 pn-mid FL;
+155 pn-sharp1;
+156 pno-hard OKOK maar is nog 1ste schets;
+160 soft-celesta OKOK;
+161 tinyboard FL;
+162 el-ringpno FL hoog register: plots is hoog 'ringing' sound weg
+, door reqd mode denk ik;
+163 metal-pn FL sommige noten in middenregister hebben korte, metaalachtige
+ruis;
+164 hi-piano klinkt beter met strength-burst op 0;
+165 soft-el-pno FL OK?;
+166 clearkeys OKOK, klinkt ook goed -meer piano-achtig- door pitch-input
+op 3 te zettenr;
+167 elpiano-2 OKOK maar in laag regstr zit te luide attack (in de main
+wave - krijg die niet stiller);
+168 soft-el-piano-2 OKOK, met 'wave' 60 nog meer piano-klank;
+170 FL;
+171 bainkin metaalachtige, distorion piano, OKOK;
+190 bell-pn FL read_mode 6 is nogal problematisch, zorgt voor klikjes
+op sommige noten;
+191 loud-pnorg;
+195 kapottiano OKOK;
+;
+204 hi-drops;
+205 hi-bells-2;
+210 sharp-midhi;
+;
+254 pizz-low OKOK;
+255 disto-bass OKOK;
+256 bastuba OKOK;
+257 dry-1;
+258 noisy-muted mag weg... vreemd FL;
+259 almost nogal saai eigenlijk FL;
+260 pizz-low2 OKOK;
+261 ritm-baz ramp_T en APF-rampT en ktrack daarvan is belangrijk,
+mid-hoog register ook goed met wave-nr 48 en nr 53;
+262 mysti-baz;
+263 short-cello;
+264 short-cello-2;
+265 brassy-bass;
+266 bastuba-tuned OKOK;
+270 clean-bass;
+;
+300 pizzoing;
+301 mandolin-1 FL;
+302 soft-pizz FL OK? wel andere naam dan pizz kiezen;
+303 dzing;
+304 pizz-orchestra, PT, OK?;
+307 pickle-L OKOK;
+308 low-mid-pizz;
+310 parel-poging FL OK?;
+;
+350 crisp-in-A;
+354 kristalslow;
+355 kristalkeys;
+356 clock-tick FL;
+357 cow-yells;
+358 kristl FL;
+359 tompitch-inA;
+360 bizar-bird PT;
+362 gerard-2 rond midinoot 72 beginnen, xfade->APF klein beetje veranderen
+of andere waveforms (ook van de LFO) proberen, of vol-reso-reverb
+hoger zetten of gain-noise van noise-after op 2;
+362 gerard-3 clue vn deze prst: rel_depth van LFO (to_pitch) is heel
+hoog, xfade->APF wat veranderen is ook wijs;
+370 machine-in-A met boventonen en volledige klavier (ritmisch) spelen
+, gaat ook met 55 of 220Hz dan enkel wat (straigth) feedback (start
+waarde en keytrack daarvoor) veranderen, ook met 440hz wijze effecten
+;
+;
+400 percomelo-2 OKOK percussief: bij 300-pizz of ???;
+405 tremolo-lowmid;
+406 buzzybanjo;
+407 klavimble;
+410 sigh-1;
+409 sigh-organ2 PT OK?;
+411 accent -19 voor APF Freq raio betekent eigenlijk 0 hz, dus beter
+'APF Frequency fixed by fader' kiezen en die op 0 zetten...;
+412 duimpie;
+413 metalbox-gtr OKOK;
+414 clavicimble-soft;
+415 machine-pulse mag weg denk ik;
+416 funky-duimpie OKOK resonator uit geeft enkel percussief, prst
+bij 450 nopitch zetten?;
+418 ritm-lead-organ OK FL;
+419 ritm-lead-organ ook goed met wave 47 en 52, pre-gain-disto en
+main_vol aan elkaar aanpassen;
+421 422 423 tom-tom varianten door: freq-ratio voor APF lichtjes aan
+te passen, wat ruis toe te voegen, straigth-feedback toevoegen op
+het einde;
+425 : midi noot 55 spelen daarrond klinkt het goed, wel nog wat te
+dissonnant, bv. in kwarten van laag nr hoog: lab-55 re-50 sol do,
+en dan bijstemmen?;
+426 gentle-flute-accompaniment : langer aanhouden door resonator level
+zachter (bv. 0.058) te maken en duration 'rel_T' op bv 800ms te zetten
+, ev. ook 'end_value' van straigth-feedback op bv. 0.001;
+432 soft-fluty-FB-organ OKOK;
+436 plets-gtr-organ FL opgelet voor ferme feedback rond noot 80;
+437 plets-2 OKOK;
+438 soft-fluty-FB-organ-2: dit is versie van 432 met beter hoog register:
+minder gedempt en ramp en init-delay zijn wat korter voor hogere pitches
+, ev. 432 weglaten?;
+439 fublicque OKOK;
+440 woodtom;
+442 clavicimble-2 gebaseerd op 414, OKOK (hoog register tuning?);
+443 tiny-cymbalon OK PPTT;
+444 beat-bottle, ook leuk met dur_main 8 OKOK;
+445 trig-FB-soft OKOK;
+446 fluffy OKOK;
+448 buzzy-2 OKOK;
+;
+450 snarelike-1;
+452 shaker de toonhoogte is eigenlijk de bp-freq in noise-after + de
+keytrack voor lop_F in de main-noise-impulse(add).;
+459 digisnare;
+460 tabla-snare FL via resonator de hoofdtoon verzachten of verluiden
+;
+461 digitabla-inC;
+462 drone-C-beat volledige keyboard gebruiken verstemmen met Frequency
+en APF-frequency;
+463 woodpecker Frequency, APF-freq en Ring-F-fix bepalen toonhoogte
+, wariatie: die 3 kunnen alledrie als 'akkoord' bv enkele tonen verhogen
+of onderling wat veranderen, of resonator_pitch op 0 zetten ipv +12
+, zo kun je verschillende hoge woodblock-achtige geluiden maken;
+;
+500 steamstring, PT, OK 1 van deze 3 steamstrings;
+501 steamstring-2, PT;
+503 steamstring3 meer gedempt, maar stemming hoog register klopt niet
+OKOK;
+508 synth-strings OKOK zoals prst 507 maar met ander stemsysteem OKOK
+;
+507 steamstring-soft FL OK?;
+556 orgattak-1 OKOK;
+557 broke-1 voor juistere stemming: tune op 8 zetten en resonator op
+0 interval_P, ook algemeen: adjust_P-to_APFgain op 1;
+558 broke-tuned OKOK hoog register nog tuning probleem;
+559 fat-shaky OKOK;
+560 lead-distorgan FL OK?;
+564 mysti-hichord FL OK;
+565 mysti-slow-melo ramp van main-without-APF=12ms, kleine wijzigingen
+aan pre-gain-disto maken veel verschil (ook feedback-in-lvl), 'tune'
+op 0.8 en resonator op force-to-keyboard-pitch' geeft meer 'unisono'
+;
+566 click-organ klinkt beter met resonator-out als input voor reverb
+,;
+567 mysti-fast snelle loopjes spelen ppp met steeds andere accenten
+FL, te experimenteel als vb?, met mode_P op 1 klinkt het juister
+qua pitch (maar niet zo interessant?);
+570 sweet-FB-organ FL tuning laag register klopt nog niet!!;
+574 attack-organ-2 FL;
+575 tennis-organ-1 OKOK;
+577 mysti-flute FL;
+;
+605 swell;
+608 mono-melodie rond noten 80 spelen, ook: anti-FB lvl wat lager
+zetten & xfade->APF wat hoger geeft leuke klanken;
+609 rrerpprr-old-choir het 'aanzwellend' effect kun je vermeerderen
+of minderen via de decayT van straigth-FB (bv. op 600ms zetten);
+;
+700 anti-FB-1 met keytrack-antiFB op 0.35;
+701 anti-FB-2 met keytrack-antiFB op 0.35;
+PT = aangepast aan nieuwe parameters 7sept22;

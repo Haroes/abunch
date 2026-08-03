@@ -1,0 +1,25 @@
+1 one 0 0 0 () sym 0 0 60-plfry1 /home/hans/Music/abunch/druppels-1.wav
+() sym 0 0 60-plfry2 kxpqwmk () sym 0 0 60-plfry3 kxpqwmk () norm 0
+0 60-plfrx1 0 () norm 0 0 60-plfrx2 1 () norm 0 0 60-plfrx3 65 () norm
+0 0 60-ctirx1 80 () norm 0 0 60-ctirx2 18 () norm 0 0 60-ctirx3 19
+() norm 0 0 60-ctirx4 74 () norm 0 0 60-ctirx5 0 () norm 0 0 60-ctirx6
+0 () norm 0 0 60-ctirx7 0 () norm 0 0 60-ctirx8 0 () norm 0 0 60-ctirx9
+1 () norm 0 0 60-ctirx10 4 () norm 0 0 65-soutrx1 100 () norm 0 0 65-soutrx2
+1 () norm 0 0 65-soutrx3 100 () norm 0 0 65-soutrx4 1 () norm 0 0 65-soutrx5
+0 () norm 0 0 60-revrx1 98.4252 () norm 0 0 60-revrx2 80.5118 () norm
+0 0 60-revrx3 5000 () norm 0 0 60-revrx4 34 () norm 0 0 60-revrx5 1
+() norm 0 0 61-panrx1 0.551181 () norm 0 0 60-panrx1 0.448819;
+2 empty;
+3 empty;
+4 empty;
+5 low 0 0 0 () sym 0 0 60-plfry1 /home/hans/Music/abunch/druppels-1.wav
+() sym 0 0 60-plfry2 kxpqwmk () sym 0 0 60-plfry3 kxpqwmk () norm 0
+0 60-plfrx1 0 () norm 0 0 60-plfrx2 1 () norm 0 0 60-plfrx3 65 () norm
+0 0 60-ctirx1 80 () norm 0 0 60-ctirx2 18 () norm 0 0 60-ctirx3 19
+() norm 0 0 60-ctirx4 74 () norm 0 0 60-ctirx5 0 () norm 0 0 60-ctirx6
+0 () norm 0 0 60-ctirx7 0 () norm 0 0 60-ctirx8 0 () norm 0 0 60-ctirx9
+1 () norm 0 0 60-ctirx10 4 () norm 0 0 65-soutrx1 100 () norm 0 0 65-soutrx2
+1 () norm 0 0 65-soutrx3 100 () norm 0 0 65-soutrx4 1 () norm 0 0 65-soutrx5
+0 () norm 0 0 60-revrx1 98.4252 () norm 0 0 60-revrx2 80.5118 () norm
+0 0 60-revrx3 5000 () norm 0 0 60-revrx4 34 () norm 0 0 60-revrx5 1
+() norm 0 0 61-panrx1 0.551181 () norm 0 0 60-panrx1 0.448819;

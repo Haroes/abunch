@@ -1,0 +1,31 @@
+#N canvas 138 196 722 390 12;
+#X obj 71 252 simple-delay 1;
+#X obj 71 169 waves 1;
+#X obj 159 170 sequencer 1;
+#X obj 22 10 presets ex3f;
+#X obj 209 88 tgl 15 0 empty empty empty 17 7 0 10 -262144 -1 -1 0
+1;
+#X obj 102 137 timeline 1;
+#X obj 61 290 sound-out 1;
+#X obj 72 214 envelopes 1;
+#X obj 219 213 random-out 1;
+#X text 325 214 <- af en toe feedback van delay random wijzigen;
+#X text 191 136 -> tabel met toonhoogtes voor de sinustoon (in 'waves')
+;
+#X text 220 21 ...een ander voorbeeld met een oscillator (in 'waves')
+die een amplitude envelope krijgt.;
+#X text 238 86 <- start ('timeline' \, 'sequencer' en 'random-out'
+aanzetten);
+#X text 254 170 -> hierin zit het basisritme;
+#X text 70 335 <1> Preset 1 openen (er is maar 1 preset...);
+#X text 71 356 <2> 'start' toggle bovenaan aanzetten;
+#X connect 0 0 6 0;
+#X connect 0 0 6 1;
+#X connect 1 0 7 0;
+#X connect 2 0 7 1;
+#X connect 4 0 2 3;
+#X connect 4 0 5 3;
+#X connect 4 0 8 3;
+#X connect 5 0 1 2;
+#X connect 7 0 0 0;
+#X connect 8 0 0 2;

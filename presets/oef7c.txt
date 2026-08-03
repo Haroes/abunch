@@ -1,0 +1,32 @@
+1 symbol 0 0 0 () norm 0 0 1-clorx1 302.8 () norm 0 0 1-wavrx1 4 ()
+norm 0 0 1-wavrx2 0 () norm 0 0 1-wavrx3 0 () norm 0 0 1-wavrx4 0.503937
+() norm 0 0 1-wavrx5 100 () norm 0 0 2-seqrx1 127 () norm 0 0 2-seqrx2
+0 () norm 0 0 2-seqrx3 0 () norm 0 0 2-seqrx4 0 () norm 0 0 2-seqrx5
+127 () norm 0 0 2-seqrx6 0 () norm 0 0 2-seqrx7 0 () norm 0 0 2-seqrx8
+0 () norm 0 0 2-seqrx9 127 () norm 0 0 2-seqrx10 0 () norm 0 0 2-seqrx11
+0 () norm 0 0 2-seqrx12 0 () norm 0 0 2-seqrx13 0 () norm 0 0 2-seqrx14
+0 () norm 0 0 2-seqrx15 127 () norm 0 0 2-seqrx16 0 () norm 0 0 2-seqrx17
+60.008 () norm 0 0 2-seqrx18 1 () norm 0 0 2-seqrx19 0 () norm 0 0
+2-seqrx20 16 () norm 0 0 2-seqrx21 0 () norm 0 0 1-seqrx1 0 () norm
+0 0 1-seqrx2 0 () norm 0 0 1-seqrx3 127 () norm 0 0 1-seqrx4 127 ()
+norm 0 0 1-seqrx5 0 () norm 0 0 1-seqrx6 0 () norm 0 0 1-seqrx7 127
+() norm 0 0 1-seqrx8 0 () norm 0 0 1-seqrx9 0 () norm 0 0 1-seqrx10
+127 () norm 0 0 1-seqrx11 127 () norm 0 0 1-seqrx12 127 () norm 0 0
+1-seqrx13 127 () norm 0 0 1-seqrx14 127 () norm 0 0 1-seqrx15 0 ()
+norm 0 0 1-seqrx16 0 () norm 0 0 1-seqrx17 60.008 () norm 0 0 1-seqrx18
+1 () norm 0 0 1-seqrx19 0 () norm 0 0 1-seqrx20 16 () norm 0 0 1-seqrx21
+0 () norm 0 0 2-envrx1 0.1 () norm 0 0 2-envrx2 100.787 () norm 0 0
+2-envrx3 0 () norm 0 0 2-envrx4 0 () norm 0 0 2-envrx5 0 () norm 0
+0 2-envrx6 141.732 () norm 0 0 2-envrx7 7 () norm 0 0 2-envrx8 0 ()
+norm 0 0 2-envrx9 0 () norm 0 0 2-filrx1 0.102362 () norm 0 0 2-filrx2
+0 () norm 0 0 2-filrx3 0.212598 () norm 0 0 2-filrx4 0 () norm 0 0
+2-filrx5 0 () norm 0 0 2-filrx6 0 () norm 0 0 2-filrx7 0.826772 ()
+norm 0 0 2-filrx8 0.716535 () norm 0 0 2-filrx9 13.4591 () norm 0 0
+2-filrx10 0.889764 () norm 0 0 1-envrx1 0.1 () norm 0 0 1-envrx2 10.0787
+() norm 0 0 1-envrx3 0 () norm 0 0 1-envrx4 0 () norm 0 0 1-envrx5
+0 () norm 0 0 1-envrx6 377.953 () norm 0 0 1-envrx7 0 () norm 0 0 1-envrx8
+0 () norm 0 0 1-envrx9 0 () norm 0 0 1-filrx1 0.409449 () norm 0 0
+1-filrx2 0.23622 () norm 0 0 1-filrx3 0.0787402 () norm 0 0 1-filrx4
+0.346457 () norm 0 0 1-filrx5 0.92126 () norm 0 0 1-filrx6 0.629921
+() norm 0 0 1-filrx7 0.133858 () norm 0 0 1-filrx8 0.0551181 () norm
+0 0 1-filrx9 4.42205 () norm 0 0 1-filrx10 0.716535;

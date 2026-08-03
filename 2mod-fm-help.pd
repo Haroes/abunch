@@ -1,0 +1,58 @@
+#N canvas 518 27 733 685 12;
+#X obj 41 1039 cnv 15 400 30 empty empty !!!!! 160 14 0 14 -233017
+-66577 0;
+#X obj 40 684 cnv 15 400 30 empty empty inlet 160 14 0 14 -233017 -66577
+0;
+#X obj 49 141 cnv 15 400 30 empty empty panel 160 14 0 14 -233017 -66577
+0;
+#X text 85 719 (in- en uitgangen \, genummerd van links naar rechts)
+;
+#X text 48 982 outlet 1 =;
+#X text 33 211 schuiver 'pitch' =;
+#X text 38 529 schuiver 'level' =;
+#X text 201 211 Hiermee geef je de hoofdtoonhoogte in voor de toon
+die gemaakt wordt.;
+#X text 194 529 Hiermee verander je de luidsterkte van de geproduceerde
+FM-toon;
+#X obj 51 617 tgl 15 0 \$1-fm1sion \$1-fm1rion empty 17 7 0 10 -262144
+-1 -1 0 1;
+#X text 93 614 = Als je dit aankruist \, krijg je vloeiende overgangen
+tussen de verschillende waarden van de index-schuiver;
+#X text 49 768 inlet 1 =;
+#X text 46 805 inlet 2 =;
+#X text 137 768 (event) ingang om de schuiver 'pitch' te controleren
+;
+#X text 145 981 (audio) uitgang voor de geproduceerde FM-klanken;
+#X text 60 45 Met het '2mod-fm' object kan je FM-geluiden (Frequency
+Modulation) geluiden maken waarbij 2 oscillatoren de frequentie van
+de hoofdoscillator moduleren.;
+#X text 40 592 INDEX GLIDE ON:;
+#X text 36 269 schuiver 'index1' =;
+#X text 30 333 schuiver 'index2' =;
+#X text 199 335 Hiermee geef je de mate in waarin de frequentie/hoofdtoonhoogte
+door de tweede oscillator gemoduleerd wordt.;
+#X text 205 271 Hiermee geef je de mate in waarin de frequentie/hoofdtoonhoogte
+van de hoofdoscillator door de eerste oscillator gemoduleerd wordt.
+;
+#X text 34 400 schuiver 'ratio1' =;
+#X text 34 464 schuiver 'ratio2' =;
+#X text 137 803 (event) ingang om de schuiver 'index1' te controleren
+;
+#X text 47 839 inlet 3 =;
+#X text 44 876 inlet 4 =;
+#X text 135 839 (event) ingang om de schuiver 'index2' te controleren
+;
+#X text 135 874 (event) ingang om de schuiver 'ratio1' te controleren
+;
+#X text 50 915 inlet 5 =;
+#X text 138 915 (event) ingang om de schuiver 'ratio2' te controleren
+;
+#X text 47 952 inlet 6 =;
+#X text 138 950 (event) ingang om de schuiver 'level' te controleren
+;
+#X text 199 464 Hiermee geef je de verhouding in tussen de toonhoogte
+van de hoofdoscillator en die van de tweede modulerende oscillator.
+(Modulator/Carrier verhouding);
+#X text 199 400 Hiermee geef je de verhouding in tussen de toonhoogte
+van de hoofdoscillator en die van de eerste modulerende oscillator.
+(Modulator/Carrier verhouding);

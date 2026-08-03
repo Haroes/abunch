@@ -1,0 +1,7 @@
+1 2fields 0 0 0 () sym 0 0 1-lkxy1 1-snor () sym 0 0 1-lkxy2 2-bom
+() sym 0 0 1-lkxy3 kxpqwmk () sym 0 0 1-lkxy4 kxpqwmk () sym 0 0 1-lkxy5
+kxpqwmk () sym 0 0 1-lkxy6 kxpqwmk () sym 0 0 1-lkxy7 kxpqwmk () sym
+0 0 1-lkxy8 kxpqwmk () sym 0 0 1-lkxy9 kxpqwmk () sym 0 0 1-lkxy10
+kxpqwmk () sym 0 0 1-lkxy11 kxpqwmk () sym 0 0 1-lkxy12 kxpqwmk ()
+norm 0 0 1-lkxx1 1 () norm 0 0 1-lkxx2 2 () ttx 0 0 1-lkxtext1 1-lkxtext1-1-2fields
+;

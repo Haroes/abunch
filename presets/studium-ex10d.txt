@@ -1,0 +1,51 @@
+1 tune1 0 0 0 () norm 0 0 6-revrx1 92.126 () norm 0 0 6-revrx2 80 ()
+norm 0 0 6-revrx3 5000 () norm 0 0 6-revrx4 0 () norm 0 0 6-revrx5
+1 () norm 0 0 7-soutrx1 100 () norm 0 0 7-soutrx2 1 () norm 0 0 7-soutrx3
+100 () norm 0 0 7-soutrx4 1 () norm 0 0 7-soutrx5 0 () norm 0 0 8-prarx1
+22 () norm 0 0 8-prarx2 0 () norm 0 0 8-prarx3 0 () norm 0 0 8-prarx4
+0.0708661 () norm 0 0 8-prarx5 100 () norm 0 0 8-prarx6 0 () norm 0
+0 8-prarx7 40 () norm 0 0 8-prarx8 0 () norm 0 0 8-prarx9 60 () norm
+0 0 8-prarx10 87 () norm 0 0 8-prarx11 0.001 () norm 0 0 8-prarx12
+83 () norm 0 0 8-prarx13 0 () norm 0 0 8-prarx14 0.08 () norm 0 0 8-prarx15
+7 () norm 0 0 8-prarx16 0.77 () norm 0 0 8-prarx17 0.63 () norm 0 0
+8-prarx18 22000 () norm 0 0 8-prarx19 170 () norm 0 0 7-prarx1 22 ()
+norm 0 0 7-prarx2 0 () norm 0 0 7-prarx3 0 () norm 0 0 7-prarx4 0.0708661
+() norm 0 0 7-prarx5 100 () norm 0 0 7-prarx6 0 () norm 0 0 7-prarx7
+40 () norm 0 0 7-prarx8 0 () norm 0 0 7-prarx9 60 () norm 0 0 7-prarx10
+88 () norm 0 0 7-prarx11 0.001 () norm 0 0 7-prarx12 85 () norm 0 0
+7-prarx13 0 () norm 0 0 7-prarx14 0.09 () norm 0 0 7-prarx15 7 () norm
+0 0 7-prarx16 0.87 () norm 0 0 7-prarx17 0.57 () norm 0 0 7-prarx18
+22000 () norm 0 0 7-prarx19 170 () norm 0 0 5-ntorx1 0 () norm 0 0
+5-ntorx2 1 () norm 0 0 5-ntorx3 25 () norm 0 0 5-ntorx4 1 () norm 0
+0 6-prarx1 51 () norm 0 0 6-prarx2 0 () norm 0 0 6-prarx3 0 () norm
+0 0 6-prarx4 0.15748 () norm 0 0 6-prarx5 100 () norm 0 0 6-prarx6
+0 () norm 0 0 6-prarx7 45 () norm 0 0 6-prarx8 0 () norm 0 0 6-prarx9
+91 () norm 0 0 6-prarx10 100 () norm 0 0 6-prarx11 0.008 () norm 0
+0 6-prarx12 100 () norm 0 0 6-prarx13 0 () norm 0 0 6-prarx14 1 ()
+norm 0 0 6-prarx15 7 () norm 0 0 6-prarx16 0.81 () norm 0 0 6-prarx17
+0.86 () norm 0 0 6-prarx18 22000 () norm 0 0 6-prarx19 0 () norm 0
+0 6-txprx1 1 () norm 0 0 6-txprx2 0 () norm 0 0 6-txprx3 4 () norm
+0 0 6-txprx4 1 () norm 0 0 6-txprx5 30 () norm 0 0 6-txprx6 5 () norm
+0 0 6-txprx7 30 () norm 0 0 6-txprx8 0 () norm 0 0 6-txprx9 0 () norm
+0 0 5-plgrx1 0 () norm 0 0 5-plgrx2 0 () norm 0 0 5-plgrx3 6 () norm
+0 0 5-plgrx4 100 () norm 0 0 5-plgrx5 0 () norm 0 0 5-plgrx6 100 ()
+norm 0 0 5-plgrx7 0 () norm 0 0 5-plgrx8 0 () norm 0 0 5-plgrx9 6 ()
+norm 0 0 5-plgrx10 0 () norm 0 0 5-plgrx11 0 () norm 0 0 5-plgrx12
+1 () norm 0 0 5-txprx1 1 () norm 0 0 5-txprx2 0 () norm 0 0 5-txprx3
+4 () norm 0 0 5-txprx4 1 () norm 0 0 5-txprx5 30 () norm 0 0 5-txprx6
+5 () norm 0 0 5-txprx7 30 () norm 0 0 5-txprx8 0 () norm 0 0 5-txprx9
+0 () norm 0 0 5-prarx1 51 () norm 0 0 5-prarx2 0 () norm 0 0 5-prarx3
+0 () norm 0 0 5-prarx4 0.15748 () norm 0 0 5-prarx5 100 () norm 0 0
+5-prarx6 0 () norm 0 0 5-prarx7 47 () norm 0 0 5-prarx8 0 () norm 0
+0 5-prarx9 90 () norm 0 0 5-prarx10 100 () norm 0 0 5-prarx11 0.008
+() norm 0 0 5-prarx12 100 () norm 0 0 5-prarx13 0 () norm 0 0 5-prarx14
+1 () norm 0 0 5-prarx15 7 () norm 0 0 5-prarx16 0.81 () norm 0 0 5-prarx17
+0.88 () norm 0 0 5-prarx18 22000 () norm 0 0 5-prarx19 0 () norm 0
+0 5-revrx1 96.063 () norm 0 0 5-revrx2 80 () norm 0 0 5-revrx3 5000
+() norm 0 0 5-revrx4 0 () norm 0 0 5-revrx5 1 () norm 0 0 6-soutrx1
+100 () norm 0 0 6-soutrx2 1 () norm 0 0 6-soutrx3 100 () norm 0 0 6-soutrx4
+1 () norm 0 0 6-soutrx5 0 () norm 0 0 6-pmprx1 29 () norm 0 0 6-pmprx2
+75 () norm 0 0 6-pmprx3 0.03 () norm 0 0 6-pmprx4 3.45 () norm 0 0
+6-pmprx5 -0.1 () norm 0 0 6-pmprx6 1 () norm 0 0 6-pmprx7 0.45 () norm
+0 0 6-pmprx8 1 () norm 0 0 6-nvarx1 3 () norm 0 0 6-nvarx2 3 () norm
+0 0 6-nvarx3 0 () norm 0 0 6-nvarx4 0;

@@ -1,0 +1,48 @@
+#N canvas 483 11 738 669 12;
+#X obj 37 956 cnv 15 400 30 empty empty !!!!! 160 14 0 14 -233017 -66577
+0;
+#X obj 37 719 cnv 15 400 30 empty empty inlet 160 14 0 14 -233017 -66577
+0;
+#X obj 47 193 cnv 15 400 30 empty empty panel 160 14 0 14 -233017 -66577
+0;
+#X text 34 756 (in- en uitgangen \, genummerd van links naar rechts)
+;
+#X text 32 891 outlet 1 =;
+#X text 20 249 schuiver 'brightness' =;
+#X text 19 305 schuiver 'decay_time' =;
+#X text 20 361 schuiver 'sensor_position' =;
+#X text 18 423 schuiver 'excitation_position' =;
+#X text 19 528 schuiver 'A' =;
+#X text 17 587 schuiver 'H' =;
+#X text 20 633 schuiver 'R' =;
+#X text 158 633 Hiermee geef je de tijd aan waarin de waarde van de
+envelope terug naar 0 gaat;
+#X text 157 529 De tijd (in milliseconden) die nodig is om de piek
+waarde te bereiken tijdens de 'attack' of aanslag van de klank.;
+#X text 155 582 Hiermee geef je de lengte (in milliseconden) aan van
+de aangehouden toon (die wordt bereikt na de attack);
+#X text 20 18 Tarra is een synthesizer gebaseerd op een fysisch model
+van een getokkelde snaar.;
+#X text 21 61 Tarra is een uitgebouwde versie van de file 'Waveguide-plucked-string.pd'
+gemaakt binnen het RealSimPLE project van het Department of Speech
+Music and Hearing (TMH) at Kungliga Tekniska Högskolan (KTH) in Stockholm
+\, Sweden en CCRMA (Center for Computer Research in Music and Acoustics)
+at Stanford University.;
+#X text 238 247 De schuiver verandert de helderheid van de klank (door
+de mate waarin die klank gefilterd wordt).;
+#X text 241 300 Deze schuiver verandert de tijd waarin de snaar (na
+aangetokkeld te zijn) weer ophoudt met trillen.;
+#X text 301 419 Deze schuiver verandert de plaats waar de snaar aangetokkeld
+wordt.;
+#X text 22 483 Drie schuivers die de envelope van de luidsterkte veranderen:
+;
+#X text 262 358 Deze schuiver verandert de sensor positie bij het aanslaan
+van de snaar.;
+#X text 39 791 inlet 1 =;
+#X text 38 821 inlet 2 =;
+#X text 125 819 (event) ingang voor de velocity (luidsterkte) waarden.
+Om de synthesizer te doen spelen moet op deze ingang een positieve
+waarde binnenkomen!;
+#X text 127 791 (event) ingang voor de toonhoogte waarden (pitch);
+#X text 124 891 (audio) uitgang voor de geproduceerde klank van de
+synthesizer;

@@ -1,0 +1,21 @@
+1 test-1 0 0 0 () norm 0 0 35-pmprx1 35 () norm 0 0 35-pmprx2 75 ()
+norm 0 0 35-pmprx3 0 () norm 0 0 35-pmprx4 1 () norm 0 0 35-pmprx5
+0 () norm 0 0 35-pmprx6 1 () norm 0 0 35-pmprx7 0.5 () norm 0 0 35-pmprx8
+1 () norm 0 0 24-nvarx1 3 () norm 0 0 24-nvarx2 4 () norm 0 0 24-nvarx3
+0 () norm 0 0 24-nvarx4 0 () norm 0 0 7-txprx1 1 () norm 0 0 7-txprx2
+0 () norm 0 0 7-txprx3 2 () norm 0 0 7-txprx4 4 () norm 0 0 7-txprx5
+30 () norm 0 0 7-txprx6 5 () norm 0 0 7-txprx7 30 () norm 0 0 7-txprx8
+0 () norm 0 0 7-txprx9 0 () sym 0 0 1-grary1 /home/hans/Music/soundfonts/sfz-samples/Sonatina Symphonic Orchestra/Samples/Percussion/chimes-c4.wav
+() sym 0 0 1-grary2 kxpqwmk () norm 0 0 1-grarx1 1 () norm 0 0 1-grarx2
+96.4286 () norm 0 0 1-grarx3 53.4095 () norm 0 0 1-grarx4 0 () norm
+0 0 1-grarx5 150 () norm 0 0 1-grarx6 0.020202 () norm 0 0 1-grarx7
+100 () norm 0 0 1-grarx8 0.0252525 () norm 0 0 1-grarx9 65 () norm
+0 0 1-grarx10 0 () norm 0 0 1-grarx11 0.2 () norm 0 0 1-grarx12 0.2
+() norm 0 0 1-grarx13 0 () norm 0 0 1-grarx14 0 () norm 0 0 1-grarx15
+2.41732 () norm 0 0 1-grarx16 69 () norm 0 0 1-grarx17 0 () norm 0
+0 1-grarx18 0 () norm 0 0 3-ntorx1 0 () norm 0 0 3-ntorx2 0 () norm
+0 0 3-ntorx3 20 () norm 0 0 3-ntorx4 0 () norm 0 0 6-revrx1 83.4646
+() norm 0 0 6-revrx2 80 () norm 0 0 6-revrx3 5000 () norm 0 0 6-revrx4
+0 () norm 0 0 6-revrx5 1 () norm 0 0 66-soutrx1 100 () norm 0 0 66-soutrx2
+1 () norm 0 0 66-soutrx3 100 () norm 0 0 66-soutrx4 1 () norm 0 0 66-soutrx5
+0;

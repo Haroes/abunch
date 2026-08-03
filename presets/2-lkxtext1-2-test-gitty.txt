@@ -1,0 +1,12 @@
+1-mmbrxnoilop 70 1-mmbrburminthres 5 0;
+1-mmbrxnoilop 70 1-mmbrburminthres 5 0;
+1-mmbrxnoilop 70 1-mmbrburminthres 5 2;
+1-mmbrxnoilop 100 1-mmbrburminthres 15 3;
+1-mmbrxnoilop 70 1-mmbrburminthres 5 4;
+1-mmbrxnoilop 70 1-mmbrburminthres 5 0;
+1-mmbrxnoilop 70 1-mmbrburminthres 5 6;
+1-mmbrxnoilop 70 1-mmbrburminthres 5 0;
+1-mmbrxnoilop 70 1-mmbrburminthres 5 8;
+1-mmbrxnoilop 30 1-mmbrburminthres 1 9;
+1-mmbrxnoilop 70 1-mmbrburminthres 5 0;
+1-mmbrxnoilop 70 1-mmbrburminthres 5 11;

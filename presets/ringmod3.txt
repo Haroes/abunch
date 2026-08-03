@@ -1,0 +1,37 @@
+1 symbol 0 0 0 () norm 0 0 2-envrx1 0.1 () norm 0 0 2-envrx2 2.13669
+() norm 0 0 2-envrx3 0 () norm 0 0 2-envrx4 0 () norm 0 0 2-envrx5
+0 () norm 0 0 2-envrx6 603.937 () norm 0 0 2-envrx7 0 () norm 0 0 2-envrx8
+0 () norm 0 0 2-envrx9 0 () norm 0 0 1-envrx1 0.1 () norm 0 0 1-envrx2
+2.53984 () norm 0 0 1-envrx3 0 () norm 0 0 1-envrx4 0 () norm 0 0 1-envrx5
+0 () norm 0 0 1-envrx6 808.661 () norm 0 0 1-envrx7 7 () norm 0 0 1-envrx8
+0 () norm 0 0 1-envrx9 0 () norm 0 0 1-revrx1 100 () norm 0 0 1-revrx2
+91.0236 () norm 0 0 1-revrx3 4999.98 () norm 0 0 1-revrx4 28 () norm
+0 0 1-clorx1 210.529 () norm 0 0 2-seqrx1 0 () norm 0 0 2-seqrx2 127
+() norm 0 0 2-seqrx3 0 () norm 0 0 2-seqrx4 0 () norm 0 0 2-seqrx5
+127 () norm 0 0 2-seqrx6 0 () norm 0 0 2-seqrx7 0 () norm 0 0 2-seqrx8
+0 () norm 0 0 2-seqrx9 127 () norm 0 0 2-seqrx10 0 () norm 0 0 2-seqrx11
+127 () norm 0 0 2-seqrx12 0 () norm 0 0 2-seqrx13 127 () norm 0 0 2-seqrx14
+0 () norm 0 0 2-seqrx15 0 () norm 0 0 2-seqrx16 127 () norm 0 0 2-seqrx17
+60.008 () norm 0 0 2-seqrx18 1 () norm 0 0 2-seqrx19 0 () norm 0 0
+2-seqrx20 16 () norm 0 0 2-seqrx21 0 () norm 0 0 1-seqrx1 127 () norm
+0 0 1-seqrx2 0 () norm 0 0 1-seqrx3 0 () norm 0 0 1-seqrx4 127 () norm
+0 0 1-seqrx5 0 () norm 0 0 1-seqrx6 0 () norm 0 0 1-seqrx7 0 () norm
+0 0 1-seqrx8 127 () norm 0 0 1-seqrx9 0 () norm 0 0 1-seqrx10 0 () norm
+0 0 1-seqrx11 0 () norm 0 0 1-seqrx12 127 () norm 0 0 1-seqrx13 0 ()
+norm 0 0 1-seqrx14 127 () norm 0 0 1-seqrx15 0 () norm 0 0 1-seqrx16
+127 () norm 0 0 1-seqrx17 160.302 () norm 0 0 1-seqrx18 1 () norm 0
+0 1-seqrx19 0 () norm 0 0 1-seqrx20 16 () norm 0 0 1-seqrx21 0 () norm
+0 0 6-wavrx1 0 () norm 0 0 6-wavrx2 0 () norm 0 0 6-wavrx3 85 () norm
+0 0 6-wavrx4 0.889764 () norm 0 0 6-wavrx5 0 () norm 0 0 5-wavrx1 0
+() norm 0 0 5-wavrx2 0 () norm 0 0 5-wavrx3 73 () norm 0 0 5-wavrx4
+0.464567 () norm 0 0 5-wavrx5 0 () norm 0 0 4-wavrx1 0 () norm 0 0
+4-wavrx2 1 () norm 0 0 4-wavrx3 61 () norm 0 0 4-wavrx4 0.433071 ()
+norm 0 0 4-wavrx5 0 () norm 0 0 3-wavrx1 0 () norm 0 0 3-wavrx2 1 ()
+norm 0 0 3-wavrx3 56 () norm 0 0 3-wavrx4 0.566929 () norm 0 0 3-wavrx5
+0 () norm 0 0 2-wavrx1 0 () norm 0 0 2-wavrx2 1 () norm 0 0 2-wavrx3
+49 () norm 0 0 2-wavrx4 0.496063 () norm 0 0 2-wavrx5 0 () sym 0 0
+1-plfry1 rhapso.wav ()
+sym 0 0 1-plfry2 kxpqwmk () sym 0 0 1-plfry3 kxpqwmk () norm 0 0 1-plfrx1
+1 () norm 0 0 1-plfrx2 0.237795 () norm 0 0 1-plfrx3 0 () norm 0 0
+1-wavrx1 0 () norm 0 0 1-wavrx2 1 () norm 0 0 1-wavrx3 37 () norm 0
+0 1-wavrx4 0.622047 () norm 0 0 1-wavrx5 0;

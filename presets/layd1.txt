@@ -1,0 +1,75 @@
+1 symbol 0 0 0 () norm 0 0 6-ldlrx1 1600 () norm 0 0 6-ldlrx2 0 ()
+norm 0 0 6-ldlrx3 0 () norm 0 0 6-ldlrx4 0 () norm 0 0 6-ldlrx5 15
+() norm 0 0 6-ldlrx6 0 () norm 0 0 5-ldlrx1 1200 () norm 0 0 5-ldlrx2
+0 () norm 0 0 5-ldlrx3 0 () norm 0 0 5-ldlrx4 0 () norm 0 0 5-ldlrx5
+15 () norm 0 0 5-ldlrx6 0 () norm 0 0 4-ldlrx1 200 () norm 0 0 4-ldlrx2
+0 () norm 0 0 4-ldlrx3 0 () norm 0 0 4-ldlrx4 0.874016 () norm 0 0
+4-ldlrx5 15 () norm 0 0 4-ldlrx6 1 () norm 0 0 2-ldlrx1 533.071 ()
+norm 0 0 2-ldlrx2 0 () norm 0 0 2-ldlrx3 0 () norm 0 0 2-ldlrx4 0 ()
+norm 0 0 2-ldlrx5 15 () norm 0 0 2-ldlrx6 0 () norm 0 0 3-ldlrx1 300
+() norm 0 0 3-ldlrx2 0 () norm 0 0 3-ldlrx3 0 () norm 0 0 3-ldlrx4
+0.771654 () norm 0 0 3-ldlrx5 15 () norm 0 0 3-ldlrx6 1 () norm 0 0
+1-ldlrx1 400 () norm 0 0 1-ldlrx2 0 () norm 0 0 1-ldlrx3 0 () norm
+0 0 1-ldlrx4 0.716535 () norm 0 0 1-ldlrx5 15 () norm 0 0 1-ldlrx6
+1 () norm 0 0 1-soutrx1 100 () norm 0 0 1-soutrx2 1 () norm 0 0 1-soutrx3
+100 () norm 0 0 1-soutrx4 1;
+2 symbol 0 0 0 () norm 0 0 6-ldlrx1 1600 () norm 0 0 6-ldlrx2 0 ()
+norm 0 0 6-ldlrx3 0 () norm 0 0 6-ldlrx4 0 () norm 0 0 6-ldlrx5 15
+() norm 0 0 6-ldlrx6 0 () norm 0 0 5-ldlrx1 1200 () norm 0 0 5-ldlrx2
+0 () norm 0 0 5-ldlrx3 0 () norm 0 0 5-ldlrx4 0 () norm 0 0 5-ldlrx5
+15 () norm 0 0 5-ldlrx6 0 () norm 0 0 4-ldlrx1 200 () norm 0 0 4-ldlrx2
+0 () norm 0 0 4-ldlrx3 0 () norm 0 0 4-ldlrx4 0.874016 () norm 0 0
+4-ldlrx5 15 () norm 0 0 4-ldlrx6 1 () norm 0 0 2-ldlrx1 533.071 ()
+norm 0 0 2-ldlrx2 0 () norm 0 0 2-ldlrx3 0 () norm 0 0 2-ldlrx4 0.716535
+() norm 0 0 2-ldlrx5 15 () norm 0 0 2-ldlrx6 1 () norm 0 0 3-ldlrx1
+300 () norm 0 0 3-ldlrx2 0 () norm 0 0 3-ldlrx3 0 () norm 0 0 3-ldlrx4
+0.771654 () norm 0 0 3-ldlrx5 15 () norm 0 0 3-ldlrx6 1 () norm 0 0
+1-ldlrx1 266.142 () norm 0 0 1-ldlrx2 0 () norm 0 0 1-ldlrx3 0 () norm
+0 0 1-ldlrx4 0.716535 () norm 0 0 1-ldlrx5 15 () norm 0 0 1-ldlrx6
+1 () norm 0 0 1-soutrx1 100 () norm 0 0 1-soutrx2 1 () norm 0 0 1-soutrx3
+100 () norm 0 0 1-soutrx4 1;
+3 symbol 0 0 0 () norm 0 0 6-ldlrx1 1600 () norm 0 0 6-ldlrx2 0 ()
+norm 0 0 6-ldlrx3 0 () norm 0 0 6-ldlrx4 0.76378 () norm 0 0 6-ldlrx5
+15 () norm 0 0 6-ldlrx6 1 () norm 0 0 5-ldlrx1 1200 () norm 0 0 5-ldlrx2
+0 () norm 0 0 5-ldlrx3 0 () norm 0 0 5-ldlrx4 0.755906 () norm 0 0
+5-ldlrx5 15 () norm 0 0 5-ldlrx6 1 () norm 0 0 4-ldlrx1 0 () norm 0
+0 4-ldlrx2 0 () norm 0 0 4-ldlrx3 0 () norm 0 0 4-ldlrx4 0 () norm
+0 0 4-ldlrx5 15 () norm 0 0 4-ldlrx6 0 () norm 0 0 2-ldlrx1 533.071
+() norm 0 0 2-ldlrx2 0 () norm 0 0 2-ldlrx3 0 () norm 0 0 2-ldlrx4
+0.716535 () norm 0 0 2-ldlrx5 15 () norm 0 0 2-ldlrx6 1 () norm 0 0
+3-ldlrx1 157.48 () norm 0 0 3-ldlrx2 0 () norm 0 0 3-ldlrx3 0 () norm
+0 0 3-ldlrx4 0 () norm 0 0 3-ldlrx5 15 () norm 0 0 3-ldlrx6 0 () norm
+0 0 1-ldlrx1 266.142 () norm 0 0 1-ldlrx2 0 () norm 0 0 1-ldlrx3 0
+() norm 0 0 1-ldlrx4 0.716535 () norm 0 0 1-ldlrx5 15 () norm 0 0 1-ldlrx6
+1 () norm 0 0 1-soutrx1 100 () norm 0 0 1-soutrx2 1 () norm 0 0 1-soutrx3
+100 () norm 0 0 1-soutrx4 1;
+4 symbol 0 0 0 () norm 0 0 6-ldlrx1 1600 () norm 0 0 6-ldlrx2 0 ()
+norm 0 0 6-ldlrx3 0 () norm 0 0 6-ldlrx4 0 () norm 0 0 6-ldlrx5 15
+() norm 0 0 6-ldlrx6 0 () norm 0 0 5-ldlrx1 1200 () norm 0 0 5-ldlrx2
+0 () norm 0 0 5-ldlrx3 0 () norm 0 0 5-ldlrx4 0 () norm 0 0 5-ldlrx5
+15 () norm 0 0 5-ldlrx6 0 () norm 0 0 4-ldlrx1 200 () norm 0 0 4-ldlrx2
+0 () norm 0 0 4-ldlrx3 0 () norm 0 0 4-ldlrx4 0 () norm 0 0 4-ldlrx5
+15 () norm 0 0 4-ldlrx6 0 () norm 0 0 2-ldlrx1 533.071 () norm 0 0
+2-ldlrx2 0 () norm 0 0 2-ldlrx3 0 () norm 0 0 2-ldlrx4 0.716535 ()
+norm 0 0 2-ldlrx5 15 () norm 0 0 2-ldlrx6 1 () norm 0 0 3-ldlrx1 800
+() norm 0 0 3-ldlrx2 0 () norm 0 0 3-ldlrx3 0 () norm 0 0 3-ldlrx4
+0 () norm 0 0 3-ldlrx5 15 () norm 0 0 3-ldlrx6 0 () norm 0 0 1-ldlrx1
+266.142 () norm 0 0 1-ldlrx2 0 () norm 0 0 1-ldlrx3 0 () norm 0 0 1-ldlrx4
+0.716535 () norm 0 0 1-ldlrx5 15 () norm 0 0 1-ldlrx6 1 () norm 0 0
+1-soutrx1 100 () norm 0 0 1-soutrx2 1 () norm 0 0 1-soutrx3 100 ()
+norm 0 0 1-soutrx4 1;
+5 symbol 0 0 0 () norm 0 0 6-ldlrx1 1600 () norm 0 0 6-ldlrx2 0 ()
+norm 0 0 6-ldlrx3 0 () norm 0 0 6-ldlrx4 0 () norm 0 0 6-ldlrx5 15
+() norm 0 0 6-ldlrx6 0 () norm 0 0 5-ldlrx1 1200 () norm 0 0 5-ldlrx2
+0 () norm 0 0 5-ldlrx3 0 () norm 0 0 5-ldlrx4 0 () norm 0 0 5-ldlrx5
+15 () norm 0 0 5-ldlrx6 0 () norm 0 0 4-ldlrx1 200 () norm 0 0 4-ldlrx2
+0 () norm 0 0 4-ldlrx3 0 () norm 0 0 4-ldlrx4 0.748031 () norm 0 0
+4-ldlrx5 15 () norm 0 0 4-ldlrx6 1 () norm 0 0 2-ldlrx1 400 () norm
+0 0 2-ldlrx2 0.574803 () norm 0 0 2-ldlrx3 0 () norm 0 0 2-ldlrx4 0.716535
+() norm 0 0 2-ldlrx5 15 () norm 0 0 2-ldlrx6 1 () norm 0 0 3-ldlrx1
+800 () norm 0 0 3-ldlrx2 0 () norm 0 0 3-ldlrx3 0 () norm 0 0 3-ldlrx4
+0.708661 () norm 0 0 3-ldlrx5 15 () norm 0 0 3-ldlrx6 1 () norm 0 0
+1-ldlrx1 400 () norm 0 0 1-ldlrx2 0.582677 () norm 0 0 1-ldlrx3 0 ()
+norm 0 0 1-ldlrx4 0.716535 () norm 0 0 1-ldlrx5 15 () norm 0 0 1-ldlrx6
+1 () norm 0 0 1-soutrx1 100 () norm 0 0 1-soutrx2 1 () norm 0 0 1-soutrx3
+100 () norm 0 0 1-soutrx4 1;

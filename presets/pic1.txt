@@ -1,0 +1,5 @@
+1 symbol 0 0 0 () norm 0 0 1-panrx1 0.448819 () norm 0 0 1-soutrx1
+100 () norm 0 0 1-soutrx2 1 () norm 0 0 1-soutrx3 100 () norm 0 0 1-soutrx4
+1 () sym 0 0 1-plfry1 C:/Program Files/pd/patch/own/voice.wav () sym
+0 0 1-plfry2 kxpqwmk () sym 0 0 1-plfry3 kxpqwmk () norm 0 0 1-plfrx1
+0 () norm 0 0 1-plfrx2 0.6 () norm 0 0 1-plfrx3 0;

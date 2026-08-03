@@ -1,0 +1,48 @@
+#N canvas 718 121 745 770 12;
+#X obj 274 83 presets pex 1;
+#X obj 272 251 presets tex 2;
+#X obj 47 175 grain-sample 1 1;
+#X obj 41 389 sound-out 1;
+#X obj 39 108 timeline 1 1;
+#X obj 118 263 random-walk 1 2;
+#X obj 117 298 scales 1 2;
+#X obj 117 331 cross-fm 1 2;
+#X text 18 78 First preset group with argument 1;
+#X text 435 80 Open preset 1 for group 1;
+#X text 13 233 Second preset group with argument 2;
+#X text 429 248 Open preset 1 for group 2;
+#X text 435 281 And click on on/off in [random-walk];
+#X text 438 106 And click on start in [timeline];
+#X text 147 17 You can use two simultaneous (independent) preset systems
+by adding a second argument (number) to the abunch objects and [presets].
+;
+#X text 33 624 The sends and receives within abunch objects are not
+(dis)abled by the presets object (and the second argument). Example
+(sending a value to the in [random-walk 1 2]):, f 92;
+#X msg 150 676 100;
+#X msg 190 676 120;
+#X obj 162 717 s 1-rnwrto;
+#X obj 21 418 random-walk 12;
+#X obj 539 453 presets mex;
+#X text 143 395 -> Abunch objects without a second argument: these
+are not saved in preset group 1 or 2 (see futher: they are saved/opened
+by [presets mex], f 80;
+#X text 31 449 If you don't provide a second argument it is 0 by default.
+This means that if you have a third [presets] object (example: [presets
+mex]) the second argument of this object is by default 0 and this also
+applies to the other (abunch) objects in this patch like [sound-out
+1] and [random-walk 12]. This means that all these abunch objects without
+2nd argument are saved and opened by [presets mex], f 68;
+#X text 34 580 -------------------------------------------------------------------------------------
+, f 87;
+#X connect 2 0 3 0;
+#X connect 2 0 3 1;
+#X connect 4 0 2 5;
+#X connect 5 0 6 0;
+#X connect 5 1 6 1;
+#X connect 6 0 7 0;
+#X connect 6 1 7 1;
+#X connect 7 0 3 0;
+#X connect 7 0 3 1;
+#X connect 16 0 18 0;
+#X connect 17 0 18 0;

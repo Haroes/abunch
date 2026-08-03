@@ -1,0 +1,15 @@
+1 allzero 0 0 0 () norm 0 0 2-kytrx1 0 () norm 0 0 2-kytrx2 0 () norm
+0 0 2-kytrx3 0 () norm 0 0 2-kytrx4 0 () norm 0 0 2-kytrx5 0 () norm
+0 0 2-kytrx6 0 () norm 0 0 2-kytrx7 0 () norm 0 0 2-kytrx8 0 () norm
+0 0 2-kytrx9 0 () norm 0 0 2-kytrx10 0 () norm 0 0 2-kytrx11 0 () norm
+0 0 2-kytrx12 0 () norm 0 0 2-kytrx13 0;
+2 allhigh 0 0 0 () norm 0 0 2-kytrx1 1 () norm 0 0 2-kytrx2 500 ()
+norm 0 0 2-kytrx3 1 () norm 0 0 2-kytrx4 1 () norm 0 0 2-kytrx5 111
+() norm 0 0 2-kytrx6 123 () norm 0 0 2-kytrx7 100 () norm 0 0 2-kytrx8
+51 () norm 0 0 2-kytrx9 10000 () norm 0 0 2-kytrx10 1 () norm 0 0 2-kytrx11
+1 () norm 0 0 2-kytrx12 0.06 () norm 0 0 2-kytrx13 1;
+3 updown 0 0 0 () norm 0 0 2-kytrx1 0.826772 () norm 0 0 2-kytrx2 1
+() norm 0 0 2-kytrx3 1 () norm 0 0 2-kytrx4 0.75 () norm 0 0 2-kytrx5
+3 () norm 0 0 2-kytrx6 103 () norm 0 0 2-kytrx7 47 () norm 0 0 2-kytrx8
+108 () norm 0 0 2-kytrx9 0 () norm 0 0 2-kytrx10 1 () norm 0 0 2-kytrx11
+0 () norm 0 0 2-kytrx12 100 () norm 0 0 2-kytrx13 0;

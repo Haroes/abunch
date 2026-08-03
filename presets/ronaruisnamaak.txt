@@ -1,0 +1,14 @@
+1 ruiss 0 0 0 () sym 0 0 68-plfry1 /home/hans/Music/abunch/ruis-main.wav
+() sym 0 0 68-plfry2 kxpqwmk () sym 0 0 68-plfry3 kxpqwmk () norm 0
+0 68-plfrx1 0 () norm 0 0 68-plfrx2 1 () norm 0 0 68-plfrx3 65 () norm
+0 0 67-panrx1 0.708661 () norm 0 0 66-panrx1 0.283465 () norm 0 0 66-revrx1
+80.0945 () norm 0 0 66-revrx2 95.8661 () norm 0 0 66-revrx3 5000 ()
+norm 0 0 66-revrx4 113 () norm 0 0 66-revrx5 1 () norm 0 0 1-spcrx1
+100 () norm 0 0 1-spcrx2 791.367 () norm 0 0 1-spcrx3 0 () norm 0 0
+101-soutrx1 100 () norm 0 0 101-soutrx2 1 () norm 0 0 101-soutrx3 100
+() norm 0 0 101-soutrx4 1 () norm 0 0 101-soutrx5 0 () sym 0 0 101-plfry1
+/home/hans/Music/tunes/rona-archives/hans-archives/main-soundtrack/grainnoise-hi_R-stable.wav
+() sym 0 0 101-plfry2 kxpqwmk () sym 0 0 101-plfry3 kxpqwmk () norm
+0 0 101-plfrx1 1 () norm 0 0 101-plfrx2 0 () norm 0 0 101-plfrx3 0
+() norm 0 0 1-soutrx1 100 () norm 0 0 1-soutrx2 1 () norm 0 0 1-soutrx3
+100 () norm 0 0 1-soutrx4 1 () norm 0 0 1-soutrx5 0;

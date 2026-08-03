@@ -1,0 +1,16 @@
+1 symbol 0 0 0 () norm 0 0 2-pshrx1 6 () norm 0 0 2-pshrx2 0 () norm
+0 0 1-revrx1 98.4252 () norm 0 0 1-revrx2 83.7402 () norm 0 0 1-revrx3
+4999.98 () norm 0 0 1-revrx4 112 () norm 0 0 1-revrx5 1 () norm 0 0
+1-parrrx1 150.021 () norm 0 0 1-parrrx2 0 () norm 0 0 1-parrrx3 1 ()
+norm 0 0 1-parrrx4 34 () norm 0 0 1-parrrx5 1 () norm 0 0 1-parrrx6
+0 () norm 0 0 1-parrrx7 127 () arr 0 0 1-parrray1 0 1 3 4 6 7 6 4 3
+1 6 9 10 12 10 9 6 4 3 0 -2 0 -4 0 -4 -2 0 1 4 1 0 6 12 6 () norm 0
+0 1-abcrx1 0 () norm 0 0 1-abcrx2 23 () norm 0 0 1-abcrx3 9.6378 ()
+norm 0 0 1-abcrx4 0 () norm 0 0 1-abcrx5 1 () norm 0 0 1-abcrx6 60.008
+() norm 0 0 1-abcrx7 0 () norm 0 0 1-abcrx8 0 () norm 0 0 1-abcrx9
+0.6 () norm 0 0 1-abcrx10 0 () norm 0 0 1-abcrx11 0 () norm 0 0 1-abcrx12
+127 () norm 0 0 1-pshrx1 -18 () norm 0 0 1-pshrx2 0 () norm 0 0 1-delrx1
+6.45669 () norm 0 0 1-delrx2 0 () norm 0 0 1-delrx3 0 () norm 0 0 1-delrx4
+1 () norm 0 0 1-delrx5 0 () norm 0 0 1-delrx6 1 () norm 0 0 5-soutrx1
+100 () norm 0 0 5-soutrx2 1 () norm 0 0 5-soutrx3 100 () norm 0 0 5-soutrx4
+1;

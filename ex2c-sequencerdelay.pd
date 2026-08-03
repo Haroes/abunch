@@ -1,0 +1,22 @@
+#N canvas 231 71 569 467 12;
+#X obj 239 136 sequencer 2;
+#X obj 239 170 play-sample 2;
+#X obj 240 214 simple-delay 1;
+#X obj 36 145 presets ex2c;
+#X obj 232 253 sound-out 1;
+#X text 63 296 <1> In 'presets' number op 1 zetten en 'open_preset'
+klikken \, er is maar 1 preset in dit voorbeeld;
+#X text 63 356 <3> in play-sample ev. tijdens afspelen transpose_play_sample
+veranderen;
+#X text 66 398 <4> Je kan ook een andere sample gebruiken door in play-sample
+2 met open_file een andere geluidsfile (wav of aif) te kiezen;
+#X text 38 13 Een sequencer doet samples in een bepaald ritme met afspelen.
+De samples krijgen ook een delay effect.;
+#X text 31 53 (Het tempo van de sequencer en de lengte van de delay
+zijn in dit voorbeeld op elkaar afgesteld);
+#X text 64 332 <2> 'sequencer 2' openen en op de knop 'start/reset'
+klikken;
+#X connect 0 0 1 0;
+#X connect 1 0 2 0;
+#X connect 2 0 4 1;
+#X connect 2 0 4 0;

@@ -1,0 +1,53 @@
+1 in1-test 0 0 0 () norm 0 0 6-soutrx1 100 () norm 0 0 6-soutrx2 1
+() norm 0 0 6-soutrx3 100 () norm 0 0 6-soutrx4 1 () norm 0 0 6-soutrx5
+0 () norm 0 0 1-seqrx1 127 () norm 0 0 1-seqrx2 0 () norm 0 0 1-seqrx3
+0 () norm 0 0 1-seqrx4 0 () norm 0 0 1-seqrx5 127 () norm 0 0 1-seqrx6
+0 () norm 0 0 1-seqrx7 0 () norm 0 0 1-seqrx8 0 () norm 0 0 1-seqrx9
+127 () norm 0 0 1-seqrx10 0 () norm 0 0 1-seqrx11 0 () norm 0 0 1-seqrx12
+0 () norm 0 0 1-seqrx13 0 () norm 0 0 1-seqrx14 0 () norm 0 0 1-seqrx15
+127 () norm 0 0 1-seqrx16 0 () norm 0 0 1-seqrx17 182.447 () norm 0
+0 1-seqrx18 0 () norm 0 0 1-seqrx19 0 () norm 0 0 1-seqrx20 16 () norm
+0 0 1-seqrx21 0.267717 () sym 0 0 2100-p8nry1 kxpqwmk () sym 0 0 2100-p8nry2
+kxpqwmk () sym 0 0 2100-p8nry3 kxpqwmk () sym 0 0 2100-p8nry4 kxpqwmk
+() sym 0 0 2100-p8nry5 kxpqwmk () sym 0 0 2100-p8nry6 kxpqwmk () sym
+0 0 2100-p8nry7 kxpqwmk () sym 0 0 2100-p8nry8 kxpqwmk () sym 0 0 2100-p8nry9
+kxpqwmk () sym 0 0 2100-p8nry10 kxpqwmk () sym 0 0 2100-p8nry11 kxpqwmk
+() sym 0 0 2100-p8nry12 kxpqwmk () norm 0 0 2100-p8nrx1 0 () norm 0
+0 2100-p8nrx2 0 () norm 0 0 2100-p8nrx3 0 () norm 0 0 2100-p8nrx4 0
+() norm 0 0 2100-p8nrx5 0.84252 () norm 0 0 2100-p8nrx6 0 () norm 0
+0 2100-p8nrx7 0 () norm 0 0 2100-p8nrx8 0 () norm 0 0 2100-p8nrx9 0
+() norm 0 0 2100-p8nrx10 0 () norm 0 0 2100-p8nrx11 0 () norm 0 0 2100-p8nrx12
+0 () norm 0 0 2100-p8nrx13 0.111111 () norm 0 0 2100-p8nrx14 0.5 ()
+norm 0 0 2100-p8nrx15 0.5 () norm 0 0 2100-p8nrx16 0.5 () norm 0 0
+2100-p8nrx17 0.5 () norm 0 0 2100-p8nrx18 0.5 () norm 0 0 2100-p8nrx19
+0.5 () norm 0 0 2100-p8nrx20 0.5 () norm 0 0 2100-p8nrx21 0 () norm
+0 0 2100-p8nrx22 0 () norm 0 0 2100-p8nrx23 0 () norm 0 0 2100-p8nrx24
+0 () norm 0 0 2100-p8nrx25 0 () norm 0 0 2100-p8nrx26 0 () norm 0 0
+2100-p8nrx27 0 () norm 0 0 2100-p8nrx28 0 () sym 0 0 2139-samry1  ()
+sym 0 0 2139-samry2 kxpqwmk () sym 0 0 2139-samry3 kxpqwmk () norm
+0 0 2139-samrx1 0 () norm 0 0 2139-samrx2 0 () norm 0 0 2139-samrx3
+0.95 () norm 0 0 2139-samrx4 0 () norm 0 0 2139-samrx5 0 () norm 0
+0 2139-samrx6 0 () norm 0 0 2139-samrx7 0 () norm 0 0 2139-samrx8 0
+() sym 0 0 2135-samry1 /home/hans/Music/soundfonts/sfz-samples/Discord-SFZ-GM-Bank-master/234372__seidhepriest__castagnette-plastic-2.wav
+() sym 0 0 2135-samry2 kxpqwmk () sym 0 0 2135-samry3 kxpqwmk () norm
+0 0 2135-samrx1 0 () norm 0 0 2135-samrx2 0 () norm 0 0 2135-samrx3
+0.95 () norm 0 0 2135-samrx4 0 () norm 0 0 2135-samrx5 0 () norm 0
+0 2135-samrx6 0 () norm 0 0 2135-samrx7 0 () norm 0 0 2135-samrx8 0
+() sym 0 0 1-fakry1 234372__seidhepriest__castagnette-plastic-2.wav
+() sym 0 0 1-fakry2 kxpqwmk () sym 0 0 1-fakry3 kxpqwmk () sym 0 0
+1-fakry4 kxpqwmk () sym 0 0 1-fakry5 kxpqwmk () sym 0 0 1-fakry6 kxpqwmk
+() sym 0 0 1-fakry7 kxpqwmk () sym 0 0 1-fakry8 kxpqwmk () sym 0 0
+1-fakry9 kxpqwmk () sym 0 0 1-fakry10 kxpqwmk () sym 0 0 1-fakry11
+kxpqwmk () sym 0 0 1-fakry12 kxpqwmk () norm 0 0 1-fakrx1 0 () norm
+0 0 1-fakrx2 0 () norm 0 0 1-fakrx3 0 () norm 0 0 1-fakrx4 0 () norm
+0 0 1-fakrx5 0 () norm 0 0 1-fakrx6 0 () norm 0 0 1-fakrx7 0 () norm
+0 0 1-fakrx8 0 () norm 0 0 1-fakrx9 0 () norm 0 0 1-fakrx10 0 () norm
+0 0 1-fakrx11 0 () norm 0 0 1-fakrx12 0 () norm 0 0 1-fakrx13 0 ()
+norm 0 0 1-fakrx14 0 () norm 0 0 1-fakrx15 0 () norm 0 0 1-fakrx16
+0 () norm 0 0 1-fakrx17 0.84252 () norm 0 0 1-fakrx18 0 () norm 0 0
+1-fakrx19 0 () norm 0 0 1-fakrx20 0 () norm 0 0 1-fakrx21 0 () norm
+0 0 1-fakrx22 0 () norm 0 0 1-fakrx23 0 () norm 0 0 1-fakrx24 0 ()
+norm 0 0 1-fakrx25 0 () norm 0 0 1-fakrx26 0 () norm 0 0 1-fakrx27
+0 () norm 0 0 1-fakrx28 0 () norm 0 0 1-fakrx29 1 () norm 0 0 1-fakrx30
+0 () norm 0 0 1-fakrx31 0 () norm 0 0 1-fakrx32 0.111111 () norm 0
+0 1-fakrx33 0.111111;

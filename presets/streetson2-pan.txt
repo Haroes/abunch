@@ -1,0 +1,8 @@
+1 left 0 0 0 () norm 0 0 57-panrx1 0.496063 () norm 0 0 56-panrx1 0.724409
+() norm 0 0 55-panrx1 0.574803 () norm 0 0 54-panrx1 0.307087 () norm
+0 0 53-panrx1 0.0866142 () norm 0 0 52-panrx1 0.259843 () norm 0 0
+51-panrx1 0.330709 () norm 0 0 50-panrx1 0.377953;
+2 right 0 0 0 () norm 0 0 57-panrx1 0.456693 () norm 0 0 56-panrx1
+0.275591 () norm 0 0 55-panrx1 0.433071 () norm 0 0 54-panrx1 0.692913
+() norm 0 0 53-panrx1 0.92126 () norm 0 0 52-panrx1 0.740157 () norm
+0 0 51-panrx1 0.669291 () norm 0 0 50-panrx1 0.622047;

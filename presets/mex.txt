@@ -1,0 +1,7 @@
+1 symbol 0 0 0 () norm 0 0 12-abcrx1 0 () norm 0 0 12-abcrx2 127 ()
+norm 0 0 12-abcrx3 12 () norm 0 0 12-abcrx4 0 () norm 0 0 12-abcrx5
+0 () norm 0 0 12-abcrx6 60 () norm 0 0 12-abcrx7 0 () norm 0 0 12-abcrx8
+0 () norm 0 0 12-abcrx9 0.6 () norm 0 0 12-abcrx10 0 () norm 0 0 12-abcrx11
+0 () norm 0 0 12-abcrx12 127 () norm 0 0 1-soutrx1 100 () norm 0 0
+1-soutrx2 1 () norm 0 0 1-soutrx3 100 () norm 0 0 1-soutrx4 1 () norm
+0 0 1-soutrx5 0;

@@ -1,0 +1,69 @@
+#N canvas 460 0 650 681 12;
+#X obj 43 879 cnv 15 400 30 empty empty !!!!! 160 14 0 14 -233017 -66577
+0;
+#X obj 37 579 cnv 15 400 30 empty empty inlet 160 14 0 14 -233017 -66577
+0;
+#X obj 43 80 cnv 15 400 30 empty empty panel 160 14 0 14 -233017 -66577
+0;
+#X text 82 614 (in- en uitgangen \, genummerd van links naar rechts)
+;
+#X text 45 803 outlet 1 =;
+#X text 47 650 inlet 1 =;
+#X text 47 18 'Scales' past de binnenkomende toonhoogte-waarden aan
+zodat die passen binnen een bepaalde toonaard of toonsysteem.;
+#X obj 34 152 nbx 5 14 -1e+037 1e+037 0 0 \$1-scaston \$1-scarton tonic
+0 -8 0 10 -262144 -1 -1 0 256;
+#X symbolatom 268 206 18 0 0 2 show: #1-scarshow -;
+#X obj 35 189 nbx 5 14 -1e+037 1e+037 0 0 \$1-scassca \$1-scarsca scale
+0 -8 0 10 -262144 -1 -1 0 256;
+#X text 117 146 Met 'tonic' kun je de grondtoon van de toonaard veranderen
+en met 'scale' kun je kiezen uit 24 vastgelegde toonsystemen. In;
+#X text 115 237 zie je dan de uiteindelijk gekozen toonaard verschijnen.
+;
+#X text 120 352 ingang scales;
+#X text 267 352 uitgang scales;
+#X text 308 369 c;
+#X text 309 395 d;
+#X text 310 423 e;
+#X text 310 446 f;
+#X text 309 471 g;
+#X text 310 501 a;
+#X text 156 369 c---------------->;
+#X text 155 381 cis-------------->;
+#X text 157 395 d---------------->;
+#X text 157 408 dis-------------->;
+#X text 158 423 e---------------->;
+#X text 158 446 f---------------->;
+#X text 159 459 fis-------------->;
+#X text 157 471 g---------------->;
+#X text 159 487 gis-------------->;
+#X text 158 501 a---------------->;
+#X text 160 514 ais-------------->;
+#X text 160 528 b---------------->;
+#X text 310 527 b;
+#X text 307 381 c;
+#X text 309 408 d;
+#X text 311 459 f;
+#X text 311 487 g;
+#X text 312 514 a;
+#X text 128 651 (event) ingang voor de toonhoogte (pitch) die aangepast
+moet worden (volgens het gekozen toonsysteem);
+#X text 128 762 (event) ingang om de numberbox 'scale' te controleren
+;
+#X text 132 803 (event) uitgang voor de aangepaste toonhoogte;
+#X text 45 827 outlet 2 =;
+#X text 132 827 (event) uitgang voor de luidsterkte (velocity);
+#N canvas 0 0 450 300 (subpatch) 0;
+#X coords 0 1 100 -1 500 260 1;
+#X restore 61 293 graph;
+#X text 68 296 In 'scales.pdf' in de abunch folder vind je een overzicht
+van alle 24 toonsystemen waaruit je kan kiezen. Bij toonaard 'major'
+en grondtoon C geeft dat als waarden:;
+#X text 43 698 inlet 2 =;
+#X text 45 761 inlet 3 =;
+#X text 43 926 De toonhoogtewaarden die op ingang 1 binnenkomen worden
+afgerond naar gehele getallen en worden daarna in de nieuwe toonaard
+gepast. Cijfers na de komma (kwartonen \, ...) gaan dus verloren.;
+#X text 128 699 (event) ingang om de numberbox 'tonic' te controleren
+(waarde 60 geeft waarde 0 in de number box 'tonic' \, 55 geeft -5 \,
+enz...);

@@ -1,0 +1,12 @@
+1 symbol 0 0 0 () norm 0 0 1-adxrx1 0.15748 () norm 0 0 4-soutrx1 100
+() norm 0 0 4-soutrx2 1 () norm 0 0 4-soutrx3 94.4882 () norm 0 0 4-soutrx4
+0 () norm 0 0 4-soutrx5 0 () norm 0 0 3-soutrx1 100 () norm 0 0 3-soutrx2
+1 () norm 0 0 3-soutrx3 56.6929 () norm 0 0 3-soutrx4 0 () norm 0 0
+3-soutrx5 0 () norm 0 0 2-pshrx1 4.7 () norm 0 0 2-pshrx2 0 () sym
+0 0 1-plfry1 kxpqwmk () sym 0 0 1-plfry2 kxpqwmk () sym 0 0 1-plfry3
+kxpqwmk () norm 0 0 1-plfrx1 0 () norm 0 0 1-plfrx2 0.6 () norm 0 0
+1-plfrx3 0 () norm 0 0 1-revrx1 100 () norm 0 0 1-revrx2 86.0236 ()
+norm 0 0 1-revrx3 5000 () norm 0 0 1-revrx4 82 () norm 0 0 1-revrx5
+1 () norm 0 0 1-soutrx1 100 () norm 0 0 1-soutrx2 1 () norm 0 0 1-soutrx3
+100 () norm 0 0 1-soutrx4 1 () norm 0 0 1-soutrx5 0 () norm 0 0 1-pshrx1
+16.7 () norm 0 0 1-pshrx2 0;

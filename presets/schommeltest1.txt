@@ -1,0 +1,37 @@
+1 symbol 0 0 0 () sym 0 0 4-dtzry1 kxpqwmk () sym 0 0 4-dtzry2 kxpqwmk
+() sym 0 0 4-dtzry3 kxpqwmk () sym 0 0 4-dtzry4 kxpqwmk () sym 0 0
+4-dtzry5 kxpqwmk () sym 0 0 4-dtzry6 kxpqwmk () sym 0 0 4-dtzry7 kxpqwmk
+() sym 0 0 4-dtzry8 kxpqwmk () sym 0 0 4-dtzry9 kxpqwmk () sym 0 0
+4-dtzry10 kxpqwmk () sym 0 0 4-dtzry11 kxpqwmk () sym 0 0 4-dtzry12
+kxpqwmk () sym 0 0 4-dtzry13 kxpqwmk () sym 0 0 4-dtzry14 kxpqwmk ()
+sym 0 0 4-dtzry15 kxpqwmk () sym 0 0 4-dtzry16 kxpqwmk () sym 0 0 4-dtzry17
+kxpqwmk () sym 0 0 4-dtzry18 kxpqwmk () sym 0 0 4-dtzry19 kxpqwmk ()
+sym 0 0 4-dtzry20 kxpqwmk () sym 0 0 4-dtzry21 kxpqwmk () sym 0 0 4-dtzry22
+kxpqwmk () sym 0 0 4-dtzry23 kxpqwmk () sym 0 0 4-dtzry24 kxpqwmk ()
+sym 0 0 4-dtzry25 kxpqwmk () sym 0 0 4-dtzry26 kxpqwmk () sym 0 0 4-dtzry27
+kxpqwmk () sym 0 0 4-dtzry28 kxpqwmk () sym 0 0 4-dtzry29 kxpqwmk ()
+sym 0 0 4-dtzry30 kxpqwmk () sym 0 0 4-dtzry31 kxpqwmk () sym 0 0 4-dtzry32
+kxpqwmk () norm 0 0 4-dtzrx1 0 () norm 0 0 4-dtzrx2 0 () arr 0 0 4-dtzray1
+() sym 0 0 4-plfry1 /home/hans/Music/kompositie/street-sonatas/schommelen/000-schommelen-bas.wav
+() sym 0 0 4-plfry2 kxpqwmk () sym 0 0 4-plfry3 kxpqwmk () norm 0 0
+4-plfrx1 0 () norm 0 0 4-plfrx2 1 () norm 0 0 4-plfrx3 0 () norm 0
+0 5-soutrx1 100 () norm 0 0 5-soutrx2 1 () norm 0 0 5-soutrx3 100 ()
+norm 0 0 5-soutrx4 1 () norm 0 0 5-soutrx5 0 () sym 0 0 1-dtzry1 kxpqwmk
+() sym 0 0 1-dtzry2 kxpqwmk () sym 0 0 1-dtzry3 kxpqwmk () sym 0 0
+1-dtzry4 kxpqwmk () sym 0 0 1-dtzry5 kxpqwmk () sym 0 0 1-dtzry6 kxpqwmk
+() sym 0 0 1-dtzry7 kxpqwmk () sym 0 0 1-dtzry8 kxpqwmk () sym 0 0
+1-dtzry9 kxpqwmk () sym 0 0 1-dtzry10 kxpqwmk () sym 0 0 1-dtzry11
+kxpqwmk () sym 0 0 1-dtzry12 kxpqwmk () sym 0 0 1-dtzry13 kxpqwmk ()
+sym 0 0 1-dtzry14 kxpqwmk () sym 0 0 1-dtzry15 kxpqwmk () sym 0 0 1-dtzry16
+kxpqwmk () sym 0 0 1-dtzry17 kxpqwmk () sym 0 0 1-dtzry18 kxpqwmk ()
+sym 0 0 1-dtzry19 kxpqwmk () sym 0 0 1-dtzry20 kxpqwmk () sym 0 0 1-dtzry21
+kxpqwmk () sym 0 0 1-dtzry22 kxpqwmk () sym 0 0 1-dtzry23 kxpqwmk ()
+sym 0 0 1-dtzry24 kxpqwmk () sym 0 0 1-dtzry25 kxpqwmk () sym 0 0 1-dtzry26
+kxpqwmk () sym 0 0 1-dtzry27 kxpqwmk () sym 0 0 1-dtzry28 kxpqwmk ()
+sym 0 0 1-dtzry29 kxpqwmk () sym 0 0 1-dtzry30 kxpqwmk () sym 0 0 1-dtzry31
+kxpqwmk () sym 0 0 1-dtzry32 kxpqwmk () norm 0 0 1-dtzrx1 94 () norm
+0 0 1-dtzrx2 0 () arr 0 0 1-dtzray1 () norm 0 0 7-ldlrx1 4251.97 ()
+norm 0 0 7-ldlrx2 0 () norm 0 0 7-ldlrx3 0 () norm 0 0 7-ldlrx4 0.858268
+() norm 0 0 7-ldlrx5 0 () norm 0 0 7-ldlrx6 1 () sym 0 0 3-plfry1 /home/hans/Music/kompositie/street-sonatas/schommelen/000-schommelen.wav
+() sym 0 0 3-plfry2 kxpqwmk () sym 0 0 3-plfry3 kxpqwmk () norm 0 0
+3-plfrx1 1 () norm 0 0 3-plfrx2 1 () norm 0 0 3-plfrx3 0;

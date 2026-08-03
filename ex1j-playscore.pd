@@ -1,0 +1,25 @@
+#N canvas 504 106 571 405 12;
+#X obj 241 121 8band-filter 1;
+#X obj 302 164 sound-out 1;
+#X obj 25 21 presets ex1j;
+#X obj 238 88 waves 1;
+#X obj 287 24 play-score 1;
+#X obj 384 120 syna-fm 1;
+#X text 30 258 Preset 1 openen en in play-score op 'start_pauze' klikken.
+De waarden van de text file in 'play-score' (scorefilter.txt) worden
+in deze preset naar de f1 \, f2 \, ... schuivers in '8band-filter'
+verstuurd. In preset 2 worden de waarden naar de receive 'pitch1' en
+'velo1' verstuurd.;
+#X text 30 212 Eenvoudig en kort voorbeeld van het 'play-score' object
+\, er zijn 2 presets.;
+#X obj 384 60 receive pitch1;
+#X obj 407 85 receive velo1;
+#X text 30 348 Meer info vind je in de help file van 'play-score' (rechtsklikken
+en help kiezen).;
+#X connect 0 0 1 0;
+#X connect 0 0 1 1;
+#X connect 3 0 0 0;
+#X connect 5 0 1 0;
+#X connect 5 0 1 1;
+#X connect 8 0 5 0;
+#X connect 9 0 5 1;

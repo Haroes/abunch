@@ -1,0 +1,90 @@
+#N canvas 331 16 671 737 12;
+#X obj 62 816 cnv 15 400 30 empty empty inlet 160 14 0 14 -233017 -66577
+0;
+#X obj 55 334 cnv 15 400 30 empty empty panel 160 14 0 14 -233017 -66577
+0;
+#X text 128 855 (genummerd van links naar rechts);
+#X obj 53 452 nbx 5 14 -60 60 0 0 empty empty shift_all 0 -8 0 10 -262144
+-1 -1 0 256;
+#X obj 60 605 nbx 5 14 -60 60 0 0 empty empty shift_upper 0 -8 0 10
+-262144 -1 -1 0 256;
+#X obj 57 531 nbx 5 14 -60 60 0 0 empty empty shift_lower 0 -8 0 10
+-262144 -1 -1 0 256;
+#X obj 58 393 tgl 15 0 empty empty on/off 17 7 0 10 -262144 -1 -1 0
+1;
+#X text 152 391 = schakelt de werking van het computer-toetsenbord
+aan of uit (uit = niets versturen naar de uitgang van dit object);
+#X text 152 447 = Hiermee kun je de waarden die uitgestuurd worden
+met een aantal halve tonen verhogen of verlagen (1 = halve toon);
+#X text 158 528 = Hiermee kun je de waarden van het onderste helft
+van het computertoetsenbord verhogen of verlagen (1 = halve toon);
+#X text 165 605 = Hiermee kun je de waarden van de bovenste helft van
+het computertoetsenbord verhogen of verlagen (1 = halve toon);
+#X text 64 887 outlet 1;
+#X text 61 944 outlet 2;
+#X text 146 888 = uitgang voor de waarden verstuurd vanuit het computer-keyboard
+(waarden tussen 0 en 127);
+#X text 151 944 = uitgang voor de velocity waarden (note-on telkens
+je een toets indrukt en note-off telkens je een toets loslaat). Omdat
+een computertoetsenbord niet gemaakt is om gevoelig te zijn voor de
+sterkte waarmee je een toets induwt is de velocity (luidsterkte) voor
+de note-on standaard ingesteld op waarde 90 (note-off is altijd 0 natuurlijk).
+;
+#X text 95 240 z = midi note 60 \, s = 61 \, ...;
+#X text 49 275 Een computer keyboard is eenstemmig \, dus niet proberen
+2 of 3 toetsen samen in te drukken!;
+#X obj 54 659 tgl 15 0 emmelon wcuaalon send_pitch_and_velocity 17
+7 0 8 -262144 -1 -1 0 1;
+#X text 267 657 = Als dit aangekruist staat \, worden toonhoogtes;
+#X text 148 678 (uitgang 1) en velocities (note-on en note-off - uitgang
+2) verstuurd. Omdat een computer toetsenbord niet gemaakt is om tonen
+aan te houden en niet gevoelig is voor de aanslagsterkte \, is de standaard
+velocity (voor note-on) waarde 90 en de duur 500 milliseconden. Dit
+laatste kan je veranderen als je op 'extra options' klikt en duration
+of note-on' verandert.;
+#X obj 357 161 vsl 18 50 0 127 0 0 xxxhh hhhxx u 5 60 0 10 -262144
+-262144 -1 0 1;
+#X obj 319 161 vsl 18 50 0 127 0 0 jbj bjb t 5 60 0 10 -262144 -262144
+-1 0 1;
+#X obj 338 161 vsl 18 50 0 127 0 0 bbb jjj y 5 60 0 10 -262144 -262144
+-1 0 1;
+#X obj 279 161 vsl 18 50 0 127 0 0 zuu uuz e 5 60 0 10 -262144 -262144
+-1 0 1;
+#X obj 299 161 vsl 18 50 0 127 0 0 sms msm r 5 60 0 10 -262144 -262144
+-1 0 1;
+#X obj 241 161 vsl 18 50 0 127 0 0 mtm tmt q 5 60 0 10 -262144 -262144
+-1 0 1;
+#X obj 260 161 vsl 18 50 0 127 0 0 aua uau w 5 60 0 10 -262144 -262144
+-1 0 1;
+#X obj 272 160 tgl 15 0 empty empty 3 2 -8 0 10 -1 -1 -1 0 1;
+#X obj 252 160 tgl 15 0 empty empty 2 2 -8 0 10 -1 -1 -1 0 1;
+#X obj 329 160 tgl 15 0 empty empty 6 2 -8 0 10 -1 -1 -1 0 1;
+#X obj 349 160 tgl 15 0 empty empty 7 2 -8 0 10 -1 -1 -1 0 1;
+#X obj 310 159 tgl 15 0 empty empty 5 2 -8 0 10 -1 -1 -1 0 1;
+#X obj 222 161 vsl 18 50 0 127 0 0 hihi ih m 5 60 0 10 -262144 -262144
+-1 0 1;
+#X obj 184 161 vsl 18 50 0 127 0 0 xbx bxb b 5 60 0 10 -262144 -262144
+-1 0 1;
+#X obj 203 161 vsl 18 50 0 127 0 0 qq hqh n 5 60 0 10 -262144 -262144
+-1 0 1;
+#X obj 145 161 vsl 18 50 0 127 0 0 teref feft c 5 60 0 10 -262144 -262144
+-1 0 1;
+#X obj 164 161 vsl 18 50 0 127 0 0 yuk kly v 5 60 0 10 -262144 -262144
+-1 0 1;
+#X obj 105 161 vsl 18 50 0 127 0 0 yuyu yuu z 5 60 0 10 -262144 -262144
+-1 0 1;
+#X obj 125 161 vsl 18 50 0 127 0 0 zza zaza x 5 60 0 10 -262144 -262144
+-1 0 1;
+#X obj 138 159 tgl 15 0 empty empty d 2 -8 0 10 -1 -1 -1 0 1;
+#X obj 116 159 tgl 15 0 empty empty s 2 -8 0 10 -1 -1 -1 0 1;
+#X obj 196 160 tgl 15 0 empty empty h 2 -8 0 10 -1 -1 -1 0 1;
+#X obj 216 159 tgl 15 0 empty empty j 2 -8 0 10 -1 -1 -1 0 1;
+#X obj 176 160 tgl 15 0 empty empty g 2 -8 0 10 -1 -1 -1 0 1;
+#X obj 376 161 vsl 18 50 0 127 0 0 qqqqtt ttttqq i 5 60 0 10 -262144
+-262144 -1 0 1;
+#X text 51 16 Dit object maakt het mogelijk om je qwerty computer keyboard
+als een zeer eenvoudig piano keyboard te gebruiken. De rij met nummers
+zijn de zwarte toetsen \, de rij met de letters 'q' \, 'w' \, ... zijn
+de witte toetsen. De rij met de letters 'a' \, 's' \, 'd' \, ... zijn
+opnieuw de zwarte toetsen maar nu een octaaf lager. De onderste rij
+is dan weer zoals de witte toetsen een octaaf lager.;

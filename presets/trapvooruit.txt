@@ -1,0 +1,25 @@
+1 symbol 0 0 0 () norm 0 0 6-soutrx1 93.7008 () norm 0 0 6-soutrx2
+0 () norm 0 0 6-soutrx3 92.9134 () norm 0 0 6-soutrx4 0 () norm 0 0
+4-revrx1 92.126 () norm 0 0 4-revrx2 78.3465 () norm 0 0 4-revrx3 638.583
+() norm 0 0 4-revrx4 0 () norm 0 0 4-revrx5 1 () norm 0 0 1-filrx1
+0 () norm 0 0 1-filrx2 0.0944882 () norm 0 0 1-filrx3 0.661417 () norm
+0 0 1-filrx4 0.88189 () norm 0 0 1-filrx5 0.913386 () norm 0 0 1-filrx6
+0.708661 () norm 0 0 1-filrx7 0.322835 () norm 0 0 1-filrx8 0.0393701
+() norm 0 0 1-filrx9 7.95827 () norm 0 0 1-filrx10 1 () sym 0 0 1-plfry1
+/home/hans/Music/kompositie/Glas2-postx/testopnames1-glas2/trap-vooruit-mono-R26_0255_1.wav
+() sym 0 0 1-plfry2 kxpqwmk () sym 0 0 1-plfry3 kxpqwmk () norm 0 0
+1-plfrx1 1 () norm 0 0 1-plfrx2 1 () norm 0 0 1-plfrx3 0 () norm 0
+0 1-soutrx1 100 () norm 0 0 1-soutrx2 0 () norm 0 0 1-soutrx3 100 ()
+norm 0 0 1-soutrx4 1;
+2 symbol 0 0 0 () norm 0 0 6-soutrx1 93.7008 () norm 0 0 6-soutrx2
+0 () norm 0 0 6-soutrx3 92.9134 () norm 0 0 6-soutrx4 0 () norm 0 0
+4-revrx1 92.126 () norm 0 0 4-revrx2 78.3465 () norm 0 0 4-revrx3 638.583
+() norm 0 0 4-revrx4 0 () norm 0 0 4-revrx5 1 () norm 0 0 1-filrx1
+0 () norm 0 0 1-filrx2 0 () norm 0 0 1-filrx3 0 () norm 0 0 1-filrx4
+0.251969 () norm 0 0 1-filrx5 0.377953 () norm 0 0 1-filrx6 0.496063
+() norm 0 0 1-filrx7 0.811024 () norm 0 0 1-filrx8 1 () norm 0 0 1-filrx9
+4.81496 () norm 0 0 1-filrx10 1 () sym 0 0 1-plfry1 /home/hans/Music/kompositie/Glas2-postx/testopnames1-glas2/trap-vooruit-mono-R26_0255_1.wav
+() sym 0 0 1-plfry2 kxpqwmk () sym 0 0 1-plfry3 kxpqwmk () norm 0 0
+1-plfrx1 1 () norm 0 0 1-plfrx2 1 () norm 0 0 1-plfrx3 0 () norm 0
+0 1-soutrx1 100 () norm 0 0 1-soutrx2 0 () norm 0 0 1-soutrx3 100 ()
+norm 0 0 1-soutrx4 1;

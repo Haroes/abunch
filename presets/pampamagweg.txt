@@ -1,0 +1,11 @@
+1 allzero 0 0 0 () norm 0 0 1-pmprx1 0 () norm 0 0 1-pmprx2 0 () norm
+0 0 1-pmprx3 0 () norm 0 0 1-pmprx4 0 () norm 0 0 1-pmprx5 0 () norm
+0 0 1-pmprx6 0 () norm 0 0 1-pmprx7 0 () norm 0 0 1-pmprx8 0;
+2 allmax 0 0 0 () norm 0 0 1-pmprx1 100 () norm 0 0 1-pmprx2 100 ()
+norm 0 0 1-pmprx3 24 () norm 0 0 1-pmprx4 24 () norm 0 0 1-pmprx5 24
+() norm 0 0 1-pmprx6 1 () norm 0 0 1-pmprx7 1 () norm 0 0 1-pmprx8
+1;
+3 rising 0 0 0 () norm 0 0 1-pmprx1 30 () norm 0 0 1-pmprx2 31 () norm
+0 0 1-pmprx3 1.23 () norm 0 0 1-pmprx4 0.02 () norm 0 0 1-pmprx5 4.56
+() norm 0 0 1-pmprx6 0 () norm 0 0 1-pmprx7 0.78 () norm 0 0 1-pmprx8
+1;

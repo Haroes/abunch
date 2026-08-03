@@ -1,0 +1,124 @@
+1 symbol 0 0 0 () sym 0 0 2-grsry1 slap.wav
+() sym 0 0 2-grsry2 kxpqwmk () sym 0 0 2-grsry3 kxpqwmk () norm 0 0
+2-grsrx1 150 () norm 0 0 2-grsrx2 150 () norm 0 0 2-grsrx3 89.9846
+() norm 0 0 2-grsrx4 0 () norm 0 0 2-grsrx5 19.9787 () norm 0 0 2-grsrx6
+0 () norm 0 0 2-grsrx7 40 () norm 0 0 2-grsrx8 0 () norm 0 0 2-grsrx9
+69 () norm 0 0 2-grsrx10 0 () norm 0 0 2-grsrx11 0.200011 () norm 0
+0 2-grsrx12 0.199981 () norm 0 0 2-grsrx13 69 () norm 0 0 2-grsrx14
+40.0208 () norm 0 0 2-grsrx15 40.001 () norm 0 0 2-grsrx16 90 () norm
+0 0 2-grsrx17 150.026 () norm 0 0 2-grsrx18 0.646465 () norm 0 0 2-grsrx19
+0 () norm 0 0 2-grsrx20 0.606061 () norm 0 0 2-grsrx21 0 () norm 0
+0 2-grsrx22 0 () norm 0 0 2-grsrx23 0 () norm 0 0 2-grsrx24 0 () norm
+0 0 2-grsrx25 0 () norm 0 0 2-grsrx26 0 () norm 0 0 2-grsrx27 0 ()
+norm 0 0 2-grsrx28 0 () norm 0 0 2-grsrx29 0 () norm 0 0 2-grsrx30
+0 () norm 0 0 1-azerx1 1 () norm 0 0 1-azerx2 24 () norm 0 0 1-azerx3
+0 () norm 0 0 1-azerx4 0 () norm 0 0 1-azerx5 1 () norm 0 0 1-azerx6
+500 () norm 0 0 1-soutrx1 100 () norm 0 0 1-soutrx2 1 () norm 0 0 1-soutrx3
+100 () norm 0 0 1-soutrx4 1 () sym 0 0 1-grsry1 slap.wav
+() sym 0 0 1-grsry2 kxpqwmk () sym 0 0 1-grsry3 kxpqwmk () norm 0 0
+1-grsrx1 27 () norm 0 0 1-grsrx2 462 () norm 0 0 1-grsrx3 49.5909 ()
+norm 0 0 1-grsrx4 0 () norm 0 0 1-grsrx5 62.9449 () norm 0 0 1-grsrx6
+0.0707071 () norm 0 0 1-grsrx7 11.6535 () norm 0 0 1-grsrx8 0.111111
+() norm 0 0 1-grsrx9 69 () norm 0 0 1-grsrx10 0 () norm 0 0 1-grsrx11
+0.3089 () norm 0 0 1-grsrx12 0.199981 () norm 0 0 1-grsrx13 66 () norm
+0 0 1-grsrx14 2.26818 () norm 0 0 1-grsrx15 36.1818 () norm 0 0 1-grsrx16
+93 () norm 0 0 1-grsrx17 605.758 () norm 0 0 1-grsrx18 -0.616162 ()
+norm 0 0 1-grsrx19 0.010101 () norm 0 0 1-grsrx20 0.69697 () norm 0
+0 1-grsrx21 0 () norm 0 0 1-grsrx22 0 () norm 0 0 1-grsrx23 1 () norm
+0 0 1-grsrx24 1 () norm 0 0 1-grsrx25 0 () norm 0 0 1-grsrx26 0 ()
+norm 0 0 1-grsrx27 0 () norm 0 0 1-grsrx28 0 () norm 0 0 1-grsrx29
+0 () norm 0 0 1-grsrx30 0;
+2 symbol 0 0 0 () sym 0 0 3-grsry1 slap.wav
+() sym 0 0 3-grsry2 kxpqwmk () sym 0 0 3-grsry3 kxpqwmk () norm 0 0
+3-grsrx1 150 () norm 0 0 3-grsrx2 150 () norm 0 0 3-grsrx3 166.733
+() norm 0 0 3-grsrx4 0 () norm 0 0 3-grsrx5 149.994 () norm 0 0 3-grsrx6
+0 () norm 0 0 3-grsrx7 7.71654 () norm 0 0 3-grsrx8 0.0252525 () norm
+0 0 3-grsrx9 69 () norm 0 0 3-grsrx10 0 () norm 0 0 3-grsrx11 0.200011
+() norm 0 0 3-grsrx12 0.199981 () norm 0 0 3-grsrx13 69 () norm 0 0
+3-grsrx14 80.344 () norm 0 0 3-grsrx15 48.0414 () norm 0 0 3-grsrx16
+90 () norm 0 0 3-grsrx17 150.026 () norm 0 0 3-grsrx18 -0.40404 ()
+norm 0 0 3-grsrx19 0 () norm 0 0 3-grsrx20 0.444444 () norm 0 0 3-grsrx21
+0 () norm 0 0 3-grsrx22 0 () norm 0 0 3-grsrx23 1 () norm 0 0 3-grsrx24
+1 () norm 0 0 3-grsrx25 0 () norm 0 0 3-grsrx26 0 () norm 0 0 3-grsrx27
+0 () norm 0 0 3-grsrx28 0 () norm 0 0 3-grsrx29 0 () norm 0 0 3-grsrx30
+0 () norm 0 0 1-filrx1 0.780315 () norm 0 0 1-filrx2 0.45748 () norm
+0 0 1-filrx3 0.410236 () norm 0 0 1-filrx4 0.362992 () norm 0 0 1-filrx5
+0.174016 () norm 0 0 1-filrx6 0.134646 () norm 0 0 1-filrx7 0.126772
+() norm 0 0 1-filrx8 0.244882 () norm 0 0 1-filrx9 17.2153 () norm
+0 0 1-filrx10 0.3 () sym 0 0 2-grsry1 slap.wav
+() sym 0 0 2-grsry2 kxpqwmk () sym 0 0 2-grsry3 kxpqwmk () norm 0 0
+2-grsrx1 150 () norm 0 0 2-grsrx2 150 () norm 0 0 2-grsrx3 89.9846
+() norm 0 0 2-grsrx4 0 () norm 0 0 2-grsrx5 19.9787 () norm 0 0 2-grsrx6
+0 () norm 0 0 2-grsrx7 40 () norm 0 0 2-grsrx8 0 () norm 0 0 2-grsrx9
+69 () norm 0 0 2-grsrx10 0 () norm 0 0 2-grsrx11 0.200011 () norm 0
+0 2-grsrx12 0.199981 () norm 0 0 2-grsrx13 69 () norm 0 0 2-grsrx14
+40.0208 () norm 0 0 2-grsrx15 40.001 () norm 0 0 2-grsrx16 90 () norm
+0 0 2-grsrx17 553.864 () norm 0 0 2-grsrx18 0.646465 () norm 0 0 2-grsrx19
+0 () norm 0 0 2-grsrx20 0.50505 () norm 0 0 2-grsrx21 0 () norm 0 0
+2-grsrx22 0 () norm 0 0 2-grsrx23 1 () norm 0 0 2-grsrx24 1 () norm
+0 0 2-grsrx25 0 () norm 0 0 2-grsrx26 0 () norm 0 0 2-grsrx27 0 ()
+norm 0 0 2-grsrx28 0 () norm 0 0 2-grsrx29 0 () norm 0 0 2-grsrx30
+0 () norm 0 0 1-azerx1 1 () norm 0 0 1-azerx2 24 () norm 0 0 1-azerx3
+0 () norm 0 0 1-azerx4 0 () norm 0 0 1-azerx5 1 () norm 0 0 1-azerx6
+500 () norm 0 0 1-soutrx1 91.3386 () norm 0 0 1-soutrx2 1 () norm 0
+0 1-soutrx3 98.4252 () norm 0 0 1-soutrx4 1 () sym 0 0 1-grsry1 slap.wav
+() sym 0 0 1-grsry2 kxpqwmk () sym 0 0 1-grsry3 kxpqwmk () norm 0 0
+1-grsrx1 150 () norm 0 0 1-grsrx2 150 () norm 0 0 1-grsrx3 78.4724
+() norm 0 0 1-grsrx4 0 () norm 0 0 1-grsrx5 125.617 () norm 0 0 1-grsrx6
+0 () norm 0 0 1-grsrx7 7.71654 () norm 0 0 1-grsrx8 0 () norm 0 0 1-grsrx9
+69 () norm 0 0 1-grsrx10 0 () norm 0 0 1-grsrx11 0.200011 () norm 0
+0 1-grsrx12 0.199981 () norm 0 0 1-grsrx13 69 () norm 0 0 1-grsrx14
+145.869 () norm 0 0 1-grsrx15 52.0616 () norm 0 0 1-grsrx16 75 () norm
+0 0 1-grsrx17 755.784 () norm 0 0 1-grsrx18 -0.343434 () norm 0 0 1-grsrx19
+0 () norm 0 0 1-grsrx20 0.363636 () norm 0 0 1-grsrx21 0 () norm 0
+0 1-grsrx22 0 () norm 0 0 1-grsrx23 1 () norm 0 0 1-grsrx24 1 () norm
+0 0 1-grsrx25 0 () norm 0 0 1-grsrx26 0 () norm 0 0 1-grsrx27 0 ()
+norm 0 0 1-grsrx28 0 () norm 0 0 1-grsrx29 0 () norm 0 0 1-grsrx30
+0;
+3 symbol 0 0 0 () sym 0 0 3-grsry1 slap.wav
+() sym 0 0 3-grsry2 kxpqwmk () sym 0 0 3-grsry3 kxpqwmk () norm 0 0
+3-grsrx1 150 () norm 0 0 3-grsrx2 150 () norm 0 0 3-grsrx3 166.733
+() norm 0 0 3-grsrx4 0 () norm 0 0 3-grsrx5 149.994 () norm 0 0 3-grsrx6
+0 () norm 0 0 3-grsrx7 7.71654 () norm 0 0 3-grsrx8 0.0252525 () norm
+0 0 3-grsrx9 69 () norm 0 0 3-grsrx10 0 () norm 0 0 3-grsrx11 0.200011
+() norm 0 0 3-grsrx12 0.199981 () norm 0 0 3-grsrx13 69 () norm 0 0
+3-grsrx14 80.344 () norm 0 0 3-grsrx15 48.0414 () norm 0 0 3-grsrx16
+90 () norm 0 0 3-grsrx17 150.026 () norm 0 0 3-grsrx18 -0.40404 ()
+norm 0 0 3-grsrx19 0 () norm 0 0 3-grsrx20 0.444444 () norm 0 0 3-grsrx21
+0 () norm 0 0 3-grsrx22 0 () norm 0 0 3-grsrx23 1 () norm 0 0 3-grsrx24
+1 () norm 0 0 3-grsrx25 0 () norm 0 0 3-grsrx26 0 () norm 0 0 3-grsrx27
+0 () norm 0 0 3-grsrx28 0 () norm 0 0 3-grsrx29 0 () norm 0 0 3-grsrx30
+0 () norm 0 0 1-filrx1 0.780315 () norm 0 0 1-filrx2 0.45748 () norm
+0 0 1-filrx3 0.410236 () norm 0 0 1-filrx4 0.362992 () norm 0 0 1-filrx5
+0.174016 () norm 0 0 1-filrx6 0.134646 () norm 0 0 1-filrx7 0.126772
+() norm 0 0 1-filrx8 0.244882 () norm 0 0 1-filrx9 17.2153 () norm
+0 0 1-filrx10 0.3 () sym 0 0 2-grsry1 slap.wav
+() sym 0 0 2-grsry2 kxpqwmk () sym 0 0 2-grsry3 kxpqwmk () norm 0 0
+2-grsrx1 150 () norm 0 0 2-grsrx2 150 () norm 0 0 2-grsrx3 89.9846
+() norm 0 0 2-grsrx4 0 () norm 0 0 2-grsrx5 19.9787 () norm 0 0 2-grsrx6
+0 () norm 0 0 2-grsrx7 40 () norm 0 0 2-grsrx8 0 () norm 0 0 2-grsrx9
+69 () norm 0 0 2-grsrx10 0 () norm 0 0 2-grsrx11 0.200011 () norm 0
+0 2-grsrx12 0.199981 () norm 0 0 2-grsrx13 69 () norm 0 0 2-grsrx14
+40.0208 () norm 0 0 2-grsrx15 40.001 () norm 0 0 2-grsrx16 90 () norm
+0 0 2-grsrx17 553.864 () norm 0 0 2-grsrx18 0.646465 () norm 0 0 2-grsrx19
+0 () norm 0 0 2-grsrx20 0.50505 () norm 0 0 2-grsrx21 0 () norm 0 0
+2-grsrx22 0 () norm 0 0 2-grsrx23 1 () norm 0 0 2-grsrx24 1 () norm
+0 0 2-grsrx25 0 () norm 0 0 2-grsrx26 0 () norm 0 0 2-grsrx27 0 ()
+norm 0 0 2-grsrx28 0 () norm 0 0 2-grsrx29 0 () norm 0 0 2-grsrx30
+0 () norm 0 0 1-azerx1 1 () norm 0 0 1-azerx2 24 () norm 0 0 1-azerx3
+0 () norm 0 0 1-azerx4 0 () norm 0 0 1-azerx5 1 () norm 0 0 1-azerx6
+500 () norm 0 0 1-soutrx1 91.3386 () norm 0 0 1-soutrx2 1 () norm 0
+0 1-soutrx3 98.4252 () norm 0 0 1-soutrx4 1 () sym 0 0 1-grsry1 slap.wav
+() sym 0 0 1-grsry2 kxpqwmk () sym 0 0 1-grsry3 kxpqwmk () norm 0 0
+1-grsrx1 150 () norm 0 0 1-grsrx2 150 () norm 0 0 1-grsrx3 78.4724
+() norm 0 0 1-grsrx4 0 () norm 0 0 1-grsrx5 125.617 () norm 0 0 1-grsrx6
+0 () norm 0 0 1-grsrx7 7.71654 () norm 0 0 1-grsrx8 0 () norm 0 0 1-grsrx9
+69 () norm 0 0 1-grsrx10 0 () norm 0 0 1-grsrx11 0.200011 () norm 0
+0 1-grsrx12 0.199981 () norm 0 0 1-grsrx13 69 () norm 0 0 1-grsrx14
+145.869 () norm 0 0 1-grsrx15 52.0616 () norm 0 0 1-grsrx16 75 () norm
+0 0 1-grsrx17 755.784 () norm 0 0 1-grsrx18 -0.343434 () norm 0 0 1-grsrx19
+0 () norm 0 0 1-grsrx20 0.363636 () norm 0 0 1-grsrx21 0 () norm 0
+0 1-grsrx22 0 () norm 0 0 1-grsrx23 1 () norm 0 0 1-grsrx24 1 () norm
+0 0 1-grsrx25 0 () norm 0 0 1-grsrx26 0 () norm 0 0 1-grsrx27 0 ()
+norm 0 0 1-grsrx28 0 () norm 0 0 1-grsrx29 0 () norm 0 0 1-grsrx30
+0;

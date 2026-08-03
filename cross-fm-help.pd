@@ -1,0 +1,124 @@
+#N canvas 545 -18 670 737 12;
+#X obj 21 1802 cnv 15 400 30 empty empty !!!!! 160 14 0 14 -233017
+-66577 0;
+#X obj 21 1538 cnv 15 400 30 empty empty inlet 160 14 0 14 -233017
+-66577 0;
+#X obj 23 163 cnv 15 400 30 empty empty panel 160 14 0 14 -233017 -66577
+0;
+#X text 14 1572 (in- en uitgangen \, genummerd van links naar rechts)
+;
+#X text 28 1760 outlet 1 =;
+#X text 186 226 Hiermee geef je de mate in waarin de frequentie/hoofdtoonhoogte
+gemoduleerd wordt.;
+#X text 31 1609 inlet 1 =;
+#X text 28 1646 inlet 2 =;
+#X text 119 1609 (event) ingang om de schuiver 'pitch' te controleren
+;
+#X text 28 1700 inlet 3 =;
+#X text 25 1725 inlet 4 =;
+#X text 116 1723 (event) ingang om de schuiver 'ratio' te controleren
+;
+#X text 125 1755 (audio) uitgang voor de geproduceerde FM-klanken;
+#X text 23 226 schuiver 'index' =;
+#X text 23 274 schuiver 'ratio' =;
+#X text 116 1700 (event) ingang om de schuiver 'index' te controleren
+;
+#X text 182 272 Hiermee geef je de verhouding in tussen de toonhoogte
+van de hoofdoscillator en die van de modulerende oscillator. (Modulator
+: Carrier verhouding);
+#X text 119 1644 (event) ingang voor de velocity (luidsterkte) waarden.
+Om de synthesizer te doen spelen moet op deze ingang een positieve
+waarde binnenkomen!;
+#X obj -5 337 cnv 15 180 300 empty empty index_envelope 12 12 0 20
+-258699 -1 0;
+#X text 185 505 Hiermee verander je de aangehouden waarde (0 tot 100)
+van de envelope. Als deze dus 100 bedraagt \, is de aangehouden waarde
+gelijk aan de piek en speelt 'decay' weinig of geen rol meer.;
+#X text 181 580 Hiermee geef je de tijd aan waarin de waarde van de
+envelope terug naar 0 gaat;
+#X text 13 392 schuiver 'A' =;
+#X text 14 452 schuiver 'D' =;
+#X text 14 500 schuiver 'S' =;
+#X text 16 580 schuiver 'R' =;
+#X text 185 394 De tijd (in milliseconden) die nodig is om de piek-waarde
+(schuiver 'peak') te bereiken.;
+#X text 13 423 schuiver 'peak' =;
+#X text 187 427 De waarde van de piek van de attack.;
+#X text 188 453 De tijd (in milliseconden) die nodig is om van de piek-waarde
+naar de aangehouden waarde (schuiver 'S' te gaan).;
+#X obj -4 638 cnv 15 180 286 empty empty amp_envelope 20 12 0 20 -83269
+-1 0;
+#X text 8 693 schuiver 'attack' =;
+#X text 7 818 schuiver 'decay' =;
+#X text 8 884 schuiver 'release' =;
+#X text 193 881 Hiermee geef je de tijd aan waarin de waarde van de
+envelope terug naar 0 gaat;
+#X text 192 813 De tijd (in milliseconden) die nodig is om van de piek-waarde
+naar de aangehouden waarde te gaan. De aangehouden waarde is in deze
+envelope gelijk aan de velocity die op ingang 2 binnenkomt.;
+#X text 183 337 In dit vak staan de schuivers van de envelope van de
+index en van de amplitude (luidsterkte). Deze index-envelope verloopt
+exponentieel.;
+#X text 187 641 In dit vak staan de schuivers van de envelope van de
+luidsterkte (amplitude). Deze luidsterkte envelope is lineair.;
+#X text 13 736 schuiver 'peak' =;
+#X text 190 694 De tijd (in milliseconden) die nodig is om de piek-waarde
+te bereiken.;
+#X text 189 734 De waarde van de piek van de attack (maximaal 4 maal
+de binnenkomende velocity waarde).;
+#X text 189 774 (De aangehouden waarde -sustain- is gelijk aan de velocity
+note-on waarde van ingang 2.);
+#X text 26 11 'cross-fm' is een zesstemmige FM-synthesizer gebaseerd
+op een oscillator die de frequentie van de hoofdoscillator moduleert
+en een feedback generator (in het onderdeel 'punch'). Zowel de 'index'
+als de luidsterkte heeft een envelope die ingesteld kan worden. Deze
+synthesizer produceert pas een klank als een toonhoogte waarde op ingang
+1 en een note-on (en daarna een note-off) velocity waarde op ingang
+2 arriveert.;
+#X obj -4 928 cnv 15 180 430 empty empty punch 45 12 0 20 -83269 -1
+0;
+#X text 194 931 In dit vak kun je de parameters van de feedback veranderen
+die een extra punch geeft aan de klank.;
+#X text 4 967 schuiver 'FB' =;
+#X text 4 991 schuiver 'ln' =;
+#X text 4 1049 schuiver 'lvl' =;
+#X text 1 1107 schuiver 'shift' =;
+#X text 184 968 Deze schuiver verandert de hoeveelheid feedback.;
+#X text 185 1048 Deze schuiver verandert de luidsterkte (level) aan
+de uitgang van het 'punch' onderdeel van deze 'cross-fm' synthesizer.
+;
+#X text 185 1105 Deze schuiver verandert de mate van transpositie (in
+halve tonen) van het punch of feedback onderdeel ten opzichte van de
+toonhoogte die arriveert in ingang 1 De transpositie is te zien in
+de bruine number box \, de schakelaar '*2' vermenigvuldigt de waarden
+van deze 'schift' schuiver met 2;
+#X obj 8 1266 vradio 15 1 0 5 \$1-fm4seon \$1-fm4reon empty 0 -8 0
+10 -262144 -1 -1 0;
+#X text 27 1278 sine;
+#X text 28 1292 mod;
+#X text 26 1309 trigsine;
+#X text 26 1323 trigmod;
+#X text 26 1262 off;
+#X text 2 1223 SOURCE;
+#X text 183 992 Deze schuiver verandert de lengte of duur van het input
+geluid voor de feedback in het geval 'trigsine' of 'trigmod' geselecteerd
+is onder 'source'.;
+#X text 178 1218 Met deze schakelaar kan je het bron- of inputgeluid
+voor de feedback van het 'punch' onderdeel kiezen.;
+#X text 173 1262 Geen input geluid (dus het 'punch' onderdeel staat
+uit).;
+#X text 175 1278 Een continue sinus als input.;
+#X text 175 1308 Een sinus met een vaste duur (schuiver 'ln') als input.
+;
+#X text 177 1293 De klank van de FM-modulatie als input.;
+#X text 177 1323 De klank van de FM-modulatie maar met een afgelijnde
+duur (schuiver 'ln' als input.;
+#X obj -5 1363 cnv 15 180 150 empty empty randomize 12 12 0 20 -258699
+-1 0;
+#X text 180 1370 In dit 'randomize' onderdeel kun je andere knoppen
+en schuivers in meer of mindere mate willekeurig maken. De kolommen
+'index' en 'amp' geven aan of je de envelope van de index of die van
+de de amplitude meer willekeurig wil maken. De rijen tonen de specifieke
+parameters binnen elke envelope (zoals 'attack' \, 'release' \, 'peak'
+en 'index'). De schuivers geven de mate van willekeur aan terwijl de
+schakelaars (toggles) een aan of uit functie hebben.;

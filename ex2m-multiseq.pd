@@ -1,0 +1,25 @@
+#N canvas 464 126 551 521 12;
+#X obj 25 239 play-sample 1;
+#X obj 149 288 dac~;
+#X obj 140 240 play-sample 2;
+#X obj 259 239 play-sample 3;
+#X obj 142 183 multi-seq 1;
+#X obj 303 101 presets ex2m;
+#X text 23 14 Voorbeeld met multi-seq (sequencer) die 3 play-samples
+controleert (je kan tot 6 tracks in multi-seq en dus 6 play-samples
+gebruiken maar standaard zitten er maar een drietal bruikbare samples
+in de abunch folder).;
+#X text 31 318 <1> Open een preset (er zijn 2 presets).;
+#X text 37 339 <2> Klik op de 'start' schakelaar in 'multi-seqn' en
+probeer 1 van de 4 patronen uit (door de 'read_pattern_nr' schakelaar
+te gebruiken.;
+#X text 26 400 Elke preset heeft in 'multi-seq' telkens 4 patronen.
+;
+#X text 26 440 (Preset 2 is een illustratie van hoe je in 'multi-seqn'
+ook patronen met een verschillende tempo kan opslaan.);
+#X connect 0 0 1 0;
+#X connect 2 0 1 1;
+#X connect 3 0 1 0;
+#X connect 4 0 0 0;
+#X connect 4 1 2 0;
+#X connect 4 2 3 0;

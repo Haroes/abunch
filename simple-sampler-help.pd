@@ -1,0 +1,52 @@
+#N canvas 593 19 713 834 12;
+#X obj 56 576 cnv 15 400 30 empty empty inlet 160 14 0 14 -233017 -66577
+0;
+#X obj 51 117 cnv 15 400 30 empty empty panel 160 14 0 14 -233017 -66577
+0;
+#X obj 51 163 bng 15 250 50 0 empty empty open_file 17 7 0 10 -262144
+-1 -1;
+#X symbolatom 51 530 50 0 0 0 - - -;
+#X text 177 160 : open een geluidsfile (wav of aif) op je harde schijf
+;
+#X text 137 548 : toont de map en de naam van de geopende file;
+#X text 45 240 schuiver 'level':;
+#X text 194 248 Hiermee regel je de luidsterkte bij het afspelen van
+de sample;
+#X obj 49 196 tgl 15 0 empty empty reverse 17 7 0 10 -262144 -1 -1
+0 1;
+#X text 191 193 : als je dit aanzet (kruisje = aan) wordt de sample
+van achter naar voor gespeeld;
+#X floatatom 44 305 5 0 0 1 original_pitch - -;
+#X text 41 377 range:;
+#X floatatom 96 397 5 0 127 1 low - -;
+#X floatatom 99 467 5 0 127 1 high - -;
+#X text 208 306 : Hier voer je de originele toonhoogte van de geopende
+sample in. Als deze vb 60 is en aan een ingang komt toonhoogte 57 binnen
+dan wordt de sample 3 halve tonen verlaagd.;
+#X text 212 392 : Hier geef je de ondergrens voor het afspelen van
+de sample in. Toonhoogtes die lager zijn dan deze worden genegeerd
+en doen dus de sample niet spelen.;
+#X text 213 467 : Hier geef je de bovengrens voor het afspelen van
+de sample in. Toonhoogtes die hoger zijn dan deze worden genegeerd
+en doen dus de sample niet spelen.;
+#X text 55 652 Inlet 1 =;
+#X text 101 611 (in- en uitgangen \, genummerd van links naar rechts)
+;
+#X text 54 855 Outlet 1 =;
+#X text 153 854 (audio) het geluid van de sample die gespeeld wordt
+;
+#X text 52 721 Inlet 2 =;
+#X text 148 719 (event) ingang om de toggle 'reverse' te controleren.
+Elk positief getal zet 'reverse' aan \, waarde 0 zet 'reverse' uit.
+;
+#X text 56 789 Inlet 3 =;
+#X text 147 790 (event) Inkomende waarden controleren de schuiver 'level'
+(de luidsterkte bij het afspelen van de sample);
+#X text 52 12 simple-sampler speelt een kort geluidsfragment af uit
+het geheugen van de computer. Eerst moet een file geopend worden voor
+simple-sampler iets kan afspelen. Je moet eerst de originele toonhoogte
+van de sample ingeven. Pas als er aan de linkeringang een toonhoogte
+binnenkomt wordt de sample afgespeeld.;
+#X text 151 650 (event) Alle toonhoogtes die hier binnenkomen doen
+de sample spelen. (Opgelet: de waarden moeten wel binnen de 'range'
+-zie hierboven bij 'low en 'high'- vallen.);

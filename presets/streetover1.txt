@@ -1,0 +1,72 @@
+1 symbol 0 0 0 () norm 0 0 2-revrx1 100 () norm 0 0 2-revrx2 83.937
+() norm 0 0 2-revrx3 4999.98 () norm 0 0 2-revrx4 88 () norm 0 0 2-revrx5
+1 () sym 0 0 1-plfry1 () sym 0 0 1-plfry2 kxpqwmk () sym 0 0 1-plfry3
+kxpqwmk () norm 0 0 1-plfrx1 0 () norm 0 0 1-plfrx2 0.6 () norm 0 0
+1-plfrx3 0 () norm 0 0 1-azerx1 1 () norm 0 0 1-azerx2 0 () norm 0
+0 1-azerx3 0 () norm 0 0 1-azerx4 0 () norm 0 0 1-azerx5 0 () norm
+0 0 1-azerx6 500 () norm 0 0 6-wavrx1 0 () norm 0 0 6-wavrx2 0 () norm
+0 0 6-wavrx3 66.65 () norm 0 0 6-wavrx4 0 () norm 0 0 6-wavrx5 100
+() norm 0 0 5-wavrx1 0 () norm 0 0 5-wavrx2 0 () norm 0 0 5-wavrx3
+56.71 () norm 0 0 5-wavrx4 0 () norm 0 0 5-wavrx5 100 () norm 0 0 4-wavrx1
+0 () norm 0 0 4-wavrx2 0 () norm 0 0 4-wavrx3 70.52 () norm 0 0 4-wavrx4
+0 () norm 0 0 4-wavrx5 100 () norm 0 0 3-wavrx1 0 () norm 0 0 3-wavrx2
+0 () norm 0 0 3-wavrx3 60.39 () norm 0 0 3-wavrx4 0.2 () norm 0 0 3-wavrx5
+100 () norm 0 0 2-wavrx1 0 () norm 0 0 2-wavrx2 0 () norm 0 0 2-wavrx3
+46.27 () norm 0 0 2-wavrx4 0.2 () norm 0 0 2-wavrx5 100 () norm 0 0
+1-pshrx1 -12 () norm 0 0 1-pshrx2 0 () norm 0 0 1-revrx1 100 () norm
+0 0 1-revrx2 84.9213 () norm 0 0 1-revrx3 4999.98 () norm 0 0 1-revrx4
+106 () norm 0 0 1-revrx5 1 () norm 0 0 2-soutrx1 99.9528 () norm 0
+0 2-soutrx2 1 () norm 0 0 2-soutrx3 100 () norm 0 0 2-soutrx4 0 ()
+norm 0 0 1-wavrx1 0 () norm 0 0 1-wavrx2 0 () norm 0 0 1-wavrx3 76.36
+() norm 0 0 1-wavrx4 0.322835 () norm 0 0 1-wavrx5 100 () norm 0 0
+1-soutrx1 100 () norm 0 0 1-soutrx2 1 () norm 0 0 1-soutrx3 100 ()
+norm 0 0 1-soutrx4 1;
+2 empty;
+3 mei21 0 0 0 () norm 0 0 3-revrx1 100 () norm 0 0 3-revrx2 80 () norm
+0 0 3-revrx3 5000 () norm 0 0 3-revrx4 0 () norm 0 0 3-revrx5 1 ()
+norm 0 0 18-wavrx1 0 () norm 0 0 18-wavrx2 0 () norm 0 0 18-wavrx3
+0 () norm 0 0 18-wavrx4 0 () norm 0 0 18-wavrx5 100 () norm 0 0 18-wavrx6
+1 () norm 0 0 17-wavrx1 0 () norm 0 0 17-wavrx2 0 () norm 0 0 17-wavrx3
+0 () norm 0 0 17-wavrx4 0 () norm 0 0 17-wavrx5 100 () norm 0 0 17-wavrx6
+1 () norm 0 0 16-wavrx1 0 () norm 0 0 16-wavrx2 0 () norm 0 0 16-wavrx3
+0 () norm 0 0 16-wavrx4 0 () norm 0 0 16-wavrx5 100 () norm 0 0 16-wavrx6
+1 () norm 0 0 15-wavrx1 0 () norm 0 0 15-wavrx2 0 () norm 0 0 15-wavrx3
+0 () norm 0 0 15-wavrx4 0.2 () norm 0 0 15-wavrx5 100 () norm 0 0 15-wavrx6
+1 () norm 0 0 14-wavrx1 0 () norm 0 0 14-wavrx2 0 () norm 0 0 14-wavrx3
+0 () norm 0 0 14-wavrx4 0.2 () norm 0 0 14-wavrx5 100 () norm 0 0 14-wavrx6
+1 () norm 0 0 13-wavrx1 0 () norm 0 0 13-wavrx2 0 () norm 0 0 13-wavrx3
+0 () norm 0 0 13-wavrx4 0.2 () norm 0 0 13-wavrx5 100 () norm 0 0 13-wavrx6
+1 () norm 0 0 12-wavrx1 0 () norm 0 0 12-wavrx2 0 () norm 0 0 12-wavrx3
+0 () norm 0 0 12-wavrx4 0.2 () norm 0 0 12-wavrx5 100 () norm 0 0 12-wavrx6
+1 () norm 0 0 11-wavrx1 0 () norm 0 0 11-wavrx2 0 () norm 0 0 11-wavrx3
+0 () norm 0 0 11-wavrx4 0.2 () norm 0 0 11-wavrx5 100 () norm 0 0 11-wavrx6
+1 () norm 0 0 10-wavrx1 0 () norm 0 0 10-wavrx2 0 () norm 0 0 10-wavrx3
+0 () norm 0 0 10-wavrx4 0.2 () norm 0 0 10-wavrx5 100 () norm 0 0 10-wavrx6
+1 () norm 0 0 9-wavrx1 0 () norm 0 0 9-wavrx2 0 () norm 0 0 9-wavrx3
+0 () norm 0 0 9-wavrx4 0.2 () norm 0 0 9-wavrx5 100 () norm 0 0 9-wavrx6
+1 () norm 0 0 8-wavrx1 0 () norm 0 0 8-wavrx2 0 () norm 0 0 8-wavrx3
+0 () norm 0 0 8-wavrx4 0.2 () norm 0 0 8-wavrx5 100 () norm 0 0 8-wavrx6
+1 () norm 0 0 7-wavrx1 0 () norm 0 0 7-wavrx2 0 () norm 0 0 7-wavrx3
+0 () norm 0 0 7-wavrx4 0.2 () norm 0 0 7-wavrx5 100 () norm 0 0 7-wavrx6
+1 () norm 0 0 3-wavrx1 0 () norm 0 0 3-wavrx2 0 () norm 0 0 3-wavrx3
+0 () norm 0 0 3-wavrx4 0.2 () norm 0 0 3-wavrx5 100 () norm 0 0 3-wavrx6
+1 () norm 0 0 2-wavrx1 0 () norm 0 0 2-wavrx2 0 () norm 0 0 2-wavrx3
+0 () norm 0 0 2-wavrx4 0.2 () norm 0 0 2-wavrx5 100 () norm 0 0 2-wavrx6
+1 () norm 0 0 1-wavrx1 0 () norm 0 0 1-wavrx2 0 () norm 0 0 1-wavrx3
+0 () norm 0 0 1-wavrx4 0.2 () norm 0 0 1-wavrx5 100 () norm 0 0 1-wavrx6
+1 () norm 0 0 2-revrx1 0 () norm 0 0 2-revrx2 80 () norm 0 0 2-revrx3
+5000 () norm 0 0 2-revrx4 0 () norm 0 0 2-revrx5 1 () sym 0 0 1-plfry1
+ () sym 0 0 1-plfry2 kxpqwmk () sym 0 0 1-plfry3 kxpqwmk () norm 0
+0 1-plfrx1 0 () norm 0 0 1-plfrx2 0.6 () norm 0 0 1-plfrx3 0 () norm
+0 0 6-wavrx1 0 () norm 0 0 6-wavrx2 0 () norm 0 0 6-wavrx3 0 () norm
+0 0 6-wavrx4 0 () norm 0 0 6-wavrx5 100 () norm 0 0 6-wavrx6 0 () norm
+0 0 5-wavrx1 0 () norm 0 0 5-wavrx2 0 () norm 0 0 5-wavrx3 0 () norm
+0 0 5-wavrx4 0 () norm 0 0 5-wavrx5 100 () norm 0 0 5-wavrx6 0 () norm
+0 0 4-wavrx1 0 () norm 0 0 4-wavrx2 0 () norm 0 0 4-wavrx3 0 () norm
+0 0 4-wavrx4 0 () norm 0 0 4-wavrx5 100 () norm 0 0 4-wavrx6 0 () norm
+0 0 1-pshrx1 0 () norm 0 0 1-pshrx2 0 () norm 0 0 1-revrx1 100 () norm
+0 0 1-revrx2 80 () norm 0 0 1-revrx3 5000 () norm 0 0 1-revrx4 0 ()
+norm 0 0 1-revrx5 1 () norm 0 0 2-soutrx1 100 () norm 0 0 2-soutrx2
+1 () norm 0 0 2-soutrx3 100 () norm 0 0 2-soutrx4 1 () norm 0 0 2-soutrx5
+0 () norm 0 0 1-soutrx1 100 () norm 0 0 1-soutrx2 1 () norm 0 0 1-soutrx3
+100 () norm 0 0 1-soutrx4 1 () norm 0 0 1-soutrx5 0;

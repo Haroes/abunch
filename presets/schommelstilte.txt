@@ -1,0 +1,31 @@
+1 optieB 0 0 0 () sym 0 0 7-dtzry1 kxpqwmk () sym 0 0 7-dtzry2 kxpqwmk
+() sym 0 0 7-dtzry3 kxpqwmk () sym 0 0 7-dtzry4 kxpqwmk () sym 0 0
+7-dtzry5 kxpqwmk () sym 0 0 7-dtzry6 kxpqwmk () sym 0 0 7-dtzry7 kxpqwmk
+() sym 0 0 7-dtzry8 kxpqwmk () sym 0 0 7-dtzry9 kxpqwmk () sym 0 0
+7-dtzry10 kxpqwmk () sym 0 0 7-dtzry11 kxpqwmk () sym 0 0 7-dtzry12
+kxpqwmk () sym 0 0 7-dtzry13 kxpqwmk () sym 0 0 7-dtzry14 kxpqwmk ()
+sym 0 0 7-dtzry15 kxpqwmk () sym 0 0 7-dtzry16 kxpqwmk () sym 0 0 7-dtzry17
+kxpqwmk () sym 0 0 7-dtzry18 kxpqwmk () sym 0 0 7-dtzry19 kxpqwmk ()
+sym 0 0 7-dtzry20 kxpqwmk () sym 0 0 7-dtzry21 kxpqwmk () sym 0 0 7-dtzry22
+kxpqwmk () sym 0 0 7-dtzry23 kxpqwmk () sym 0 0 7-dtzry24 kxpqwmk ()
+sym 0 0 7-dtzry25 kxpqwmk () sym 0 0 7-dtzry26 kxpqwmk () sym 0 0 7-dtzry27
+kxpqwmk () sym 0 0 7-dtzry28 kxpqwmk () sym 0 0 7-dtzry29 kxpqwmk ()
+sym 0 0 7-dtzry30 kxpqwmk () sym 0 0 7-dtzry31 kxpqwmk () sym 0 0 7-dtzry32
+kxpqwmk () norm 0 0 7-dtzrx1 0 () norm 0 0 7-dtzrx2 0 () arr 0 0 7-dtzray1
+() norm 0 0 3-revrx1 100 () norm 0 0 3-revrx2 80.7087 () norm 0 0 3-revrx3
+5000 () norm 0 0 3-revrx4 0 () norm 0 0 3-revrx5 1 () norm 0 0 3-pshrx1
+-6 () norm 0 0 3-pshrx2 0 () norm 0 0 2-ldlrx1 1145.67 () norm 0 0
+2-ldlrx2 0 () norm 0 0 2-ldlrx3 0 () norm 0 0 2-ldlrx4 1 () norm 0
+0 2-ldlrx5 0 () norm 0 0 2-ldlrx6 1 () norm 0 0 1-ldlrx1 1100 () norm
+0 0 1-ldlrx2 0 () norm 0 0 1-ldlrx3 0 () norm 0 0 1-ldlrx4 1 () norm
+0 0 1-ldlrx5 0 () norm 0 0 1-ldlrx6 1 () norm 0 0 5-envrx1 0 () norm
+0 0 5-envrx2 100 () norm 0 0 5-envrx3 0 () norm 0 0 5-envrx4 0 () norm
+0 0 5-envrx5 0 () norm 0 0 5-envrx6 100 () norm 0 0 5-envrx7 0 () norm
+0 0 5-envrx8 0 () norm 0 0 5-envrx9 0 () norm 0 0 7-soutrx1 100 ()
+norm 0 0 7-soutrx2 1 () norm 0 0 7-soutrx3 100 () norm 0 0 7-soutrx4
+1 () norm 0 0 7-soutrx5 0 () norm 0 0 7-msorx1 0 () norm 0 0 7-msorx2
+100 () norm 0 0 7-msorx3 200 () norm 0 0 7-msorx4 100 () norm 0 0 7-msorx5
+0 () norm 0 0 7-msorx6 0 () norm 0 0 9-pshrx1 -6 () norm 0 0 9-pshrx2
+0 () sym 0 0 5-plfry1 /home/hans/Music/kompositie/street-sonatas/schommelen/00-schommel-draaitrommel.wav
+() sym 0 0 5-plfry2 kxpqwmk () sym 0 0 5-plfry3 kxpqwmk () norm 0 0
+5-plfrx1 1 () norm 0 0 5-plfrx2 1 () norm 0 0 5-plfrx3 0;

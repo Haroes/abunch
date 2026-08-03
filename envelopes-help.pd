@@ -1,0 +1,116 @@
+#N canvas 383 9 699 737 12;
+#X obj 62 1825 cnv 15 400 30 empty empty !!!!! 160 14 0 14 -233017
+-66577 0;
+#X obj 40 1406 cnv 15 400 30 empty empty inlet 160 14 0 14 -233017
+-66577 0;
+#X obj 49 141 cnv 15 400 30 empty empty panel 160 14 0 14 -233017 -66577
+0;
+#X text 78 1448 (in- en uitgangen \, genummerd van links naar rechts)
+;
+#X text 62 1741 outlet 1 =;
+#X text 62 1507 inlet 1 =;
+#X text 60 1559 inlet 2 =;
+#X text 26 1002 schuiver 'peak' =;
+#X text 25 1088 schuiver 'attack' =;
+#X text 28 1141 schuiver 'decay' =;
+#X text 36 1335 schuiver 'release' =;
+#X obj 114 202 hradio 15 1 0 6 hjkjhkj uoioiuzzuie envelope: -60 7
+0 10 -262144 -1 -1 0;
+#X obj 11 903 tgl 15 0 apozie vjkjdf go(note-on_note-off) 17 7 0 10
+-262144 -1 -1 0 1;
+#X text 32 1249 schuiver 'sustain' =;
+#X text 31 1196 schuiver 'hold' =;
+#X text 213 195 Hiermee kies je welke envelop je wil gebruiken. De
+naam van de gekozen envelop wordt weergegeven in het raampje onder
+deze schakelaars. De schuivers die voor de gekozen envelop onnodig
+zijn \, kleuren wit.;
+#X text 65 280 Een korte uitleg over de enveloppes die je kan kiezen:
+;
+#X text 185 1002 Hiermee verander je de piek-waarde van de attack van
+de envelope. Bijvoorbeeld 1.2 betekent dat de piek 1.2 maal de velocity
+(of in andere envelopes de sustain-waarde) bedraagt.;
+#X text 194 1085 De tijd (in milliseconden) die nodig is om de piek-waarde
+te bereiken.;
+#X text 192 1137 De tijd (in milliseconden) die nodig is om van de
+piek-waarde naar de aangehouden waarde (velocity of sustain) te gaan.
+;
+#X text 189 1197 Hiermee geef je de lengte (in milliseconden) aan van
+de angehouden toon (die wordt bereikt na de attack/peak);
+#X text 214 1337 Hiermee geef je de tijd aan waarin de waarde van de
+envelope terug naar 0 gaat;
+#X text 65 344 vad-envelope = attack \, decay envelope (enkel note-on)
+;
+#X text 65 369 vad-hold-envelope = attack \, hold \, decay envelope
+(aangehouden waarde kent een vaste duur)(enkel note-on);
+#X text 59 420 adsr-envelope = Of de velocity nu 30 of 110 is maakt
+niets uit \, 'sustain' bepaalt hoe luid de noot aangehouden wordt.(note-on
+en note-off vereist);
+#X text 59 477 adsr-velocity-sensitive-envelope = de binnenkomende
+velocity bepaalt de sterkte van de peak en sustain het percentage van
+de velocity als de aangehouden sterkte (note-on en note-off vereist)
+;
+#X text 54 546 adr-velocity-as-sustain-envelope = peak level vb tussen
+1 en 2 \, dit bepaalt niets meer van sustain level zoals in origineel
+Puckette \, sustain is hier gelijk aan velocity die binnenkomt (note-on
+en note-off vereist);
+#X text 56 615 adr-hold-retrigger-envelope = zoals hierboven adr-velocity-peak
+maar met hold (ms) \, beter voor snelle retrigger \, hierbij is attack
+de overgangstijd tussen de amplitude bij afbreken van de vorige noot
+en de peak van de huidige noot (enkel note-on);
+#X text 240 899 Als de toggle aangekruist staat wordt een note-on waarde
+(waarde 100) verstuurd en werkt de envelop. Als je de schakelaar uitzet
+wordt 0 (note-off) verstuurt. Opgelet: sommige enveloppes hebben enkel
+een note-on nodig terwijl andere zowel een note-on als note-off waarde
+vereisen!;
+#X text 38 35 Met het envelopes-object kan je verschillende enveloppes
+gebruiken om een fragment uit een audio-stroom te knippen.;
+#X text 150 1507 (audio) ingang voor het geluid waaruit een enveloppe
+'geknipt' zal worden;
+#X text 148 1558 (event) ingang voor de velocity waarden \, deze ingang
+controleert de schakelaar go(note-on_note-off);
+#X text 205 1249 Afhankelijk van welke envelope je kiest verander je
+hiermee ofwel de aangehouden waarde (0 tot 127 \, zoals velocity) ofwel
+het percentage (0 tot 100) van de binnenkomende velocity die geldt
+als aangehouden waarde;
+#X text 62 1775 outlet 2 =;
+#X text 159 1738 (audio) uitgang voor het geluid dat 'geknipt' werd
+;
+#X text 159 1772 (audio) uitgang voor de eigenlijke envelope (de ramp)
+(te gebruiken om vb naar een oscilloscope te sturen);
+#X text 60 1620 inlet 4 =;
+#X text 148 1619 (event) ingang om de schuiver 'attack' te controleren
+;
+#X text 59 1595 inlet 3 =;
+#X text 143 1594 (event) ingang om de schuiver 'peak' te controleren
+;
+#X text 148 1640 (event) ingang om de schuiver 'decay' te controleren
+;
+#X text 147 1658 (event) ingang om de schuiver 'hold' te controleren
+;
+#X text 144 1678 (event) ingang om de schuiver 'sustain' te controleren
+;
+#X text 142 1695 (event) ingang om de schuiver 'release' te controleren
+;
+#X text 60 1641 inlet 5 =;
+#X text 58 1660 inlet 6 =;
+#X text 56 1679 inlet 7 =;
+#X text 57 1696 inlet 8 =;
+#X text 51 699 ad-envelope-quartic = attack \, decay envelope (enkel
+note-on) met een exponentiele curve;
+#X text 51 736 ad-envelope-linear = attack \, decay envelope (enkel
+note-on) met een lineaire curve;
+#X text 22 344 1;
+#X text 24 376 2;
+#X text 25 423 3;
+#X text 26 482 4;
+#X text 27 548 5;
+#X text 25 617 6;
+#X text 28 697 7;
+#X text 27 738 8;
+#X text 26 776 9;
+#X text 51 776 adsr-velocity-quartic-envelope = bijna identiek aan
+envelope 4 (adsr-velocity-sensitive-envelope) \, de curves tussen de
+envelope-punten zijn hier wel exponentieel.;
+#X text 37 79 Alle enveloppes die je kan kiezen zijn 1stemmig (dit
+is vooral van belang voor de enveloppes die ook een note-off velocity
+nodig hebben).;

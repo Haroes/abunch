@@ -1,0 +1,36 @@
+#N canvas 553 49 723 795 12;
+#X obj 55 689 cnv 15 400 30 empty empty !!!!! 160 14 0 14 -233017 -66577
+0;
+#X obj 53 353 cnv 15 400 30 empty empty inlet 160 14 0 14 -233017 -66577
+0;
+#X obj 49 141 cnv 15 400 30 empty empty panel 160 14 0 14 -233017 -66577
+0;
+#X text 51 439 Inlet 1 =;
+#X obj 56 214 hsl 128 15 1 100 0 0 empty empty squelch -2 -8 0 10 -262144
+-1 -1 0 1;
+#X obj 58 287 hsl 128 15 0 127 0 0 empty empty level -2 -8 0 10 -262144
+-1 -1 0 1;
+#X text 210 209 = Hiermee bepaal je de squelch-factor \, de mate waarin
+de luidsterkte afgetopt wordt;
+#X text 218 286 = Hiermee bepaal je de luidsterkte;
+#X text 134 593 (event) ingang om de squelch-schuiver te controleren
+(waarden tussen 0 en 1);
+#X text 51 489 Inlet 2 =;
+#X text 134 490 (audio) ingang voor het geluid dat als carrier (model)
+dient voor het vocoder-effect;
+#X text 129 437 (audio) ingang voor het geluid dat bewerkt wordt met
+het vocoder-effect;
+#X text 50 545 Inlet 3 =;
+#X text 98 388 (in- en uitgangen \, genummerd van links naar rechts)
+;
+#X text 49 594 Inlet 4 =;
+#X text 51 646 Outlet 1 =;
+#X text 142 644 (audio) uitgang voor het geluid dat bewerkt werd met
+de vocoder;
+#X text 62 30 Vocoder effect \, het geluid dat in de linkeringang binnenkomt
+wordt gemoduleerd door dat van de rechteringang. Er moet dus een geluid
+binnenkomen in beide ingangen vooraleer dit effect werkt. Deze vocoder
+is een aangepaste versie van de phase vocoder van Miller Puckette in
+de PD-folder doc/7.stuff/soundfile-tools;
+#X text 136 546 (event) ingang om de level-schuiver te controleren
+;

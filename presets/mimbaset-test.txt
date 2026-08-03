@@ -1,0 +1,88 @@
+1 soft-noizy-gtr 0 0 0 () norm 0 0 1-scdrx1 60 () norm 0 0 1-scdrx2
+24 () norm 0 0 1-scdrx3 0 () norm 0 0 1-scdrx4 12 () norm 0 0 6-soutrx1
+100 () norm 0 0 6-soutrx2 1 () norm 0 0 6-soutrx3 100 () norm 0 0 6-soutrx4
+1 () norm 0 0 6-soutrx5 0;
+2 plain-gtr1 0 0 0 () norm 0 0 1-scdrx1 60 () norm 0 0 1-scdrx2 24
+() norm 0 0 1-scdrx3 0 () norm 0 0 1-scdrx4 12 () norm 0 0 6-soutrx1
+100 () norm 0 0 6-soutrx2 1 () norm 0 0 6-soutrx3 100 () norm 0 0 6-soutrx4
+1 () norm 0 0 6-soutrx5 0;
+3 gitty 0 0 0 () norm 0 0 1-scdrx1 60 () norm 0 0 1-scdrx2 24 () norm
+0 0 1-scdrx3 0 () norm 0 0 1-scdrx4 12 () norm 0 0 6-soutrx1 100 ()
+norm 0 0 6-soutrx2 1 () norm 0 0 6-soutrx3 100 () norm 0 0 6-soutrx4
+1 () norm 0 0 6-soutrx5 0;
+4 dirty-gtr-1 0 0 0 () norm 0 0 1-scdrx1 60 () norm 0 0 1-scdrx2 24
+() norm 0 0 1-scdrx3 0 () norm 0 0 1-scdrx4 12 () norm 0 0 6-soutrx1
+100 () norm 0 0 6-soutrx2 1 () norm 0 0 6-soutrx3 100 () norm 0 0 6-soutrx4
+1 () norm 0 0 6-soutrx5 0;
+5 el-gtr-plain 0 0 0 () norm 0 0 1-scdrx1 60 () norm 0 0 1-scdrx2 24
+() norm 0 0 1-scdrx3 0 () norm 0 0 1-scdrx4 12 () norm 0 0 6-soutrx1
+100 () norm 0 0 6-soutrx2 1 () norm 0 0 6-soutrx3 100 () norm 0 0 6-soutrx4
+1 () norm 0 0 6-soutrx5 0;
+6 metalbox-gtr 0 0 0 () norm 0 0 1-scdrx1 60 () norm 0 0 1-scdrx2 24
+() norm 0 0 1-scdrx3 0 () norm 0 0 1-scdrx4 12 () norm 0 0 6-soutrx1
+100 () norm 0 0 6-soutrx2 1 () norm 0 0 6-soutrx3 100 () norm 0 0 6-soutrx4
+1 () norm 0 0 6-soutrx5 0;
+7 piwow 0 0 0 () norm 0 0 1-scdrx1 60 () norm 0 0 1-scdrx2 24 () norm
+0 0 1-scdrx3 0 () norm 0 0 1-scdrx4 12 () norm 0 0 6-soutrx1 100 ()
+norm 0 0 6-soutrx2 1 () norm 0 0 6-soutrx3 100 () norm 0 0 6-soutrx4
+1 () norm 0 0 6-soutrx5 0;
+8 Zimble-1B 0 0 0 () norm 0 0 1-scdrx1 60 () norm 0 0 1-scdrx2 24 ()
+norm 0 0 1-scdrx3 0 () norm 0 0 1-scdrx4 12 () norm 0 0 6-soutrx1 100
+() norm 0 0 6-soutrx2 1 () norm 0 0 6-soutrx3 100 () norm 0 0 6-soutrx4
+1 () norm 0 0 6-soutrx5 0;
+9 percomelo-2 0 0 0 () norm 0 0 1-scdrx1 60 () norm 0 0 1-scdrx2 24
+() norm 0 0 1-scdrx3 0 () norm 0 0 1-scdrx4 12 () norm 0 0 6-soutrx1
+100 () norm 0 0 6-soutrx2 1 () norm 0 0 6-soutrx3 100 () norm 0 0 6-soutrx4
+1 () norm 0 0 6-soutrx5 0;
+10 soft-el-piano-2 0 0 0 () norm 0 0 1-scdrx1 60 () norm 0 0 1-scdrx2
+24 () norm 0 0 1-scdrx3 0 () norm 0 0 1-scdrx4 12 () norm 0 0 6-soutrx1
+100 () norm 0 0 6-soutrx2 1 () norm 0 0 6-soutrx3 100 () norm 0 0 6-soutrx4
+1 () norm 0 0 6-soutrx5 0;
+11 krakology-2 0 0 0 () norm 0 0 1-scdrx1 60 () norm 0 0 1-scdrx2 24
+() norm 0 0 1-scdrx3 0 () norm 0 0 1-scdrx4 12 () norm 0 0 6-soutrx1
+100 () norm 0 0 6-soutrx2 1 () norm 0 0 6-soutrx3 100 () norm 0 0 6-soutrx4
+1 () norm 0 0 6-soutrx5 0;
+12 pizz-low 0 0 0 () norm 0 0 1-scdrx1 60 () norm 0 0 1-scdrx2 24 ()
+norm 0 0 1-scdrx3 0 () norm 0 0 1-scdrx4 12 () norm 0 0 6-soutrx1 100
+() norm 0 0 6-soutrx2 1 () norm 0 0 6-soutrx3 100 () norm 0 0 6-soutrx4
+1 () norm 0 0 6-soutrx5 0;
+13 disto-bass 0 0 0 () norm 0 0 1-scdrx1 60 () norm 0 0 1-scdrx2 24
+() norm 0 0 1-scdrx3 0 () norm 0 0 1-scdrx4 12 () norm 0 0 6-soutrx1
+100 () norm 0 0 6-soutrx2 1 () norm 0 0 6-soutrx3 100 () norm 0 0 6-soutrx4
+1 () norm 0 0 6-soutrx5 0;
+14 pizz-low2 0 0 0 () norm 0 0 1-scdrx1 60 () norm 0 0 1-scdrx2 24
+() norm 0 0 1-scdrx3 0 () norm 0 0 1-scdrx4 12 () norm 0 0 6-soutrx1
+100 () norm 0 0 6-soutrx2 1 () norm 0 0 6-soutrx3 100 () norm 0 0 6-soutrx4
+1 () norm 0 0 6-soutrx5 0;
+15 soft-fluty-FB-organ-2 0 0 0 () norm 0 0 1-scdrx1 60 () norm 0 0
+1-scdrx2 24 () norm 0 0 1-scdrx3 0 () norm 0 0 1-scdrx4 12 () norm
+0 0 6-soutrx1 100 () norm 0 0 6-soutrx2 1 () norm 0 0 6-soutrx3 100
+() norm 0 0 6-soutrx4 1 () norm 0 0 6-soutrx5 0;
+16 fluffy 0 0 0 () norm 0 0 1-scdrx1 60 () norm 0 0 1-scdrx2 24 ()
+norm 0 0 1-scdrx3 0 () norm 0 0 1-scdrx4 12 () norm 0 0 6-soutrx1 100
+() norm 0 0 6-soutrx2 1 () norm 0 0 6-soutrx3 100 () norm 0 0 6-soutrx4
+1 () norm 0 0 6-soutrx5 0;
+17 steamstring-soft 0 0 0 () norm 0 0 1-scdrx1 60 () norm 0 0 1-scdrx2
+24 () norm 0 0 1-scdrx3 0 () norm 0 0 1-scdrx4 12 () norm 0 0 6-soutrx1
+100 () norm 0 0 6-soutrx2 1 () norm 0 0 6-soutrx3 100 () norm 0 0 6-soutrx4
+1 () norm 0 0 6-soutrx5 0;
+18 synth-strings-2 0 0 0 () norm 0 0 1-scdrx1 60 () norm 0 0 1-scdrx2
+24 () norm 0 0 1-scdrx3 0 () norm 0 0 1-scdrx4 12 () norm 0 0 6-soutrx1
+100 () norm 0 0 6-soutrx2 1 () norm 0 0 6-soutrx3 100 () norm 0 0 6-soutrx4
+1 () norm 0 0 6-soutrx5 0;
+19 click-organ 0 0 0 () norm 0 0 1-scdrx1 60 () norm 0 0 1-scdrx2 24
+() norm 0 0 1-scdrx3 0 () norm 0 0 1-scdrx4 12 () norm 0 0 6-soutrx1
+100 () norm 0 0 6-soutrx2 1 () norm 0 0 6-soutrx3 100 () norm 0 0 6-soutrx4
+1 () norm 0 0 6-soutrx5 0;
+20 tennis-organ-1 0 0 0 () norm 0 0 1-scdrx1 60 () norm 0 0 1-scdrx2
+24 () norm 0 0 1-scdrx3 0 () norm 0 0 1-scdrx4 12 () norm 0 0 6-soutrx1
+100 () norm 0 0 6-soutrx2 1 () norm 0 0 6-soutrx3 100 () norm 0 0 6-soutrx4
+1 () norm 0 0 6-soutrx5 0;
+21 woodtom 0 0 0 () norm 0 0 1-scdrx1 60 () norm 0 0 1-scdrx2 24 ()
+norm 0 0 1-scdrx3 0 () norm 0 0 1-scdrx4 12 () norm 0 0 6-soutrx1 100
+() norm 0 0 6-soutrx2 1 () norm 0 0 6-soutrx3 100 () norm 0 0 6-soutrx4
+1 () norm 0 0 6-soutrx5 0;
+22 digisnare 0 0 0 () norm 0 0 1-scdrx1 60 () norm 0 0 1-scdrx2 24
+() norm 0 0 1-scdrx3 0 () norm 0 0 1-scdrx4 12 () norm 0 0 6-soutrx1
+100 () norm 0 0 6-soutrx2 1 () norm 0 0 6-soutrx3 100 () norm 0 0 6-soutrx4
+1 () norm 0 0 6-soutrx5 0;

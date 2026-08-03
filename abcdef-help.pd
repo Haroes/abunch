@@ -1,0 +1,21 @@
+#N canvas 544 124 717 669 12;
+#X obj 40 891 cnv 15 400 30 empty empty !!!!! 160 14 0 14 -233017 -66577
+0;
+#X obj 37 592 cnv 15 400 30 empty empty inlet 160 14 0 14 -233017 -66577
+0;
+#X obj 49 141 cnv 15 400 30 empty empty panel 160 14 0 14 -233017 -66577
+0;
+#X text 82 627 (in- en uitgangen \, genummerd van links naar rechts)
+;
+#X text 135 663 (audio);
+#X text 126 738 (event);
+#X text 48 800 outlet 1 =;
+#X text 47 663 inlet 1 =;
+#X text 41 737 inlet 2 =;
+#X text 33 211 schuiver 'peak' =;
+#X text 36 298 schuiver 'attack' =;
+#X text 31 335 schuiver 'decay' =;
+#X text 21 438 schuiver 'release' =;
+#X text 31 507 schuiver 'shape' =;
+#X text 65 99 (gebaseerd op 'E07.evenodd.pd' in audio/doc files van
+M. Puckette);

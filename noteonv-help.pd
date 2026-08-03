@@ -1,0 +1,48 @@
+#N canvas 262 47 807 749 16;
+#X obj 36 945 cnv 15 400 30 empty empty !!!!! 160 14 0 14 #e0e0e0 #404040
+0;
+#X obj 33 706 cnv 15 400 30 empty empty inlet 160 14 0 14 #e0e0e0 #404040
+0;
+#X obj 45 340 cnv 15 400 30 empty empty panel 160 14 0 14 #e0e0e0 #404040
+0;
+#X text 78 741 (in- en uitgangen \, genummerd van links naar rechts)
+;
+#X text 131 777 (audio);
+#X text 122 832 (event);
+#X text 44 894 outlet 1 =;
+#X text 43 777 inlet 1 =;
+#X text 37 831 inlet 2 =;
+#X obj 30 484 nbx 5 14 0 1e+37 0 0 empty empty ignore-threshold-duration_ms
+0 -8 0 10 #f8fc00 #000000 #000000 0 256;
+#X obj 31 390 tgl 15 0 empty empty ignore-fast-keys 17 7 0 10 #00fc04
+#000000 #000000 0 1;
+#X text 179 380 fast keys/pitches are ignored (for example: if you
+press a 3-key-chord \, only 1 list with 3 notes is sent to the outlet
+3 (if this is off \, a list for each new note/key of the chord is sent...)
+;
+#X text 181 485 (if ignore-fast-keys is ON) the threshold duration
+in milliseconds to ignore fast keys/pitches.;
+#X obj 27 561 tgl 15 0 empty empty only-note-ons 17 7 0 10 #00fc04
+#000000 #000000 0 1;
+#X text 19 115 out 1 = original pitch-velo list \, out 2 = bang when
+no note is ON anymore \, out 3 = list with current pitches that have
+a note-on (velocity > 0) i.e. that are pressed down \, out 4 = length
+of the list in out 3 \; (todo: ook length bij ignore-fast-keys), f
+75;
+#X text 178 555 If this is ON \, only the list (to out3) is only updated
+by note-on values (velocity > 0). Play chords staccato/short (for example
+\, to trigger an arpeggio effect). Re-play the full chord each time
+a chord note changes. !!! The 'bang' at outlet 2 isn't correct in this
+only-note-on mode \, therefor a bang empties the note-on-buffer-array
+when no events arrive for 2 seconds!!!, f 61;
+#X text 25 273 (zie ook [pd singletuffer] in [arrays] om korte motieven
+in buffer op te slaan en na x ms als list uit te sturen ), f 77;
+#X text 23 91 in1&2 = pitch - velocity couple;
+#X text 24 12 (bijna) hetzelfde als [noteons] maar met een efficienter
+algoritme gebaseerd op [poly] om de noteons te onthouden. Door dit
+andere algoritme output de list in de volgorde van de meest recente
+(L = meest recente in list), f 74;
+#X text 23 197 !!! aantal gelijktijdige note-ons dat [noteonv] aankan
+is in subpatch pd memon vastgelegd op 24 (omdat je in [poly] jammer
+genoeg enkel het aantal stemmen kan veranderen met \$1 \, \$2 \, ...
+), f 77;

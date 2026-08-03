@@ -1,0 +1,27 @@
+#N canvas 473 120 557 358 12;
+#X obj 227 103 play-file 1;
+#X obj 348 100 clock 1;
+#X obj 305 54 tgl 15 0 empty empty empty 17 7 0 10 -262144 -1 -1 0
+1;
+#X obj 46 54 presets ex2a;
+#X text 329 52 <- start;
+#X obj 229 164 envelopes 1;
+#X text 93 4 Envelopes 'knipt' stukjes geluid uit de geluidsfile die
+door 'play-file' gespeeld wordt.;
+#X obj 350 163 envelopes 2;
+#X obj 289 204 sound-out 1;
+#X text 34 245 <1> preset 1 openen (er is maar 1 preset in dit voorbeeld)
+;
+#X text 36 265 <2> 'start' toggle (=schakelaar) bovenaan aanzetten
+;
+#X text 35 284 <3> In 'envelopes' kun je de aanslag (attack) en het
+uitsterven (release) van de envelope veranderen \, in 'clock' kun je
+het tempo wijzigen.;
+#X connect 0 0 5 0;
+#X connect 0 0 7 0;
+#X connect 1 0 5 1;
+#X connect 1 4 7 1;
+#X connect 2 0 1 0;
+#X connect 2 0 0 0;
+#X connect 5 0 8 0;
+#X connect 7 0 8 1;

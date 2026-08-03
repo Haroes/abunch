@@ -1,0 +1,21 @@
+#N canvas 162 98 675 385 12;
+#X obj 198 112 phaser 1;
+#X obj 198 71 play-file 1;
+#X obj 35 64 presets ex1c;
+#X text 41 23 Phaser effect toegepast op een geluidsfile die speelt.
+;
+#X obj 195 149 sound-out 1;
+#X text 298 69 -> geluidsfile spelen;
+#X text 270 110 -> effect hierop toepassen;
+#X text 290 149 -> geluid naar de uitgang van computer sturen;
+#X text 44 293 <3> Je kan in play-file ook een andere geluidsfile openen
+en luisteren wat het phaser effect aan deze file verandert;
+#X text 43 252 <2> 'play-file' openen (klikken of rechtsklikken en
+open kiezen - Mac: ctrl + klik) en op 'play' klikken;
+#X text 46 203 <1> In 'presets' number op 1 zetten en 'open_preset'
+klikken. Er zijn 2 presets.;
+#X text 46 336 <4> Je kan ook 'phaser' openen en de instellingen van
+dit effect veranderen;
+#X connect 0 0 4 0;
+#X connect 0 0 4 1;
+#X connect 1 0 0 0;

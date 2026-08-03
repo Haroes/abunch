@@ -1,0 +1,16 @@
+#N canvas 129 210 594 336 12;
+#X obj 215 85 waves 1;
+#X obj 217 127 simple-filter 1;
+#X obj 17 89 presets ex1g;
+#X obj 210 184 sound-out 1;
+#X text 50 15 Een voorbeeld met ruis die gefilterd wordt.;
+#X text 294 87 -> ruis;
+#X text 349 127 -> filter;
+#X text 304 182 -> geluidsuitgang van de computer;
+#X text 39 240 <1> In 'presets' number op 1 zetten en 'open_preset'
+klikken. Er zijn 5 presets.;
+#X text 39 278 <2> Als je simple-filter opent \, kan je de instelling
+van de filter veranderen;
+#X connect 0 0 1 0;
+#X connect 1 0 3 0;
+#X connect 1 0 3 1;

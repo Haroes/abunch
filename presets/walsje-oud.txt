@@ -1,0 +1,51 @@
+1 RH-1-LH-2 0 0 0 () sym 0 0 101-plfry1 set symbol () sym 0 0 101-plfry2
+kxpqwmk () sym 0 0 101-plfry3 kxpqwmk () norm 0 0 101-plfrx1 0 () norm
+0 0 101-plfrx2 0.6 () norm 0 0 101-plfrx3 0 () norm 0 0 2-revrx1 87.4016
+() norm 0 0 2-revrx2 80 () norm 0 0 2-revrx3 5000 () norm 0 0 2-revrx4
+0 () norm 0 0 2-revrx5 1 () norm 0 0 1-revrx1 90.5512 () norm 0 0 1-revrx2
+80 () norm 0 0 1-revrx3 5000 () norm 0 0 1-revrx4 0 () norm 0 0 1-revrx5
+1 () sym 0 0 42-plfry1 set symbol () sym 0 0 42-plfry2 kxpqwmk () sym
+0 0 42-plfry3 kxpqwmk () norm 0 0 42-plfrx1 0 () norm 0 0 42-plfrx2
+0.6 () norm 0 0 42-plfrx3 0 () norm 0 0 13-soutrx1 100 () norm 0 0
+13-soutrx2 1 () norm 0 0 13-soutrx3 100 () norm 0 0 13-soutrx4 1 ()
+norm 0 0 13-soutrx5 0 () sym 0 0 3-ediry1 kxpqwmk () norm 0 0 3-edirx1
+0 () norm 0 0 3-edirx2 0 () norm 0 0 3-edirx3 0 () norm 0 0 3-edirx4
+0 () norm 0 0 3-edirx5 0 () norm 0 0 3-edirx6 0 () norm 0 0 3-edirx7
+0 () norm 0 0 3-edirx8 0 () norm 0 0 3-edirx9 0 () norm 0 0 3-edirx10
+127 () norm 0 0 3-edirx11 64 () norm 0 0 3-edirx12 0 () sym 0 0 2-ediry1
+/home/hans/Music/soundfonts/4U-Steinway-v3_6.sf2 () norm 0 0 2-edirx1
+2 () norm 0 0 2-edirx2 2 () norm 0 0 2-edirx3 1 () norm 0 0 2-edirx4
+0 () norm 0 0 2-edirx5 0 () norm 0 0 2-edirx6 1 () norm 0 0 2-edirx7
+0 () norm 0 0 2-edirx8 0 () norm 0 0 2-edirx9 0 () norm 0 0 2-edirx10
+106 () norm 0 0 2-edirx11 64 () norm 0 0 2-edirx12 0 () sym 0 0 1-ediry1
+/home/hans/Music/soundfonts/4U-Steinway-v3_6.sf2 () norm 0 0 1-edirx1
+1 () norm 0 0 1-edirx2 1 () norm 0 0 1-edirx3 1 () norm 0 0 1-edirx4
+0 () norm 0 0 1-edirx5 0 () norm 0 0 1-edirx6 1 () norm 0 0 1-edirx7
+0 () norm 0 0 1-edirx8 0 () norm 0 0 1-edirx9 0 () norm 0 0 1-edirx10
+127 () norm 0 0 1-edirx11 64 () norm 0 0 1-edirx12 0;
+2 RH-1-LH-2 0 0 0 () sym 0 0 101-plfry1 /home/hans/Music/abunch/walsje-RH-yamaha.wav
+() sym 0 0 101-plfry2 kxpqwmk () sym 0 0 101-plfry3 kxpqwmk () norm
+0 0 101-plfrx1 0 () norm 0 0 101-plfrx2 1 () norm 0 0 101-plfrx3 65
+() norm 0 0 2-revrx1 87.4016 () norm 0 0 2-revrx2 80 () norm 0 0 2-revrx3
+5000 () norm 0 0 2-revrx4 0 () norm 0 0 2-revrx5 1 () norm 0 0 1-revrx1
+90.5512 () norm 0 0 1-revrx2 80 () norm 0 0 1-revrx3 5000 () norm 0
+0 1-revrx4 0 () norm 0 0 1-revrx5 1 () sym 0 0 42-plfry1 set symbol
+() sym 0 0 42-plfry2 kxpqwmk () sym 0 0 42-plfry3 kxpqwmk () norm 0
+0 42-plfrx1 0 () norm 0 0 42-plfrx2 0.6 () norm 0 0 42-plfrx3 0 ()
+norm 0 0 13-soutrx1 100 () norm 0 0 13-soutrx2 1 () norm 0 0 13-soutrx3
+100 () norm 0 0 13-soutrx4 1 () norm 0 0 13-soutrx5 0 () sym 0 0 3-ediry1
+kxpqwmk () norm 0 0 3-edirx1 0 () norm 0 0 3-edirx2 0 () norm 0 0 3-edirx3
+0 () norm 0 0 3-edirx4 0 () norm 0 0 3-edirx5 0 () norm 0 0 3-edirx6
+0 () norm 0 0 3-edirx7 0 () norm 0 0 3-edirx8 0 () norm 0 0 3-edirx9
+0 () norm 0 0 3-edirx10 127 () norm 0 0 3-edirx11 64 () norm 0 0 3-edirx12
+0 () sym 0 0 2-ediry1 /home/hans/Music/soundfonts/Yamaha-C5-Grand-v2_4.sf2
+() norm 0 0 2-edirx1 2 () norm 0 0 2-edirx2 2 () norm 0 0 2-edirx3
+1 () norm 0 0 2-edirx4 0 () norm 0 0 2-edirx5 0 () norm 0 0 2-edirx6
+1 () norm 0 0 2-edirx7 0 () norm 0 0 2-edirx8 0 () norm 0 0 2-edirx9
+0 () norm 0 0 2-edirx10 127 () norm 0 0 2-edirx11 64 () norm 0 0 2-edirx12
+0 () sym 0 0 1-ediry1 /home/hans/Music/soundfonts/Yamaha-C5-Grand-v2_4.sf2
+() norm 0 0 1-edirx1 1 () norm 0 0 1-edirx2 1 () norm 0 0 1-edirx3
+1 () norm 0 0 1-edirx4 0 () norm 0 0 1-edirx5 0 () norm 0 0 1-edirx6
+1 () norm 0 0 1-edirx7 0 () norm 0 0 1-edirx8 0 () norm 0 0 1-edirx9
+0 () norm 0 0 1-edirx10 127 () norm 0 0 1-edirx11 64 () norm 0 0 1-edirx12
+0;

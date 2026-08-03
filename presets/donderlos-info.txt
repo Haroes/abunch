@@ -1,0 +1,2 @@
+preset 2: enige verschil met 1 is de tuning in skale;
+prst 4 : dit is variant van hoofdpreset 1 maar resonator off, main-without wat luider, xtra-impulse in-lvl-lfo wat zachter en in xtra-details velo-to-impulse minder. deze prst zou niets mogen veranderen aan de preset van klein keyboard mimba4v;

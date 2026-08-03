@@ -1,0 +1,34 @@
+1 symbol 0 0 0 () sym 0 0 3-grary1 kxpqwmk () sym 0 0 3-grary2 kxpqwmk
+() norm 0 0 3-grarx1 0 () norm 0 0 3-grarx2 90 () norm 0 0 3-grarx3
+90.0154 () norm 0 0 3-grarx4 0 () norm 0 0 3-grarx5 236.256 () norm
+0 0 3-grarx6 0 () norm 0 0 3-grarx7 40 () norm 0 0 3-grarx8 0.131313
+() norm 0 0 3-grarx9 69 () norm 0 0 3-grarx10 0 () norm 0 0 3-grarx11
+0.200011 () norm 0 0 3-grarx12 0.203839 () norm 0 0 3-grarx13 1 ()
+norm 0 0 3-grarx14 1 () norm 0 0 3-grarx15 2.98425 () norm 0 0 3-grarx16
+69 () norm 0 0 3-grarx17 0 () sym 0 0 2-grary1 kxpqwmk () sym 0 0 2-grary2
+kxpqwmk () norm 0 0 2-grarx1 0 () norm 0 0 2-grarx2 90 () norm 0 0
+2-grarx3 90.0154 () norm 0 0 2-grarx4 0 () norm 0 0 2-grarx5 224.492
+() norm 0 0 2-grarx6 0 () norm 0 0 2-grarx7 40 () norm 0 0 2-grarx8
+0.146465 () norm 0 0 2-grarx9 69 () norm 0 0 2-grarx10 0 () norm 0
+0 2-grarx11 0.200011 () norm 0 0 2-grarx12 0.199981 () norm 0 0 2-grarx13
+1 () norm 0 0 2-grarx14 1 () norm 0 0 2-grarx15 2.84252 () norm 0 0
+2-grarx16 69 () norm 0 0 2-grarx17 0 () norm 0 0 3-resrx1 2 () norm
+0 0 3-resrx2 0 () norm 0 0 2-resrx1 2 () norm 0 0 2-resrx2 0 () sym
+0 0 1-grary1 kxpqwmk () sym 0 0 1-grary2 kxpqwmk () norm 0 0 1-grarx1
+0 () norm 0 0 1-grarx2 100 () norm 0 0 1-grarx3 90.0154 () norm 0 0
+1-grarx4 0 () norm 0 0 1-grarx5 244.099 () norm 0 0 1-grarx6 0.020202
+() norm 0 0 1-grarx7 40 () norm 0 0 1-grarx8 0.156566 () norm 0 0 1-grarx9
+69 () norm 0 0 1-grarx10 0 () norm 0 0 1-grarx11 0.200011 () norm 0
+0 1-grarx12 0.311871 () norm 0 0 1-grarx13 1 () norm 0 0 1-grarx14
+1 () norm 0 0 1-grarx15 2.13386 () norm 0 0 1-grarx16 69 () norm 0
+0 1-grarx17 0 () norm 0 0 1-resrx1 2 () norm 0 0 1-resrx2 0 () norm
+0 0 1-revrx1 97.6378 () norm 0 0 1-revrx2 80.5906 () norm 0 0 1-revrx3
+4999.98 () norm 0 0 1-revrx4 94 () norm 0 0 1-revrx5 1 () norm 0 0
+1-rndrx1 0 () norm 0 0 1-rndrx2 0.437008 () norm 0 0 1-rndrx3 0 ()
+norm 0 0 1-rndrx4 54.6555 () norm 0 0 1-rndrx5 0 () norm 0 0 1-rndrx6
+0.1 () norm 0 0 1-rndrx7 0 () norm 0 0 1-rndrx8 0.8 () norm 0 0 1-rndrx9
+0.8 () norm 0 0 1-rndrx10 1 () norm 0 0 1-soutrx1 100 () norm 0 0 1-soutrx2
+1 () norm 0 0 1-soutrx3 100 () norm 0 0 1-soutrx4 1 () norm 0 0 1-tarrx1
+64 () norm 0 0 1-tarrx2 70.0016 () norm 0 0 1-tarrx3 70 () norm 0 0
+1-tarrx4 35.0032 () norm 0 0 1-tarrx5 9.99811 () norm 0 0 1-tarrx6
+35 () norm 0 0 1-tarrx7 10.0006;

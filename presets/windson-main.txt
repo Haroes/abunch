@@ -1,0 +1,14 @@
+1 symbol 0 0 0 () norm 0 0 103-panrx1 0.496063 () norm 0 0 101-soutrx1
+100 () norm 0 0 101-soutrx2 1 () norm 0 0 101-soutrx3 100 () norm 0
+0 101-soutrx4 0 () norm 0 0 101-soutrx5 1 () norm 0 0 102-panrx1 0.511811
+() norm 0 0 101-panrx1 0.503937 () norm 0 0 100-panrx1 0.259843 ()
+norm 0 0 100-revrx1 0 () norm 0 0 100-revrx2 80 () norm 0 0 100-revrx3
+5000 () norm 0 0 100-revrx4 0 () norm 0 0 100-revrx5 1 () sym 0 0 111-plfry1
+/home/hans/Music/patch/own/streetsonatas/sonatas-haven21/MixPre-032-woe-kletter.wav
+() sym 0 0 111-plfry2 kxpqwmk () sym 0 0 111-plfry3 kxpqwmk () norm
+0 0 111-plfrx1 1 () norm 0 0 111-plfrx2 0 () norm 0 0 111-plfrx3 0
+() norm 0 0 110-adxrx1 0 () sym 0 0 110-plfry1 /home/hans/Music/patch/own/streetsonatas/sonatas-haven21/MixPre-028-statisch.wav
+() sym 0 0 110-plfry2 kxpqwmk () sym 0 0 110-plfry3 kxpqwmk () norm
+0 0 110-plfrx1 1 () norm 0 0 110-plfrx2 0 () norm 0 0 110-plfrx3 0
+() norm 0 0 100-soutrx1 100 () norm 0 0 100-soutrx2 1 () norm 0 0 100-soutrx3
+100 () norm 0 0 100-soutrx4 1 () norm 0 0 100-soutrx5 1;

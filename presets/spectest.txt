@@ -1,0 +1,29 @@
+1 go 0 0 0 () norm 0 0 1-mmbf1x1 2 () norm 0 0 1-mmbf1x2 12 () norm
+0 0 1-mmbf1x3 1 () norm 0 0 1-mmbf1x4 1 () ttx 0 0 1-mmbf1text1 1-mmbf1lookuptext-1-go
+;
+2 go34 0 0 0 () norm 0 0 1-mmbf1x1 2 () norm 0 0 1-mmbf1x2 7 () norm
+0 0 1-mmbf1x3 1 () norm 0 0 1-mmbf1x4 1 () ttx 0 0 1-mmbf1text1 1-mmbf1lookuptext-2-go34
+;
+3 met-prst-558 0 0 0 () norm 0 0 1-mmbf1x1 2 () norm 0 0 1-mmbf1x2
+12 () norm 0 0 1-mmbf1x3 1 () norm 0 0 1-mmbf1x4 1 () ttx 0 0 1-mmbf1text1
+1-mmbf1lookuptext-3-met-prst-558;
+4 idem4 0 0 0 () norm 0 0 1-mmbf1x1 2 () norm 0 0 1-mmbf1x2 12 () norm
+0 0 1-mmbf1x3 1 () norm 0 0 1-mmbf1x4 1 () ttx 0 0 1-mmbf1text1 1-mmbf1lookuptext-4-idem4
+;
+5 3-koppls-prst558 0 0 0 () norm 0 0 1-mmbf1x1 3 () norm 0 0 1-mmbf1x2
+12 () norm 0 0 1-mmbf1x3 1 () norm 0 0 1-mmbf1x4 1 () norm 0 0 1-mmbf1x5
+3 () norm 0 0 1-mmbf1x6 0 () norm 0 0 1-mmbf1x7 0 () norm 0 0 1-mmbf1x8
+0 () norm 0 0 1-mmbf1x9 0 () norm 0 0 1-mmbf1x10 0 () norm 0 0 1-mmbf1x11
+1 () norm 0 0 1-mmbf1x12 1 () ttx 0 0 1-mmbf1text1 1-mmbf1lookuptext-5-3-koppls-prst558
+;
+6 558-met4couples 0 0 0 () norm 0 0 1-mmbf1x1 4 () norm 0 0 1-mmbf1x2
+12 () norm 0 0 1-mmbf1x3 1 () norm 0 0 1-mmbf1x4 1 () norm 0 0 1-mmbf1x5
+3 () norm 0 0 1-mmbf1x6 0 () norm 0 0 1-mmbf1x7 0 () norm 0 0 1-mmbf1x8
+0 () norm 0 0 1-mmbf1x9 0 () norm 0 0 1-mmbf1x10 0 () norm 0 0 1-mmbf1x11
+1 () norm 0 0 1-mmbf1x12 1 () ttx 0 0 1-mmbf1text1 1-mmbf1lookuptext-6-558-met4couples
+;
+7 558-anders 0 0 0 () norm 0 0 1-mmbf1x1 4 () norm 0 0 1-mmbf1x2 12
+() norm 0 0 1-mmbf1x3 1 () norm 0 0 1-mmbf1x4 1 () norm 0 0 1-mmbf1x5
+3 () norm 0 0 1-mmbf1x6 0 () norm 0 0 1-mmbf1x7 0 () norm 0 0 1-mmbf1x8
+0 () norm 0 0 1-mmbf1x9 0 () norm 0 0 1-mmbf1x10 0 () norm 0 0 1-mmbf1x11
+0 () ttx 0 0 1-mmbf1text1 1-mmbf1lookuptext-7-558-anders;

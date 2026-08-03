@@ -1,0 +1,121 @@
+1 symbol 0 0 0 () sym 0 0 5-plfry1 /home/hans/Downloads/donegal-track2-pupiter-vibspeaker.wav
+() sym 0 0 5-plfry2 kxpqwmk () sym 0 0 5-plfry3 kxpqwmk () norm 0 0
+5-plfrx1 1 () norm 0 0 5-plfrx2 1 () norm 0 0 5-plfrx3 0 () norm 0
+0 1-abcrx1 0 () norm 0 0 1-abcrx2 100 () norm 0 0 1-abcrx3 6.29921
+() norm 0 0 1-abcrx4 0 () norm 0 0 1-abcrx5 0 () norm 0 0 1-abcrx6
+118.259 () norm 0 0 1-abcrx7 0 () norm 0 0 1-abcrx8 0 () norm 0 0 1-abcrx9
+0.6 () norm 0 0 1-abcrx10 0 () norm 0 0 1-abcrx11 0 () norm 0 0 1-abcrx12
+127 () norm 0 0 1-revrx1 97.6378 () norm 0 0 1-revrx2 95.0787 () norm
+0 0 1-revrx3 12292.5 () norm 0 0 1-revrx4 91 () norm 0 0 1-revrx5 1
+() norm 0 0 2-bflrx1 0 () norm 0 0 2-bflrx2 20 () norm 0 0 2-bflrx3
+81.7791 () norm 0 0 2-bflrx4 3.55546e-36 () norm 0 0 2-bflrx5 0 ()
+norm 0 0 2-bflrx6 13.3 () norm 0 0 2-bflrx7 83.325 () norm 0 0 2-bflrx8
+6.55471e-18 () norm 0 0 2-bflrx9 0 () norm 0 0 2-bflrx10 13.3 () norm
+0 0 2-bflrx11 86.626 () norm 0 0 2-bflrx12 4.03971e-18 () norm 0 0
+2-bflrx13 0 () norm 0 0 2-bflrx14 13.3 () norm 0 0 2-bflrx15 88.5476
+() norm 0 0 2-bflrx16 3.52493e-23 () norm 0 0 2-bflrx17 0 () norm 0
+0 2-bflrx18 13.3 () norm 0 0 2-bflrx19 91.4024 () norm 0 0 2-bflrx20
+0 () norm 0 0 2-bflrx21 0 () norm 0 0 2-bflrx22 13.3 () norm 0 0 2-bflrx23
+97.9717 () norm 0 0 2-bflrx24 5.42902e-35 () norm 0 0 2-bflrx25 0 ()
+norm 0 0 2-bflrx26 13.3 () norm 0 0 2-bflrx27 98.159 () norm 0 0 2-bflrx28
+0 () norm 0 0 2-bflrx29 0 () norm 0 0 2-bflrx30 13.3 () norm 0 0 2-bflrx31
+105.779 () norm 0 0 2-bflrx32 0 () norm 0 0 2-bflrx33 0 () norm 0 0
+2-bflrx34 13.3 () norm 0 0 2-bflrx35 0.00418241 () norm 0 0 1-bflrx1
+0 () norm 0 0 1-bflrx2 20 () norm 0 0 1-bflrx3 40.7048 () norm 0 0
+1-bflrx4 6.34189e-10 () norm 0 0 1-bflrx5 0 () norm 0 0 1-bflrx6 13.3
+() norm 0 0 1-bflrx7 47.9619 () norm 0 0 1-bflrx8 7.03071e-11 () norm
+0 0 1-bflrx9 0 () norm 0 0 1-bflrx10 13.3 () norm 0 0 1-bflrx11 54.3893
+() norm 0 0 1-bflrx12 1.86591e-12 () norm 0 0 1-bflrx13 0 () norm 0
+0 1-bflrx14 13.3 () norm 0 0 1-bflrx15 58.8772 () norm 0 0 1-bflrx16
+2.76435e-11 () norm 0 0 1-bflrx17 0 () norm 0 0 1-bflrx18 13.3 () norm
+0 0 1-bflrx19 66.3227 () norm 0 0 1-bflrx20 1.94373e-13 () norm 0 0
+1-bflrx21 0 () norm 0 0 1-bflrx22 13.3 () norm 0 0 1-bflrx23 68.9213
+() norm 0 0 1-bflrx24 4.25673e-13 () norm 0 0 1-bflrx25 0 () norm 0
+0 1-bflrx26 13.3 () norm 0 0 1-bflrx27 74.0393 () norm 0 0 1-bflrx28
+3.67155e-29 () norm 0 0 1-bflrx29 0 () norm 0 0 1-bflrx30 13.3 () norm
+0 0 1-bflrx31 77.3521 () norm 0 0 1-bflrx32 9.26849e-25 () norm 0 0
+1-bflrx33 0 () norm 0 0 1-bflrx34 13.3 () norm 0 0 1-bflrx35 0.00418241
+() norm 0 0 1-soutrx1 100 () norm 0 0 1-soutrx2 1 () norm 0 0 1-soutrx3
+100 () norm 0 0 1-soutrx4 1 () norm 0 0 1-soutrx5 0;
+2 symbol 0 0 0 () sym 0 0 4-plfry1 /home/hans/Music/patch/own/streetsonatas/donegal-track2-pitchanalysis-OK.wav
+() sym 0 0 4-plfry2 kxpqwmk () sym 0 0 4-plfry3 kxpqwmk () norm 0 0
+4-plfrx1 1 () norm 0 0 4-plfrx2 0.559055 () norm 0 0 4-plfrx3 0 ()
+sym 0 0 2-plfry1 kxpqwmk () sym 0 0 2-plfry2 kxpqwmk () sym 0 0 2-plfry3
+kxpqwmk () norm 0 0 2-plfrx1 0 () norm 0 0 2-plfrx2 0.6 () norm 0 0
+2-plfrx3 0 () sym 0 0 5-plfry1 /home/hans/Music/patch/own/streetsonatas/donegal-track2-pupiter-vibspeak-OK.wav
+() sym 0 0 5-plfry2 kxpqwmk () sym 0 0 5-plfry3 kxpqwmk () norm 0 0
+5-plfrx1 1 () norm 0 0 5-plfrx2 1 () norm 0 0 5-plfrx3 0 () norm 0
+0 1-abcrx1 0 () norm 0 0 1-abcrx2 100 () norm 0 0 1-abcrx3 6.29921
+() norm 0 0 1-abcrx4 0 () norm 0 0 1-abcrx5 0 () norm 0 0 1-abcrx6
+118.259 () norm 0 0 1-abcrx7 0 () norm 0 0 1-abcrx8 0 () norm 0 0 1-abcrx9
+0.6 () norm 0 0 1-abcrx10 0 () norm 0 0 1-abcrx11 0 () norm 0 0 1-abcrx12
+127 () norm 0 0 2-bflrx1 0 () norm 0 0 2-bflrx2 20 () norm 0 0 2-bflrx3
+79.015 () norm 0 0 2-bflrx4 0 () norm 0 0 2-bflrx5 0 () norm 0 0 2-bflrx6
+21.7 () norm 0 0 2-bflrx7 82.8845 () norm 0 0 2-bflrx8 0 () norm 0
+0 2-bflrx9 0 () norm 0 0 2-bflrx10 21.7 () norm 0 0 2-bflrx11 86.6238
+() norm 0 0 2-bflrx12 0 () norm 0 0 2-bflrx13 0 () norm 0 0 2-bflrx14
+21.7 () norm 0 0 2-bflrx15 88.5083 () norm 0 0 2-bflrx16 0 () norm
+0 0 2-bflrx17 0 () norm 0 0 2-bflrx18 21.7 () norm 0 0 2-bflrx19 91.9138
+() norm 0 0 2-bflrx20 0 () norm 0 0 2-bflrx21 0 () norm 0 0 2-bflrx22
+21.7 () norm 0 0 2-bflrx23 97.9698 () norm 0 0 2-bflrx24 0 () norm
+0 0 2-bflrx25 0 () norm 0 0 2-bflrx26 21.7 () norm 0 0 2-bflrx27 98.159
+() norm 0 0 2-bflrx28 0 () norm 0 0 2-bflrx29 0 () norm 0 0 2-bflrx30
+21.7 () norm 0 0 2-bflrx31 105.779 () norm 0 0 2-bflrx32 0 () norm
+0 0 2-bflrx33 0 () norm 0 0 2-bflrx34 21.7 () norm 0 0 2-bflrx35 6.00784e-07
+() norm 0 0 1-bflrx1 0 () norm 0 0 1-bflrx2 20 () norm 0 0 1-bflrx3
+31.3669 () norm 0 0 1-bflrx4 2.44578e-10 () norm 0 0 1-bflrx5 0 ()
+norm 0 0 1-bflrx6 21.7 () norm 0 0 1-bflrx7 44.8837 () norm 0 0 1-bflrx8
+2.8885e-10 () norm 0 0 1-bflrx9 0 () norm 0 0 1-bflrx10 21.7 () norm
+0 0 1-bflrx11 52.7399 () norm 0 0 1-bflrx12 3.01788e-09 () norm 0 0
+1-bflrx13 0 () norm 0 0 1-bflrx14 21.7 () norm 0 0 1-bflrx15 59.9492
+() norm 0 0 1-bflrx16 7.41751e-08 () norm 0 0 1-bflrx17 0 () norm 0
+0 1-bflrx18 21.7 () norm 0 0 1-bflrx19 63.7948 () norm 0 0 1-bflrx20
+4.9271e-11 () norm 0 0 1-bflrx21 0 () norm 0 0 1-bflrx22 21.7 () norm
+0 0 1-bflrx23 68.2586 () norm 0 0 1-bflrx24 3.62774e-15 () norm 0 0
+1-bflrx25 0 () norm 0 0 1-bflrx26 21.7 () norm 0 0 1-bflrx27 72.1535
+() norm 0 0 1-bflrx28 0 () norm 0 0 1-bflrx29 0 () norm 0 0 1-bflrx30
+21.7 () norm 0 0 1-bflrx31 77.3521 () norm 0 0 1-bflrx32 0 () norm
+0 0 1-bflrx33 0 () norm 0 0 1-bflrx34 21.7 () norm 0 0 1-bflrx35 6.00784e-07
+() norm 0 0 1-soutrx1 100 () norm 0 0 1-soutrx2 1 () norm 0 0 1-soutrx3
+100 () norm 0 0 1-soutrx4 1 () norm 0 0 1-soutrx5 0;
+3 symbol 0 0 0 () norm 0 0 2-bflrx1 0 () norm 0 0 2-bflrx2 20 () norm
+0 0 2-bflrx3 79.015 () norm 0 0 2-bflrx4 0 () norm 0 0 2-bflrx5 0 ()
+norm 0 0 2-bflrx6 21.7 () norm 0 0 2-bflrx7 82.8845 () norm 0 0 2-bflrx8
+0 () norm 0 0 2-bflrx9 0 () norm 0 0 2-bflrx10 21.7 () norm 0 0 2-bflrx11
+86.6238 () norm 0 0 2-bflrx12 0 () norm 0 0 2-bflrx13 0 () norm 0 0
+2-bflrx14 21.7 () norm 0 0 2-bflrx15 88.5083 () norm 0 0 2-bflrx16
+0 () norm 0 0 2-bflrx17 0 () norm 0 0 2-bflrx18 21.7 () norm 0 0 2-bflrx19
+91.9138 () norm 0 0 2-bflrx20 0 () norm 0 0 2-bflrx21 0 () norm 0 0
+2-bflrx22 21.7 () norm 0 0 2-bflrx23 97.9698 () norm 0 0 2-bflrx24
+0 () norm 0 0 2-bflrx25 0 () norm 0 0 2-bflrx26 21.7 () norm 0 0 2-bflrx27
+98.159 () norm 0 0 2-bflrx28 0 () norm 0 0 2-bflrx29 0 () norm 0 0
+2-bflrx30 21.7 () norm 0 0 2-bflrx31 105.779 () norm 0 0 2-bflrx32
+0 () norm 0 0 2-bflrx33 0 () norm 0 0 2-bflrx34 21.7 () norm 0 0 2-bflrx35
+6.00784e-07 () norm 0 0 1-bflrx1 0 () norm 0 0 1-bflrx2 20 () norm
+0 0 1-bflrx3 31.3669 () norm 0 0 1-bflrx4 2.44578e-10 () norm 0 0 1-bflrx5
+0 () norm 0 0 1-bflrx6 21.7 () norm 0 0 1-bflrx7 44.8837 () norm 0
+0 1-bflrx8 2.8885e-10 () norm 0 0 1-bflrx9 0 () norm 0 0 1-bflrx10
+21.7 () norm 0 0 1-bflrx11 52.7399 () norm 0 0 1-bflrx12 3.01788e-09
+() norm 0 0 1-bflrx13 0 () norm 0 0 1-bflrx14 21.7 () norm 0 0 1-bflrx15
+59.9492 () norm 0 0 1-bflrx16 7.41751e-08 () norm 0 0 1-bflrx17 0 ()
+norm 0 0 1-bflrx18 21.7 () norm 0 0 1-bflrx19 63.7948 () norm 0 0 1-bflrx20
+4.9271e-11 () norm 0 0 1-bflrx21 0 () norm 0 0 1-bflrx22 21.7 () norm
+0 0 1-bflrx23 68.2586 () norm 0 0 1-bflrx24 3.62774e-15 () norm 0 0
+1-bflrx25 0 () norm 0 0 1-bflrx26 21.7 () norm 0 0 1-bflrx27 72.1535
+() norm 0 0 1-bflrx28 0 () norm 0 0 1-bflrx29 0 () norm 0 0 1-bflrx30
+21.7 () norm 0 0 1-bflrx31 77.3521 () norm 0 0 1-bflrx32 0 () norm
+0 0 1-bflrx33 0 () norm 0 0 1-bflrx34 21.7 () norm 0 0 1-bflrx35 6.00784e-07
+() sym 0 0 4-plfry1 /home/hans/Music/patch/own/streetsonatas/donegal-tr01-bass-edit.wav
+() sym 0 0 4-plfry2 kxpqwmk () sym 0 0 4-plfry3 kxpqwmk () norm 0 0
+4-plfrx1 1 () norm 0 0 4-plfrx2 0.559055 () norm 0 0 4-plfrx3 0 ()
+sym 0 0 2-plfry1  () sym 0 0 2-plfry2 kxpqwmk () sym 0 0 2-plfry3 kxpqwmk
+() norm 0 0 2-plfrx1 0 () norm 0 0 2-plfrx2 0.6 () norm 0 0 2-plfrx3
+0 () sym 0 0 5-plfry1 /home/hans/Music/patch/own/streetsonatas/donegal-tr01-edit.wav
+() sym 0 0 5-plfry2 kxpqwmk () sym 0 0 5-plfry3 kxpqwmk () norm 0 0
+5-plfrx1 1 () norm 0 0 5-plfrx2 1 () norm 0 0 5-plfrx3 0 () norm 0
+0 1-abcrx1 0 () norm 0 0 1-abcrx2 100 () norm 0 0 1-abcrx3 6.29921
+() norm 0 0 1-abcrx4 0 () norm 0 0 1-abcrx5 0 () norm 0 0 1-abcrx6
+118.259 () norm 0 0 1-abcrx7 0 () norm 0 0 1-abcrx8 0 () norm 0 0 1-abcrx9
+0.6 () norm 0 0 1-abcrx10 0 () norm 0 0 1-abcrx11 0 () norm 0 0 1-abcrx12
+127 () norm 0 0 1-soutrx1 100 () norm 0 0 1-soutrx2 1 () norm 0 0 1-soutrx3
+100 () norm 0 0 1-soutrx4 1 () norm 0 0 1-soutrx5 0;

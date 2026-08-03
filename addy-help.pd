@@ -1,0 +1,83 @@
+#N canvas 485 14 729 737 12;
+#X obj 47 1105 cnv 15 400 30 empty empty !!!!! 160 14 0 14 -233017
+-66577 0;
+#X obj 43 841 cnv 15 400 30 empty empty inlet 160 14 0 14 -233017 -66577
+0;
+#X obj 51 168 cnv 15 400 30 empty empty panel 160 14 0 14 -233017 -66577
+0;
+#X text 88 876 (in- en uitgangen \, genummerd van links naar rechts)
+;
+#X text 54 1049 outlet 1 =;
+#X text 53 912 inlet 1 =;
+#X text 34 267 kolom 'partial number' =;
+#X text 238 268 hiermee stel je in welke boventoon deze sinus moet
+weergeven (2 = grondtoon in hertz * 2 \, ...);
+#X text 31 365 kolom 'attack amp' =;
+#X text 28 402 kolom 'attack dur' =;
+#X text 205 402 de duur (in milliseconden) om tot de aanslag-luidsterkte
+te komen;
+#X text 32 446 kolom 'hold amp' =;
+#X text 34 485 kolom 'hold dur' =;
+#X text 204 488 de duur (in milliseconden) om van de aanslag-luidsterkte
+naar de hold luidsterkte over te gaan;
+#X text 36 539 kolom 'release' =;
+#X text 204 538 de duur (in milliseconden) vanaf het moment dat de
+note-off arriveert om van hold luidsterkte naar 0 te gaan;
+#X obj 35 219 cnv 15 560 35 empty empty *1 0 20 0 14 -180159 -66577
+0;
+#X obj 31 669 bng 10 250 50 0 \$1-addsextraoptions empty extra_options
+17 7 0 8 -262144 -1 -1;
+#X obj 41 710 hradio 15 1 0 4 \$1-addspak \$1-addrpak empty 0 -8 0
+10 -262144 -1 -1 0;
+#X text 41 690 1;
+#X text 58 690 2;
+#X text 72 690 3;
+#X text 90 690 4;
+#X text 123 706 = hiermee kun je aangeven of je de eerste reeks van
+8 boventonen of de tweede \, derde of vierde reeks wil ontvangen van
+het 'analyse' object in abunch (via ingang 3). De frequentie en luidsterkte
+van deze boventonen worden dan automatisch in de kolommen 'partial
+number' en 'hold amp' geplaatst.;
+#X text 164 597 = Hiermee kun je telkens een randomize factor (tussen
+0 en 1) instellen zodat de waarden die hoger in dezelfde kolom staan
+in meer of mindere mate willekeurig worden.;
+#X text 141 912 (event) ingang voor de toonhoogtes (pitch);
+#X text 53 932 inlet 2 =;
+#X text 141 932 (event) ingang voor de luidsterktes (velocity) \, zowel
+een note-on als note-off waarde is vereist voor deze 'addy' synthesizer
+;
+#X text 56 988 inlet 3 =;
+#X text 143 987 (event) ingang om de waarden van het analyse object
+te ontvangen \, in de 'extra_options' kan je verder bepalen welke groep
+van boventonen ontvangen wordt.;
+#X text 148 1049 (audio) uitgang voor het geluid geproduceerd door
+de 'addy' synthesizer;
+#X text 34 15 Addy is een additieve synthesizer waarbij je per boventoon
+een afzonderlijke luidsterkte-envelope kan instellen. Er kunnen maximaal
+8 sinustonen samen klinken \, dus je kan ook ten hoogste 8 boventonen
+vastleggen.;
+#X text 32 86 Deze synthesizer werkt enkel als naar ingang 1 toonhoogtes
+(pitch) en naar ingang 2 velocities (luidsterktes) met note-on en note-off
+verstuurd worden (dus vb 'notein' object verbinden met deze ingangen).
+;
+#X text 62 1151 Je kan ook twee 'addy' objecten samen gebruiken en
+zo een synthesizer met 16 boventonen maken (en hopen dat je computer
+dit aankan!?).;
+#X text 32 311 kolom 'pan' =;
+#X text 204 311 met de deze schuiver kun je panning van deze boventoon/sinus
+ingeven;
+#X text 204 364 hiermee verander je de luidsterkte van de aanslag (attack)
+;
+#X text 205 446 hiermee verander je de luidsterkte van de aangehouden
+toon (van de amplitude envelope);
+#X obj 89 335 hsl 54 15 0 1 0 0 ydspn1 ppn1 empty -2 -8 0 10 -128992
+-1 -1 0 1;
+#X obj 89 385 hsl 54 15 0 1 0 0 ydspxq ppnb empty -2 -8 0 10 -128992
+-1 -1 0 1;
+#X obj 89 465 hsl 54 15 0 1 0 0 ydspn1ee ppoi empty -2 -8 0 10 -128992
+-1 -1 0 1;
+#X obj 30 622 hsl 54 15 0 1 0 0 zeapn1 ezapn1 empty -2 -8 0 10 -128992
+-1 -1 0 1;
+#X text 9 598 randomize ->;
+#X text 121 221 De horizontale rijen (*1 \, *2 \, ...) geven de verschillende
+sinusgeneratoren (boventonen) weer.;

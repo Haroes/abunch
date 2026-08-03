@@ -1,0 +1,282 @@
+1 rock-simple-1 0 0 0 () norm 0 0 1-sqnrx1 1 () norm 0 0 1-sqnrx2 16
+() norm 0 0 1-sqnrx3 0 () norm 0 0 1-sqnrx4 0 () norm 0 0 1-sqnrx5
+4 () norm 0 0 1-sqnrx6 0 () norm 0 0 1-sqnrx7 0.752941 () norm 0 0
+1-sqnrx8 0 () norm 0 0 1-sqnrx9 0 () arr 0 0 1-sqnray1 1 0 3 0 0 0.752941
+0 16 14 0 20 0 30 0 34 0 25 0 47 0 29 0 25 0 1 0 3 4 5 6 0 16 0 0 0
+0 0 0 0 0 0 0 0 0 0 0 0 0 1 0 3 4 5 6 0 16 0 0 0 0 0 0 0 0 0 0 0 0
+0 0 0 0 1 0 3 4 5 6 0 16 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 0 3 4 5
+6 0 16 0 0 0 0 63 0 0 0 0 0 0 0 26 0 0 0 1 0 3 4 5 6 0 16 14 0 0 0
+0 0 0 0 47 0 0 0 0 0 0 0 1 0 3 0 0 0.752941 0 16 14 0 20 0 30 0 34
+0 25 0 47 0 29 0 25 0 1 0 3 4 5 6 0 16 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+0 0 1 0 3 4 5 6 0 16 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 0 3 4 5 6 0
+16 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 0 3 4 5 6 0 16 0 0 0 0 63 0 0
+0 0 0 0 0 26 0 0 0 1 0 3 4 5 6 0 16 14 0 0 0 0 0 0 0 0 0 33 0 0 0 0
+0 1 0 3 0 0 0.752941 0 16 14 0 20 0 30 0 34 0 25 0 47 0 29 0 25 0 1
+0 3 4 5 6 0 16 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 0 3 4 5 6 0 16 0 0
+0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 0 3 4 5 6 0 16 0 0 0 0 0 0 0 0 0 0 0
+0 0 0 0 0 1 0 3 4 5 6 0 16 0 0 0 0 63 0 0 0 0 0 0 0 26 0 0 0 1 0 3
+4 5 6 0 16 14 0 0 0 0 0 0 0 0 0 0 0 0 0 40 0 1 0 3 0 0 0.752941 0 16
+14 0 20 0 30 0 34 0 25 0 47 0 29 0 25 0 1 0 3 4 5 6 0 16 0 0 0 0 0
+0 0 0 0 0 0 0 0 0 0 0 1 0 3 4 5 6 0 16 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+0 0 1 0 3 4 5 6 0 16 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 0 3 4 5 6 0
+16 0 0 0 0 63 0 0 0 0 0 0 0 26 0 0 0 1 0 3 4 5 6 0 16 14 0 34 0 0 0
+0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+0 0 0 0 0 () sym 0 0 2142-samry1 () sym 0 0 2142-samry2 kxpqwmk ()
+sym 0 0 2142-samry3 kxpqwmk () norm 0 0 2142-samrx1 0 () norm 0 0 2142-samrx2
+0 () norm 0 0 2142-samrx3 0.95 () norm 0 0 2142-samrx4 0 () norm 0
+0 2142-samrx5 0 () norm 0 0 2142-samrx6 0 () norm 0 0 2142-samrx7 0
+() norm 0 0 2142-samrx8 0 () sym 0 0 2141-samry1 () sym 0 0 2141-samry2
+kxpqwmk () sym 0 0 2141-samry3 kxpqwmk () norm 0 0 2141-samrx1 0 ()
+norm 0 0 2141-samrx2 0 () norm 0 0 2141-samrx3 0.95 () norm 0 0 2141-samrx4
+0 () norm 0 0 2141-samrx5 0 () norm 0 0 2141-samrx6 0 () norm 0 0 2141-samrx7
+0 () norm 0 0 2141-samrx8 0 () sym 0 0 2140-samry1 /home/hans/Music/soundfonts/mysamples/01-kick-K68c01.wav
+() sym 0 0 2140-samry2 kxpqwmk () sym 0 0 2140-samry3 kxpqwmk () norm
+0 0 2140-samrx1 0 () norm 0 0 2140-samrx2 0 () norm 0 0 2140-samrx3
+0.95 () norm 0 0 2140-samrx4 0 () norm 0 0 2140-samrx5 0 () norm 0
+0 2140-samrx6 0 () norm 0 0 2140-samrx7 0 () norm 0 0 2140-samrx8 0
+() sym 0 0 2139-samry1 /home/hans/Music/soundfonts/mysamples/01-snare-Sn65aa02.wav
+() sym 0 0 2139-samry2 kxpqwmk () sym 0 0 2139-samry3 kxpqwmk () norm
+0 0 2139-samrx1 0 () norm 0 0 2139-samrx2 0 () norm 0 0 2139-samrx3
+0.95 () norm 0 0 2139-samrx4 0 () norm 0 0 2139-samrx5 0 () norm 0
+0 2139-samrx6 0 () norm 0 0 2139-samrx7 0 () norm 0 0 2139-samrx8 0
+() sym 0 0 2138-samry1 () sym 0 0 2138-samry2 kxpqwmk () sym 0 0 2138-samry3
+kxpqwmk () norm 0 0 2138-samrx1 0 () norm 0 0 2138-samrx2 0 () norm
+0 0 2138-samrx3 0.95 () norm 0 0 2138-samrx4 0 () norm 0 0 2138-samrx5
+0 () norm 0 0 2138-samrx6 0 () norm 0 0 2138-samrx7 0 () norm 0 0 2138-samrx8
+0 () sym 0 0 2137-samry1 () sym 0 0 2137-samry2 kxpqwmk () sym 0 0
+2137-samry3 kxpqwmk () norm 0 0 2137-samrx1 0 () norm 0 0 2137-samrx2
+0 () norm 0 0 2137-samrx3 0.95 () norm 0 0 2137-samrx4 0 () norm 0
+0 2137-samrx5 0 () norm 0 0 2137-samrx6 0 () norm 0 0 2137-samrx7 0
+() norm 0 0 2137-samrx8 0 () sym 0 0 2136-samry1 () sym 0 0 2136-samry2
+kxpqwmk () sym 0 0 2136-samry3 kxpqwmk () norm 0 0 2136-samrx1 0 ()
+norm 0 0 2136-samrx2 0 () norm 0 0 2136-samrx3 0.95 () norm 0 0 2136-samrx4
+0 () norm 0 0 2136-samrx5 0 () norm 0 0 2136-samrx6 0 () norm 0 0 2136-samrx7
+0 () norm 0 0 2136-samrx8 0 () sym 0 0 2100-p8nry1 kxpqwmk () sym 0
+0 2100-p8nry2 kxpqwmk () sym 0 0 2100-p8nry3 kxpqwmk () sym 0 0 2100-p8nry4
+kxpqwmk () sym 0 0 2100-p8nry5 kxpqwmk () sym 0 0 2100-p8nry6 kxpqwmk
+() sym 0 0 2100-p8nry7 kxpqwmk () sym 0 0 2100-p8nry8 kxpqwmk () sym
+0 0 2100-p8nry9 kxpqwmk () sym 0 0 2100-p8nry10 kxpqwmk () sym 0 0
+2100-p8nry11 kxpqwmk () sym 0 0 2100-p8nry12 kxpqwmk () norm 0 0 2100-p8nrx1
+0 () norm 0 0 2100-p8nrx2 0 () norm 0 0 2100-p8nrx3 0 () norm 0 0 2100-p8nrx4
+0 () norm 0 0 2100-p8nrx5 1 () norm 0 0 2100-p8nrx6 0 () norm 0 0 2100-p8nrx7
+0 () norm 0 0 2100-p8nrx8 0 () norm 0 0 2100-p8nrx9 1 () norm 0 0 2100-p8nrx10
+1 () norm 0 0 2100-p8nrx11 0 () norm 0 0 2100-p8nrx12 0 () norm 0 0
+2100-p8nrx13 0.412698 () norm 0 0 2100-p8nrx14 0.5 () norm 0 0 2100-p8nrx15
+0.5 () norm 0 0 2100-p8nrx16 0.5 () norm 0 0 2100-p8nrx17 0.587302
+() norm 0 0 2100-p8nrx18 0.507937 () norm 0 0 2100-p8nrx19 0.5 () norm
+0 0 2100-p8nrx20 0.5 () norm 0 0 2100-p8nrx21 0 () norm 0 0 2100-p8nrx22
+0 () norm 0 0 2100-p8nrx23 0 () norm 0 0 2100-p8nrx24 0 () norm 0 0
+2100-p8nrx25 0 () norm 0 0 2100-p8nrx26 0 () norm 0 0 2100-p8nrx27
+0 () norm 0 0 2100-p8nrx28 0 () sym 0 0 2135-samry1 /home/hans/Music/soundfonts/mysamples/01-ridecymbal-large-RC20a05_R.wav
+() sym 0 0 2135-samry2 kxpqwmk () sym 0 0 2135-samry3 kxpqwmk () norm
+0 0 2135-samrx1 0 () norm 0 0 2135-samrx2 0 () norm 0 0 2135-samrx3
+1 () norm 0 0 2135-samrx4 0 () norm 0 0 2135-samrx5 0 () norm 0 0 2135-samrx6
+0 () norm 0 0 2135-samrx7 0 () norm 0 0 2135-samrx8 0 () sym 0 0 1-fakry1
+01-ridecymbal-large-RC20a05_R.wav () sym 0 0 1-fakry2 kxpqwmk () sym
+0 0 1-fakry3 kxpqwmk () sym 0 0 1-fakry4 kxpqwmk () sym 0 0 1-fakry5
+01-snare-Sn65aa02.wav () sym 0 0 1-fakry6 01-kick-K68c01.wav () sym
+0 0 1-fakry7 kxpqwmk () sym 0 0 1-fakry8 kxpqwmk () sym 0 0 1-fakry9
+kxpqwmk () sym 0 0 1-fakry10 kxpqwmk () sym 0 0 1-fakry11 kxpqwmk ()
+sym 0 0 1-fakry12 kxpqwmk () norm 0 0 1-fakrx1 1 () norm 0 0 1-fakrx2
+0 () norm 0 0 1-fakrx3 0 () norm 0 0 1-fakrx4 0 () norm 0 0 1-fakrx5
+1 () norm 0 0 1-fakrx6 1 () norm 0 0 1-fakrx7 0 () norm 0 0 1-fakrx8
+0 () norm 0 0 1-fakrx9 0 () norm 0 0 1-fakrx10 0 () norm 0 0 1-fakrx11
+0 () norm 0 0 1-fakrx12 0 () norm 0 0 1-fakrx13 0.412698 () norm 0
+0 1-fakrx14 0 () norm 0 0 1-fakrx15 0 () norm 0 0 1-fakrx16 0 () norm
+0 0 1-fakrx17 0.587302 () norm 0 0 1-fakrx18 0.507937 () norm 0 0 1-fakrx19
+0 () norm 0 0 1-fakrx20 0 () norm 0 0 1-fakrx21 0 () norm 0 0 1-fakrx22
+0 () norm 0 0 1-fakrx23 0 () norm 0 0 1-fakrx24 0;
+2 rock-simple2 0 0 0 () norm 0 0 1-sqnrx1 1 () norm 0 0 1-sqnrx2 16
+() norm 0 0 1-sqnrx3 0 () norm 0 0 1-sqnrx4 0 () norm 0 0 1-sqnrx5
+5 () norm 0 0 1-sqnrx6 0 () norm 0 0 1-sqnrx7 0.768627 () norm 0 0
+1-sqnrx8 0 () norm 0 0 1-sqnrx9 0 () arr 0 0 1-sqnray1 1 0 3 0 0 0.752941
+0 16 14 0 20 0 30 0 34 0 25 0 47 0 29 0 25 0 1 0 3 4 5 6 0 16 0 0 0
+0 0 0 0 0 0 0 0 0 0 0 0 0 1 0 3 4 5 6 0 16 0 0 0 0 0 0 0 0 0 0 0 0
+0 0 0 0 1 0 3 4 5 6 0 16 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 0 3 4 5
+6 0 16 0 0 0 0 63 0 0 0 0 0 0 0 26 0 0 0 1 0 3 4 5 6 0 16 14 0 0 0
+0 0 0 0 47 0 0 0 0 0 0 0 1 0 3 0 0 0.752941 0 16 14 0 20 0 30 0 34
+0 25 0 47 0 29 0 25 0 1 0 3 4 5 6 0 16 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+0 0 1 0 3 4 5 6 0 16 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 0 3 4 5 6 0
+16 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 0 3 4 5 6 0 16 0 0 0 0 63 0 0
+0 0 0 0 0 26 0 0 0 1 0 3 4 5 6 0 16 14 0 0 0 0 0 0 0 0 0 33 0 0 0 0
+0 1 0 3 0 0 0.752941 0 16 14 0 20 0 30 0 34 0 25 0 47 0 29 0 25 0 1
+0 3 4 5 6 0 16 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 0 3 4 5 6 0 16 0 0
+0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 0 3 4 5 6 0 16 0 0 0 0 0 0 0 0 0 0 0
+0 0 0 0 0 1 0 3 4 5 6 0 16 0 0 0 0 63 0 0 0 0 0 0 0 26 0 0 0 1 0 3
+4 5 6 0 16 14 0 0 0 0 0 0 0 0 0 0 0 0 0 40 0 1 0 3 0 0 0.752941 0 16
+14 0 20 0 30 0 34 0 25 0 47 0 29 0 25 0 1 0 3 4 5 6 0 16 0 0 0 0 0
+0 0 0 0 0 0 0 0 0 0 0 1 0 3 4 5 6 0 16 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+0 0 1 0 3 4 5 6 0 16 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 0 3 4 5 6 0
+16 0 0 0 0 63 0 0 0 0 0 0 0 26 0 0 0 1 0 3 4 5 6 0 16 14 0 34 0 0 0
+0 0 0 0 0 0 0 0 0 0 1 0 3 0 0 0.752941 0 16 126 0 122 0 105 0 0 0 79
+0 64 0 51 0 138 0 1 0 3 4 5 6 0 16 0 0 0 0 0 0 31 0 0 0 0 0 0 0 0 0
+1 0 3 4 5 6 0 16 0 0 0 0 0 0 46 46 46 46 46 46 0 0 0 0 1 0 3 4 5 6
+0 16 0 0 0 0 0 0 0 0 0 0 0 0 30 0 0 0 1 0 3 4 5 6 0 16 0 0 0 0 129
+0 0 0 0 0 0 0 67 0 0 0 1 0 3 4 5 6 0 16 14 0 0 0 0 0 0 0 47 0 0 0 0
+0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 () sym 0 0 2142-samry1
+ () sym 0 0 2142-samry2 kxpqwmk () sym 0 0 2142-samry3 kxpqwmk () norm
+0 0 2142-samrx1 0 () norm 0 0 2142-samrx2 0 () norm 0 0 2142-samrx3
+0.95 () norm 0 0 2142-samrx4 0 () norm 0 0 2142-samrx5 0 () norm 0
+0 2142-samrx6 0 () norm 0 0 2142-samrx7 0 () norm 0 0 2142-samrx8 0
+() sym 0 0 2141-samry1  () sym 0 0 2141-samry2 kxpqwmk () sym 0 0 2141-samry3
+kxpqwmk () norm 0 0 2141-samrx1 0 () norm 0 0 2141-samrx2 0 () norm
+0 0 2141-samrx3 0.95 () norm 0 0 2141-samrx4 0 () norm 0 0 2141-samrx5
+0 () norm 0 0 2141-samrx6 0 () norm 0 0 2141-samrx7 0 () norm 0 0 2141-samrx8
+0 () sym 0 0 2140-samry1 /home/hans/Music/soundfonts/mysamples/01-kick-K68c01.wav
+() sym 0 0 2140-samry2 kxpqwmk () sym 0 0 2140-samry3 kxpqwmk () norm
+0 0 2140-samrx1 0 () norm 0 0 2140-samrx2 0 () norm 0 0 2140-samrx3
+0.95 () norm 0 0 2140-samrx4 0 () norm 0 0 2140-samrx5 0 () norm 0
+0 2140-samrx6 0 () norm 0 0 2140-samrx7 0 () norm 0 0 2140-samrx8 0
+() sym 0 0 2139-samry1 /home/hans/Music/soundfonts/mysamples/01-snare-Sn65aa02.wav
+() sym 0 0 2139-samry2 kxpqwmk () sym 0 0 2139-samry3 kxpqwmk () norm
+0 0 2139-samrx1 0 () norm 0 0 2139-samrx2 0 () norm 0 0 2139-samrx3
+0.95 () norm 0 0 2139-samrx4 0 () norm 0 0 2139-samrx5 0 () norm 0
+0 2139-samrx6 0 () norm 0 0 2139-samrx7 0 () norm 0 0 2139-samrx8 0
+() sym 0 0 2138-samry1 /home/hans/Music/soundfonts/mysamples/01-floortom-T369c06.wav
+() sym 0 0 2138-samry2 kxpqwmk () sym 0 0 2138-samry3 kxpqwmk () norm
+0 0 2138-samrx1 0 () norm 0 0 2138-samrx2 0 () norm 0 0 2138-samrx3
+0.95 () norm 0 0 2138-samrx4 0 () norm 0 0 2138-samrx5 0 () norm 0
+0 2138-samrx6 0 () norm 0 0 2138-samrx7 0 () norm 0 0 2138-samrx8 0
+() sym 0 0 2137-samry1 /home/hans/Music/soundfonts/mysamples/01-hihat-HHL14a01.wav
+() sym 0 0 2137-samry2 kxpqwmk () sym 0 0 2137-samry3 kxpqwmk () norm
+0 0 2137-samrx1 0 () norm 0 0 2137-samrx2 0 () norm 0 0 2137-samrx3
+0.95 () norm 0 0 2137-samrx4 0 () norm 0 0 2137-samrx5 0 () norm 0
+0 2137-samrx6 0 () norm 0 0 2137-samrx7 0 () norm 0 0 2137-samrx8 0
+() sym 0 0 2136-samry1 /home/hans/Music/soundfonts/mysamples/01-midtom-T269c04.wav
+() sym 0 0 2136-samry2 kxpqwmk () sym 0 0 2136-samry3 kxpqwmk () norm
+0 0 2136-samrx1 0 () norm 0 0 2136-samrx2 0 () norm 0 0 2136-samrx3
+0.95 () norm 0 0 2136-samrx4 0 () norm 0 0 2136-samrx5 0 () norm 0
+0 2136-samrx6 0 () norm 0 0 2136-samrx7 0 () norm 0 0 2136-samrx8 0
+() sym 0 0 2100-p8nry1 kxpqwmk () sym 0 0 2100-p8nry2 kxpqwmk () sym
+0 0 2100-p8nry3 kxpqwmk () sym 0 0 2100-p8nry4 kxpqwmk () sym 0 0 2100-p8nry5
+kxpqwmk () sym 0 0 2100-p8nry6 kxpqwmk () sym 0 0 2100-p8nry7 kxpqwmk
+() sym 0 0 2100-p8nry8 kxpqwmk () sym 0 0 2100-p8nry9 kxpqwmk () sym
+0 0 2100-p8nry10 kxpqwmk () sym 0 0 2100-p8nry11 kxpqwmk () sym 0 0
+2100-p8nry12 kxpqwmk () norm 0 0 2100-p8nrx1 0 () norm 0 0 2100-p8nrx2
+0 () norm 0 0 2100-p8nrx3 0 () norm 0 0 2100-p8nrx4 0 () norm 0 0 2100-p8nrx5
+0.80315 () norm 0 0 2100-p8nrx6 0.937008 () norm 0 0 2100-p8nrx7 1
+() norm 0 0 2100-p8nrx8 0.905512 () norm 0 0 2100-p8nrx9 1 () norm
+0 0 2100-p8nrx10 1 () norm 0 0 2100-p8nrx11 0 () norm 0 0 2100-p8nrx12
+0 () norm 0 0 2100-p8nrx13 0.428571 () norm 0 0 2100-p8nrx14 0.333333
+() norm 0 0 2100-p8nrx15 0.460317 () norm 0 0 2100-p8nrx16 0.428571
+() norm 0 0 2100-p8nrx17 0.587302 () norm 0 0 2100-p8nrx18 0.507937
+() norm 0 0 2100-p8nrx19 0.5 () norm 0 0 2100-p8nrx20 0.5 () norm 0
+0 2100-p8nrx21 0 () norm 0 0 2100-p8nrx22 0 () norm 0 0 2100-p8nrx23
+0 () norm 0 0 2100-p8nrx24 0 () norm 0 0 2100-p8nrx25 0 () norm 0 0
+2100-p8nrx26 0 () norm 0 0 2100-p8nrx27 0 () norm 0 0 2100-p8nrx28
+0 () sym 0 0 2135-samry1 /home/hans/Music/soundfonts/mysamples/01-hihat-closed-HHC14a01.wav
+() sym 0 0 2135-samry2 kxpqwmk () sym 0 0 2135-samry3 kxpqwmk () norm
+0 0 2135-samrx1 0 () norm 0 0 2135-samrx2 0 () norm 0 0 2135-samrx3
+1 () norm 0 0 2135-samrx4 0 () norm 0 0 2135-samrx5 0 () norm 0 0 2135-samrx6
+0 () norm 0 0 2135-samrx7 0 () norm 0 0 2135-samrx8 0 () sym 0 0 1-fakry1
+01-hihat-closed-HHC14a01.wav () sym 0 0 1-fakry2 01-midtom-T269c04.wav
+() sym 0 0 1-fakry3 01-hihat-HHL14a01.wav () sym 0 0 1-fakry4 01-floortom-T369c06.wav
+() sym 0 0 1-fakry5 01-snare-Sn65aa02.wav () sym 0 0 1-fakry6 01-kick-K68c01.wav
+() sym 0 0 1-fakry7 kxpqwmk () sym 0 0 1-fakry8 kxpqwmk () sym 0 0
+1-fakry9 kxpqwmk () sym 0 0 1-fakry10 kxpqwmk () sym 0 0 1-fakry11
+kxpqwmk () sym 0 0 1-fakry12 kxpqwmk () norm 0 0 1-fakrx1 0.80315 ()
+norm 0 0 1-fakrx2 0.937008 () norm 0 0 1-fakrx3 1 () norm 0 0 1-fakrx4
+0.905512 () norm 0 0 1-fakrx5 0 () norm 0 0 1-fakrx6 0 () norm 0 0
+1-fakrx7 0 () norm 0 0 1-fakrx8 0 () norm 0 0 1-fakrx9 0 () norm 0
+0 1-fakrx10 0 () norm 0 0 1-fakrx11 2 () norm 0 0 1-fakrx12 0 () norm
+0 0 1-fakrx13 0.428571 () norm 0 0 1-fakrx14 0.333333 () norm 0 0 1-fakrx15
+0.460317 () norm 0 0 1-fakrx16 0.428571 () norm 0 0 1-fakrx17 0 ()
+norm 0 0 1-fakrx18 0 () norm 0 0 1-fakrx19 0 () norm 0 0 1-fakrx20
+0 () norm 0 0 1-fakrx21 0 () norm 0 0 1-fakrx22 0 () norm 0 0 1-fakrx23
+0 () norm 0 0 1-fakrx24 0;

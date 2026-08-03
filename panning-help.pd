@@ -1,0 +1,16 @@
+#N canvas 567 95 678 629 12;
+#X obj 42 331 cnv 15 400 30 empty empty inlet 160 14 0 14 #e0e0e0 #404040 0;
+#X obj 45 91 cnv 15 400 30 empty empty panel 160 14 0 14 #e0e0e0 #404040 0;
+#X text 42 372 (in- en uitgangen \, genummerd van links naar rechts);
+#X text 48 36 Het 'panning' object verdeelt een mono geluid over 2 uitgangen (stereo).;
+#X text 42 148 schuiver 'left Mid Right';
+#X text 245 149 = Als deze links staat \, wordt het binnenkomende geluid enkel naar de eerste uitgang (linkeruitgang) verstuurd. Helemaal rechts is het enkel in de rechteruitgang dat het binnenkomende geluid hoorbaar is. Daartussen is een geleidelijk overgang zodat in de middelste stand van de schuiver het geluid gelijk verdeeld is over de twee uitgangen.;
+#X text 49 409 inlet 1 =;
+#X text 45 463 inlet 2 =;
+#X text 135 410 (audio) ingang voor de geluidstroom die verdeeld zal worden over de linker- en rechteruitgang;
+#X text 46 512 outlet 1 =;
+#X text 43 567 outlet 2 =;
+#X text 140 512 (audio) eerste uitgang (links) van het verdeelde geluid dat op ingang 1 binnenkwam;
+#X text 137 567 (audio) tweede uitgang (rechts) van het verdeelde geluid dat op ingang 1 binnenkwam;
+#X text 133 463 (event) ingang om de waarden van de schuiver 'Left Mid Right' te controleren;
+#X text 44 266 Ter info: Als je panning waarde 0.5 (midden) invoert \, is de amplitude (aan de audio outputs) voor elk van beide audiostromen 0.7. Aan de uiterste zijkanten (Links of Rechts) zijn die amplitudes resp. 1 en 0, f 88;

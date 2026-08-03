@@ -1,0 +1,7 @@
+1 symbol 0 0 0 () norm 0 0 2-soutrx1 0 () norm 0 0 2-soutrx2 1 () norm
+0 0 2-soutrx3 25.1968 () norm 0 0 2-soutrx4 0 () norm 0 0 1-soutrx1
+100 () norm 0 0 1-soutrx2 1 () norm 0 0 1-soutrx3 100 () norm 0 0 1-soutrx4
+1 () norm 0 0 1-ovorx1 17.3701 () norm 0 0 1-ovorx2 100 () norm 0 0
+4-pshrx1 50 () norm 0 0 4-pshrx2 0 () norm 0 0 3-pshrx1 43 () norm
+0 0 3-pshrx2 0 () norm 0 0 2-pshrx1 38 () norm 0 0 2-pshrx2 0 () norm
+0 0 1-pshrx1 34 () norm 0 0 1-pshrx2 0;

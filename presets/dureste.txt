@@ -1,0 +1,43 @@
+1 symbol 0 0 0 () norm 0 0 3-panrx1 1 () norm 0 0 2-panrx1 0.472441
+() norm 0 0 1-panrx1 0 () norm 0 0 3-delrx1 0 () norm 0 0 3-delrx2
+0 () norm 0 0 3-delrx3 0 () norm 0 0 3-delrx4 0 () norm 0 0 3-delrx5
+0 () norm 0 0 3-delrx6 1 () norm 0 0 2-delrx1 0 () norm 0 0 2-delrx2
+0 () norm 0 0 2-delrx3 0 () norm 0 0 2-delrx4 0 () norm 0 0 2-delrx5
+0 () norm 0 0 2-delrx6 1 () norm 0 0 1-delrx1 0 () norm 0 0 1-delrx2
+0 () norm 0 0 1-delrx3 0 () norm 0 0 1-delrx4 0 () norm 0 0 1-delrx5
+0 () norm 0 0 1-delrx6 1 () norm 0 0 1-soutrx1 100 () norm 0 0 1-soutrx2
+1 () norm 0 0 1-soutrx3 100 () norm 0 0 1-soutrx4 1 () norm 0 0 1-revrx1
+100 () norm 0 0 1-revrx2 100 () norm 0 0 1-revrx3 10532.7 () norm 0
+0 1-revrx4 40 () norm 0 0 1-revrx5 0;
+2 symbol 0 0 0 () norm 0 0 5-panrx1 0 () norm 0 0 4-panrx1 0 () norm
+0 0 5-delrx1 400 () norm 0 0 5-delrx2 0 () norm 0 0 5-delrx3 0 () norm
+0 0 5-delrx4 0 () norm 0 0 5-delrx5 0 () norm 0 0 5-delrx6 1 () norm
+0 0 4-delrx1 300 () norm 0 0 4-delrx2 0 () norm 0 0 4-delrx3 0 () norm
+0 0 4-delrx4 0 () norm 0 0 4-delrx5 0 () norm 0 0 4-delrx6 1 () norm
+0 0 3-panrx1 1 () norm 0 0 2-panrx1 0.472441 () norm 0 0 1-panrx1 0
+() norm 0 0 3-delrx1 0 () norm 0 0 3-delrx2 0 () norm 0 0 3-delrx3
+0 () norm 0 0 3-delrx4 0 () norm 0 0 3-delrx5 0 () norm 0 0 3-delrx6
+1 () norm 0 0 2-delrx1 0 () norm 0 0 2-delrx2 0 () norm 0 0 2-delrx3
+0 () norm 0 0 2-delrx4 0 () norm 0 0 2-delrx5 0 () norm 0 0 2-delrx6
+1 () norm 0 0 1-delrx1 1000 () norm 0 0 1-delrx2 0 () norm 0 0 1-delrx3
+0 () norm 0 0 1-delrx4 1 () norm 0 0 1-delrx5 0 () norm 0 0 1-delrx6
+1 () norm 0 0 1-soutrx1 100 () norm 0 0 1-soutrx2 1 () norm 0 0 1-soutrx3
+100 () norm 0 0 1-soutrx4 1 () norm 0 0 1-revrx1 0 () norm 0 0 1-revrx2
+100 () norm 0 0 1-revrx3 10532.7 () norm 0 0 1-revrx4 40 () norm 0
+0 1-revrx5 0;
+3 symbol 0 0 0 () norm 0 0 5-panrx1 0 () norm 0 0 4-panrx1 0 () norm
+0 0 5-delrx1 400 () norm 0 0 5-delrx2 0 () norm 0 0 5-delrx3 0 () norm
+0 0 5-delrx4 1 () norm 0 0 5-delrx5 0 () norm 0 0 5-delrx6 1 () norm
+0 0 4-delrx1 300 () norm 0 0 4-delrx2 0 () norm 0 0 4-delrx3 0 () norm
+0 0 4-delrx4 1 () norm 0 0 4-delrx5 0 () norm 0 0 4-delrx6 1 () norm
+0 0 3-panrx1 1 () norm 0 0 2-panrx1 0.472441 () norm 0 0 1-panrx1 0
+() norm 0 0 3-delrx1 200.079 () norm 0 0 3-delrx2 0 () norm 0 0 3-delrx3
+0 () norm 0 0 3-delrx4 1 () norm 0 0 3-delrx5 0 () norm 0 0 3-delrx6
+1 () norm 0 0 2-delrx1 100.079 () norm 0 0 2-delrx2 0 () norm 0 0 2-delrx3
+0 () norm 0 0 2-delrx4 1 () norm 0 0 2-delrx5 0 () norm 0 0 2-delrx6
+1 () norm 0 0 1-delrx1 1000 () norm 0 0 1-delrx2 0 () norm 0 0 1-delrx3
+0 () norm 0 0 1-delrx4 0 () norm 0 0 1-delrx5 0 () norm 0 0 1-delrx6
+1 () norm 0 0 1-soutrx1 100 () norm 0 0 1-soutrx2 1 () norm 0 0 1-soutrx3
+100 () norm 0 0 1-soutrx4 1 () norm 0 0 1-revrx1 0 () norm 0 0 1-revrx2
+100 () norm 0 0 1-revrx3 10532.7 () norm 0 0 1-revrx4 40 () norm 0
+0 1-revrx5 0;

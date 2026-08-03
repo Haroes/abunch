@@ -1,0 +1,12 @@
+mmbsxfadeapf 0 mmbsburminthres 0 mmbsdamp 0 mmbsrampt 0 0;
+mmbsxfadeapf 0 mmbsburminthres 0 mmbsdamp 0 mmbsrampt -130 1;
+mmbsxfadeapf 0 mmbsburminthres 0 mmbsdamp -0.3 mmbsrampt 0 2;
+mmbsxfadeapf 0.49 mmbsburminthres 10 mmbsdamp 0 mmbsrampt 0 3;
+mmbsxfadeapf 0 mmbsburminthres 0 mmbsdamp 0 mmbsrampt 0 4;
+mmbsxfadeapf 0 mmbsburminthres 0 mmbsdamp 0 mmbsrampt 0 5;
+mmbsxfadeapf 0 mmbsburminthres 0 mmbsdamp 0 mmbsrampt 0 6;
+mmbsxfadeapf 0 mmbsburminthres 0 mmbsdamp 0 mmbsrampt -180 7;
+mmbsxfadeapf 0 mmbsburminthres 0 mmbsdamp 0 mmbsrampt 0 8;
+mmbsxfadeapf -0.5 mmbsburminthres -4 mmbsdamp 0 mmbsrampt 0 9;
+mmbsxfadeapf 0 mmbsburminthres 0 mmbsdamp 0 mmbsrampt 0 10;
+mmbsxfadeapf 0 mmbsburminthres 0 mmbsdamp -0.5 mmbsrampt 0 11;
