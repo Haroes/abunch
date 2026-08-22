@@ -6,10 +6,10 @@ Pd (Pure data) patches made by Hans Roels www.hansroels.be
 
 ----HISTORY----
 
-Abunch started in 2008 and was part of a pedagogical project to teach eletronic music to teenagers and -a few years later- to students. In that period I created a coherent library of abstractions, documented all objects (with a help file) and restricted the possibilities and the GUI parameters, to ensure that the library could be used in a simple and straigthforward way. But gradually, I also started using abunch objects for my own performances and compositions. Around 2018 I had stopped teaching in the School of Arts. For my own artistic projects I started adding parameters, possibilities, hidden sends, etc. to the abunch objects. I also added new objects. So now this is a less coherent collection of Pd abstractions with an incomplete documentation...
+Abunch started in 2008 and was part of a pedagogical project to teach eletronic music to teenagers and -a few years later- to students in institutions for higher music education. In that period I created a coherent library of abstractions, documented these objects with help files and restricted the possibilities and the GUI parameters, to ensure that the library could be used in a simple and straigthforward way. But gradually, I also started using Abunch objects for my own performances and compositions. Around 2018 I had stopped teaching in the School of Arts. For my own artistic projects I started adding parameters, possibilities, hidden sends, etc. to the abunch objects. I also added new objects. So now (=2026) Abunch has become a less coherent collection of Pd abstractions with an incomplete documentation...
 
 
-----Old info (from www.hansroels.be/abunch-eng.htm)----
+----Old info (from www.hansroels.be/abunch-eng.htm ) ----
 
 Abunch is a collection of files in Pd (Pure Data) to record and play sounds, to play synthesizers and samplers, to use effects and a lot more. The Abunch objects can be easily used together and the position of faders, knobs and the names of sound files can be saved. If Pd and computer music is new for you or if you just want a handy set of (basic) audio objects in Pd, Abunch should be ideal.
 
