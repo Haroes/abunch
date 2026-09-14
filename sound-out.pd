@@ -1,8 +1,8 @@
-#N canvas 176 378 186 266 12;
-#X obj 111 298 inlet~;
-#X obj 27 295 inlet~;
-#X obj 110 370 outlet~;
-#X obj 25 364 outlet~;
+#N canvas 176 378 186 298 12;
+#X obj 111 328 inlet~;
+#X obj 27 325 inlet~;
+#X obj 110 400 outlet~;
+#X obj 25 394 outlet~;
 #X obj 379 28 inlet L;
 #X obj 457 31 inlet R;
 #X obj 377 89 s \$1-soutrlevl;
@@ -11,17 +11,14 @@
 #X obj 460 59 * 0.787;
 #N canvas 360 38 590 423 printallreceives 0;
 #X obj 35 63 f \$1;
-#X obj 33 6 bng 15 250 50 0 empty empty empty 17 7 0 10 -262144 -1
--1;
+#X obj 33 6 bng 15 250 50 0 empty empty empty 17 7 0 10 #fcfcfc #000000 #000000;
 #X obj 70 173 t f f f f f f f f f;
 #X obj 36 87 t f f;
 #X obj 166 21 r \$1-soutprintreceives;
 #X obj 92 136 print start;
 #X obj 49 370 print end;
-#X msg 91 109 names of receives in [sound-out \$1]...................>>
-;
-#X msg 48 344 <<.........................................[sound-out
-\$1];
+#X msg 91 109 names of receives in [sound-out \$1]...................>>;
+#X msg 48 344 <<.........................................[sound-out \$1];
 #X obj 10 21 r printreceives;
 #X obj 438 246 print L[0-100];
 #X msg 435 220 \$1-soutrlevl;
@@ -49,15 +46,12 @@
 #X connect 15 0 14 0;
 #X connect 17 0 16 0;
 #X restore 269 155 pd printallreceives;
-#N canvas 783 479 421 157 \$1-sound-outextra 1;
-#X obj 8 72 bng 15 250 50 0 printreceives empty print_all_receives
-17 7 0 10 -262144 -1 -1;
-#X obj 7 13 bng 15 250 50 0 \$1-soutprintreceives empty print_names_of_receives
-17 7 0 10 -262144 -1 -1;
+#N canvas 783 479 421 157 \$1-sound-outextra 0;
+#X obj 8 72 bng 15 250 50 0 printreceives empty print_all_receives 17 7 0 10 #fcfcfc #000000 #000000;
+#X obj 7 13 bng 15 250 50 0 \$1-soutprintreceives empty print_names_of_receives 17 7 0 10 #fcfcfc #000000 #000000;
 #X text 66 91 (of all objects in open files);
 #X text 65 32 (of this 'sound-out' object);
-#X obj 10 127 tgl 15 0 \$1-soutslina \$1-soutrlina linear 17 7 0 10
--262144 -1 -1 0 1;
+#X obj 10 127 tgl 15 0 \$1-soutslina \$1-soutrlina linear 17 7 0 10 #fcfcfc #000000 #000000 0 1;
 #X restore 261 208 pd \$1-sound-outextra;
 #X obj 440 154 f \$1;
 #X obj 440 205 symbol;
@@ -71,8 +65,7 @@
 #X msg 75 197 \; \$1 vis 1;
 #X msg 74 142 36;
 #X text 151 150 ascii-code voor $;
-#X text 197 199 als er geen argument is \, noemt de subpatch vreemd
-genoeg niet pd 0-warning maar wel pd \$1-warning;
+#X text 197 199 als er geen argument is \, noemt de subpatch vreemd genoeg niet pd 0-warning maar wel pd \$1-warning;
 #X text 129 80 als er geen argument is geeft f \$1 een 0;
 #X obj 154 336 del 100;
 #X msg 319 355 1;
@@ -96,9 +89,7 @@ genoeg niet pd 0-warning maar wel pd \$1-warning;
 #X obj 336 602 == \$1;
 #X obj 396 628 &&;
 #X obj 158 628 print pop;
-#X text 487 604 groter dan 1 want vergelijking et zichzelf levert sowieso
-al 1 op en dan met ev. zelfde object met identiek argument levert 2
-op!;
+#X text 487 604 groter dan 1 want vergelijking et zichzelf levert sowieso al 1 op en dan met ev. zelfde object met identiek argument levert 2 op!;
 #X obj 396 656 select 1;
 #X obj 396 678 f \$1;
 #X obj 398 768 symbol;
@@ -106,28 +97,22 @@ op!;
 #X obj 363 706 t f f;
 #X obj 92 820 symbol;
 #X obj 170 872 print;
-#X obj 326 662 bng 15 250 50 0 empty empty empty 17 7 0 10 -262144
--1 -1;
-#X msg 173 839 !!! these two abunch objects have the same argument
-number: [sound-out \$1];
+#X obj 326 662 bng 15 250 50 0 empty empty empty 17 7 0 10 #fcfcfc #000000 #000000;
+#X msg 173 839 !!! these two abunch objects have the same argument number: [sound-out \$1];
 #X text 406 346 alleen net gecreerde object verstuurt waarde;
-#X text 398 372 bij eerder gemaakte objecten staat spigot voor receive
-open;
+#X text 398 372 bij eerder gemaakte objecten staat spigot voor receive open;
 #N canvas 670 470 308 138 \$1-sound-outwarning 0;
-#X obj -1 0 cnv 15 320 150 empty empty empty 20 12 0 14 -258699 -66577
-0;
+#X obj -1 0 cnv 15 320 150 empty empty empty 20 12 0 14 #fc2828 #404040 0;
 #X text 11 32 You forgot to add an unique number;
 #X text 11 78 when you created this abunch object;
 #X restore 349 165 pd \$1-sound-outwarning;
 #N canvas 856 445 327 127 \$1-sound-outsameargument 0;
-#X obj -1 0 cnv 15 330 150 empty empty empty 20 12 0 14 -258699 -66577
-0;
+#X obj -1 0 cnv 15 330 150 empty empty empty 20 12 0 14 #fc2828 #404040 0;
 #X msg 393 108;
 #X text 314 243 is used already!!;
 #X obj 344 35 inlet;
-#X symbolatom 351 77 10 0 0 0 - - -;
-#X obj 98 40 cnv 15 60 20 empty empty empty 20 12 0 14 -233017 -66577
-0;
+#X symbolatom 351 77 10 0 0 0 - - - 0;
+#X obj 98 40 cnv 15 60 20 empty empty empty 20 12 0 14 #e0e0e0 #404040 0;
 #X text 24 40 Create an unique number for this;
 #X text 102 69 abunch object.;
 #X connect 3 0 1 0;
@@ -180,12 +165,11 @@ open;
 #X obj 22 34 r soundfileyesno;
 #X msg 18 67 0;
 #X obj 22 138 s answersoundfile;
-#X text 63 65 0 = this abunch object doesn't need a sound file (store
-in a preset file) \, 1 = it does;
+#X text 63 65 0 = this abunch object doesn't need a sound file (store in a preset file) \, 1 = it does;
 #X connect 0 0 1 0;
 #X connect 1 0 2 0;
 #X restore 264 183 pd needsound;
-#N canvas 8 100 465 300 init-presets 0;
+#N canvas 526 192 465 300 init-presets 0;
 #X obj 61 238 s \$1-soutrlevl;
 #X obj 190 200 s \$1-soutrlevr;
 #X obj 102 57 r \$1-soutslevl;
@@ -215,8 +199,7 @@ in a preset file) \, 1 = it does;
 #X obj 83 109 until;
 #X obj 62 173 + 1;
 #X obj 89 142 f 0;
-#X obj 79 42 bng 15 250 50 0 empty empty empty 17 7 0 10 -262144 -1
--1;
+#X obj 79 42 bng 15 250 50 0 empty empty empty 17 7 0 10 #fcfcfc #000000 #000000;
 #X obj 60 332 select 1 2 3 4 5 6 7 8 9 10;
 #X obj 571 505 r openpreset;
 #X obj 162 18 r savepreset;
@@ -265,8 +248,7 @@ in a preset file) \, 1 = it does;
 #X obj 587 587 f 0;
 #X obj 495 685 t f f;
 #X obj 85 201 t f f;
-#X obj 736 509 bng 15 250 50 0 empty empty empty 17 7 0 10 -262144
--1 -1;
+#X obj 736 509 bng 15 250 50 0 empty empty empty 17 7 0 10 #fcfcfc #000000 #000000;
 #N canvas 0 0 450 300 (subpatch) 0;
 #X array \$1-soutpreset 601 float 2;
 #X coords 0 200 601 -1 200 140 1;
@@ -400,18 +382,12 @@ in a preset file) \, 1 = it does;
 #X connect 12 3 14 0;
 #X connect 14 0 13 0;
 #X restore 269 123 pd init-presets;
-#X obj -2 -3 cnv 15 230 250 empty empty empty 50 12 0 10 -258699 -143491
-0;
-#X obj 47 21 vsl 15 128 0 100 0 0 \$1-soutslevl \$1-soutrlevl L 4 -9
-0 10 -262144 -1 -1 12700 1;
-#X obj 73 21 vsl 15 128 0 100 0 0 \$1-soutslevr \$1-soutrlevr R 4 -9
-0 10 -262144 -1 -1 12700 1;
-#X obj 25 162 tgl 15 0 \$1-soutslink \$1-soutrlink link 17 7 0 10 -262144
--1 -1 1 1;
-#X obj 26 190 tgl 15 0 \$1-soutsby \$1-soutrby computerout 17 7 0 10
--262144 -1 -1 1 1;
-#X obj 70 214 bng 10 250 50 0 \$1-soutsextraoptions empty extra_options
-17 7 0 8 -262144 -1 -1;
+#X obj -2 -3 cnv 15 230 250 empty empty empty 50 12 0 10 #fc2828 #8c0808 0;
+#X obj 47 21 vsl 15 128 0 100 0 0 \$1-soutslevl \$1-soutrlevl L 4 -9 0 10 #fcfcfc #000000 #000000 0 1;
+#X obj 73 21 vsl 15 128 0 100 0 0 \$1-soutslevr \$1-soutrlevr R 4 -9 0 10 #fcfcfc #000000 #000000 0 1;
+#X obj 25 162 tgl 15 0 \$1-soutslink \$1-soutrlink link 17 7 0 10 #fcfcfc #000000 #000000 0 1;
+#X obj 26 190 tgl 15 0 \$1-soutsby \$1-soutrby computerout 17 7 0 10 #fcfcfc #000000 #000000 0 1;
+#X obj 70 214 bng 10 250 50 0 \$1-soutsextraoptions empty extra_options 17 7 0 8 #fcfcfc #000000 #000000;
 #N canvas 540 309 293 166 printname 0;
 #X obj 54 33 r printallnames;
 #X obj 54 87 symbol;
@@ -530,8 +506,8 @@ in a preset file) \, 1 = it does;
 #X connect 35 0 8 0;
 #X connect 36 0 37 0;
 #X connect 37 0 26 0;
-#X restore 26 329 pd soundout;
-#N canvas 1 168 588 284 presetsnew 0;
+#X restore 26 359 pd soundout;
+#N canvas 131 554 588 284 presetsnew 0;
 #X obj 210 58 r savepresetn;
 #X obj 203 119 t b b b;
 #N canvas 104 58 1041 709 name-sends-normal 0;
@@ -660,8 +636,67 @@ in a preset file) \, 1 = it does;
 #X obj 171 85 r \$1-soutslink;
 #X obj 335 68 r \$1-soutsby;
 #X obj 345 115 r \$1-soutslina;
+#X obj 820 257 pack;
+#N canvas 16 186 545 615 toreclist 0;
+#X obj 102 124 inlet;
+#X obj 102 153 spigot;
+#X obj 182 125 tgl 24 0 empty empty empty 0 -12 0 16 #fcfcfc #000000 #000000 0 1;
+#X obj 185 404 symbol;
+#X obj 102 185 unpack;
+#X obj 285 517 s;
+#X obj 344 455 symbol;
+#X obj 101 478 pack s f;
+#X obj 102 446 symbol;
+#X obj 102 214 t b f;
+#X msg 344 426 \$1-rclinlist;
+#X obj 185 219 t f b;
+#X obj 277 43 t f f, f 9;
+#X obj 277 72 moses 0;
+#X obj 364 78 > 0;
+#X obj 232 253 f \$1;
+#X obj 185 344 pack f s;
+#X msg 185 373 \$2\$1;
+#X obj 232 311 symbol;
+#X text 8 549 bij afspelen in rec-list dan altijd 'sym1' aanzetten;
+#X obj 438 20 bng 14 250 50 0 empty empty empty 0 -12 0 16 #0400ff #000000 #000000;
+#X obj 322 288 bng 14 250 50 0 empty empty empty 0 -12 0 16 #0400ff #000000 #000000;
+#X text 462 17 !!;
+#X text 354 283 !!;
+#X text 356 402 dit blijft hetzelfde;
+#X msg 232 282 \$1-soutrx;
+#X obj 277 14 r \$1-soutsarmrec;
+#X connect 0 0 1 0;
+#X connect 1 0 4 0;
+#X connect 2 0 1 1;
+#X connect 3 0 8 1;
+#X connect 4 0 9 0;
+#X connect 4 1 11 0;
+#X connect 6 0 5 1;
+#X connect 7 0 5 0;
+#X connect 8 0 7 0;
+#X connect 9 0 8 0;
+#X connect 9 1 7 1;
+#X connect 10 0 6 0;
+#X connect 11 0 16 0;
+#X connect 11 1 15 0;
+#X connect 12 0 13 0;
+#X connect 12 1 14 0;
+#X connect 13 1 10 0;
+#X connect 14 0 2 0;
+#X connect 15 0 25 0;
+#X connect 16 0 17 0;
+#X connect 17 0 3 0;
+#X connect 18 0 16 1;
+#X connect 25 0 18 0;
+#X connect 26 0 12 0;
+#X restore 734 348 pd toreclist;
+#X obj 731 315 pack;
+#X obj 655 310 pack;
+#X text 633 280 !! ->;
 #X connect 2 0 1 0;
+#X connect 2 0 125 0;
 #X connect 2 1 1 1;
+#X connect 2 1 125 1;
 #X connect 3 0 2 0;
 #X connect 4 0 2 0;
 #X connect 5 0 2 0;
@@ -785,6 +820,9 @@ in a preset file) \, 1 = it does;
 #X connect 119 0 4 0;
 #X connect 120 0 6 0;
 #X connect 121 0 7 0;
+#X connect 122 0 123 0;
+#X connect 124 0 123 0;
+#X connect 125 0 123 0;
 #X restore 75 27 pd name-sends-normal;
 #X obj 223 196 s toextfile;
 #N canvas 618 169 560 404 normal 0;
@@ -1752,6 +1790,9 @@ in a preset file) \, 1 = it does;
 #X connect 11 0 9 1;
 #X connect 11 0 12 0;
 #X restore 259 282 pd presetsnew;
+#X obj 113 270 nbx 2 22 -1e+37 1e+37 0 0 \$1-soutsarmrec \$1-soutrarmrec ARM-rec 0 -12 0 16 #9c00ff #ffffff #000000 0 256;
+#X msg 100 269 0, f 1;
+#X text 67 289 arg-nr_of_rec-list;
 #X connect 0 0 27 1;
 #X connect 1 0 27 0;
 #X connect 4 0 8 0;
@@ -1764,3 +1805,4 @@ in a preset file) \, 1 = it does;
 #X connect 16 0 13 0;
 #X connect 27 0 3 0;
 #X connect 27 1 2 0;
+#X connect 30 0 29 0;

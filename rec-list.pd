@@ -88,6 +88,8 @@
 #X obj 565 648 s \$1-printreclistout;
 #X obj 538 611 print ut;
 #X obj 1052 465 print send_names_rec-list;
+#X obj 221 378 r \$1-rclinlist;
+#X text 217 356 test sept26;
 #X connect 0 0 5 0;
 #X connect 1 0 2 2;
 #X connect 2 0 6 0;
@@ -182,3 +184,4 @@
 #X connect 83 0 78 0;
 #X connect 84 0 87 0;
 #X connect 85 0 84 1;
+#X connect 89 0 6 0;
