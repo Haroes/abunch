@@ -1,61 +1,60 @@
-#N canvas 428 -9 735 723 12;
-#X obj 47 720 cnv 15 400 30 empty empty inlet 160 14 0 14 -233017 -66577
+#N canvas 357 -5 735 723 12;
+#X obj 45 704 cnv 15 400 30 empty empty inlet 160 14 0 14 -233017 -66577
 0;
 #X obj 52 102 cnv 15 400 30 empty empty panel 160 14 0 14 -233017 -66577
 0;
-#X text 30 451 'Q' schuiver:;
-#X text 212 330 hiermee verander je de luidsterkte van de output;
-#X text 45 759 (in- en uitgangen \, genummerd van links naar rechts)
+#X text 44 782 Inlet 1 =;
+#X text 42 940 Outlet 1 =;
+#X text 45 812 Inlet 2 =;
+#X text 45 850 Inlet 3 =;
+#X text 43 878 Inlet 4 =;
+#X text 20 149 'a1' \, 'a2' \, ... faders:;
+#X text 19 175 'f1' \, 'f2' \, ... faders:;
+#X text 18 213 'q1' \, 'q2' \, ... faders:;
+#X text 18 249 'o1' \, 'o2' \, ... faders:;
+#X text 22 329 'level' fader:;
+#X text 22 351 'time' fader:;
+#X text 30 451 'Q' fader:;
+#X text 30 478 '0' fader:;
+#X text 217 149 change the amplitude of every band with this fader
 ;
-#X text 19 182 'f1' \, 'f2' \, ... schuivers:;
-#X text 145 792 (audio) geluidsstroom die gefilterd moet worden;
-#X text 44 792 Inlet 1 =;
-#X text 42 980 Outlet 1 =;
-#X text 20 149 'a1' \, 'a2' \, ... schuivers:;
-#X text 240 149 de luidsterkte van elke band van de filter;
-#X text 18 213 'q1' \, 'q2' \, ... schuivers:;
-#X text 239 214 de resonantie van elke band van de filter;
-#X text 238 183 de cut-off frequentie van elke band van de filter;
-#X text 18 245 'o1' \, 'o2' \, ... schuivers:;
-#X text 239 245 de mate waarin het geluid gedempt wordt. Als deze schuiver
-bovenaan staat \, passeert het geluid door 5 identieke filters \; staat
-hij helemaal onderaan \, dan is er maar 1 filter per band actief.;
-#X text 22 329 'level' schuiver:;
-#X text 22 355 'time' schuiver:;
-#X text 213 452 verandert alle waarden van de 'q1' \, 'q2' \, ... schuivers
-;
-#X text 30 478 '0' schuiver:;
-#X text 216 477 verandert alle waarden van de 'o1' \, 'o2' \, ... schuivers
-;
-#X text 45 822 Inlet 2 =;
-#X text 45 860 Inlet 3 =;
-#X text 50 902 Inlet 4 =;
-#X text 146 820 (event) ingang om de luidsterkte (schuiver 'level')
-te controleren;
-#X text 145 859 (event) ingang om de waarde van de schuiver 'time'
-te controleren;
-#X text 146 903 (event) ingang om de schuiver 'Q' (resonantie) te controleren
-;
-#X text 146 947 (event) ingang om de schuiver '0' te controleren;
-#X text 146 980 (audio) uitgang voor het geluid dat gefilterd werd
-;
-#X text 60 26 Een bandpass filter met 8 banden. Voor elke band kan
-je de cut-off frequentie (f) \, de amplitude (a) en de resonantie (q)
-vastleggen.;
-#X text 213 353 hiermee verander je de overgangstijd van alle andere
-schuivers \; als deze hoog staat \, gebeuren de veranderingen in een
-andere schuiver heel geleidelijk \; deze schuiver heeft pas effect
-als nadien een andere schuiver veranderd wordt.;
-#X text 50 946 Inlet 5 =;
+#X text 217 177 change the cut-off frequency of every band filter with
+this fader;
+#X text 213 215 change the resonancy of every band filter with this
+fader;
+#X text 212 249 this fader changes the amount of damping for every
+band. If this fader has a high value \, the sound is passed through
+5 identical band pass filters \; if it is very low \, the sound passes
+through only one band pass filter.;
+#X text 209 328 this fader changes the amplitude of the output;
+#X text 213 353 this fader changes the transition time (in milliseconds)
+of all the other faders \; if it has a high value (say 25000) \, it
+takes 25 seconds before the change in any fader (that you have adjusted)
+has been completed. The effect of this fader is only audible if you
+move an other fader afterwards.;
+#X text 209 456 this fader changes all the 'q1' \, 'q2' \, ... faders
+at once;
+#X text 216 477 this fader changes all the 'o1' \, 'o2' \, ... faders
+at once;
+#X text 47 739 (in- and outlets \, numbered from left to right);
+#X text 145 782 (audio) sound that will be filtered;
+#X text 146 810 (event) inlet to control the fader 'level';
+#X text 145 849 (event) inlet to control the fader 'time';
+#X text 139 879 (event) inlet to control the fader 'Q';
+#X text 45 906 Inlet 5 =;
+#X text 141 907 (event) inlet to control the fader '0';
+#X text 146 940 (audio) outlet for the filtered sound;
+#X text 43 18 The '8band-filter' object is a bank of 8 bandpass filters.
+For every band the cut-off frequency (f) \, the amplitude (a) \, the
+resonancy (q) and the strength (o) of the filter can be adjusted.;
 #X obj 21 589 tgl 15 0 yyton wkoon open_time_fader_in_presets 17 7
 0 10 -262144 -1 -1 0 1;
 #X obj 24 539 bng 10 250 50 0 zzextraoptions empty extra_options 17
 7 0 8 -262144 -1 -1;
-#X text 204 533 = als je op deze knop klikt \, opent een venster met
-extra mogelijkheden:;
-#X text 210 585 = als deze schakelaar aan(gekruist) staat en je opent
-een preset (met het abunch object 'presets') \, dan worden de waarden
-van de schuiver 'time' -zoals verwacht- ook geopend. Door deze schakelaar
-uit te zetten kan je voorkomen dat de waarden voor de schuiver 'time'
-vanuit een preset gelezen worden. Zo kan je vb de schuiver 'time' live
-veranderen terwijl je verschillende presets opent.;
+#X text 204 533 if you click on this utton \, a window with extra possibilities
+pops up;
+#X text 210 585 = if this toggle is switched on (crossed) and a preset
+is opened \, the stored values of the 'time' fader are opened -as expected.
+But if this toggle is off \, the preset values for this 'time' fader
+aren't opened. In this way you can change the 'time' fader in a live
+performing situation while loading different presets.;

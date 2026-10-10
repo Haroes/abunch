@@ -1,56 +1,33 @@
-#N canvas 803 147 607 773 12;
-#X obj 58 905 cnv 15 400 30 empty empty !!!!! 160 14 0 14 -233017 -66577
-0;
-#X obj 51 96 cnv 15 400 30 empty empty panel 160 14 0 14 -233017 -66577
-0;
-#X obj 52 235 bng 15 250 50 0 empty empty play 0 -6 0 8 -262144 -1
--1;
-#X obj 55 295 bng 15 250 50 0 empty empty stop -5 -6 0 8 -262144 -1
--1;
-#X symbolatom 51 529 35 0 0 0 - #1-refrsym -;
-#X obj 55 169 bng 15 250 50 0 empty empty open -5 -6 0 8 -262144 -1
--1;
-#X obj 52 599 cnv 15 400 30 empty empty inlet 160 14 0 14 -233017 -66577
-0;
-#X obj 54 347 tgl 15 0 poop moop main_out -5 -10 0 8 -262144 -1 -1
-0 1;
-#X obj 52 431 tgl 15 0 koop joop loop -5 -10 0 8 -262144 -1 -1 0 1
-;
-#X text 44 732 Inlet 2 =;
-#X text 55 33 Play-file plays a sound file from the hard disk of your
-computer (a .wav or .aiff file).;
-#X text 91 159 = click this button to open the sound file that you
-wish to play;
-#X text 87 227 = click this button to start the playing (don't forget
-to open a file first with the button 'open');
-#X text 83 294 = this button stops the playing of the sound file;
-#X text 84 345 = if this toggle is turned on \, the sound is sent straight
-to the sound card of the computer \, in this case you don't have to
-connect the outlet of this play-file object to the Pd dac~ object or
-the abunch sound-out~ object.;
-#X text 84 429 = if this toggle is switched on (=crossed) \, the sound
-file will resume playing at the end of the file.;
-#X text 47 485 fader 'level output':;
-#X text 339 529 = this boxs shows you;
-#X text 76 547 the location and name of the file that you have opened
-(with the button 'open');
-#X text 43 665 Inlet 1 =;
-#X text 83 629 (in- and outlets \, numbered from left to right);
-#X text 132 733 (event) inlet to control the fader 'output level';
-#X text 41 812 Outlet 1 =;
-#X text 41 847 Outlet 2 =;
-#X text 133 812 (audio) 'left' outlet for the sound of the file that
-is played (use this if a mono file is played);
-#X text 133 847 (audio) 'right' outlet for the sound of the file that
-is played if a stereo file is played;
-#X text 70 953 -play-file plays file from the hard disk and not from
-the memory of the computer (like play-sample). Use play-file for longer
-sound files and play-sample for short files.;
-#X text 63 1013 -play-file can't play mp3 files;
-#X text 220 486 use this fader to change the output amplitude;
-#X text 125 665 inlet to control the 'start' and 'stop' button \; any
-number higher than zero in this inlet starts the playing of the sound
-file \, a zero stops it. (a sound file should have been opened first
-\, see 'open' button.);
-#X text 131 763 (event) inlet for the file name (sent to 'open');
-#X text 43 762 Inlet 3 =;
+#N canvas 128 157 607 773 16;
+#X obj 64 996 cnv 15 400 30 empty empty !!!!! 160 14 0 14 #e0e0e0 #404040 0;
+#X obj 56 106 cnv 15 400 30 empty empty panel 160 14 0 14 #e0e0e0 #404040 0;
+#X obj 37 239 bng 15 250 50 0 empty empty play 0 -6 0 8 #fcfcfc #000000 #000000;
+#X obj 41 285 bng 15 250 50 0 empty empty stop -5 -6 0 8 #fcfcfc #000000 #000000;
+#X symbolatom 36 542 35 0 0 0 - \$1-refrsym - 0;
+#X obj 41 176 bng 15 250 50 0 empty empty open -5 -6 0 8 #fcfcfc #000000 #000000;
+#X obj 57 639 cnv 15 400 30 empty empty inlet 160 14 0 14 #e0e0e0 #404040 0;
+#X obj 39 342 tgl 15 0 poop moop main_out -5 -10 0 8 #fcfcfc #000000 #000000 0 1;
+#X obj 37 434 tgl 15 0 koop joop loop -5 -10 0 8 #fcfcfc #000000 #000000 0 1;
+#X text 28 825 Inlet 2 =;
+#X text 25 29 Play-file plays a sound file from the hard disk of your computer (a .wav or .aiff file).;
+#X text 80 165 = click this button to open the sound file that you wish to play, f 55;
+#X text 76 230 = click this button to start the playing (don't forget to open a file first with the button 'open');
+#X text 71 284 = this button stops the playing of the sound file;
+#X text 72 340 = if this toggle is turned on \, the sound is sent straight to the sound card of the computer \, in this case you don't have to connect the outlet of this play-file object to the Pd dac~ object or the abunch sound-out~ object., f 57;
+#X text 72 432 = if this toggle is switched on (=crossed) \, the sound file will resume playing at the end of the file.;
+#X text 25 492 fader 'level output':;
+#X text 395 546 = this boxs shows you;
+#X text 55 570 the location and name of the file that you have opened (with the button 'open'), f 59;
+#X text 27 712 Inlet 1 =;
+#X text 91 672 (in- and outlets \, numbered from left to right);
+#X text 125 826 (event) inlet to control the fader 'output level';
+#X text 25 893 Outlet 1 =;
+#X text 25 948 Outlet 2 =;
+#X text 126 893 (audio) 'left' outlet for the sound of the file that is played (use this if a mono file is played), f 52;
+#X text 126 948 (audio) 'right' outlet for the sound of the file that is played if a stereo file is played, f 52;
+#X text 27 1048 -play-file plays file from the hard disk and not from the memory of the computer (like play-sample). Use play-file for longer sound files and play-sample for short files.;
+#X text 19 1114 -play-file can't play mp3 files;
+#X text 244 492 use this fader to change the output amplitude, f 40;
+#X text 118 712 inlet to control the 'start' and 'stop' button \; any number higher than zero in this inlet starts the playing of the sound file \, a zero stops it. (a sound file should have been opened first \, see 'open' button.), f 54;
+#X text 124 849 (event) inlet for the file name (sent to 'open');
+#X text 27 848 Inlet 3 =;

@@ -1,4 +1,4 @@
-#N canvas 748 841 780 237 16;
+#N canvas 130 145 780 237 16;
 #X obj 42 848 cnv 15 400 30 empty empty !!!!! 160 14 0 14 #e0e0e0 #404040 0;
 #X obj 39 639 cnv 15 400 30 empty empty inlet 160 14 0 14 #e0e0e0 #404040 0;
 #X obj 14 276 cnv 15 400 30 empty empty panel 160 14 0 14 #e0e0e0 #404040 0;
@@ -7,9 +7,9 @@
 #X text 50 797 outlet 1 =;
 #X text 20 715 inlet 1 =;
 #X text 43 764 inlet 2 =;
-#X obj 9 165 cnv 15 80 20 empty empty empty 20 12 0 14 #00fc04 #404040 0;
+#X obj 9 110 cnv 15 80 20 empty empty empty 20 12 0 14 #00fc04 #404040 0;
 #X obj 15 375 cnv 15 100 20 empty empty mogelijke-uitbreiding: 20 12 0 14 #00fc04 #404040 0;
-#X obj 12 129 cnv 15 130 20 empty empty empty 20 12 0 14 #00fc04 #404040 0;
+#X obj 12 74 cnv 15 130 20 empty empty empty 20 12 0 14 #00fc04 #404040 0;
 #X text 128 710 list met: voice-nr - pitch - amp, f 68;
 #X obj 29 491 tgl 15 0 \$1-prasglide \$1-prarglide glide 20 7 0 12 #00fc04 #000000 #000000 0 1;
 #X obj 28 513 nbx 4 14 -1e+37 1e+37 0 0 \$1-prasglt \$1-prarglt glide_time 58 7 0 12 #00fc04 #000000 #000000 0 256;
@@ -17,7 +17,7 @@
 #X text 20 424 ik zou de envelope complexer kunnen maken \, zie josc of beter [membra] denk ik, f 74;
 #X text 16 310 loudness curve = systeem met array die je zelf tekent/schrijft en dan opslaat in het [parr] object zelf \, enkel de nr van nbx 'loudness_curve-nr' wordt via abunch [presets] obgeslagen., f 74;
 #X text 29 534 Deze drie parameters (zitten nog in prsts) mogen weg want eigenlijk komt glissando enzo best VOOR (in tijd) het parr object \, dus als de stroom nog niet opgesplitst is in stemmen volgend de intervalsprongen (zie glide in [paalgo] ). Als deze drie parameters weg zijn \, dan is inlet 2 ook niet meer nodig..., f 74;
-#X text 12 14 Een eenvoudige (wavetable) synth met 48 stemmen polyfonie., f 76;
-#X text 8 125 inlet 1 & 2 : pitch en velocity \, noteons moeten ook een note-off velo hebben. \; inlet 3: (pack van) pitch en velo maar geen note-off nodig (de duur is dan gelijk aan 'holdt' prm)., f 76;
-#X text 8 59 (een aantal envelopes werken nog niet... waarschijnlijk niet moeilijk om te doen werken), f 75;
-#X text 6 235 ---------------hieronder oude copie van parr-help---------------, f 68;
+#X text 8 70 inlet 1 & 2 : pitch and velocity \, note-ons need to have a note-off velocity \; inlet 3: pitch and velocity (packed) without note-off (the note duration is controlled by the gui prmtr 'hold_ms')., f 76;
+#X text 7 168 (note: not all envelopes aren't working... probably not difficult to fix), f 75;
+#X text 6 235 ---------------below: old copy of parr-help---------------, f 68;
+#X text 12 14 [fasty] = A simple (wavetable) synth with 48 voice polyphony \, built with [clone]., f 76;

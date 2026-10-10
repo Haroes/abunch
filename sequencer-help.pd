@@ -1,75 +1,38 @@
-#N canvas 493 43 753 689 12;
-#X obj 40 987 cnv 15 400 30 empty empty !!!!! 160 14 0 14 -233017 -66577
-0;
-#X obj 37 719 cnv 15 400 30 empty empty inlet 160 14 0 14 -233017 -66577
-0;
-#X obj 49 141 cnv 15 400 30 empty empty panel 160 14 0 14 -233017 -66577
-0;
-#X text 40 818 Inlet 2 =;
-#X obj 81 195 tgl 30 0 qrt2 rqrt2 empty 0 -6 0 8 -262144 -1 -1 0 1
-;
-#X obj 113 195 tgl 30 0 st3 qrst3 empty 0 -6 0 8 -262144 -1 -1 0 1
-;
-#X obj 145 195 tgl 30 0 qsst4 rst4 empty 0 -6 0 8 -262144 -1 -1 0 1
-;
-#X obj 49 195 tgl 30 0 qrt1 rqrt1 empty 0 -6 0 8 -262144 -1 -1 0 1
-;
-#X obj 48 253 hradio 32 1 0 4 \$1-seqslamp \$1-seqrlamp empty 0 -8
-0 10 -86277 -260097 -1 0;
-#X obj 42 323 tgl 40 0 art rt start/reset 0 -8 0 10 -262144 -1 -1 0
-1;
-#X obj 43 407 nbx 5 20 1 16 0 0 ps eps steps 0 -8 0 10 -262144 -1 -1
-1 256;
-#X obj 44 480 hsl 256 15 30 1053 0 0 po rpo tempo 260 8 0 10 -262144
--1 -1 0 1;
-#X obj 41 577 tgl 15 0 xt qrxt external_clock 17 7 0 8 -262144 -1 -1
-0 1;
-#X text 214 256 = weergave van de plaats van de klok op elk moment
-\, ook hier loopt de tijd van links naar rechts;
-#X text 213 400 = klikken en naar boven of onder bewegen \, hiermee
-verander je het aantal stappen van de sequencer (max. aantal = 16)
-;
-#X text 214 201 = de tijd verloopt van links naar rechts in deze rij
-van vierkanten. Als je een vakje aanklikt verschijnt een kruis (waarde
-1) en op dat moment wordt een 1 verstuurd;
-#X text 361 480 = met deze schuiver kan je het tempo veranderen;
-#X text 124 498 = deze 'number box' geeft het tempo weer in 'beats
-per minute' (zoals een metronoom);
-#X text 180 575 = als je dit aanvinkt \, kun je de sequencer vanuit
-een externe klok besturen ('clock'-object). In dit geval verbindt je
-de externe klok met de derde ingang van 'sequencer' (zie ook inlet
-3);
-#X text 42 791 Inlet 1 =;
-#X text 40 852 Inlet 3 =;
-#X text 37 890 Inlet 4 =;
-#X obj 41 663 hsl 128 15 0 1 0 0 gfdtreza cvbnhjkl randomize -2 -8
-0 10 -262144 -1 -1 0 1;
-#X text 194 659 = Hoe hoger de waarde van 'randomize' is \, hoe groter
-de variaties zijn die op het basispatroon gemaakt worden. Deze schuiver
-heeft geen invloed op het tempo.;
-#X text 136 789 (event) ingang om de schuiver 'tempo' te controleren
-;
-#X text 128 817 (event) ingang om de numberbox 'steps' te controleren
-;
-#X text 130 886 (event) ingang om de schakelaar 'start' te controleren
-(0 = uit \, getal groter dan 0 = aan);
-#X text 36 752 (in en uitgangen \, genummerd van links naar rechts)
-;
-#X obj 40 502 nbx 5 14 -1e+037 1e+037 0 0 empty empty bpm 57 7 0 10
--86277 -260097 -1 0 256;
-#X obj 39 535 nbx 6 14 -1e+037 1e+037 0 0 weet \$1-seqrms ms 67 7 0
-10 -86277 -260097 -1 0 256;
-#X text 125 532 = deze 'number box' geeft het tempo weer in milliseconden
-;
-#X text 48 32 Met een sequencer kun je ritmische patronen uitsturen
-(waarden 127 of 0). Hiermee kun je bijvoorbeeld een sampler (play-sample)
-of een effect (zoals 'envelopes') aansturen (zoals in het voorbeeld
-ex2c-sequencerdelay.pd in de abunch folder).;
-#X text 36 932 Outlet 1 =;
-#X text 129 851 (event) ingang voor een externe klok;
-#X text 131 931 (event) uitgang voor de waarden (0 of 127) verstuurd
-door de sequencer;
-#X text 211 312 = dit aanklikken (waardoor een kruis verschijnt) doet
-de sequencer starten (tenzij je een externe klok gebruikt -zie 'external_clock'-
-dan hoeft deze schakelaar niet aan te staan.) Deze schakelaar reset
-ook de sequencer (=doet hem opnieuw vanaf stap 1 beginnen).;
+#N canvas 830 204 708 737 12;
+#X obj 41 1001 cnv 15 400 30 empty empty !!!!! 160 14 0 14 #e0e0e0 #404040 0;
+#X obj 37 719 cnv 15 400 30 empty empty inlet 160 14 0 14 #e0e0e0 #404040 0;
+#X obj 49 110 cnv 15 400 30 empty empty panel 160 14 0 14 #e0e0e0 #404040 0;
+#X text 42 830 Inlet 2 =;
+#X obj 81 164 tgl 30 0 qrt2 rqrt2 empty 0 -6 0 8 #fcfcfc #000000 #000000 0 1;
+#X obj 113 164 tgl 30 0 st3 qrst3 empty 0 -6 0 8 #fcfcfc #000000 #000000 0 1;
+#X obj 145 164 tgl 30 0 qsst4 rst4 empty 0 -6 0 8 #fcfcfc #000000 #000000 0 1;
+#X obj 49 164 tgl 30 0 qrt1 rqrt1 empty 0 -6 0 8 #fcfcfc #000000 #000000 0 1;
+#X obj 48 222 hradio 32 1 0 4 \$1-seqslamp \$1-seqrlamp empty 0 -8 0 10 #541010 #f8fc00 #000000 0;
+#X obj 43 289 tgl 40 0 art rt start/reset 0 -8 0 10 #fcfcfc #000000 #000000 0 1;
+#X obj 42 366 nbx 5 20 1 16 0 0 ps eps steps 0 -8 0 10 #fcfcfc #000000 #000000 0 256;
+#X obj 44 429 hsl 256 15 30 1053 0 0 po rpo tempo 260 8 0 10 #fcfcfc #000000 #000000 0 1;
+#X obj 41 446 nbx 5 14 -1e+37 1e+37 0 0 empty empty empty 0 -8 0 10 #541010 #f8fc00 #000000 0 256;
+#X obj 40 527 tgl 15 0 xt qrxt external_clock 17 7 0 8 #fcfcfc #000000 #000000 0 1;
+#X text 47 790 Inlet 1 =;
+#X text 41 865 Inlet 3 =;
+#X text 35 910 Inlet 4 =;
+#X obj 41 598 hsl 128 15 0 1 0 0 gfdtreza cvbnhjkl randomize -2 -8 0 10 #fcfcfc #000000 #000000 0 1;
+#X text 209 165 = times goes from left to right in this row. If you click on a box and a cross appears \, value 127 (on) will be sent to the outlet.;
+#X text 214 225 = these boxes show the place of the clock at any moment (if the sequencer is turned on with 'start').;
+#X text 218 287 = clicking on this (making a cross appear) starts the sequencer (except if you use an external clock \, see 'external_clock' below);
+#X text 211 361 = with this number box you can change the number of steps that the sequencer has. If this is 8 \, the sequencer only reads the first 8 steps/values (maximum = 16).;
+#X text 361 429 = this fader changes the tempo;
+#X text 105 448 = this number box shows the tempo in 'beats per minute' (like a metronome);
+#X text 179 525 = if this is crossed \, you can control the tempo of the sequencer with an external clock. In this case you have to connect an external clock (like 'clock' or 'multi-clock') to the third inlet of this sequencer object;
+#X text 136 789 (event) inlet to control the fader tempo;
+#X text 130 829 (event) inlet to control the numberbox 'steps';
+#X text 128 906 (event) inlet to control the toggle 'start' (0 = off \, any number higher than 0 = on);
+#X text 50 21 With a sequencer you can send out values (127 or 0 - on or off in this object) in a certain tempo. You can send these values to 'play-sample' for example (view the example ex2c-sequencerdelay.pd in abunch folder).;
+#X text 82 754 (in- and outlets \, numbered from left to right);
+#X text 130 864 (event) inlet for the external clock (if the 'external_clock' toggle is turned on);
+#X text 186 599 = The higher the value of 'randomize' is \, the bigger the variation is in reading the steps. If randomize is rather low and the sequencer reads step 8 \, he could also read step 7 or 9 If the randomize is very high \, steps 3 to 7 or 9 to 13 could be read in stead of step 8;
+#X obj 39 487 nbx 6 14 -1e+37 1e+37 0 0 weet \$1-seqrms ms 67 7 0 10 #541010 #fc8000 #000000 0 256;
+#X text 125 484 = this number box shows the tempo in milliseconds;
+#X text 40 948 Outlet 1 =;
+#X text 137 946 (event) outlet for the sent sequencer values (0 or 127);
+#X connect 11 0 12 0;

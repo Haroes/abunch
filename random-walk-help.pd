@@ -10,10 +10,10 @@
 #X text 44 1216 outlet 1 =;
 #X text 47 1033 inlet 1 =;
 #X text 43 1065 inlet 2 =;
-#X text 19 150 schuiver 'min';
-#X text 22 165 schuiver 'max';
-#X text 26 221 schuiver 'stepsize';
-#X text 22 429 schuiver 'tempo' =;
+#X text 28 153 fader 'min';
+#X text 27 165 fader 'max';
+#X text 26 221 fader 'stepsize';
+#X text 22 429 fader 'tempo' =;
 #X obj 22 455 nbx 5 14 -1e+037 1e+037 0 0 ccc cccfc bpm 60 7 0 10 -86277
 -260097 -1 0 256;
 #X obj 104 456 nbx 6 14 -1e+037 1e+037 0 0 weet wrms ms 67 7 0 10 -86277
@@ -22,35 +22,14 @@
 -1 -1 0 1;
 #X obj 26 375 nbx 5 14 0 127 0 0 \$1-rnwssd \$1-rnwrsd seed 0 -8 0
 10 -262144 -1 -1 0 256;
-#X text 37 16 Het 'random-walk' object in abunch produceert willekeurige
-getallen in een aaneengesloten beweging (een soort willekeurig golvend
-patroon) volgens een 'random walk' algoritme.;
-#X text 196 150 = met deze schuivers bepaal je de bovengrens (schuiver
-'max') en ondergrens (schuiver 'min') van de willekeurige getallen.
-;
-#X text 199 218 = met deze schuiver bepaal je de grootte van de afstand
-tussen het huidige en het vorige willekeurige getal. Grote afstanden
-geeft bijna totaal willekeurige patronen \, kleine afstanden produceren
-heel aaneengesloten patronen.;
-#X text 199 368 = dit is de startwaarde om de willekeurige getallen
-te produceren;
-#X text 206 427 = met deze schuiver bepaal je het tempo waarmee getallen
-geproduceerd worden. Het tempo is te zien als 'bpm' (beats per minute)
-en als milliseconden in de twee bruine (number boxen'.;
-#X obj 25 513 tgl 15 0 \$1-rnwsext \$1-rnwrext external_clock 17 7
+#X obj 23 502 tgl 15 0 \$1-rnwsext \$1-rnwrext external_clock 17 7
 0 8 -262144 -1 -1 0 1;
-#X text 196 504 = met deze schakelaar zet je de externe klok aan- of
-uit \, als je deze aanzet kan een externe klok (zoals 'clock') naar
-ingang 3 gestuurd worden. Als dit aanstaat \, geldt de 'speed' schuiver
-logischerwijs niet meer.;
 #X text 43 1095 inlet 3 =;
 #X text 45 1124 inlet 4 =;
 #X text 44 1176 inlet 5 =;
-#X text 135 1033 (event) ingang om de schuiver 'min' te controleren
-;
-#X text 133 1062 (event) ingang om de schuiver 'max' te controleren
-;
-#X text 135 1095 (event) ingang om de schuiver 'stepsize' te controleren
+#X text 135 1033 (event) ingang om de fader 'min' te controleren;
+#X text 133 1062 (event) ingang om de fader 'max' te controleren;
+#X text 135 1095 (event) ingang om de fader 'stepsize' te controleren
 ;
 #X text 137 1123 (event) ingang om de schakelaar 'on/off' te controleren
 (een 0 zet deze schakelaar uit \, een positief getal zet hem aan);
@@ -59,42 +38,63 @@ logischerwijs niet meer.;
 #X text 44 1246 outlet 2 =;
 #X text 129 1245 (event) uitgang voor de velocity waarden (zie 'extra_options')
 ;
-#X obj 12 676 hsl 128 15 0 2 0 0 slenv wrlenvz length -2 -8 0 10 -262144
+#X obj 19 719 hsl 128 15 0 2 0 0 slenv wrlenvz length -2 -8 0 10 -262144
 -1 -1 0 1;
-#X obj 11 605 tgl 15 0 wsmode ode note_on_and_note_off 17 7 0 10 -262144
+#X obj 19 686 tgl 15 0 wsmode ode note_on_and_note_off 17 7 0 10 -262144
 -1 -1 0 1;
-#X obj 9 693 nbx 5 14 -1e+037 1e+037 0 0 om koman empty 0 -8 0 10 -86277
--260097 -1 0 256;
-#X obj 15 751 tgl 15 0 wsnewu eww new_range_for_note_on 17 7 0 10 -262144
--1 -1 0 1;
-#X obj 17 778 hsl 128 15 0 127 0 0 min wrnminr minimum 134 5 0 10 -262144
--1 -1 0 1;
-#X obj 17 816 hsl 128 15 0 127 0 0 maxm axo maximum 134 5 0 10 -262144
--1 -1 0 1;
-#X obj 14 833 nbx 5 14 -1e+037 1e+037 0 0 omy komany empty 0 -8 0 10
+#X obj 16 736 nbx 5 14 -1e+037 1e+037 0 0 om koman empty 0 -8 0 10
 -86277 -260097 -1 0 256;
-#X obj 14 795 nbx 5 14 -1e+037 1e+037 0 0 omr komans empty 0 -8 0 10
+#X obj 23 806 tgl 15 0 wsnewu eww new_range_for_note_on 17 7 0 10 -262144
+-1 -1 0 1;
+#X obj 25 833 hsl 128 15 0 127 0 0 min wrnminr minimum 134 5 0 10 -262144
+-1 -1 0 1;
+#X obj 25 871 hsl 128 15 0 127 0 0 maxm axo maximum 134 5 0 10 -262144
+-1 -1 0 1;
+#X obj 22 888 nbx 5 14 -1e+037 1e+037 0 0 omy komany empty 0 -8 0 10
 -86277 -260097 -1 0 256;
-#X text 72 573 OUTLET 2;
-#X text 188 602 = als deze schakelaar aan staat (= aangekruist) dan
-wordt voor elke waarde die naar de tweede uitgang verstuurd wordt ook
-een note-off (velocity = 0) verstuurd. Met de schuiver 'length' bepaal
-je hoelang de note-on duurt (en na die duur komt dan de note-off).
-Als de length schuiver vb op 1.5 staat betekent dat na 1.5 keer de
-duur van 1 tijd (ingesteld met de schuiver tempo) altijd de note-off
-verstuurd wordt.;
-#X text 198 750 = normaal gezien worden de dezelfde willekeurige waarden
+#X obj 22 850 nbx 5 14 -1e+037 1e+037 0 0 omr komans empty 0 -8 0 10
+-86277 -260097 -1 0 256;
+#X text 37 639 OUTLET 2;
+#X text 201 826 = normaal gezien worden de dezelfde willekeurige waarden
 van het 'random-walk' algoritme naar de tweede ingang verstuurd (al
 dan niet gevolgd door een note-off. Je kan ook het bereik aanpassen
-voor de waarden van uitgang 2 met de schuiver 'minimum' (de ondergrens)
-en de schuiver 'maximum' (de bovengrens). De waarden van 'random-walk'
-bepaald door de schuivers 'min' en 'max' in het hoofdvenster worden
-dan aangepast zodat ze passen in het bereik tussen deze 'minimum' en
-'maximum' schuivers.;
-#X text 199 292 = met deze schakelaar zet je de klok die de willeurige
-getallen genereert in dit 'random-walk' object aan of uit. Als je de
-externe klok gebruikt (schakelaar 'external clock') hoef deze on/off
-schakelaar niet aan te staan.;
-#X connect 33 0 35 0;
-#X connect 37 0 40 0;
-#X connect 38 0 39 0;
+voor de waarden van uitgang 2 met de fader 'minimum' (de ondergrens)
+en de fader 'maximum' (de bovengrens). De waarden van 'random-walk'
+bepaald door de faders 'min' en 'max' in het hoofdvenster worden dan
+aangepast zodat ze passen in het bereik tussen deze 'minimum' en 'maximum'
+faders.;
+#X text 37 16 The 'random-walk' object in Abunch produces random numbers
+in a kind of waving pattern (based on a 'random walk' algorithm.;
+#X text 198 297 Use this toggle to turn this random-out object on (=crossed)
+or off (also see toggle 'ext_clock').;
+#X text 199 218 This fader changes the stepsize or interval between
+the current and the previous random number. A very high stepsize results
+in an almost totally random pattern and a small stepsize produces very
+tight patterns.;
+#X text 196 151 These faders change the lower (fader 'min') and upper
+(fader 'upper') border of the range for the random numbers.;
+#X text 199 368 This number box changes the initial value of the random
+numbers.;
+#X text 199 429 Use the fader 'tempo' to change the tempo of the random
+number generation. The number boxes 'bpm' and 'ms' show the tempo in
+beats per minute and in milliseconds.;
+#X text 196 496 If this toggle is turned on (crossed) \, you can use
+an external clock to control the tempo of the random number production
+(the main toggle 'ON/OFF' doesn't have to be ON). Use inlet 3 in this
+case to connect this object to the clock. The fader 'tempo' logically
+doesn't work in this case as the external clock provides the tempo.
+;
+#X text 188 635 Outlet 2 also sends out random numbers (based on a
+random walk) before outlet 1;
+#X text 187 677 If this toggle is turned on (crossed) \, a zero (note-off)
+is sent after each randomly generated value. The fader 'duration' changes
+the duration of the note-on (relative to the tempo of the internal
+or external clock). For example if it is 1.5 after 1.5 times the duration
+of tempo or clock tick the note-off value will be sent.;
+#X obj 39 606 bng 10 250 50 0 paoptions mop extra_options 17 7 0 8
+-262144 -1 -1;
+#X text 189 603 Click on this button to open some extra functions:
+;
+#X connect 27 0 29 0;
+#X connect 31 0 34 0;
+#X connect 32 0 33 0;

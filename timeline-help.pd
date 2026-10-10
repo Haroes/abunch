@@ -1,93 +1,41 @@
-#N canvas 851 151 758 737 12;
-#X obj 41 970 cnv 15 400 30 empty empty inlet 160 14 0 14 -233017 -66577
-0;
-#X obj 51 158 cnv 15 400 30 empty empty panel 160 14 0 14 -233017 -66577
-0;
-#X text 51 1041 Inlet 1 =;
-#X text 48 1078 Inlet 2 =;
+#N canvas 1009 122 647 782 12;
+#X obj 37 1271 cnv 15 400 30 empty empty !!!!! 160 14 0 14 #e0e0e0 #404040 0;
+#X obj 43 959 cnv 15 400 30 empty empty inlet 160 14 0 14 #e0e0e0 #404040 0;
+#X obj 52 117 cnv 15 400 30 empty empty panel 160 14 0 14 #e0e0e0 #404040 0;
 #N canvas 0 0 450 300 (subpatch) 0;
 #X array array1 12 float 3;
-#A 0 0.128569 0.0714275 0.44285 0.528563 0.542849 0.635704 0 0 0.721417
-0.699989 0.628561 0.507135;
+#A 0 0.128569 0.0714275 0.44285 0.528563 0.542849 0.635704 0 0 0.721417 0.699989 0.628561 0.507135;
 #X coords 0 1 12 0 200 140 1;
-#X restore 49 221 graph;
-#X obj 31 815 bng 15 250 50 0 empty empty save_as_txt 17 7 0 10 -262144
--1 -1;
-#X obj 33 908 bng 15 250 50 0 empty empty open_txt_file 17 7 0 10 -262144
--1 -1;
-#X text 30 414 schuiver 'speed':;
-#X obj 27 572 tgl 15 0 zazazerz zazazry glide 17 7 0 10 -262144 -1
--1 0 1;
-#X obj 28 655 tgl 15 0 hnhnhns hnhnhno ext_clock 17 7 0 10 -262144
--1 -1 0 1;
-#X floatatom 25 722 5 1 5000 1 size_X - -;
-#X obj 26 486 tgl 15 0 sfsfsgbv sfsfsgtg start/reset 17 7 0 10 -262144
--1 -1 0 1;
-#X obj 125 725 bng 15 250 50 0 empty empty OK 17 7 0 10 -262144 -1
--1;
-#X obj 49 370 hsl 200 15 0 127 0 0 empty empty empty -2 -8 0 10 -262144
--1 -1 0 1;
-#X text 269 370 = deze schuiver geeft tijdens het lezen van de tabel
-enkel de plaats aan die wordt gelezen;
-#X text 183 417 Hiermee kun je het tempo veranderen waaraan de tabel
-gelezen en de waarden uitgestuurd worden. Dit tempo is in BPM (beats
-per minute) \, tellen per minuut (zoals een metronoom).;
-#X text 179 572 = 'glide' aan- of uitzetten. Bij het lezen van de tabel
-worden een aantal tussenwaarden berekend tussen de vorige en de huidige
-waarde zodat er 'gegleden' wordt van de ene naar de andere waarde.
-;
-#X text 182 646 = externe klok aan- of uitzetten \, als je deze aanzet
-kan een externe klok (zoals 'clock') naar ingang 3 gestuurd worden.
-Als dit aanstaat \, geldt de 'speed' schuiver logischerwijs niet meer.
-;
-#X text 181 722 = Hiermee kan de horizontale grootte (X-as van X/Y)
-van de tabel wijzigen. Eerst met de 'numer box' het juiste getal ingeven
-en dan op 'OK' klikken. !! Als je X-as verkleint \, gaan er logischerwijs
-waarden op het einde van de tabel verloren !!;
-#X text 49 1126 Inlet 3 =;
-#X text 47 1164 Inlet 4 =;
-#X text 133 1039 (event) ingang om de schuiver 'speed' te controleren
-;
-#X text 131 1078 (event) ingang om de schakelaar 'glide' te controleren
-(0 = uit \, getal groter dan 0 = aan);
-#X text 136 1126 (event) ingang om te verbinden met een externe klok
-;
-#X text 47 1214 Outlet 1 =;
-#X text 150 1212 (event) uitgang van de waarden (in de tabel) die op
-dat moment gelezen worden;
-#X text 37 1006 (in- en uitgangen \, genummerd van links naar rechts)
-;
-#X text 272 232 Je kan de waarden in de tabel veranderen door er met
-de muis over te gaan in 'play mode' (ctrl + e) of je kan een tekstbestand
-met cijfers openen (zie verder 'open_txt_file' knop). Ten slotte kan
-je de waarden in de tabel ook veranderen door rechts te klikken op
-de tabel (ctrl + klik op Mac) \, 'properties' te kiezen en dan in het
-venster 'array' op 'view list' te klikken.;
-#X text 181 812 = als je met het presets object in abunch presets opslaat
-\, worden ook de waarden in de tabel van dit timeline object opgeslagen.
-Als je echter de waarden in deze tabel afzonderlijk wil opslaan \,
-kan je dat doen met deze knop. Je moet de waarden wel als text (txt)
-file opslaan.;
-#X obj 37 1271 cnv 15 400 30 empty empty !!!!! 160 14 0 14 -233017
--66577 0;
-#X text 41 1316 De waarden die je ingeeft of verandert in de tabel
-van timeline moet tussen 0 en 127 liggen. Dit is het standaard bereik
-voor de controle van andere objecten in abunch.;
-#X text 49 14 Met 'timeline' kun je waarden opslaan of bestaande veranderen
-in een tabel en die daarna in een bepaald tempo laten uitsturen naar
-de uitgang. Je kunt dit object dus gebruiken om een schuiver (van bijvoorbeeld
-de toonhoogte) in een ander abunch object te controleren (door deze
-timeline te verbinden met de juiste ingang van het andere abunch object
-\, zie bijvoorbeeld ex2d-timelinesampler.pd in abunch).;
-#X text 137 1163 (event) ingang om de schakelaar 'start/reset' te controleren
-(0 = uit \, getal groter dan 0 = aan);
-#X text 185 904 = als je op deze knop klikt \, kun je een tekstbestand
-openen (met telkens 1 cijfer per regel !!) en vervolgens worden deze
-cijfers geopend in de tabel van dit timeline object.;
-#X text 181 482 = deze schakelaar aanzetten (waardoor een kruis verschijnt)
-doet het lezen van de tabel starten (tenzij je een externe klok gebruikt
--zie 'external_clock'- dan hoeft deze schakelaar niet aan te staan.)
-Deze schakelaar reset ook de teller (=doet opnieuw vanaf stap 1 lezen).
-;
-#X text 40 1372 Use hidden receive \$1-parxcount to connect a counter
-(for example \, random-walk). Switch ext_clock on in this case.;
+#X restore 49 180 graph;
+#X obj 41 741 bng 15 250 50 0 empty empty save_as_txt 17 7 0 10 #fcfcfc #000000 #000000;
+#X obj 45 841 bng 15 250 50 0 empty empty open_txt_file 17 7 0 10 #fcfcfc #000000 #000000;
+#X obj 49 329 hsl 200 15 0 127 0 0 empty empty empty -2 -8 0 10 #fcfcfc #000000 #000000 0 1;
+#X text 264 329 = this fader shows the exact place in the table of the value that is being read and send to the outlet, f 48;
+#X obj 43 498 tgl 15 0 empty empty glide 17 7 0 10 #fcfcfc #000000 #000000 0 1;
+#X obj 42 564 tgl 15 0 empty empty ext_clock 17 7 0 10 #fcfcfc #000000 #000000 0 1;
+#X floatatom 35 647 5 1 5000 1 size_X - - 0;
+#X obj 42 444 tgl 15 0 empty empty start/reset 17 7 0 10 #fcfcfc #000000 #000000 0 1;
+#X obj 135 650 bng 15 250 50 0 empty empty OK 17 7 0 10 #fcfcfc #000000 #000000;
+#X text 44 377 fader 'speed':;
+#X text 176 381 You can change the speed by which the values in the table are read and sent out with this fader. The tempo is in BPM (beats per minute);
+#X text 170 493 turn glide on or off. Glide creates a ramp between the previous and the next value that is read in the table (0 or 1) resulting in a glide.;
+#X text 175 560 = turns the external clock on or off. If this is turned on \, an external clock can be sent to inlet 3 In this case this external controls the tempo and the fader 'speed' logically doesn't work anymore.;
+#X text 186 648 = You can adjust the horizontal size (X-axis) of the table. First set the number box 'size_X' to the right size and then click on 'OK'. !!If you diminish the size \, (logically) the values at the end of the table will be lost.;
+#X text 88 994 (in- and outlets \, numbered from left to right);
+#X text 62 1030 Inlet 1 =;
+#X text 59 1067 Inlet 2 =;
+#X text 60 1115 Inlet 3 =;
+#X text 144 1028 (event) inlet to control the fader 'speed';
+#X text 147 1115 (event) inlet to connect with an external clock;
+#X text 142 1067 (event) inlet to control the toggle 'glide' (0 = off \, number higher than 0 = on);
+#X text 179 439 = this toggel starts (=cross) or stops the reading of the table. It always starts reading from the beginning of the table.;
+#X text 269 194 You can change the values in the table by moving the mouse on the table in 'play mode' (ctrl + e) or by opening a text file (with the 'open txt_file' button) with numbers. You can also change the values in the table by right-clicking (Mac: ctrl + click) on the table \, choosing 'properties' and clicking on 'view list' in the 'array' window., f 49;
+#X text 160 735 = If you save a preset with the 'presets' object in abunch \, the values of this table in the 'timeline' object will also be saved. If you want to store the values of this table in a seperate file \, click on this button. The values are stored in a text (.txt) file.;
+#X text 162 835 = If you click this button \, a text file (with one number in every line) can be opened. You'll have to adjust the size of the table in this case (with the 'size_X' and 'OK' button) because this adjustement isn't done (yet) automatically.;
+#X text 58 1150 Inlet 4 =;
+#X text 58 1210 Outlet 1 =;
+#X text 144 1209 (event) outlet for the values (in the table) that are currently being read.;
+#X text 41 1316 The values that you change or write into the table should lie between 0 and 127 This is the standard range of all control (event) connections between objects in abunch., f 80;
+#X text 51 9 With 'timeline' you can store values in a table \, change them and send them (in a tempo) to the outlet. You can use this object to control a fader (or something else) in an other abunch object (by connecting this timeline to the correct inlet of that other abunch object \, see the example ex2d-timelinesampler.pd in the abunch folder)., f 73;
+#X text 143 1150 (event) inlet to control the toggle 'start/reset' (0 = off \, number higher than 0 = on);
+#X text 40 1372 Use hidden receive \$1-parxcount to connect a counter (for example \, random-walk). Switch ext_clock on in this case., f 80;

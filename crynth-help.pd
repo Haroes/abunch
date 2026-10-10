@@ -1,83 +1,41 @@
-#N canvas 303 27 761 737 12;
-#X obj 37 1282 cnv 15 400 30 empty empty !!!!! 160 14 0 14 -233017
--66577 0;
-#X obj 40 1002 cnv 15 400 30 empty empty inlet 160 14 0 14 -233017
--66577 0;
-#X obj 49 122 cnv 15 400 30 empty empty panel 160 14 0 14 -233017 -66577
-0;
-#X text 85 1037 (in- en uitgangen \, genummerd van links naar rechts)
-;
-#X text 42 1225 outlet 1 =;
-#X text 50 1073 inlet 1 =;
-#X text 48 1104 inlet 2 =;
-#X obj 51 471 hsl 200 15 0 500 0 0 qrytwid ahgfrrrwid width -2 -8 0
-10 -262144 -1 -1 0 1;
-#X obj 51 541 hsl 200 15 2000 7000 0 0 zjhgrstempo tghbvrtempo tempo
--2 -8 0 10 -262144 -1 -1 0 1;
-#X obj 50 184 tgl 15 0 rson iuiuion on 17 7 0 10 -262144 -1 -1 0 1
-;
-#X obj 50 347 tgl 15 0 jkjsdom ioirdom scan_random 17 7 0 10 -262144
--1 -1 0 1;
-#X obj 51 406 hsl 128 15 0 127 0 0 iopoipit ioilrpit pitch -2 -8 0
-10 -262144 -1 -1 0 1;
-#X obj 50 600 tgl 15 0 zersrssine fjtrrrsine sine/triangle 17 7 0 10
--262144 -1 -1 0 1;
-#X obj 185 406 nbx 5 14 0 128 0 0 empty \$1-crrspit empty 0 -8 0 10
--262144 -1 -1 0 256;
-#X text 42 1168 inlet 3 =;
-#X text 193 341 = als dit aangekruist staat leest de synthsizer op
-een toevallige wijze op en neer in de tabel;
-#X text 257 404 = met de schuiver verander je de toonhoogte \, in de
-'number box' wordt die toonhoogte weergegeven;
-#X text 269 467 = deze schuiver bepaalt hoe breed de variatie is waarmee
-de tabel gelezen wordt (samen met 'tempo' bepaalt hij hoe korzelig
-het geluid is);
-#X text 268 539 = hiermee bepaal je de snelheid waarmee de tabel gelezen
-wordt;
-#X text 234 598 = hiermee bepaal je de wijze waarop de variatie in
-de tabel gelezen wordt \, aangekruist (zaagtand) wordt die hoekerig
-gelezen \, niet als aangekruist met een sinus-golving (ronder);
-#X text 47 913 schuiver 'attack''decay';
-#X text 82 935 'sustain' 'release';
-#X text 246 914 = hiermee bepaal je achtereenvolgens de aanslagsnelheid
-\, de 'decay' \, de 'sustain' (sterkte om te toon aan te houden) en
-de tijd nodig om uit te sterven (release) van de luidsterkte envelope
-;
+#N canvas 648 30 786 869 16;
+#X obj 45 1328 cnv 15 400 30 empty empty !!!!! 160 14 0 14 #e0e0e0 #404040 0;
+#X obj 43 996 cnv 15 400 30 empty empty inlet 160 14 0 14 #e0e0e0 #404040 0;
+#X obj 53 152 cnv 15 400 30 empty empty panel 160 14 0 14 #e0e0e0 #404040 0;
+#X text 46 1266 outlet 1 =;
+#X text 54 1073 inlet 1 =;
+#X text 51 1122 inlet 2 =;
+#X obj 35 422 hsl 200 15 0 500 0 0 qrytwid ahgfrrrwid width -2 -8 0 10 #fcfcfc #000000 #000000 0 1;
+#X obj 55 498 hsl 200 15 2000 7000 0 0 zjhgrstempo tghbvrtempo tempo -2 -8 0 10 #fcfcfc #000000 #000000 0 1;
+#X obj 34 219 tgl 15 0 rson iuiuion on 17 7 0 10 #fcfcfc #000000 #000000 0 1;
+#X obj 34 288 tgl 15 0 jkjsdom ioirdom scan_random 17 7 0 10 #fcfcfc #000000 #000000 0 1;
+#X obj 35 352 hsl 128 15 0 127 0 0 iopoipit ioilrpit pitch -2 -8 0 10 #fcfcfc #000000 #000000 0 1;
+#X obj 54 562 tgl 15 0 zersrssine fjtrrrsine sine/triangle 17 7 0 10 #fcfcfc #000000 #000000 0 1;
+#X obj 180 352 nbx 5 14 0 128 0 0 empty \$1-crrspit empty 0 -8 0 10 #fcfcfc #000000 #000000 0 256;
+#X text 46 1189 inlet 3 =;
+#X text 89 923 'sustain' 'release';
 #N canvas 0 0 450 300 (subpatch) 0;
 #X array cryble 44103 float 0;
 #X coords 0 1.02 44100 -1.02 200 130 1;
-#X restore 31 667 graph;
-#X obj 35 801 hsl 195 15 0 44100 0 0 empty \$1-crrshow empty -2 -8
-0 10 -262144 -1 -1 0 1;
-#X text 243 669 = dit is de tabel die door de synthsizer gelezen worden
-\, je kan zelf ook andere waarden invoeren door deze met de muis op
-de tabel te tekenen. De schuiver onder deze tabel geeft enkel de plaats
-weer die een bepaald moment gelezen wordt.;
-#X text 129 1165 (event) ingang om de schuiver 'width' te controleren
-;
-#X text 42 1200 inlet 4 =;
-#X text 127 1197 (event) ingang om de schuiver tempo te controleren
-;
-#X text 129 1225 (audio) uitgang voor de klank geproduceerd door de
-crynth-synthsizer;
-#X obj 41 830 bng 15 250 50 0 sdfdkave sdfjve save_table_as_txt 17
-7 0 10 -262144 -1 -1;
-#X obj 39 854 bng 15 250 50 0 azekopen mlksopen open_txt_file 17 7
-0 10 -262144 -1 -1;
-#X text 253 827 = door op deze knop te klikken kun je ofwel de waarde
-in de tabel als een txt (tekst) bestand saven ofwel een txt bestand
-openen dat vervolgens in de tabel gelezen wordt.;
-#X text 46 30 Crynth is een synthesizer waarbij een tabel wordt gebruikt
-als een oscillator. Momenteel is deze synthesizer nog monofoon (maximum
-1 stem).;
-#X text 131 1072 (event) ingang om de schuiver 'pitch' te controleren
-;
-#X text 133 1105 (event) ingang voor de velocity (luidsterkte) waarden
-\, net als in midi betekent dit een positieve waarde (maximum 127)
-als de noot begint en de waarde 0 als die noot stopt.;
-#X text 193 181 = deze schakelaar aanklikken produceert een toon van
-de synthesizer (aanklikken is identiek aan het sturen van een positieve
-waarde naar inlet 2 - velocity). Zet deze schakelaar dus aan om een
-continue toon te produceren (en dan kan je met de andere schuivers
-de klank veranderen). Zet deze schakelaar uit als je pitch en velocity
-waarden naar ingang 1 en 2 stuurt.;
+#X restore 33 634 graph;
+#X obj 38 779 hsl 195 15 0 44100 0 0 empty \$1-crrshow empty -2 -8 0 10 #fcfcfc #000000 #000000 0 1;
+#X text 46 1224 inlet 4 =;
+#X obj 44 810 bng 15 250 50 0 sdfdkave sdfjve save_table_as_txt 17 7 0 10 #fcfcfc #000000 #000000;
+#X obj 42 836 bng 15 250 50 0 azekopen mlksopen open_txt_file 17 7 0 10 #fcfcfc #000000 #000000;
+#X text 108 210 = click on this toggle to make the synthesizer produce sound (you can also control this toggle by sending a (velocity) value to inlet 2).;
+#X text 147 286 = if this toggle is on (=crossed) \, the oscillator table is read randomnly in an up-and-down motional.;
+#X text 258 350 = use this fader to change the pitch of the synthesizer \, the number box only shows the pitch that you have entered with the fader, f 47;
+#X text 271 418 = this fader changes the width or range of the table that is being read (together with the 'tempo' fader this influences how smooth or 'grainy' the sound is), f 46;
+#X text 289 496 = this fader changes the speed at which the table is being read, f 43;
+#X text 253 560 = this toggle defines the way the table is being read \, with a sine-like figure or a traingle figure., f 47;
+#X text 262 636 = this is the table that is used as an oscillator \, drawing with the mouse on the table changes the values in the table. The fader under the table only shows the current read position (in the table)., f 46;
+#X text 200 804 = By clicking on these knobs you can either save the values in a seperate text file or open a text file (with one value in every line) that will be read by the table., f 52;
+#X text 51 900 fader 'attack''decay';
+#X text 266 901 = These faders control the attack time \, the decay time \, the sustain strength and the release time of the amplitude envelope., f 45;
+#X text 141 1073 (event) inlet for the pitch (this inlet controls the fader pitch);
+#X text 143 1123 (event) inet to control the 'on' button. Just like midi velocities send a positive number to produce a tone and 0 to stop it.;
+#X text 140 1186 (event) inlet to control the fader 'width';
+#X text 138 1220 (event) inlet to control the fader 'tempo';
+#X text 141 1266 (audio) outlet for the produced sound;
+#X text 46 1034 (in- and outlets \, numbered from left to right);
+#X text 48 58 Crynth is a synthesizer based on a table that is being read as an oscillator., f 61;

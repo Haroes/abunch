@@ -1,41 +1,17 @@
-#N canvas 482 31 689 737 12;
-#X obj 74 790 cnv 15 400 30 empty empty inlet 160 14 0 14 -233017 -66577
+#N canvas 450 -6 689 737 12;
+#X obj 74 860 cnv 15 400 30 empty empty inlet 160 14 0 14 -233017 -66577
 0;
 #X obj 57 92 cnv 15 400 30 empty empty panel 160 14 0 14 -233017 -66577
 0;
-#X text 76 862 Inlet 1 =;
-#X text 78 903 Inlet 2 =;
-#X text 80 956 Inlet 3 =;
-#X text 82 991 Inlet 4 =;
-#X text 74 1042 Inlet 5 =;
-#X text 70 827 (in- en uitgangen \, genummerd van links naar rechts)
-;
-#X text 73 1104 Outlet 1 =;
-#X text 169 1105 (audio) het geluid dat vertraagd werd;
-#X obj 73 1150 cnv 15 400 30 empty empty !!!!! 160 14 0 14 -233017
--66577 0;
-#X text 166 991 (event) ingang om de waarden van schuiver 'level' te
-controleren;
-#X text 169 1040 (event) ingang om te verbinden met een externe klok
-(deze klok bepaalt dan de lengte van de delay - schuiver 'delay time')
-;
+#X text 75 926 Inlet 1 =;
+#X text 77 970 Inlet 2 =;
+#X text 80 1026 Inlet 3 =;
+#X text 82 1061 Inlet 4 =;
+#X text 77 1096 Inlet 5 =;
+#X text 70 1147 Outlet 1 =;
 #X obj 34 689 bng 10 250 50 0 paoptions mop extra_options 17 7 0 8
 -262144 -1 -1;
-#X text 145 685 = als je hierop klikt opent zich een venster met extra
-opties:;
-#X floatatom 91 728 5 0 2000 1 latency eopat taaat;
-#X text 198 729 : met deze number box kun je de latency (buffer) van
-je geluidskaart invullen (zie verdere uitleg onderaan);
-#X text 74 1189 Als je dit (of een ander) delay effect gebruikt met
-een microfoon \, moet je ook de vertraging meerekenen van je computer
-(= latency of buffer genaamd). Je vindt deze waarde (in milliseconden)
-in het menu onder Media (of File > preferences in Mac). Als je een
-delay wil van exact 500ms en je hebt een latency van vb 50 ms dan moet
-je deze laatste maal twee doen (voor de in- en uitgang van je computer)
-en dit aftrekken van 500ms (dus 400 ms). Als je in het 'extra_options'
-de latency invult \, wordt die automatisch meegerekend bij de delay
-tijd \, je hoeft dus enkel '50' in te vullen (zoals gezegd: dit is
-enkel nodig voor toepassingen met een microfoon). delay tijd).;
+#X floatatom 53 721 5 0 2000 1 latency eopat taaat;
 #X obj 14 129 cnv 15 150 165 empty empty MAIN 20 12 0 14 -162450 -262144
 0;
 #X text 18 244 schuiver 'level';
@@ -43,47 +19,57 @@ enkel nodig voor toepassingen met een microfoon). delay tijd).;
 -260097 -86277 0 256;
 #X obj 35 208 nbx 5 14 -1e+037 1e+037 0 0 roer \$1-delrbpm bpm 58 8
 0 10 -86277 -260097 -86277 0 256;
-#X text 194 189 = toont de delay tijd in milliseconden;
-#X text 194 207 = toont de delay tijd in 'beats per minute' (zoals
-een metronoom);
-#X text 192 245 = hiermee kun je de luidsterkte van het geluid dat
-naar de uitgang gaat aanpassen;
-#X text 195 153 = hiermee verander je de tijd (van 1 tot maximum 10000
-milliseconden) van de delay;
 #X text 22 157 schuiver 'delay';
-#X text 55 4 Het Abunch object 'feed-delay' is een effect waarbij een
-'oneindige' feedback delay geproduceerd wordt. Het effect begint pas
-als er een positief getal naar ingang 2 gestuurd wordt.;
 #X obj 14 300 cnv 15 150 170 empty empty ATTACK 20 12 0 14 -162450
 -262144 0;
-#X text 20 357 schuiver 'amt';
-#X text 17 410 schuiver 'time';
-#X text 180 299 Het 'attack' onderdeel van het feed-delay effect bepaalt
-hoelang een geluid van de input naar de feedback gestuurd wordt en
-hoeveel feedback er mag zijn.;
+#X text 21 348 schuiver 'amt';
+#X text 19 401 schuiver 'time';
 #X obj 14 475 cnv 15 150 180 empty empty DECAY 20 12 0 14 -162450 -262144
 0;
 #X text 23 549 schuiver 'amt';
 #X text 22 596 schuiver 'time';
-#X text 183 353 = deze schuiver bepaalt de hoeveelheid feedback op
-het moment dat een positief getal op ingang 2 de feedback triggert/aanzet.
+#X text 56 20 The Abunch object 'feed-delay' is an effect that produces
+a kind of infinite feedback. The effect needs to be triggered by a
+positive number in inlet 2;
+#X text 195 153 = This fader changes the delay time (maximum 10000
+milliseconds);
+#X text 194 189 = This number box shows the delay time in milliseconds
 ;
-#X text 180 406 = deze schuiver verandert de duur van het geluid (van
-de eerste input) dat na de trigger (van input 2) naar de input gestuurd
-wordt. De duur wordt weergegeven in milliseconden.;
-#X text 181 474 Het 'decay' onderdeel van het feed-delay effect bepaalt
-hoeveel de feedback vermindert t.o.v. die in het onderdeel 'ATTACK'
-en over hoeveel tijd die vermindering gespreid wordt.;
-#X text 183 543 = deze schuiver bepaalt de hoeveelheid feedback waarnaar
-de feedback evolueert (na de waarde opgegeven met de schuiver 'amt'
-in 'ATTACK').;
-#X text 179 598 = deze schuiver verandert de evolutieduur van de feedback
-bij de ATTACK naar de waarde opgegeven met de schuiver 'amt' in DECAY.
-De duur wordt weergegeven in milliseconden.;
-#X text 170 865 (audio) geluidsstroom die door de feedback delay bewerkt
-zal worden;
-#X text 165 955 (event) ingang om de waarden van schuiver 'delay' te
-controleren;
-#X text 172 902 (event) elk positief getal in deze ingang triggert
-het effect en maakt dat het geluid van inlet 1 naar het feedback effect
-gestuurd wordt;
+#X text 194 207 = This number box shows the delay time in 'beats per
+minute' (like a metronome);
+#X text 192 245 = This fader changes the output level;
+#X text 180 299 The 'ATTACK' part of the feed-delay effect concerns
+the part immediately after the trigger from inlet 2;
+#X text 180 344 = This fader changes the amount of feedback when inlet
+2 triggers the effect and sends the sound from inlet 1 to the feedback
+delay line.;
+#X text 181 401 = This fader changes the length (in milliseconds) of
+the sound that is sent to the feedback.;
+#X text 181 474 The 'DECAY' part of the feed-delay effect determines
+the evolution after the trigger and ATTACK part of the effect.;
+#X text 181 523 = This fader changes the amount of feedback to which
+the feedback is evolving after the trigger/ATTACK (and the value entered
+with the 'amt' fader in ATTACK).;
+#X text 179 585 = This fader changes the evolution time (in milliseconds)
+from the ATTACK feedback amount to the feedback amount entered with
+the fader 'amt' in DECAY.;
+#X text 171 681 = click on this button to open some extra functions:
+;
+#X text 177 718 : if you are using a sound from your computer input
+\, you should take care of the latency of your computer sound card.
+Input the latency in milliseconds in this number box in this case and
+the delay time of the fader 'delay time' will be adjusted automatically.
+You can find the value of your latency (or buffer) in the main Pd menu
+under Media in Windows (or File > preferences on Mac).;
+#X text 69 899 (in- and outlets \, numbered from left to right);
+#X text 172 929 (audio) audio stream that will be transformed by the
+feedback delay;
+#X text 171 968 (event) any number higher than zero triggers the feedback
+effect and sends the input sound from inlet 1 to the feedback effect.
+;
+#X text 165 1024 (event) inlet to control the fader 'delay';
+#X text 166 1061 (event) inlet to control the fader 'level';
+#X text 165 1094 (event) inlet to connect to an external clock \, this
+clock will control the delay time (of the fader 'delay time').;
+#X text 168 1147 (audio) output for the sound transformed by the feed-delay
+effect;

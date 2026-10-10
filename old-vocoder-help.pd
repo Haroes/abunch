@@ -1,36 +1,34 @@
-#N canvas 553 49 723 795 12;
-#X obj 55 689 cnv 15 400 30 empty empty !!!!! 160 14 0 14 -233017 -66577
+#N canvas 362 139 693 677 12;
+#X obj 25 594 cnv 15 400 30 empty empty !!!!! 160 14 0 14 -233017 -66577
 0;
-#X obj 53 353 cnv 15 400 30 empty empty inlet 160 14 0 14 -233017 -66577
+#X obj 23 258 cnv 15 400 30 empty empty inlet 160 14 0 14 -233017 -66577
 0;
-#X obj 49 141 cnv 15 400 30 empty empty panel 160 14 0 14 -233017 -66577
+#X obj 20 78 cnv 15 400 30 empty empty panel 160 14 0 14 -233017 -66577
 0;
-#X text 51 439 Inlet 1 =;
-#X obj 56 214 hsl 128 15 1 100 0 0 empty empty squelch -2 -8 0 10 -262144
+#X text 21 344 Inlet 1 =;
+#X obj 26 134 hsl 128 15 1 100 0 0 empty empty squelch -2 -8 0 10 -262144
 -1 -1 0 1;
-#X obj 58 287 hsl 128 15 0 127 0 0 empty empty level -2 -8 0 10 -262144
+#X obj 28 207 hsl 128 15 0 127 0 0 empty empty level -2 -8 0 10 -262144
 -1 -1 0 1;
-#X text 210 209 = Hiermee bepaal je de squelch-factor \, de mate waarin
-de luidsterkte afgetopt wordt;
-#X text 218 286 = Hiermee bepaal je de luidsterkte;
-#X text 134 593 (event) ingang om de squelch-schuiver te controleren
-(waarden tussen 0 en 1);
-#X text 51 489 Inlet 2 =;
-#X text 134 490 (audio) ingang voor het geluid dat als carrier (model)
-dient voor het vocoder-effect;
-#X text 129 437 (audio) ingang voor het geluid dat bewerkt wordt met
-het vocoder-effect;
-#X text 50 545 Inlet 3 =;
-#X text 98 388 (in- en uitgangen \, genummerd van links naar rechts)
+#X text 21 394 Inlet 2 =;
+#X text 20 450 Inlet 3 =;
+#X text 68 293 (in- en uitgangen \, genummerd van links naar rechts)
 ;
-#X text 49 594 Inlet 4 =;
-#X text 51 646 Outlet 1 =;
-#X text 142 644 (audio) uitgang voor het geluid dat bewerkt werd met
-de vocoder;
-#X text 62 30 Vocoder effect \, het geluid dat in de linkeringang binnenkomt
-wordt gemoduleerd door dat van de rechteringang. Er moet dus een geluid
-binnenkomen in beide ingangen vooraleer dit effect werkt. Deze vocoder
-is een aangepaste versie van de phase vocoder van Miller Puckette in
-de PD-folder doc/7.stuff/soundfile-tools;
-#X text 136 546 (event) ingang om de level-schuiver te controleren
+#X text 19 499 Inlet 4 =;
+#X text 21 551 Outlet 1 =;
+#X text 25 -13 Vocoder effect: the sound in the left inlet is being
+modulated by the right inlet. So two sound should enter at the first
+2 inlets to make this vocoder produce sound. This vocoder is a slightly
+adjusted version of the vocoder of Miller Puckette in the Pd-folder
+doc/7.stuff/soundfile-tools;
+#X text 180 129 = you can adjust the squelch-factor \, the amount with
+which the amplitude is being clipped;
+#X text 188 206 = changes the level (amplitude) of the output;
+#X text 99 342 (audio) inlet for the sound that will be modulated by
+the sound of inlet 2;
+#X text 104 395 (audio) inlet for the sound that will modulate the
+sound of inlet 1;
+#X text 106 451 (event) inlet to control the fader 'level';
+#X text 104 498 (event) inlet to control the level 'squelch';
+#X text 112 549 (audio) outlet for the processed sound of the vocoder
 ;

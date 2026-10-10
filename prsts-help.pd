@@ -1,6 +1,6 @@
-#N canvas 586 444 716 416 16;
-#X text 31 249 zie voorlopig ook /home/hans/Music/patch/own/vanalles/mimba-voice-specific-algo-1.pd;
-#X text 33 25 werkt zoals [presets] maar volledig onafhankelijk van [presets]: the messages om presets te beginnen saven zijn verschillend maar het formaat van de txt preset file is identiek aan [presets], f 66;
-#X text 33 116 Net zoals met [presets] moet je in de abstraction of een deel van de file het [pd presets] systeem voorzien maar de 'save- of open-messages' hebben vooraan een p toegevoegd:, f 65;
-#X text 28 180 psavepresetn (was in [presets] savepresetn) \; psavepresetx (was in [presets] savepresetx) \; ptoextfile (om lists te ontvangen) (was in [presets] toextfile) \;, f 66;
-#X text 29 322 en misschien ook deze file (is wel 1 maand ouder dan file hierboven): /home/hans/Music/patch/own/vanalles/test-prst-spec.pd, f 66;
+#N canvas 160 406 716 416 16;
+#X text 33 25 This prsts object works in the same way as [presets] but it operates completely independent from [presets]: the messages to start/trigger [presets] to save a preset are different but the format of the (saved) txt preset file is identical to [presets], f 66;
+#X text 110 211 psavepresetn (was in [presets] savepresetn) \; psavepresetx (was in [presets] savepresetx) \; ptoextfile (to receive lists) (was in [presets] toextfile) \;, f 66;
+#X text 31 289 see also (temporarily): /own/vanalles/mimba-voice-specific-algo-1.pd;
+#X text 29 342 and maybe also this file (but it is a month older than the file above): /own/vanalles/test-prst-spec.pd, f 66;
+#X text 30 112 Just like [presets] \, you have to implement the prsts system by adding (and adapting) a subpatch (in abunch it is called: [pd presets] or [pd newpresets]) in the abstraction whose parameters need to be saved as a preset with prsts. The 'save- or open-messages' have a letter 'p' added at the beginning:, f 65;

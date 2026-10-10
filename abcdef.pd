@@ -1,4 +1,4 @@
-#N canvas 38 227 1128 540 16;
+#N canvas 792 355 1128 540 16;
 #N canvas 166 250 889 523 abcdef 0;
 #X obj 56 27 inlet~;
 #X obj 56 541 outlet~;
@@ -1759,7 +1759,7 @@
 #X connect 3 0 1 0;
 #X restore 735 644 pd printname;
 #X text 1028 723 write own presets zie 'midi-ctlin';
-#N canvas 118 173 1218 375 presetsnew 0;
+#N canvas 96 603 1218 375 presetsnew 0;
 #X obj 273 75 r savepresetn;
 #N canvas 737 234 883 470 arraypresets 0;
 #X obj 65 231 until;
@@ -4415,7 +4415,7 @@
 #X connect 8 1 6 0;
 #X restore 333 312 pd receive-array;
 #X text 268 314 !! ->;
-#N canvas 308 276 822 535 textpreset 0;
+#N canvas 308 276 957 535 textpreset 0;
 #X obj 464 545 outlet;
 #X obj 121 43 t b b b b b b b b;
 #X obj 345 129 f \$1;
@@ -4490,7 +4490,7 @@
 #X obj 789 117 r savepresetx;
 #X text 68 217 !!->;
 #X text 798 65 list: 1) preset-nr 2) preset-name 3) dollar2 of [presets], f 39;
-#X text 840 211 to save [text] as an array (with fudiformat) see [seqr], f 31;
+#X text 840 211 to save [text] as an array (with fudiformat) see [seqt], f 31;
 #X connect 0 0 14 0;
 #X connect 1 0 3 0;
 #X connect 4 0 3 0;

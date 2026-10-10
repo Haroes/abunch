@@ -1,34 +1,44 @@
-#N canvas 424 37 633 568 12;
-#X obj 45 307 cnv 15 400 30 empty empty inlet_outlet 160 14 0 14 -233017
+#N canvas 465 4 671 621 12;
+#X obj 46 317 cnv 15 400 30 empty empty inlet_outlet 160 14 0 14 -233017
 -66577 0;
-#X obj 46 146 cnv 15 400 30 empty empty panel 160 14 0 14 -233017 -66577
+#X obj 47 100 cnv 15 400 30 empty empty panel 160 14 0 14 -233017 -66577
 0;
-#X text 43 385 Inlet 1 =;
-#X text 46 185 schuiver 'tempo':;
-#X text 196 185 tempo voor de klok in 'bpm' (beats per minute \, zoals
-metronoom);
-#X text 130 385 ingang om de start van de klok aan te zetten (0 = uit
-\, positief getal = aan);
-#X text 134 525 Uitgangen 1 tot 6 zijn het kloksignaal \, uitgang 2
-is tweemaal zo traag als uitgang 1 (dus 1 tik in uitgang 2 per 2 tikken
-in uitgang 1) \, uitgang 3 is driemaal zo traag als uitgang 1 \, enz.
-Hiermee kun je vb sequencers aansturen in met elkaar verwante tempi.
+#X text 44 405 Inlet 1 =;
+#X text 46 145 fader 'tempo':;
+#X text 167 147 tempo of the clock in tempo 'bpm' (beats per minute
+\, like a metronome);
+#X text 84 359 (in- and outlets \, numbered from left to right);
+#X text 131 405 inlet to control the 'start' toggle of the clock \;
+any number higher than zero in this inlet starts the clock \, a zero
+stops it.;
+#X text 41 513 outlet 1 =;
+#X text 136 512 outlet of the clock signal;
+#X text 42 537 outlet 2 =;
+#X text 138 538 outlet of the clock signal but twice as slow (two ticks
+of the clock to outlet 1 in the same time as 1 tick to this outlet)
 ;
-#X text 44 498 Outlet 1 \, 2 \, 3 \, 4 \, 5 \, 6 =;
-#X text 56 340 (in- en uitgangen \, genummerd van links naar rechts)
-;
-#X obj 46 233 nbx 5 14 -1e+037 1e+037 0 0 empty empty bpm 57 7 0 10
--86277 -260097 -86277 0 256;
-#X obj 44 271 nbx 6 14 -1e+037 1e+037 0 0 eet \$1-clorms ms 67 7 0
-10 -86277 -260097 -86277 0 256;
-#X text 141 231 : toont het tempo in 'beats per minute' (zoals een
-metronoom);
-#X text 139 268 : toont het tempo in milliseconden;
-#X text 125 437 ingang om de schuiver 'tempo' te controleren;
-#X text 38 437 Inlet 2 =;
-#X text 43 19 'Clock' is een klok die in een bepaald tempo de snelheid
-van het tempo (in milliseconden) uitstuurt. Je kan dit object verbinden
-met andere abunch objecten zoals 'sequencer' \, 'time-line' of 'multi-seq'
-om deze objecten met elkaar te synchroniseren.;
-#X text 44 101 (zie het voorbeeld ex2d-timelinesampler.pd in de abunch
+#X text 42 587 outlet 3 =;
+#X text 138 588 outlet of the clock signal but three times as slow
+(three ticks of the clock to outlet 1 in the same time as 1 tick to
+this outlet);
+#X text 41 643 outlet 4 =;
+#X text 42 667 outlet 5 =;
+#X text 40 692 outlet 6 =;
+#X text 136 643 clock signal four times as slow as outlet 1;
+#X text 136 667 clock signal five times as slow as outlet 1;
+#X text 139 693 clock signal six times as slow as outlet 1;
+#X text 41 -14 'Clock' is a clock sending out a number (the tempo in
+milliseconds) in a certain tempo. You can connect it to other abunch
+objects like sequencer \, time-line or multi-seq to synchronize these
+objects.;
+#X text 45 56 (see the example ex2d-timelinesampler.pd in the abunch
 folder);
+#X text 39 475 Inlet 2 =;
+#X text 126 475 inlet to control the fader 'tempo';
+#X obj 46 213 nbx 5 14 -1e+037 1e+037 0 0 empty empty bpm 57 7 0 10
+-86277 -260097 -86277 0 256;
+#X obj 44 251 nbx 6 14 -1e+037 1e+037 0 0 eet \$1-clorms ms 67 7 0
+10 -86277 -260097 -86277 0 256;
+#X text 141 211 : shows the tempo in 'beats per minute' (like a metronome)
+;
+#X text 139 248 : shows the tempo in milliseconds;

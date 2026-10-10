@@ -1,21 +1,16 @@
-#N canvas 544 124 717 669 12;
-#X obj 40 891 cnv 15 400 30 empty empty !!!!! 160 14 0 14 -233017 -66577
-0;
-#X obj 37 592 cnv 15 400 30 empty empty inlet 160 14 0 14 -233017 -66577
-0;
-#X obj 49 141 cnv 15 400 30 empty empty panel 160 14 0 14 -233017 -66577
-0;
-#X text 82 627 (in- en uitgangen \, genummerd van links naar rechts)
-;
-#X text 135 663 (audio);
-#X text 126 738 (event);
-#X text 48 800 outlet 1 =;
-#X text 47 663 inlet 1 =;
-#X text 41 737 inlet 2 =;
-#X text 33 211 schuiver 'peak' =;
-#X text 36 298 schuiver 'attack' =;
-#X text 31 335 schuiver 'decay' =;
-#X text 21 438 schuiver 'release' =;
-#X text 31 507 schuiver 'shape' =;
-#X text 65 99 (gebaseerd op 'E07.evenodd.pd' in audio/doc files van
-M. Puckette);
+#N canvas 544 124 681 669 16;
+#X obj 44 940 cnv 15 400 30 empty empty !!!!! 160 14 0 14 #e0e0e0 #404040 0;
+#X obj 41 591 cnv 15 400 30 empty empty inlet 160 14 0 14 #e0e0e0 #404040 0;
+#X obj 42 190 cnv 15 400 30 empty empty panel 160 14 0 14 #e0e0e0 #404040 0;
+#X text 149 669 (audio);
+#X text 139 752 (event);
+#X text 53 820 outlet 1 =;
+#X text 52 669 inlet 1 =;
+#X text 45 751 inlet 2 =;
+#X text 36 232 fader 'peak' =;
+#X text 40 328 fader 'attack' =;
+#X text 34 369 fader 'decay' =;
+#X text 90 630 (in- and outlets \, numbered from left to right);
+#X text 43 102 Some random copied text: At the moment 'analyse' is based on the 'sigmund' object of Miller Puckette (if you want more information about this object \, click right on this object in the subpatch 'spectanalysis' of 'analyse').;
+#X obj 595 1176 f;
+#X text 47 23 This is a dummy \, used to make help files for new objects in abunch;

@@ -1,69 +1,73 @@
-#N canvas 71 3 694 737 12;
-#X obj 36 480 cnv 15 400 30 empty empty inlet_outlet 160 14 0 14 -233017
+#N canvas 576 -16 638 737 12;
+#X obj 45 555 cnv 15 400 30 empty empty inlet_outlet 160 14 0 14 -233017
 -66577 0;
 #X obj 49 115 cnv 15 400 30 empty empty panel 160 14 0 14 -233017 -66577
 0;
-#X text 38 562 Inlet 1 =;
-#X text 17 244 schuiver 'tempo':;
 #X obj 50 183 tgl 30 0 zzzstart zzzrstart start -5 -8 0 10 -262144
 -1 -1 0 1;
-#X obj 42 285 bng 15 250 50 0 \$1-clmssync \$1-clmrsync sync 17 7 0
+#X obj 39 285 bng 15 250 50 0 \$1-clmssync \$1-clmrsync sync 17 7 0
 10 -262144 -1 -1;
-#X text 110 282 = als je hierop klikt \, synchroniseer je de nevenklokken
-zodat ze op een tik van de hoofdklok beginnen.;
-#X obj 36 343 cnv 15 40 100 empty empty out2 0 6 0 10 -261149 -66577
+#X text 46 784 Outlet 1;
+#X text 46 805 Outlet 2;
+#X text 46 825 Outlet 3;
+#X text 46 845 Outlet 4;
+#X text 46 865 Outlet 5;
+#X text 46 885 Outlet 6;
+#X text 50 22 The abunch object 'multi-clock' is a clock that sends
+out several -related- tempi. Outlet 1 outputs the signal from the main
+clock while the other 5 outlets send out the signal from the 'side
+clocks'.;
+#X text 15 232 fader 'tempo':;
+#X text 107 282 = use this button to synchronise the 'side clocks'
+to the main clock \, this means that when the next signal of the main
+clock is produced \, the side clocks will start their signal at exactly
+this moment.;
+#X text 83 597 (in- and outlets \, numbered from left to right);
+#X text 46 640 Inlet 1 =;
+#X text 133 640 inlet to control the 'start' toggle of the clock \;
+any number higher than zero in this inlet starts the clock \, a zero
+stops it.;
+#X text 113 785 = outlet for the signal of clock 1 (main clock);
+#X text 112 806 = outlet for the signal of clock 2 (side clock);
+#X text 114 825 = outlet for the signal of clock 3 (side clock);
+#X text 116 846 = outlet for the signal of clock 4 (side clock);
+#X text 116 866 = outlet for the signal of clock 5 (side clock);
+#X text 117 886 = outlet for the signal of clock 6 (side clock);
+#X obj 16 373 cnv 15 40 100 empty empty out2 0 6 0 10 -261149 -66577
 0;
-#X obj 78 343 cnv 15 40 100 empty empty out3 0 6 0 10 -148737 -66577
+#X obj 58 373 cnv 15 40 100 empty empty out3 0 6 0 10 -148737 -66577
 0;
-#X obj 40 361 tgl 15 0 kkkiio ggggio / 20 7 0 10 -262144 -1 -1 0 1
+#X obj 20 391 tgl 15 0 kkkiio ggggio / 20 7 0 10 -262144 -1 -1 0 1
 ;
-#X obj 38 377 nbx 3 14 0 1e+037 0 0 rrrpio wwpio empty 0 -8 0 10 -262144
+#X obj 18 407 nbx 3 14 0 1e+037 0 0 rrrpio wwpio empty 0 -8 0 10 -262144
 -1 -1 0 256;
-#X obj 82 361 tgl 15 0 aaaio fffio / 20 7 0 10 -262144 -1 -1 0 1;
-#X obj 80 377 nbx 3 14 0 1e+037 0 0 qqqio wwwpio empty 0 -8 0 10 -262144
+#X obj 62 391 tgl 15 0 aaaio fffio / 20 7 0 10 -262144 -1 -1 0 1;
+#X obj 60 407 nbx 3 14 0 1e+037 0 0 qqqio wwwpio empty 0 -8 0 10 -262144
 -1 -1 0 256;
-#X text 74 522 (in- en uitgangen \, genummerd van links naar rechts)
-;
-#X text 37 697 Outlet 1;
-#X text 104 698 = uitgang voor het signaal van klok 1 (hoofdklok);
-#X text 37 718 Outlet 2;
-#X text 37 738 Outlet 3;
-#X text 37 758 Outlet 4;
-#X text 37 778 Outlet 5;
-#X text 103 719 = uitgang voor het signaal van klok 2 (nevenklok);
-#X text 104 739 = uitgang voor het signaal van klok 3 (nevenklok);
-#X text 107 758 = uitgang voor het signaal van klok 4 (nevenklok);
-#X text 104 779 = uitgang voor het signaal van klok 5 (nevenklok);
-#X text 37 798 Outlet 6;
-#X text 104 799 = uitgang voor het signaal van klok 6 (nevenklok);
-#X text 157 244 tempo voor de hoofdklok;
-#X obj 119 343 vradio 50 1 0 2 zapat zaat pattern 4 -8 0 10 -262144
+#X obj 99 373 vradio 50 1 0 2 zapat zaat pattern 4 -8 0 10 -262144
 -1 -1 0;
-#X obj 40 404 tgl 15 0 kkkiio ggggio / 20 7 0 10 -262144 -1 -1 0 1
+#X obj 20 434 tgl 15 0 kkkiio ggggio / 20 7 0 10 -262144 -1 -1 0 1
 ;
-#X obj 38 420 nbx 3 14 0 1e+037 0 0 rrrpio wwpio empty 0 -8 0 10 -262144
+#X obj 18 450 nbx 3 14 0 1e+037 0 0 rrrpio wwpio empty 0 -8 0 10 -262144
 -1 -1 0 256;
-#X obj 82 404 tgl 15 0 aaaio fffio / 20 7 0 10 -262144 -1 -1 0 1;
-#X obj 80 420 nbx 3 14 0 1e+037 0 0 qqqio wwwpio empty 0 -8 0 10 -262144
+#X obj 62 434 tgl 15 0 aaaio fffio / 20 7 0 10 -262144 -1 -1 0 1;
+#X obj 60 450 nbx 3 14 0 1e+037 0 0 qqqio wwwpio empty 0 -8 0 10 -262144
 -1 -1 0 256;
-#X text 186 343 = In de kolom 'out2' stel je het tempo in van de tweede
-klok (nevenklok) als een verhouding tot de hoofdklok. Maal twee (*
-in de schakelaar \, 2 in de number box) is een dubbel zo traag tempo
-\, /2 is dubbel zo snel \, ... Op dezelfde manier kan je in de kolom
-'out3' het tempo van de derde klok veranderen. In de kolom pattern
-kun je door in het juiste vakje te klikken het patroon selecteren.
+#X text 164 378 = in the column 'out2' you can use the toggle and number
+box to adjust the tempo of the second clock. This tempo is the relation
+of the second clock to the main clock. 'Multiplied by two' (* in the
+toggle \, 2 in the number box) means that the tempo of this (second)
+clock will be twice as slow as the main clock. The same system can
+be used in the colomn 'out3' to adjust the tempo of the third clock.
+By clicking on a box in the column 'pattern' you can select the pattern
+that will be used.;
+#X text 137 232 this fader changes the tempo (of the main clock and
+consequently of the 5 side clocks);
+#X text 131 696 inlet to control the pattern selector \; value 1 (sent
+to this inlet) selects pattern 1 \, value 2 pattern 2 \, etc.;
+#X text 106 171 = use this toggle to turn on the clocks \; if this
+isn't switched on \, no clock signal is sent to the outlet of 'multi-clock'.
 ;
-#X text 38 602 Inlet 2 =;
-#X text 48 26 'multi-clock' is een klok waarmee je verschillende -met
-elkaar verwante- tempi kunt uitsturen. Uitgang 1 verstuurt het signaal
-van de hoofdklok en de uitgangen 2 tot 6 de 'nevenklokken'.;
-#X text 125 602 ingang om de knoppen 'pattern' te controleren. Er zijn
-4 patronen \, patroon 1 wordt geselecteerd door de waarde 1 \, patroon
-2 door waarde 2 \, enz. te versturen naar deze ingang.;
-#X text 108 177 = hiermee zet je de hoofd- en nevenklokken aan (=aangekruist)
-\; zolang deze schakelaar niet aanstaat wordt er geen kloksignaal verstuurd.
-;
-#X text 125 562 ingang om de 'start' schakelaar van de klok aan te
-zetten (0 = uit \, positief getal = aan);
-#X text 125 657 ingang om de schuiver 'tempo' te controleren;
-#X text 38 657 Inlet 3 =;
+#X text 126 755 inlet to control the fader 'tempo';
+#X text 46 700 Inlet 2 =;
+#X text 46 754 Inlet 3 =;

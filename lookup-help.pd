@@ -1,85 +1,38 @@
 #N canvas 244 239 814 758 16;
-#X obj 26 951 cnv 15 400 30 empty empty remarks 160 14 0 14 -233017
--66577 0;
-#X obj 27 732 cnv 15 400 30 empty empty inlet 160 14 0 14 -233017 -66577
-0;
-#X obj 43 85 cnv 15 400 30 empty empty panel 160 14 0 14 -233017 -66577
-0;
+#X obj 26 951 cnv 15 400 30 empty empty remarks 160 14 0 14 #e0e0e0 #404040 0;
+#X obj 27 732 cnv 15 400 30 empty empty inlet 160 14 0 14 #e0e0e0 #404040 0;
+#X obj 43 85 cnv 15 400 30 empty empty panel 160 14 0 14 #e0e0e0 #404040 0;
 #X text 37 803 inlet 1 =;
 #X text 44 763 (in- and outlets \, numbered from left to right);
-#X obj 36 146 cnv 15 300 30 empty empty X-view 110 12 0 10 -233017
--66577 0;
-#X obj 273 158 nbx 5 14 -1e+37 1e+37 0 0 dfgfgggg wnoa max 0 -8 0 10
--262144 -1 -1 0 256;
-#X obj 31 247 cnv 15 60 150 empty empty Y-view 1 70 0 10 -233017 -66577
-0;
-#X obj 35 372 nbx 5 14 -1e+37 1e+37 0 0 \$1-esosymin \$1-esorymin min
-0 -8 0 10 -262144 -1 -1 0 256;
-#X obj 33 260 nbx 5 14 -1e+37 1e+37 0 0 syuyuuyu yuyuyuyu max 0 -8
-0 10 -262144 -1 -1 0 256;
-#X text 99 282 You can change the minimum and maximum of the Y-axis
-(the value of the incoming events) with the number boxes 'min' and
-'max'.;
-#X obj 28 493 vradio 15 1 0 2 \$1-esostrig \$1-esortrig empty 0 -8
-0 10 -262144 -1 -1 0;
+#X obj 36 146 cnv 15 300 30 empty empty X-view 110 12 0 10 #e0e0e0 #404040 0;
+#X obj 273 158 nbx 5 14 -1e+37 1e+37 0 0 dfgfgggg wnoa max 0 -8 0 10 #fcfcfc #000000 #000000 0 256;
+#X obj 31 247 cnv 15 60 150 empty empty Y-view 1 70 0 10 #e0e0e0 #404040 0;
+#X obj 35 372 nbx 5 14 -1e+37 1e+37 0 0 \$1-esosymin \$1-esorymin min 0 -8 0 10 #fcfcfc #000000 #000000 0 256;
+#X obj 33 260 nbx 5 14 -1e+37 1e+37 0 0 syuyuuyu yuyuyuyu max 0 -8 0 10 #fcfcfc #000000 #000000 0 256;
+#X text 99 282 You can change the minimum and maximum of the Y-axis (the value of the incoming events) with the number boxes 'min' and 'max'.;
+#X obj 28 493 vradio 15 1 0 2 \$1-esostrig \$1-esortrig empty 0 -8 0 10 #fcfcfc #000000 #000000 0;
 #X text 48 490 event=trigger;
 #X text 47 508 clock=trigger;
-#X obj 32 665 nbx 5 14 -1e+37 1e+37 0 0 wmljh qrtea(e clock_speed 0
--8 0 8 -262144 -1 -1 0 256;
-#X obj 29 451 bng 15 250 50 0 ores qrres clear 20 7 0 8 -262144 -1
--1;
-#X obj 29 414 tgl 15 0 sonder ronder on_off 17 7 0 10 -262144 -1 -1
-0 1;
+#X obj 32 665 nbx 5 14 -1e+37 1e+37 0 0 wmljh qrtea(e clock_speed 0 -8 0 8 #fcfcfc #000000 #000000 0 256;
+#X obj 29 451 bng 15 250 50 0 ores qrres clear 20 7 0 8 #fcfcfc #000000 #000000;
+#X obj 29 414 tgl 15 0 sonder ronder on_off 17 7 0 10 #fcfcfc #000000 #000000 0 1;
 #X text 106 412 = Turn this 'e-scope' on or off (on = crossed).;
 #X text 107 447 = Erase all the data in the table.;
-#X obj 30 589 tgl 15 0 \$1-esosext \$1-esorext ext_clock 17 7 0 10
--262144 -1 -1 0 1;
-#X text 133 666 If 'clock=trigger' is switched on (and the toggle 'ext_clock'
-is off) \, the speed of the clock can be changed by this number box.
-The speed is in milliseconds.;
-#X text 133 586 If 'clock=trigger' is switched on \, you can choose
-to use the internal clock (speed changed by 'clock_speed' number box)
-or an external clock. Click this toggle to use the external clock (crossed
-= on).;
-#X text 169 492 When the 'event=trigger' box is turned on \, every
-event is shown on the window and thus moves the read index to a next
-step on the X-axis. If 'clock=trigger' is chosen \, a clock triggers
-a new step on the X-axis and writes the incoming value to the table.
-;
-#X text 125 803 (event) inlet for the events that are going to be shown
-in the window i.e. that are going to be written to the table.;
+#X obj 30 589 tgl 15 0 \$1-esosext \$1-esorext ext_clock 17 7 0 10 #fcfcfc #000000 #000000 0 1;
+#X text 133 666 If 'clock=trigger' is switched on (and the toggle 'ext_clock' is off) \, the speed of the clock can be changed by this number box. The speed is in milliseconds.;
+#X text 133 586 If 'clock=trigger' is switched on \, you can choose to use the internal clock (speed changed by 'clock_speed' number box) or an external clock. Click this toggle to use the external clock (crossed = on).;
+#X text 187 486 When the 'event=trigger' box is turned on \, every event is shown on the window and thus moves the read index to a next step on the X-axis. If 'clock=trigger' is chosen \, a clock triggers a new step on the X-axis and writes the incoming value to the table.;
+#X text 125 803 (event) inlet for the events that are going to be shown in the window i.e. that are going to be written to the table.;
 #X text 37 843 inlet 2 =;
 #X text 37 893 inlet 3 =;
 #X text 123 892 (event) inlet for the external clock;
-#X text 122 842 (event) inlet to control the toggle 'on_off'. Any number
-higher than 0 turns the toggle on \, a 0 turns it off.;
-#X text 32 996 When the maximum size of the X-axis is reduced (with
-number box 'max') the table is shortened and resized so some data will
-be lost. Zooming in on a table without resizing is still impossible
-in Pd at this moment.;
-#X text 47 181 = You can zoom in or out on the X-axis (number of events
-that should be shown). You can change the maximum number of events
-with the number box 'max'.;
-#X text 51 25 [lookup] : de input leest de waarden in array en zendt
-die naar de output. JE kan een array 'tekenen' en de waarden in de
-tabel worden opgeslagen via [presets] (samen met size \, ymin en ymax
-view), f 73;
-#X text 27 1102 Rechts van het hoofdpanel zit nog een eigen hidden
-algoritme om de array van lookup met een tuning (van 0 tot 128) te
-vullen. Hier nog dezelfde info als in subpatch pd calc-tuning-info
-;
+#X text 122 842 (event) inlet to control the toggle 'on_off'. Any number higher than 0 turns the toggle on \, a 0 turns it off.;
+#X text 47 181 = You can zoom in or out on the X-axis (number of events that should be shown). You can change the maximum number of events with the number box 'max'.;
+#X text 27 1102 Rechts van het hoofdpanel zit nog een eigen hidden algoritme om de array van lookup met een tuning (van 0 tot 128) te vullen. Hier nog dezelfde info als in subpatch pd calc-tuning-info;
 #N canvas 27 343 450 325 calc-tuning-info 0;
-#X text 12 20 zelf een volledige array (0-127) berekenen voor een miro-tuning
-\, algoritme is gebaseerd op [mimba] \, altijd een bepaalde toonhoogte
-in Hz optellen of aftrekken bij de hoofdpitch. Dit creëert ongelijke
-octaven....;
-#X text 12 123 base = vanaf dit getal beginnen optellen (triggert ook
-het algoritme dat dan de array 'opvult') \, add is de toonhoogte (in
-midi pitch) die opgeteld w bij base \, transpose all: nadat het algoritme
-128 waarden heeft geproduceerd kun je alles met deze nbx nog transponeren
-.;
-#X text 14 242 Deze drie parameters - numberboxes zitten in de presets
-gebouwd van lookup \, maar base krijgt waarden vanuit [presets] via
-[set \$1( message (triggert dus niet het algoritme & array opvulling).
-, f 59;
+#X text 12 20 zelf een volledige array (0-127) berekenen voor een miro-tuning \, algoritme is gebaseerd op [mimba] \, altijd een bepaalde toonhoogte in Hz optellen of aftrekken bij de hoofdpitch. Dit creëert ongelijke octaven....;
+#X text 12 123 base = vanaf dit getal beginnen optellen (triggert ook het algoritme dat dan de array 'opvult') \, add is de toonhoogte (in midi pitch) die opgeteld w bij base \, transpose all: nadat het algoritme 128 waarden heeft geproduceerd kun je alles met deze nbx nog transponeren .;
+#X text 14 242 Deze drie parameters - numberboxes zitten in de presets gebouwd van lookup \, maar base krijgt waarden vanuit [presets] via [set \$1( message (triggert dus niet het algoritme & array opvulling)., f 59;
 #X restore 206 1170 pd calc-tuning-info;
+#X text 39 2 [lookup] : the input value reads an array -the input value is the index value- and sends the result to the output. The array is stored with the [presets] object of Abunch \, together with size \, ymin en ymax view. You can also draw values in the array., f 73;
+#X text 32 996 When the maximum size of the X-axis is reduced (with number box 'max') the table is shortened and resized \, so some data will be lost. (To do: zooming in on a table without resizing it...)., f 73;

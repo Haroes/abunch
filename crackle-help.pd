@@ -1,39 +1,21 @@
-#N canvas 423 28 684 669 12;
-#X obj 40 514 cnv 15 400 30 empty empty inlet 160 14 0 14 -233017 -66577
-0;
-#X obj 53 85 cnv 15 400 30 empty empty panel 160 14 0 14 -233017 -66577
-0;
-#X text 55 589 Inlet 1 =;
-#X obj 65 153 vsl 15 128 0 127 0 0 empty empty length -15 -10 0 10
--262144 -1 -1 0 1;
-#X obj 67 289 nbx 5 14 -1e+037 1e+037 0 0 empty empty empty 0 -8 0
-10 -262144 -1 -1 0 256;
-#X obj 67 347 bng 15 250 50 0 empty empty go 17 7 0 10 -262144 -1 -1
-;
-#X obj 67 384 tgl 15 0 empty empty length/go 17 7 0 10 -262144 -1 -1
-0 64.5079;
-#X text 56 16 'Crackle' produceert heel korte digitale 'krakjes'. Je
-kan de lengte van die heel korte samples instellen.;
-#X text 176 348 = op 'go' klikken produceert 1 krak;
-#X text 37 477 'level' schuiver;
-#X text 170 478 = luidsterkte van de krak die uitgestuurd wordt;
-#X text 52 642 Inlet 2 =;
-#X text 50 685 Inlet 3 =;
-#X text 147 684 (event) Ingang om de luidsterkte (level) te controleren
-;
-#X text 173 381 = als dit aan (kruisje) staat \, triggert de eerste
-ingang (voor de 'length' \, zie inlet) de krakjes \; in dit geval heb
-je geen geluid als je dan op 'go' klikt. Als dit uit staat \, kun je
-wel weer op 'go' klikken om een krak te produceren.;
-#X text 45 550 (in- en uitgangen \, genummerd van links naar rechts)
-;
-#X text 176 171 = hiermee stel je de lengte van de 'krakjes' in \,
-die beinvloedt ook de toonhoogte.;
-#X text 146 639 (event) Ingang om de schuiver 'length' te controleren.
-Als toggle 'length/go' aan staat \, triggert dit ook de output.;
-#X text 146 589 (event) ingang om de knop 'go' te controleren. Elke
-positieve waarde zet 'go' aan en produceert dus een krak.;
-#X text 49 721 Outlet 1 =;
-#X text 151 722 (audio) uitgang voor het geproduceerde geluid van 'crackle'
-;
+#N canvas 1000 161 688 673 16;
+#X obj 18 583 cnv 15 400 30 empty empty inlet 160 14 0 14 #e0e0e0 #404040 0;
+#X obj 34 102 cnv 15 400 30 empty empty panel 160 14 0 14 #e0e0e0 #404040 0;
+#X text 36 673 Inlet 1 =;
+#X obj 28 163 vsl 15 128 0 127 0 0 empty empty length -15 -10 0 10 #fcfcfc #000000 #000000 0 1;
+#X obj 28 297 nbx 5 14 -1e+37 1e+37 0 0 empty empty empty 0 -8 0 10 #fcfcfc #000000 #000000 0 256;
+#X obj 30 326 bng 15 250 50 0 empty empty go 17 7 0 10 #fcfcfc #000000 #000000;
+#X obj 30 382 tgl 15 0 empty empty length/go 17 7 0 10 #fcfcfc #000000 #000000 0 64.5079;
+#X text 32 737 Inlet 2 =;
+#X text 32 800 Inlet 3 =;
+#X text 111 328 = clicking on 'go' produces a crackle sound;
+#X text 124 384 = if this toggle is turned on (=a cross) \, the first inlet triggers a new crackle \, in this case the button 'go' won't produce any sound. If this toggle is turned off \, clicking on 'go' is the only way to produce the crackle sound., f 52;
+#X text 14 514 'level' fader;
+#X text 174 515 = to adjust the level (amplitude) of the crackle;
+#X text 113 200 = with this you can change the length of the crackles \, this also influences the pitch. Length 1 produces a sound of just 1 sample length \, 5 of 5 samples \, etc., f 54;
+#X text 78 630 (in- and outlets \, numbered from left to right);
+#X text 145 673 (event) inlet to control the button 'go' \, any number higher than 0 turns on 'go' thus producing a sound., f 51;
+#X text 145 733 (event) inlet to control the 'length' fader. If the toggle 'length/go' is turned on \, this also triggers the sound., f 51;
+#X text 149 799 (event) inlet to control the fader 'level';
+#X text 21 23 'Crackle' produces very short digital clicks (with a duration of a few samples). You can change the length of these short sounds., f 62;
 #X connect 3 0 4 0;

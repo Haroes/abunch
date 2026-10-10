@@ -1,161 +1,94 @@
-#N canvas 125 75 753 709 12;
-#X obj 42 1919 cnv 15 400 30 empty empty !!!!! 160 14 0 14 -233017
--66577 0;
-#X obj 37 1469 cnv 15 400 30 empty empty inlet 160 14 0 14 -233017
--66577 0;
-#X obj 43 205 cnv 15 400 30 empty empty panel 160 14 0 14 -233017 -66577
-0;
-#X text 46 1577 Inlet 2 =;
-#X obj 39 268 tgl 40 0 art rt start 0 -8 0 10 -262144 -1 -1 0 1;
-#X obj 16 1184 hsl 256 15 30 1053 0 0 pot rpot tempo 260 8 0 10 -262144
--1 -1 0 1;
-#X obj 13 1201 nbx 5 14 -1e+037 1e+037 0 0 empty empty empty 0 -8 0
-10 -86277 -260097 -1 0 256;
-#X obj 15 1359 tgl 15 0 xto qrxto external_clock 17 7 0 8 -262144 -1
--1 0 1;
-#X text 333 1182 = met deze schuiver kan je het tempo veranderen;
-#X text 77 1203 = deze 'number box' geeft het tempo weer in 'beats
-per minute' (zoals een metronoom);
-#X text 47 1540 Inlet 1 =;
-#X text 44 1614 Inlet 3 =;
-#X text 139 258 = dit aanklikken (waardoor een kruis verschijnt) doet
-de sequencer starten vanaf het begin (stap 1). Als je een externe klok
-gebruikt (zie verder knop 'external_clock') doet deze 'start' knop
-logischerwijze niets.;
-#X text 139 332 = klikken en naar boven of onder bewegen \, hiermee
-verander je het aantal stappen van alle zes voices of tracks van deze
-sequencer (max. aantal = 16);
-#X text 147 395 = Hoe hoger de waarde van 'randomize' is \, hoe groter
-de variaties zijn in alle zes voices of tracks die op het basispatroon
-gemaakt worden. Stel dat de sequencer stap 8 gaat lezen: Als deze 'randomize'
-schuiver laag staat \, kan hij in plaats van stap 8 misschien ook stap
-7 of 9 lezen \; stel dat deze schuiver in het midden staat \, dan kan
-hij de waarde van de stappen 4 \, 5 \, 6 \, 7 \, 8 \, 9 \, 10 \, 11
-of 12 als stap 8 lezen. (Deze schuiver heeft geen invloed op het tempo.)
-;
-#X text 142 540 = Hoe hoger de waarde van deze schuiver is \, hoe groter
-de kans dat er van alle 6 voices/tracks geen enkele waarde wordt verstuurd
-door de sequencer bij het lezen van een stap.;
-#X obj 7 808 cnv 15 350 30 empty empty voice6 0 18 0 10 -199686 -262144
-0;
-#X text 136 608 = Hiermee schakel je alle stemmen of tracks uit of
-aan (=aangekruist);
-#X obj 68 737 hradio 32 1 0 4 \$1-sqlslamp \$1-sqlrlamp empty 0 -8
-0 10 -86277 -257985 -1 0;
-#X obj 37 337 nbx 3 20 1 16 0 0 ps eps steps 0 -8 0 10 -262144 -1 -1
-1 256;
-#X obj 40 404 hsl 64 15 0 1 0 0 gfdtreza cvbnhjkl randomize -2 -8 0
-10 -262144 -1 -1 0 1;
-#X obj 38 544 hsl 64 15 0 100 0 0 ssil dsil silence -3 -8 0 10 -262144
--1 -1 0 1;
-#X obj 6 655 cnv 15 210 30 empty empty voice6 0 18 0 10 -199686 -262144
-0;
-#X obj 38 604 tgl 15 0 tton tyon on -3 -8 0 10 -262144 -1 -1 0 1;
-#X obj 84 814 nbx 3 20 1 16 0 0 ps eps steps 0 -8 0 10 -262144 -1 -1
-1 256;
-#X obj 145 817 hsl 64 15 0 1 0 0 gfdtreza cvbnhjkl randomize -2 -8
-0 10 -262144 -1 -1 0 1;
-#X obj 326 816 tgl 15 0 tton tyon on -3 -8 0 10 -262144 -1 -1 0 1;
-#X obj 243 814 hsl 64 15 0 100 0 0 ssil dsil silence -3 -8 0 10 -262144
--1 -1 0 1;
-#X text 371 815 = Per stem/track kun je hier het aantal;
-#X text 211 846 stappen \, de mate van willekeur \, de stilte en de
-aan/uit knop veranderen. Voor meer uitleg over deze functies zien de
-info hierboven over de algemene "steps" \, "randomize" \, "silence"
-en "on" knop.;
-#X obj 10 929 hradio 32 1 0 4 yat opat read_pattern_nr 0 -8 0 10 -262144
--1 -1 0;
-#X obj 5 997 cnv 15 180 100 empty empty write_pattern 12 80 0 12 -199686
--66577 0;
-#X obj 25 1039 tgl 15 0 \$1-sqlstempon \$1-sqlrtempon store_tempo 17
-7 0 10 -262144 -1 -1 0 1;
-#X obj 20 1015 nbx 3 14 1 16 0 0 opopatn éartpatn nr 40 8 0 10 -262144
--1 -1 1 256;
-#X obj 97 1015 bng 15 250 50 0 zzpat tyzpat write 19 7 0 10 -262144
--1 -1;
+#N canvas 913 161 685 793 12;
+#X obj 35 2076 cnv 15 400 30 empty empty !!!!! 160 14 0 14 #e0e0e0 #404040 0;
+#X obj 37 1419 cnv 15 400 30 empty empty inlet 160 14 0 14 #e0e0e0 #404040 0;
+#X obj 43 175 cnv 15 400 30 empty empty panel 160 14 0 14 #e0e0e0 #404040 0;
+#X text 46 1527 Inlet 2 =;
+#X obj 38 232 tgl 40 0 art rt start 0 -8 0 10 #fcfcfc #000000 #000000 0 1;
+#X obj 16 1120 hsl 256 15 30 1053 0 0 pot rpot tempo 260 8 0 10 #fcfcfc #000000 #000000 0 1;
+#X obj 13 1137 nbx 5 14 -1e+37 1e+37 0 0 empty empty empty 0 -8 0 10 #541010 #fc8000 #000000 0 256;
+#X obj 15 1295 tgl 15 0 xto qrxto external_clock 17 7 0 8 #fcfcfc #000000 #000000 0 1;
+#X text 47 1490 Inlet 1 =;
+#X text 44 1564 Inlet 3 =;
+#X obj 7 772 cnv 15 350 30 empty empty voice6 0 18 0 10 #c0c014 #fcfcfc 0;
+#X obj 38 699 hradio 32 1 0 4 \$1-sqlslamp \$1-sqlrlamp empty 0 -8 0 10 #541010 #f8fc00 #000000 0;
+#X obj 37 307 nbx 3 20 1 16 0 0 ps eps steps 0 -8 0 10 #fcfcfc #000000 #000000 0 256;
+#X obj 40 374 hsl 64 15 0 1 0 0 gfdtreza cvbnhjkl randomize -2 -8 0 10 #fcfcfc #000000 #000000 0 1;
+#X obj 27 494 hsl 64 15 0 100 0 0 ssil dsil silence -3 -8 0 10 #fcfcfc #000000 #000000 0 1;
+#X obj 6 625 cnv 15 210 30 empty empty voice6 0 18 0 10 #c0c014 #fcfcfc 0;
+#X obj 38 574 tgl 15 0 tton tyon on -3 -8 0 10 #fcfcfc #000000 #000000 0 1;
+#X obj 84 778 nbx 3 20 1 16 0 0 ps eps steps 0 -8 0 10 #fcfcfc #000000 #000000 0 256;
+#X obj 145 781 hsl 64 15 0 1 0 0 gfdtreza cvbnhjkl randomize -2 -8 0 10 #fcfcfc #000000 #000000 0 1;
+#X obj 326 786 tgl 15 0 tton tyon on -3 -8 0 10 #fcfcfc #000000 #000000 0 1;
+#X obj 243 778 hsl 64 15 0 100 0 0 ssil dsil silence -3 -8 0 10 #fcfcfc #000000 #000000 0 1;
+#X obj 10 882 hradio 32 1 0 4 yat opat read_pattern_nr 0 -8 0 10 #fcfcfc #000000 #000000 0;
+#X obj 5 963 cnv 15 180 100 empty empty write_pattern 12 80 0 12 #c0c014 #404040 0;
+#X obj 25 1005 tgl 15 0 \$1-sqlstempon \$1-sqlrtempon store_tempo 17 7 0 10 #fcfcfc #000000 #000000 0 1;
+#X obj 20 981 nbx 3 14 1 16 0 0 opopatn éartpatn nr 40 8 0 10 #fcfcfc #000000 #000000 0 256;
+#X obj 97 981 bng 15 250 50 0 zzpat tyzpat write 19 7 0 10 #fcfcfc #000000 #000000;
 #N canvas 0 0 450 300 (subpatch) 0;
 #X coords 0 1 100 -1 180 100 1;
-#X restore 5 996 graph;
-#X obj 15 1276 hsl 128 15 0 10 0 0 kstemr llrtemr randomize_tempo -2
--8 0 10 -262144 -1 -1 0 1;
-#X obj 17 1443 bng 10 250 50 0 \$1-sqlsextraoptions empty extra_options
-17 4 0 10 -262144 -1 -1;
-#X text 165 1271 = Hoe meer je deze schuiver naar rechts zet \, hoe
-minder exact het tempo wordt. Bij een kleine randomize waarde (en een
-tempo van bijvoorbeeld 60 bpm) is het zo dat elke tel ongeveer 60 zal
-(dus ook vb 58 of 63 of 61).;
-#X text 136 1539 (event) ingang om de schuiver 'tempo' (algemeen) te
-controleren;
-#X text 43 1652 Inlet 4 =;
-#X text 42 1689 Inlet 5 =;
-#X text 41 1718 Inlet 6 =;
-#X text 41 1758 Inlet 7 =;
-#X text 133 1760 (event) ingang voor een externe klok;
-#X text 129 1580 (event) ingang om de numberbox 'steps' (algemeen)
-te controleren;
-#X text 129 1652 (event) ingang om de schakelaar 'start/reset' te controleren
-(0 = uit \, getal groter dan 0 = aan);
-#X text 38 1785 Outlet 1 =;
-#X text 131 1784 (event) uitgang van de verstuurde waarden van voice/track
-1;
-#X text 38 1805 Outlet 2 =;
-#X text 38 1825 Outlet 3 =;
-#X text 38 1845 Outlet 4 =;
-#X text 38 1865 Outlet 5 =;
-#X text 38 1885 Outlet 6 =;
-#X text 131 1804 (event) uitgang van de verstuurde waarden van voice/track
-2;
-#X text 131 1824 (event) uitgang van de verstuurde waarden van voice/track
-3;
-#X text 131 1844 (event) uitgang van de verstuurde waarden van voice/track
-4;
-#X text 131 1864 (event) uitgang van de verstuurde waarden van voice/track
-5;
-#X text 131 1884 (event) uitgang van de verstuurde waarden van voice/track
-6;
-#X text 160 1357 = als je deze schakelaar aanvinkt \, kun je de sequencer
-vanuit een externe klok besturen (vb 'clock'-object). In dit geval
-verbindt je de externe klok met de zevende ingang van dit 'multi-seq'
-object (zie ook inlet 7);
-#X text 35 1503 (in- en uitgangen \, genummerd van links naar rechts)
-;
-#X text 192 1000 = Hier kun je een patroon mee opslaan. Geef met de
-number box 'nr' eerst de nummer van het te bewaren patroon in. Als
-je ook het tempo wil opslaan in dit patroon \, dan moet je 'store_tempo'
-aanzetten (=kruis). Tenslotte op write klikken. Zolang dit 'multi-seq'
-object ergens open blijft staan \, blijven deze patronen bewaard. Als
-je de patronen langer wil bewaren \, moet je in je hoofdfile met het
-abunch object 'presets' een preset opslaan (dan worden alle patronen
-opgeslagen voor later gebruik \, zie ook de help file van het 'presets'
-object).;
-#X text 213 743 = weergave van de plaats van de klok op elk moment
-\, ook hier loopt de tijd van links naar rechts. Enkel stem 1 wordt
-weergegeven!;
-#X text 162 927 = Hier kun je een patroon openen door op het juiste
-vakje te klikken. Als de sequencer aan staat (met de toggle 'start')
-wordt pas nadat de laatste stap van voice 1 gelezen is \, het nieuwe
-patroon geopend.;
-#X text 130 1615 (event) ingang om de knoppen 'read_pattern_nr' te
-controleren;
-#X text 130 1691 (event) ingang om de schuiver 'randomize' (algemeen)
-te controleren;
-#X text 131 1722 (event) ingang om de schuiver 'silence' (algemeen)
-te controleren;
-#X text 45 27 Multi-seqn is een sequencer met 6 voices/tracks waarin
-je telkens 16 ritmische stappen kan invullen. Je kan ook maximum 16
-patronen opslaan (met de mogelijkheid om een verschillend tempo en
-een verschillend aantal stappen (steps) per voice/track in een patroon
-op te slaan). Zie ook voorbeeld ex2m-multiseq in de abunch folder.
-;
-#X text 46 131 Het verschil met het andere abunch object 'multi-seq'
-is dat je in 'multi-seqn' voor elke stap een andere waarde/nummer kan
-invullen (en niet enkel aan (127) of uit (0) waarden);
-#X floatatom 71 663 4 0 0 0 - #1-sqnrq012 #1-sqnsq012;
-#X floatatom 108 663 4 0 0 0 - #1-sqnrq013 #1-sqnsq013;
-#X floatatom 145 663 4 0 0 0 - #1-sqnrq014 #1-sqnsq014;
-#X floatatom 182 663 4 0 0 0 - #1-sqnrq015 #1-sqnsq015;
-#X text 230 658 = Hierin kan je per stap waarden invoeren. De tijd
-verloopt van links naar rechts. Door op een number box van een stap
-te klikken en met de muis naar boven of onder te bewegen kan je de
-waaarden veranderen (minimum waarde 0 \, maximum 127).;
+#X restore 5 962 graph;
+#X obj 15 1212 hsl 128 15 0 10 0 0 kstemr llrtemr randomize_tempo -2 -8 0 10 #fcfcfc #000000 #000000 0 1;
+#X obj 17 1393 bng 10 250 50 0 \$1-sqlsextraoptions empty extra_options 17 4 0 10 #fcfcfc #000000 #000000;
+#X text 43 1602 Inlet 4 =;
+#X text 49 1628 Inlet 5 =;
+#X text 51 1660 Inlet 6 =;
+#X text 49 1695 Inlet 7 =;
+#X text 38 1735 Outlet 1 =;
+#X text 38 1755 Outlet 2 =;
+#X text 38 1775 Outlet 3 =;
+#X text 38 1795 Outlet 4 =;
+#X text 38 1815 Outlet 5 =;
+#X text 38 1835 Outlet 6 =;
+#X floatatom 71 633 4 0 0 0 - \$1-sqnrq012 \$1-sqnsq012 0;
+#X floatatom 108 633 4 0 0 0 - \$1-sqnrq013 \$1-sqnsq013 0;
+#X floatatom 145 633 4 0 0 0 - \$1-sqnrq014 \$1-sqnsq014 0;
+#X floatatom 182 633 4 0 0 0 - \$1-sqnrq015 \$1-sqnsq015 0;
+#X text 48 2141 zie ook:;
+#X obj 126 2142 multiseq-gui;
+#X text 226 2141 om de patronen (in multi-seqn) in een volgorde (in array of text) af te spelen, f 64;
+#X text 524 2421 f;
+#N canvas 735 374 450 300 opm-multi-seqn 0;
+#X text 18 23 (ter info: oktober 2026):;
+#X text 16 151 --> duur van 1 sequens-cyclus (van x aantal steps): \$1-sqnxdurcycle Dit w berekend volgens het aantal steps in VOICE 0 \, en deze waarde w 'ververst' telkens de nbx steps-voice0 of de schuiver tempo verandert.;
+#X text 31 63 --> bij lezen van patterns (telkens bij elk patroon): \; het begin van patroon (voor step 1): \$1-sqnxstartpat (bang) \; op het einde van patroon (na laatste step): \$1-sqnxsendpat (bang);
+#X text 7 233 Eigenlijk is het aantal steps va \, voice0 de MASTER (die het interne tellen stuurt van de sequencer in multi-seqn) \, niet de algemene nbx 'steps'. Deze laatste overschrijft gewoon de waarde voor het aantal steps van de 6 voices.;
+#X restore 45 2189 pd opm-multi-seqn;
+#X text 169 2189 -> belangrijke info over intern tellen en timing van de sequencer in multi-seqn, f 67;
+#X obj 40 1860 cnv 15 400 30 empty empty pattern-sequencer 160 14 0 14 #e0e0e0 #404040 0;
+#X obj 46 1904 tgl 12 0 empty empty sequence-of-patterns 17 6 0 10 #fcfcfc #000000 #000000 0 1;
+#X text 30 1923 You can play sequences of patterns by switching this toggle on (this 'super-sequencer' is in the abstraction [supmseqn] \, nested within [multi-seqn]. Enter the sequence of patterns in the list GUI (example: 1 2 2 = play pattern 1 \, then 2 and again 2). This sequence is stored if you save a preset with [presets]. \;, f 83;
+#X text 29 1989 Take care that the toggle ON-OFF in this pop-up window (of [supmseqn] ) is ON \, if you want to use this pattern sequencer. Switch is off \, if you want to play patterns (with the 'start/reset' tgl) in multi-seqn again., f 83;
+#X text 45 7 Multi-seqn is a sequencer with 6 voices/tracks. You can save maximum 16 patterns \, every pattern has maximum 16 steps. You can also save patterns with a different tempo and with a different number of steps. Also see example ex2m-multiseq in the abunch folder., f 77;
+#X text 44 84 You can give every step a number value (usually between 0 and 127) \, as opposed to the other abunch object 'multi-seq' where you can only use on and off values., f 85;
+#X text 137 223 = click this toggle (on = a cross) to start the sequencer (beginning from step 1). If you are using an external clock (see button 'external_clock') this toggle won't do anything (as the external clock starts or stops the tempo of the sequencer in this case)., f 74;
+#X text 44 131 To save the patterns in this multi-seqn object \, you have to save a preset with the abunch [presets] system., f 86;
+#X text 146 302 = click on this number box and move it up or down to change the number of steps of all the 6 voices of the sequencer (the maximum number of steps is 16)., f 74;
+#X text 143 370 = The higher the value of 'randomize' is \, the bigger the variation is in reading the steps. If randomize is rather low and the sequencer reads step 8 \, he could also read step 7 or 9 If the randomize is very high \, steps 3 to 7 or 9 to 13 could be read in stead of step 8 (this fader doesn't change the tempo \, the 'randomize_tempo' fader does)., f 73;
+#X text 153 485 = The more you move this fader to the right \, the higher the chance that the current step of all the 6 voices of the sequencer isn't being read. This step is skipped and no value is sent to the outlet of the sequencer., f 71;
+#X text 141 567 = Use this toggle to turn all the voices/tracks;
+#X text 232 618 = You can enter values for every step in these boxes \, the time goes from left to right in this row. If you click on a box and move your mouse up or down \, the values will change (minimum value = 0 \, maximum = 127).;
+#X text 367 773 = For every voice you can adjust the;
+#X text 175 806 number of steps \, the amount of randomness and of silence and the on/off button. Above you find more information about these functions in the explanation about the global functions with the same name., f 68;
+#X text 197 865 = Click this to open a pattern. The values will appear in the rows of the voices. If the multi-seq sequencer is playing \, the next pattern will be opened after the last step of voice 1 has been reached., f 65;
+#X text 212 701 = This row of boxes shows the current step that is being read. It shows only the steps of voice 1! The brown number box 'pat' shows the current pattern that is being read/played., f 63;
+#X text 197 962 = Use this to store a pattern. Enter the number that will be given to saved pattern with the 'nr' number box. If you also want to store the current tempo (fader 'tempo') in the pattern \, turn on the toggle 'store_tempo'. At last click on the button 'write' and the pattern will be stored. If you want to be able to reload the pattern after you have closed the main abunch file that you are using \, you should also save a preset with the object 'presets' (see help file of the presets object)., f 65;
+#X text 313 1118 = Use this fader to change the tempo of the sequencer.;
+#X text 76 1136 = this number box shows the tempo in 'beats per minute' (you cannot change the tempo with this number box \, use the fader 'tempo' for this)., f 76;
+#X text 160 1204 = The more you move this fader to the right \, the less exact the tempo will be. A small randomize value of this fader (and a tempo of for example 60 bpm) \, will produce a tempo of about 60 (but one tick of the clock reading the sequencer could also be 58 or 63 or 61)., f 69;
+#X text 170 1298 = if this is crossed \, you can control the tempo of the sequencer with an external clock. In this case you have to connect an external clock (like 'clock' or 'multi-clock') to inlet 7 of this multi-seq object, f 69;
+#X text 74 1456 (in- and outlets \, numbered from left to right);
+#X text 152 1574 inlet to control the 'start/reset' toggle of the clock \; any number higher than zero in this inlet starts the clock \, a zero stops it., f 70;
+#X text 153 1488 (event) inlet to control the fader tempo;
+#X text 143 1689 (event) inlet for the external clock (if the 'external_clock' toggle is turned on), f 70;
+#X text 147 1544 (event) inlet to control the (global) numberbox 'steps';
+#X text 157 1515 (event) inlet to control the number boxes 'read_pattern_nr';
+#X text 150 1627 (event) inlet to control the global fader 'randomize';
+#X text 151 1658 (event) inlet to control the global fader 'silence';
+#X text 135 1733 (event) ooutlet for the sent values of voice/track 1;
+#X text 131 1756 (event) ooutlet for the sent values of voice/track 2;
+#X text 132 1778 (event) ooutlet for the sent values of voice/track 3;
+#X text 130 1800 (event) ooutlet for the sent values of voice/track 4;
+#X text 130 1819 (event) ooutlet for the sent values of voice/track 5;
+#X text 129 1838 (event) ooutlet for the sent values of voice/track 6;
 #X connect 5 0 6 0;

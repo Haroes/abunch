@@ -1,4 +1,4 @@
-#N canvas 139 358 814 593 16;
+#N canvas 276 228 814 593 16;
 #X obj 26 1071 cnv 15 400 30 empty empty remarks 160 14 0 14 #e0e0e0 #404040 0;
 #X obj 27 852 cnv 15 400 30 empty empty inlet 160 14 0 14 #e0e0e0 #404040 0;
 #X obj 28 86 cnv 15 400 30 empty empty panel 160 14 0 14 #e0e0e0 #404040 0;
@@ -19,11 +19,9 @@
 #X obj 573 580 cnv 15 125 20 empty empty empty 20 12 0 14 #fca000 #404040 0;
 #X obj 574 626 cnv 15 125 20 empty empty empty 20 12 0 14 #fca000 #404040 0;
 #X obj 28 629 cnv 15 125 20 empty empty empty 20 12 0 14 #fca000 #404040 0;
-#X text 30 11 pasob = pass-probability : probabiliteit instellen om messages wel of niet door te laten (messages \, lists \, bangs \, etc.). Ook mogelijkheid om dit meer per groep door te laten., f 73;
 #X text 21 153 always_pass_zeroes : zeroes are always passed if this toggle is switched on (for example: if you are sending amplitude or velocity values to the input) \;, f 74;
 #X text 40 663 outlet 2 =;
 #X text 152 662 (event) 0 for each omitted event;
-#X text 18 235 (opgelet \; dit werkt niet voor opeenvolgende koppels (bv. note-on en note-off velocity \, die worden onafhankelijk van elkaar wel of niet doorgelaten (of zeker doorgelaten wat de waarde 0 betreft \, als de toggle always_pass_zeroes ON staat) \; Beste bij note-ons -note-offs algoritmes : deze [pasob] implementeren vooraleer je 2 opeenvolgende waarden hebt \, dus bv als je list [60 90 500] naar [makenote] stuurt \, die al dan niet doorsturen.... \; hieronder vb om pasob toch te gebruiken met pitch-velo noteon-off koppel:, f 76;
 #N canvas 735 374 571 423 proba-notes 0;
 #X obj 20 26 notein;
 #X obj 20 56 pack;
@@ -57,3 +55,5 @@
 #X connect 12 0 11 1;
 #X connect 14 0 5 0;
 #X restore 310 419 pd proba-notes;
+#X text 31 11 pasob = pass-probability : set the probability to pass incoming events (messages \, lists \, bangs \, etc.) to the outlet. It is also possible to pass 'groups' of events., f 73;
+#X text 18 235 (attention \; dit werkt niet voor opeenvolgende koppels (bv. note-on en note-off velocity \, die worden onafhankelijk van elkaar wel of niet doorgelaten (of zeker doorgelaten wat de waarde 0 betreft \, als de toggle always_pass_zeroes ON staat) \; Beste bij note-ons -note-offs algoritmes : deze [pasob] implementeren vooraleer je 2 opeenvolgende waarden hebt \, dus bv als je list [60 90 500] naar [makenote] stuurt \, die al dan niet doorsturen.... \; hieronder vb om pasob toch te gebruiken met pitch-velo noteon-off koppel:, f 76;
