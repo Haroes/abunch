@@ -1,21 +1,23 @@
-#N canvas 231 71 569 467 12;
+#N canvas 536 20 569 525 12;
 #X obj 239 136 sequencer 2;
 #X obj 239 170 play-sample 2;
 #X obj 240 214 simple-delay 1;
 #X obj 36 145 presets ex2c;
 #X obj 232 253 sound-out 1;
-#X text 63 296 <1> In 'presets' number op 1 zetten en 'open_preset'
-klikken \, er is maar 1 preset in dit voorbeeld;
-#X text 63 356 <3> in play-sample ev. tijdens afspelen transpose_play_sample
-veranderen;
-#X text 66 398 <4> Je kan ook een andere sample gebruiken door in play-sample
-2 met open_file een andere geluidsfile (wav of aif) te kiezen;
-#X text 38 13 Een sequencer doet samples in een bepaald ritme met afspelen.
-De samples krijgen ook een delay effect.;
-#X text 31 53 (Het tempo van de sequencer en de lengte van de delay
-zijn in dit voorbeeld op elkaar afgesteld);
-#X text 64 332 <2> 'sequencer 2' openen en op de knop 'start/reset'
-klikken;
+#X text 38 13 In this example a sequencer plays samples in a certain
+rhythm. The samples also get a delay effect.;
+#X text 31 53 (The length of the delay (fader 'delay time') is exactly
+half the tempo in 'sequencer' in this example.);
+#X text 64 332 <2> Open 'sequencer 2' and click on 'start';
+#X text 63 356 <3> Try changing the pitch in 'play-sample' (number
+box 'transpose').;
+#X text 66 398 <4> You can also use another sample in 'play-sample
+2' \, click on the 'open_file' button and choose a sound file (wav
+of aif).;
+#X text 64 296 <1> Set 'number_presets' in 'presets' to 1 and click
+on 'open_preset'. There is only 1 preset in this example.;
+#X text 61 453 <5> You can also change the rhythm in 'sequencer' by
+clicking on the upper row of toggles.;
 #X connect 0 0 1 0;
 #X connect 1 0 2 0;
 #X connect 2 0 4 1;

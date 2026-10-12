@@ -1,4 +1,4 @@
-#N canvas 1126 202 640 529 16;
+#N canvas 248 190 640 529 16;
 #X obj 90 87 seqr 1;
 #X obj 90 118 print;
 #X obj 226 84 seqr 2;
@@ -15,7 +15,7 @@
 #X obj 97 308 sound-out 1;
 #X obj 228 192 + 12;
 #X msg 408 168 1;
-#X text 22 400 in seqr tgl ext_ clock_GO_open aanzetten \, die zet dan seqr 2 aan;
+#X text 22 430 in [seqr 1] switch on the tgl 'ext_ clock_GO_open' \, this switches [seqr 2] on.;
 #X connect 0 0 1 0;
 #X connect 0 0 12 0;
 #X connect 0 1 4 0;

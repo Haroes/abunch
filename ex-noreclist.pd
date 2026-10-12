@@ -1,4 +1,4 @@
-#N canvas 660 1200 929 536 16;
+#N canvas 495 256 929 536 16;
 #X obj 38 346 rec-list 1 pv red1, f 24;
 #X obj 333 346 norec-list 1 pv2 green ctl;
 #X obj 333 278 random-out 1;
@@ -17,17 +17,18 @@
 #X obj 219 130 t a;
 #X obj 267 130 t a;
 #X obj 150 232 hsl 204 24 0 127 0 0 empty empty empty -2 -12 0 16 #fcfcfc #000000 #000000 0 1;
-#X obj 609 300 hsl 204 24 0 1 0 0 empty empty empty -2 -12 0 16 #fcfcfc #000000 #000000 0 1;
-#X obj 573 267 hsl 204 24 0 127 0 0 empty empty empty -2 -12 0 16 #fcfcfc #000000 #000000 0 1;
-#X obj 759 503 print;
+#X obj 539 302 hsl 204 24 0 1 0 0 empty empty empty -2 -12 0 16 #fcfcfc #000000 #000000 0 1;
+#X obj 503 269 hsl 204 24 0 127 0 0 empty empty empty -2 -12 0 16 #fcfcfc #000000 #000000 0 1;
+#X obj 267 490 print;
 #X obj 38 310 unpack;
-#X msg 581 131 prints;
-#X msg 578 165 alloffs;
-#X obj 754 473 r 1-nrlout12;
-#X text 99 420 norec-list moet zelfde eerste argument hebben als rec-list \;;
+#X msg 477 130 prints;
+#X msg 474 164 alloffs;
+#X obj 262 460 r 1-nrlout12;
 #X obj 38 281 test-notes 1;
-#X obj 920 110 presets tetnotes;
+#X obj 733 112 presets tetnotes;
 #X text 932 81 mag weg:;
+#X text 22 402 norec-list needs to have the same first argument (in this example: 1) as [rec-list] \;, f 85;
+#X text 15 426 norec-list enables to record more than 8 event streams to one 'score' text file., f 88;
 #X connect 2 0 1 0;
 #X connect 2 1 1 1;
 #X connect 4 0 15 0;
@@ -51,4 +52,4 @@
 #X connect 22 0 16 0;
 #X connect 23 0 16 0;
 #X connect 24 0 20 0;
-#X connect 26 0 21 0;
+#X connect 25 0 21 0;

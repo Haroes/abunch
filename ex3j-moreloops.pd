@@ -1,4 +1,4 @@
-#N canvas 117 8 708 645 12;
+#N canvas 418 25 671 645 12;
 #X obj 244 198 adc~;
 #X obj 341 143 clock 1;
 #X obj 190 252 record-sample 1;
@@ -9,34 +9,36 @@
 #X obj 339 259 record-sample 2;
 #X obj 488 260 record-sample 3;
 #X obj 401 296 play-sample 3;
-#X obj 540 13 presets ex3j;
+#X obj 509 14 presets ex3j;
 #X obj 452 193 tgl 15 0 empty empty empty 17 7 0 10 -262144 -1 -1 0
 1;
 #X obj 475 193 tgl 15 0 empty empty empty 17 7 0 10 -262144 -1 -1 0
 1;
 #X obj 503 193 tgl 15 0 empty empty empty 17 7 0 10 -262144 -1 -1 0
 1;
-#X text 23 408 preset 1 : loopstation in sync with clock;
+#X text 22 391 preset 1 : loopstation in sync with clock;
 #X text 19 514 preset 2 : loopstation without clock;
 #X text 446 150 Fragment:;
 #X text 451 172 1;
 #X text 476 173 2;
 #X text 502 171 3;
-#X text 50 6 Een fragment opnemen en onmiddelijk afspelen. Preset 1
-is een 'loopstation': je neemt een fragment in het tempo van de klok
-en metronoom op. Preset 2 is een voorbeeld zonder synchronisatie.;
-#X text 50 70 In deze patch kan je 3 fragmenten simultaan opnemen en/of
-afspelen.;
-#X text 97 574 Deze preset 2 speelt fragment 1 2 octaven lager (-24)
-\, fragment 2 1 octaaf (-12) en fragment 3 ongewijzigd af. Zie de instelling
-van 'transpose' in 'play-sample' 1 2 en 3;
-#X text 89 426 <1> 'clock 1' openen en op 'start' klikken;
-#X text 87 443 <2> op '1' klikken om de opname van fragment 1 te starten
-of te stoppen \, idem voor '2' en '3';
-#X text 90 483 <3> meevolgen met de 'metronome' om in tempo te blijven
+#X text 16 6 Like 'ex3i-loopstation.pd' this is a demonstration of
+recording and playing a sound fragment during a performance. Preset
+1 is a loopstation: you record a sample in the tempo of the clock and
+metronome. Preset 2 is an example without synchronisation.;
+#X text 13 100 You can record and play 3 fragments simultaneously in
+this patch.;
+#X text 88 409 <1> open 'clock 1' and click on the 'start' toggle;
+#X text 86 426 <2> click on toggle '1' in this main file to start or
+stop the recording of fragment 1 \, same procedure for fragment 2 (use
+toggle '2').;
+#X text 87 479 <3> meevolgen met de 'metronome' om in tempo te blijven
 ;
-#X text 101 535 <1> enkel op '1' \, '2' of '3' klikken om opnames te
-starten of stoppen;
+#X text 45 584 This second preset 2 transposes fragment 1 2 octaves
+lower (-24) \, fragment 2 1 octave (-12). Open 'play-sample' 1 2 and
+3 to have a look at this setting.;
+#X text 101 535 <1> click on the '1' \, '2' or '3' toggles to start
+or stop a recording;
 #X connect 0 0 2 0;
 #X connect 0 0 7 0;
 #X connect 0 0 8 0;

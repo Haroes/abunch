@@ -6,15 +6,16 @@
 #X obj 192 147 timeline 1;
 #X obj 327 145 timeline 2;
 #X obj 259 245 sound-out 1;
-#X text 48 10 2 samples worden aangezet door 2 timeline objecten waarin
-de toonhoogtes ingevoerd werden \, deze 2 timeline objecten worden
-gesynchroniseerd door 1 klok zodat ze in hetzelfde tempo spelen.;
-#X text 30 290 <1> In 'presets' number op 1 zetten en 'open_preset'
-klikken (er zijn 2 presets);
-#X text 27 332 <2> Clock 1 openen en op start duwen;
-#X text 26 365 <3> In 'simple-sampler' kan je andere samples kiezen
-\, in 'timeline' kan je andere toonhoogtes tekenen in de tabel en in
-'clock' kan je het tempo veranderen.;
+#X text 47 9 In this example 2 sample players ('simple-sampler') are
+triggered by 2 'timeline' objects which store the pitches/values in
+a table. The 2 'timeline' objects are synchronised by a common clock.
+;
+#X text 25 332 <2> Open 'clock 1' and click on the 'start' toggle;
+#X text 24 291 <1> Set 'number_presets' in 'presets' to 1 and click
+on 'open_preset'. There is 2 presets in this example.;
+#X text 26 365 <3> You can open another sample in 'simple-sampler'
+\, draw new values in the table of 'timeline' with your mouse or change
+the tempo of the clock (in 'clock').;
 #X connect 0 0 4 2;
 #X connect 0 0 5 2;
 #X connect 1 0 6 0;

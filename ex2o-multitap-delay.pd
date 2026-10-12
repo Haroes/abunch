@@ -1,31 +1,32 @@
-#N canvas 507 51 584 504 12;
+#N canvas 531 39 584 504 12;
 #X obj 250 93 multi-clock 1;
-#X obj 306 250 simple-delay 3;
-#X obj 178 249 simple-delay 2;
-#X obj 230 343 sound-out 1;
-#X obj 429 250 simple-delay 4;
+#X obj 178 349 sound-out 1;
 #X obj 404 294 presets ex2o;
 #X obj 107 176 play-sample 1;
-#X obj 107 135 sequencer 1;
-#X text 26 7 Een voorbeeld van een multitapdelay: de 'multi-clock'
-bepaalt de lengte van de delay in de 'simple-delay' objecten (en -minder
-belangrijk- ook van het tempo van de 'sequencer').;
-#X text 40 425 <1> Preset 1 openen en in 'multi-clock' op de 'start'
-knop klikken.;
-#X text 36 468 Er is maar 1 preset (met 4 patronen in 'multi-clock').
+#X obj 106 135 sequencer 1;
+#X text 26 7 This example shows how you can create a multi tap delay
+line with abunch objects. The 'multi-clock' controls the length of
+the delay in the 'simple-delay' objects (and -less important- the tempo
+of the 'sequencer').;
+#X text 40 425 <1> Open preset 1 and click the 'start' toggle in 'multi-clock'.
+;
+#X text 35 473 There is only 1 preset (with 4 patterns in 'multi-clock').
 ;
 #X obj 47 249 long-delay 1;
-#X connect 0 0 7 2;
-#X connect 0 1 11 5;
-#X connect 0 2 2 5;
-#X connect 0 3 1 5;
-#X connect 0 4 4 5;
-#X connect 1 0 3 1;
-#X connect 2 0 3 0;
-#X connect 4 0 3 1;
-#X connect 6 0 2 0;
-#X connect 6 0 1 0;
-#X connect 6 0 4 0;
-#X connect 6 0 11 0;
-#X connect 7 0 6 0;
-#X connect 11 0 3 0;
+#X obj 178 249 simple-delay 2;
+#X obj 306 250 simple-delay 3;
+#X obj 429 250 simple-delay 4;
+#X connect 0 0 4 2;
+#X connect 0 1 8 5;
+#X connect 0 2 9 5;
+#X connect 0 3 10 5;
+#X connect 0 4 11 5;
+#X connect 3 0 8 0;
+#X connect 3 0 9 0;
+#X connect 3 0 10 0;
+#X connect 3 0 11 0;
+#X connect 4 0 3 0;
+#X connect 8 0 1 0;
+#X connect 9 0 1 0;
+#X connect 10 0 1 1;
+#X connect 11 0 1 1;
